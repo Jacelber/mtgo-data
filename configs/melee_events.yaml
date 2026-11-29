@@ -1,6 +1,55 @@
 schema_version: "3.2.0"
 
 events:
+  - id: '484136'
+    url: https://melee.gg/Tournament/View/484136
+    name: '2026 ASIA LEGACY CHAMPIONSHIP'
+    date:
+      start: '2026-11-28'
+      end: '2026-11-29'
+    format: legacy
+    series: eternal_weekend
+    structure: constructed_single_stage
+    enabled: true
+    review_status: verified
+    tabletop: true
+    team_event: false
+    mixed_format: false
+    raw_requests:
+    - id: tournament
+      resource_type: tournament
+      url: https://melee.gg/Tournament/View/484136
+      content_type: html
+    include:
+      swiss: true
+      playoffs: true
+    phases:
+    - id: swiss_legacy
+      stage: day1
+      round_phase: constructed
+      game_format: legacy
+      swiss: true
+      rounds: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+    - id: top8_legacy
+      stage: playoff
+      round_phase: playoff
+      game_format: legacy
+      swiss: false
+      source_labels: [Quarterfinals, Semifinals, Finals]
+    reviewed_overrides: []
+    statistics:
+      default_match_scope: all_constructed_swiss
+      constructed_game_format: legacy
+      include_playoffs: false
+    source_evidence:
+    - https://melee.gg/Tournament/View/484136
+    - https://www.hareruyamtg.com/en/user_data/eternalweekend2026
+    - https://article.hareruyamtg.com/article/118462/?lang=en
+    special_handling:
+    - The organizer specifies ten Legacy Swiss rounds on November 28 and a Top 8 single-elimination playoff on November 29; there is no Day 2 Swiss stage.
+    - The Melee page marks the event Ended but currently exposes only completed Swiss rounds 1-10. The organizer's coverage reports the playoff bracket and champion separately.
+    - Collect the completed Round 10 standings for source retention and classification review only. Swiss standings must not be presented as final event placements; do not build or publish event statistics until final ranking provenance is resolved.
+    notes: Hareruya's Eternal Weekend Asia 2026 Legacy main event in Tokyo, with 698 enrolled on the Melee headline. Identity, format, schedule and completed Swiss selectors checked on 2026-11-29. The Owner requested whitelist admission and import; this verified entry supports review-only collection while final rankings and playoff source coverage are assessed.
   - id: '471980'
     url: https://melee.gg/Tournament/View/471980
     name: 'World Championship 32 in Atlanta, USA'
