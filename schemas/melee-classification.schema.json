@@ -221,22 +221,31 @@
           "then": {
             "properties": {
               "selected": {"type": "null"},
-              "top_priority_matches": {"maxItems": 0},
-              "overridden_matches": {"maxItems": 0},
               "conflict_matches": {"maxItems": 0},
               "conflict_kind": {"type": "null"},
               "unknown_deck": {"type": "object"}
             },
             "allOf": [{
-              "if": {"anyOf": [
-                {"properties": {"matched_rules": {"minItems": 1}}},
-                {"properties": {"errors": {"minItems": 1,
-                  "not": {"const": ["deck_data:60_main_without_sideboard"]}}}},
-                {"required": ["color_diagnostics"]}
-              ]},
+              "if": {"not": {"required": ["errors"], "properties": {
+                "errors": {"minItems": 1, "items": {"pattern": "^legacy_identity: "}}
+              }}},
               "then": {
-                "required": ["color_diagnostics"],
-                "properties": {"errors": {"minItems": 1}}
+                "properties": {
+                  "top_priority_matches": {"maxItems": 0},
+                  "overridden_matches": {"maxItems": 0}
+                },
+                "allOf": [{
+                  "if": {"anyOf": [
+                  {"properties": {"matched_rules": {"minItems": 1}}},
+                  {"properties": {"errors": {"minItems": 1,
+                    "not": {"const": ["deck_data:60_main_without_sideboard"]}}}},
+                  {"required": ["color_diagnostics"]}
+                  ]},
+                  "then": {
+                    "required": ["color_diagnostics"],
+                    "properties": {"errors": {"minItems": 1}}
+                  }
+                }]
               }
             }]
           }
