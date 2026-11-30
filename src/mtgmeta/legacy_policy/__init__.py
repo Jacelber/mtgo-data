@@ -121,6 +121,8 @@ def classify(
             }.get(color["colors"], "multicolor")
         else:
             sid = {"R": "mono-red", "BR": "rakdos", "RG": "gruul"}.get(color["colors"])
+            if color["colors"] == "BRG" and main.get("Food Chain", 0) > 0:
+                sid = "jund"
         identity = identities().get((result.archetype_id, sid)) if sid else None
         if color["issues"] or identity is None:
             return replace(

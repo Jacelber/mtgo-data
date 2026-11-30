@@ -319,11 +319,13 @@ def test_data_generation_preserves_reviewed_facts_when_upstream_has_a_revision(t
 def test_data_wrapper_orders_existing_producers_and_binds_resume(tmp_path, monkeypatch):
     from datetime import date
     from types import SimpleNamespace
+    from mtgmeta import classifier_closure as closure
     from mtgmeta.melee import classification, opportunities, stats, matchup, publish
     from mtgmeta.mtgo import publication
     calls = []
     monkeypatch.setattr(workflow, "require_private_output", lambda *_: None)
     monkeypatch.setattr(publication, "resolve_scope", lambda *_: SimpleNamespace(week=date(2026, 9, 21)))
+    monkeypatch.setattr(closure, "_protected_input_fingerprints", lambda *_: {})
     for name, module in (("classification", classification), ("opportunities", opportunities), ("stats", stats), ("matchup", matchup), ("publish", publish)):
         monkeypatch.setattr(module, "main", lambda args, name=name: calls.append(name) or 0)
     def stage(root, formats, **kwargs):
@@ -350,6 +352,40 @@ def test_data_wrapper_orders_existing_producers_and_binds_resume(tmp_path, monke
     with pytest.raises(ValueError, match="classification failed"):
         workflow.stage_data(tmp_path, plan)
     assert calls == []  # No stats, MTGO stage, or delivery after failure.
+
+
+@pytest.mark.parametrize("change_source", [False, True])
+def test_new_melee_catalog_entry_preserves_retained_source(tmp_path, monkeypatch, change_source):
+    from pathlib import Path
+    from mtgmeta import classifier_closure as closure
+    from mtgmeta.melee import publish
+
+    raw = Path("data_raw/melee/484136/snapshot/tournament.json")
+    workflow.write(tmp_path / raw, {"unchanged": True})
+    workflow.write(tmp_path / raw.with_name("manifest.json"), {})
+    workflow.write(tmp_path / "data/legacy/melee/events/484136.json", {
+        "metadata": {"event_id": "484136", "constructed_format": "legacy"},
+        "provenance": {"raw_artifacts": [{"path": raw.as_posix()}]},
+    })
+    monkeypatch.setattr(workflow, "require_private_output", lambda *_: None)
+    monkeypatch.setattr(closure, "validate_current_melee", lambda *_: None)
+
+    def publish_event(_args):
+        workflow.write(tmp_path / "stats/legacy/melee/index.json", {"events": [{"event_id": "484136"}]})
+        if change_source:
+            workflow.write(tmp_path / raw, {"unchanged": False})
+        return 0
+
+    monkeypatch.setattr(publish, "main", publish_event)
+    plan = {"week": "2026-W48", "mtgo_formats": [], "melee": [
+        {"format": "legacy", "event_id": "484136", "steps": ["publish"]}]}
+
+    if change_source:
+        with pytest.raises(ValueError, match="Source facts or reviewed input changed"):
+            workflow.stage_data(tmp_path, plan)
+    else:
+        result = workflow.stage_data(tmp_path, plan)
+        assert raw.as_posix() in result["input_fingerprints"]["legacy"]
 
 
 def test_current_cohort_is_completed_even_when_plan_omits_events(tmp_path, monkeypatch):

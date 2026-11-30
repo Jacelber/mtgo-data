@@ -25506,3 +25506,62 @@ data_admissions:
                 entrypoint: 'Original full review: http://127.0.0.1:8765/classification-v1/legacy/2026-W47/index.html; implemented
                   corrections: http://127.0.0.1:8765/legacy-classification-v2/index.html; associated boundary review: http://127.0.0.1:8765/legacy-boundary-review-v1/index.html'
                 submitted_digest: 732c3f3abca0cc06776516ff56fc34f13bf735b4abf28c4bcb290b9239581469
+      - week: 2026-W48
+        kind: owner_accepted_full_classification
+        event_ids:
+        - '12858966'
+        - '12859847'
+        - '12859865'
+        - '12859869'
+        - '12859877'
+        - '12859882'
+        source_manifest_digest: a083e6e6f52e2bec1cf36fac177d88446f6edbbc6bc0dca40d893cf4daf90fc5
+        accepted_classifier_subject: 327a4424c48e679e29c148f7107a34670c5dd40acc2369170a6d220ba4163d20
+        classification_review_digest: e6fcaca27c504b7325a348f73f84894b96373ab6bd02f3a40336750ee2c7c640
+        accepted_on: '2026-12-01'
+        evidence: Owner reviewed W48 Legacy, directed the classification corrections, and confirmed continuation with the revised
+          classifier after the MTGO impact check. The fixed W48 review covers six events and 192 decklists.
+        observed_empty_weeks: []
+        classification_acceptance:
+          submission:
+            schema_version: 1.0.0
+            kind: full_classification
+            format: legacy
+            week: 2026-W48
+            bindings:
+              event_ids:
+              - '12858966'
+              - '12859847'
+              - '12859865'
+              - '12859869'
+              - '12859877'
+              - '12859882'
+              record_count: 192
+              classifier: 327a4424c48e679e29c148f7107a34670c5dd40acc2369170a6d220ba4163d20
+              classification_review_digest: e6fcaca27c504b7325a348f73f84894b96373ab6bd02f3a40336750ee2c7c640
+              material_digest: d41e15a697f7e666bfa4736835fc62f6aa2f7c209ec05687e4584c3fcd617fea
+            dimensions:
+              full_classification:
+                event_ids:
+                - '12858966'
+                - '12859847'
+                - '12859865'
+                - '12859869'
+                - '12859877'
+                - '12859882'
+                record_count: 192
+                classifier: 327a4424c48e679e29c148f7107a34670c5dd40acc2369170a6d220ba4163d20
+                classification_review_digest: e6fcaca27c504b7325a348f73f84894b96373ab6bd02f3a40336750ee2c7c640
+            digest: df45a1b3e2a4c692d11e494acb03a8c8c4241f68d7e48f453bf50f3c56059219
+          decisions:
+            format: legacy
+            week: 2026-W48
+            kind: full_classification
+            decisions:
+              full_classification:
+                subject: a0538ac590104611c3f84952cef192dfa3902d07c0cda8ad80b34e3e05e82fcb
+                evidence: Owner reviewed W48 Legacy, directed the classification corrections, and confirmed continuation with
+                  the revised classifier after the MTGO impact check. The fixed W48 review covers six events and 192 decklists.
+                accepted_on: '2026-12-01'
+                entrypoint: /workspace/output/weekly-review-46402029330/legacy-rules/melee-decisions/joint-final/index.html
+                submitted_digest: df45a1b3e2a4c692d11e494acb03a8c8c4241f68d7e48f453bf50f3c56059219

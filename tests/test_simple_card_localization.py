@@ -473,6 +473,26 @@ def test_resolve_lookup_uses_existing_name_normalizer_and_keeps_product_keys(
     assert lookup["Front Face // Back Face"]["zh_name"] == "正面 // 背面"
 
 
+def test_resolve_lookup_matches_card_identity_ignoring_case():
+    requests = []
+
+    def page(names: list[str], page_number: int) -> dict:
+        requests.append((names, page_number))
+        return {
+            "page": 1,
+            "total_pages": 1,
+            "items": [{
+                "display_name": "Altar of Dementia",
+                "display_name_zh": "痴呆祭坛",
+            }],
+        }
+
+    assert localization.resolve_lookup(["Altar Of Dementia"], page) == {
+        "Altar Of Dementia": {"zh_name": "痴呆祭坛"},
+    }
+    assert requests == [(["Altar Of Dementia"], 1)]
+
+
 def test_resolve_lookup_rechecks_only_missing_names_in_smaller_batches(
     monkeypatch: pytest.MonkeyPatch,
 ):

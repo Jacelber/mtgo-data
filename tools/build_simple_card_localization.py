@@ -460,7 +460,7 @@ def resolve_lookup(
     }
     targets = sorted({candidate for candidates in lookup_names.values() for candidate in candidates})
     candidates: dict[str, list[tuple[bool, bool, str, str, str | None, str | None]]] = {}
-    target_set = set(targets)
+    target_keys = {target.casefold() for target in targets}
 
     def collect(batch_targets: list[str], batch_size: int) -> None:
         for start in range(0, len(batch_targets), batch_size):
@@ -503,8 +503,11 @@ def resolve_lookup(
                     for record in _records(item):
                         english = record.get("display_name")
                         chinese = record.get("display_name_zh")
+                        if not isinstance(english, str):
+                            continue
+                        name_key = english.casefold()
                         if (
-                            english not in target_set
+                            name_key not in target_keys
                             or not isinstance(chinese, str)
                             or not chinese.strip()
                         ):
@@ -518,7 +521,7 @@ def resolve_lookup(
                         except LocalizationBuildError:
                             card_url = None
                         identifier = str(record.get("id") or "")
-                        candidates.setdefault(english, []).append(  # type: ignore[arg-type]
+                        candidates.setdefault(name_key, []).append(
                             (
                                 image is None,
                                 card_url is None,
@@ -535,7 +538,7 @@ def resolve_lookup(
             {
                 candidate
                 for candidates_for_name in lookup_names.values()
-                if not any(candidate in candidates for candidate in candidates_for_name)
+                if not any(candidate.casefold() in candidates for candidate in candidates_for_name)
                 for candidate in candidates_for_name
             }
         )
@@ -558,9 +561,9 @@ def resolve_lookup(
     for original, candidates_for_name in lookup_names.items():
         resolved = next(
             (
-                normalized_lookup[candidate]
+                normalized_lookup[candidate.casefold()]
                 for candidate in candidates_for_name
-                if candidate in normalized_lookup
+                if candidate.casefold() in normalized_lookup
             ),
             None,
         )

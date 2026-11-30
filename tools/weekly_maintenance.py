@@ -561,13 +561,25 @@ def stage_data(root, plan, resume_stage=None, previous=None):
                  "matchup": melee_matchup.main, "publish": publish.main}
     from mtgmeta.classifier_closure import current_melee_sync, validate_current_melee, _protected_input_fingerprints, _generate_melee
     members = deepcopy(plan.get("melee", []))
+    for item in members:
+        scope({"format": item["format"], "week": plan["week"]})
+        if not re.fullmatch(r"[1-9][0-9]*", item["event_id"]):
+            raise ValueError("Invalid Melee event identity")
+        if set(item["steps"]) - set(producers) or len(item["steps"]) != len(set(item["steps"])):
+            raise ValueError("Unknown or duplicate Melee producer")
     sync_formats = sorted(set(formats) | {item["format"] for item in members})
     if sync_formats and (root / "src/mtgmeta/data/classifier_card_facts.json").is_file():
         from mtgmeta.classifier_preparation import prepare_repository_facts
         # Data generation consumes the facts already reviewed with the rules.
         # Missing facts can still be prepared; upstream revisions need review.
         prepare_repository_facts(root, sync_formats, refresh=False)
-    before_inputs = {f: _protected_input_fingerprints(root, f) for f in sync_formats}
+    # A planned publication adds its raw snapshot to the current catalog. Bind
+    # those source bytes before publishing so the catalog update stays derived.
+    planned_publications = {f: {item["event_id"] for item in members
+                                if item["format"] == f and "publish" in item["steps"]}
+                            for f in sync_formats}
+    before_inputs = {f: _protected_input_fingerprints(root, f, planned_publications[f])
+                     for f in sync_formats}
     generation_subject = digest({p.relative_to(root).as_posix(): p.read_text(encoding="utf-8")
         for p in (root / "src/mtgmeta").rglob("*.py")})
     current_scope = {f: sorted(str(item["event_id"]) for item in read(root / f"stats/{f}/melee/index.json")["events"])
@@ -582,12 +594,6 @@ def stage_data(root, plan, resume_stage=None, previous=None):
                 members.append(item)
             else:
                 existing["steps"] = item["steps"]
-    for item in members:
-        scope({"format": item["format"], "week": plan["week"]})
-        if not re.fullmatch(r"[1-9][0-9]*", item["event_id"]):
-            raise ValueError("Invalid Melee event identity")
-        if set(item["steps"]) - set(producers) or len(item["steps"]) != len(set(item["steps"])):
-            raise ValueError("Unknown or duplicate Melee producer")
     from mtgmeta.generation_progress import GenerationProgress, COMMON, implementation
     progress = GenerationProgress(root.with_name(root.name + ".data-progress.json"),
                                   {"root": str(root), "plan": digest(plan)})
@@ -641,7 +647,7 @@ def stage_data(root, plan, resume_stage=None, previous=None):
             completed.append({"format": item["format"], "event": item["event_id"], "producer": name,
                               "seconds": round(perf_counter() - started, 4)})
     for f in sync_formats:
-        if _protected_input_fingerprints(root, f) != before_inputs[f]:
+        if _protected_input_fingerprints(root, f, planned_publications[f]) != before_inputs[f]:
             raise ValueError("Source facts or reviewed input changed during data generation")
         validate_current_melee(root, f)
     progress.validated()
