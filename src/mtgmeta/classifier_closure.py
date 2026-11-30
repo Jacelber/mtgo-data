@@ -655,7 +655,9 @@ def inspect_repository(
     }
 
 
-def _protected_input_fingerprints(root: Path, format_id: str) -> dict[str, str]:
+def _protected_input_fingerprints(
+    root: Path, format_id: str, additional_melee_event_ids: Iterable[str] = (),
+) -> dict[str, str]:
     paths: set[Path] = {
         root / "configs" / "formats.yaml",
         root / "configs" / "melee_events.yaml",
@@ -668,11 +670,14 @@ def _protected_input_fingerprints(root: Path, format_id: str) -> dict[str, str]:
     paths.update((root / "data" / format_id).glob("*.json"))
     paths.update((root / "data" / format_id / "mtgo" / "matches").glob("*.json"))
     paths.update((root / "data" / format_id / "melee" / "events").glob("*.json"))
+    melee_event_ids = set(additional_melee_event_ids)
     catalog = root / "stats" / format_id / "melee/index.json"
     if catalog.is_file():
+        melee_event_ids.update(str(entry["event_id"]) for entry in _json_object(catalog)["events"])
+    if melee_event_ids:
         from .melee.integrity import retained_source_paths
-        for entry in _json_object(catalog)["events"]:
-            paths.update(retained_source_paths(root, format_id, str(entry["event_id"])))
+        for event_id in sorted(melee_event_ids):
+            paths.update(retained_source_paths(root, format_id, event_id))
     review = root / "stats" / format_id / "mtgo" / "landing" / "review"
     if review.is_dir():
         paths.update(path for path in review.rglob("*") if path.is_file())
