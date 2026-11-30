@@ -51,6 +51,45 @@ def test_classifier_restatement_preserves_historical_feature_provenance(tmp_path
             rules_digest="current", preserve_archives_before="2026-W42")
 
 
+def test_classifier_restatement_keeps_only_published_historical_archive(tmp_path, monkeypatch):
+    from mtgmeta.mtgo import landing_editorial as editorial
+
+    review_root = tmp_path / "reviews"
+    review_root.mkdir()
+    weeks = {
+        name: {"id": name, "start": "2026-10-05", "end": "2026-10-11"}
+        for name in ("2026-W40", "2026-W41", "2026-W42")
+    }
+    for name in ("2026-W41", "2026-W42"):
+        (review_root / f"{name}.yaml").touch()
+    feature_root = tmp_path / "stats/modern/mtgo/landing/features"
+    feature_root.mkdir(parents=True)
+    entries = []
+    for name in ("2026-W40", "2026-W41"):
+        document = {"week": weeks[name], "source_event_ids": ["123"],
+                    "features": {"items": [{"destination_id": name}]}}
+        (feature_root / f"{name}.json").write_text(json.dumps(document))
+        entries.append({"week": name, "file": f"{name}.json", "feature_count": 1})
+    (feature_root / "index.json").write_text(json.dumps({
+        "format": "modern", "source": "mtgo", "product": "mtgo-landing-features",
+        "weeks": entries,
+    }))
+    monkeypatch.setattr(editorial, "validate_name_catalog", lambda *a, **k: None)
+    monkeypatch.setattr(editorial, "load_name_catalog", lambda *a: {})
+    monkeypatch.setattr(editorial, "load_review_document", lambda path, *_: {
+        "format": "modern", "source": "mtgo", "week": weeks[path.stem],
+        "bindings": {"source_event_ids": ["123"]},
+    })
+    monkeypatch.setattr(editorial, "resolve_review_decks", lambda *a, **k:
+                        (_ for _ in ()).throw(AssertionError("historical decks must not be rebuilt")))
+
+    index, documents = landing._feature_archive_documents(
+        tmp_path, "modern", review_root, tmp_path / "names.yaml", private=True,
+        rules_digest="current", preserve_archives_before="2026-W43")
+    assert {entry["week"] for entry in index["weeks"]} == {"2026-W40", "2026-W41"}
+    assert set(documents) == {"2026-W40", "2026-W41"}
+
+
 def test_classifier_restatement_requires_identical_accepted_material():
     material = {
         field: {"value": field}

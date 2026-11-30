@@ -1,8 +1,10 @@
 """Reviewed zero-point absences never invent matches or terminal statuses."""
 
 from copy import deepcopy
+import json
 from pathlib import Path
 
+from jsonschema import Draft202012Validator
 import pytest
 
 from mtgmeta.melee.config import (
@@ -17,6 +19,13 @@ from validate_schemas import load_schemas, validate_instance
 ROOT = Path(__file__).resolve().parents[1]
 PID = "participant-" + "a" * 64
 RID = "round-" + "b" * 64
+
+
+def test_public_result_counts_schema_accepts_reviewed_unplayed_only_as_a_known_result():
+    common = json.loads((ROOT / "schemas/melee-event-statistics-common.schema.json").read_text())
+    validator = Draft202012Validator(common["$defs"]["result_counts"])
+    assert not list(validator.iter_errors({"reviewed_unplayed": 1}))
+    assert list(validator.iter_errors({"unreviewed_unplayed": 1}))
 
 
 def inputs():

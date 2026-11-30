@@ -723,6 +723,29 @@ def _feature_archive_documents(
         admitted = resolve_scope(root, format_id).event_ids
     week_documents: dict[str, dict[str, Any]] = {}
     index_entries: list[dict[str, Any]] = []
+    historical_index = None
+    if preserve_archives_before is not None:
+        index_path = root / "stats" / format_id / "mtgo/landing/features/index.json"
+        if index_path.is_file():
+            historical_index = json.loads(index_path.read_text(encoding="utf-8"))
+            if (historical_index.get("format") != format_id
+                    or historical_index.get("source") != SOURCE_ID
+                    or historical_index.get("product") != FEATURE_ARCHIVE_PRODUCT_ID):
+                raise MTGOLandingError("historical Feature archive index identity changed")
+            for entry in historical_index["weeks"]:
+                week_id = entry["week"]
+                if week_id >= preserve_archives_before:
+                    continue
+                if entry["file"] != f"{week_id}.json" or week_id in week_documents:
+                    raise MTGOLandingError("historical Feature archive index is invalid")
+                path = index_path.parent / entry["file"]
+                document = json.loads(path.read_text(encoding="utf-8"))
+                if (document.get("week", {}).get("id") != week_id
+                        or len(document.get("features", {}).get("items", [])) != entry["feature_count"]
+                        or admitted is not None and not set(document.get("source_event_ids", [])) <= admitted):
+                    raise MTGOLandingError("historical Feature archive binding changed")
+                week_documents[week_id] = document
+                index_entries.append(entry)
     for review_path in sorted(review_root.glob("????-W??.yaml")):
         review = editorial.load_review_document(
             review_path,
@@ -737,6 +760,13 @@ def _feature_archive_documents(
             raise MTGOLandingError(
                 f"{review_path}: Landing review filename does not match week"
             )
+        if historical_index is not None and week["id"] < preserve_archives_before:
+            if week["id"] in week_documents:
+                retained = week_documents[week["id"]]
+                if (retained.get("week") != week
+                        or retained.get("source_event_ids") != review["bindings"]["source_event_ids"]):
+                    raise MTGOLandingError("historical Feature archive source binding changed")
+            continue
         if admitted is not None and not set(review["bindings"]["source_event_ids"]) <= admitted:
             existing = root / "stats" / format_id / "mtgo/landing/features" / f"{week['id']}.json"
             if existing.is_file():

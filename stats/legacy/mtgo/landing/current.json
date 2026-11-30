@@ -1,107 +1,53 @@
 {
-  "schema_version": "1.2.0",
-  "product": "mtgo-landing",
-  "format": "legacy",
-  "source": "mtgo",
-  "week": {
-    "id": "2026-W47",
-    "start": "2026-11-16",
-    "end": "2026-11-22"
-  },
-  "state": "ready",
-  "source_event_ids": [
-    "12858136",
-    "12858913",
-    "12858932",
-    "12858936",
-    "12858944",
-    "12858949"
-  ],
   "classifier": {
-    "digest": "59956d6689a8d8e2880f86381d12fb87198110278e1ead6d475ad7eaa57d6d98"
+    "digest": "a7e00b5f373b6d7e510845a585bd9cddd40cef424360024c8d4f335d86cee94f"
   },
   "comparison": {
     "available": true,
     "unavailable_reason": null
   },
-  "thresholds": {
-    "environment_share": 0.03,
-    "share_move_pp": 5.0,
-    "exit_reference_share": 0.05,
-    "build_shift": 20,
-    "build_reference_minimum": 8
-  },
-  "populations": {
-    "current": {
-      "start": "2026-11-16",
-      "end": "2026-11-22",
-      "event_ids": [
-        "12858136",
-        "12858913",
-        "12858932",
-        "12858936",
-        "12858944",
-        "12858949"
-      ],
-      "event_count": 6,
-      "high_score_count": 115,
-      "top8_count": 48
-    },
-    "previous_week": {
-      "start": "2026-11-09",
-      "end": "2026-11-15",
-      "event_ids": [
-        "12857715",
-        "12858084",
-        "12858102",
-        "12858106",
-        "12858114",
-        "12858119"
-      ],
-      "event_count": 6,
-      "high_score_count": 112,
-      "top8_count": 48
-    },
-    "previous_four_weeks": {
-      "start": "2026-10-19",
-      "end": "2026-11-15",
-      "event_ids": [
-        "12856624",
-        "12856952",
-        "12856954",
-        "12856972",
-        "12856976",
-        "12856986",
-        "12856991",
-        "12857009",
-        "12857370",
-        "12857388",
-        "12857400",
-        "12857405",
-        "12857422",
-        "12857661",
-        "12857681",
-        "12857685",
-        "12857693",
-        "12857698",
-        "12857715",
-        "12857730",
-        "12858084",
-        "12858102",
-        "12858106",
-        "12858114",
-        "12858119"
-      ],
-      "event_count": 25,
-      "high_score_count": 448,
-      "top8_count": 200
-    }
+  "data_files": {
+    "completeness": "weeks/2026-W47/completeness.json",
+    "environment_decks": "weeks/2026-W47/environment_decks.json",
+    "feature_decks": "weeks/2026-W47/feature_decks.json",
+    "range": "weeks/2026-W47/range.json"
   },
   "environment": {
-    "threshold": 0.03,
+    "other_classified": {
+      "current": {
+        "count": 50,
+        "denominator": 115,
+        "share": 0.4348
+      },
+      "current_top8": {
+        "count": 19,
+        "denominator": 48,
+        "share": 0.3958
+      },
+      "previous_four_weeks": {
+        "count": 252,
+        "denominator": 448,
+        "share": 0.5625
+      },
+      "previous_week": {
+        "count": 76,
+        "denominator": 112,
+        "share": 0.6786
+      }
+    },
     "rows": [
       {
         "archetype_id": "dimir-tempo",
+        "current": {
+          "count": 20,
+          "denominator": 115,
+          "share": 0.1739
+        },
+        "current_top8": {
+          "count": 10,
+          "denominator": 48,
+          "share": 0.2083
+        },
         "display_name": "Dimir Tempo",
         "key_cards": [
           {
@@ -111,29 +57,29 @@
             "name": "Orcish Bowmasters"
           }
         ],
-        "current": {
-          "count": 20,
-          "denominator": 115,
-          "share": 0.1739
-        },
-        "previous_week": {
-          "count": 8,
-          "denominator": 112,
-          "share": 0.0714
-        },
         "previous_four_weeks": {
           "count": 62,
           "denominator": 448,
           "share": 0.1384
         },
-        "current_top8": {
-          "count": 10,
-          "denominator": 48,
-          "share": 0.2083
+        "previous_week": {
+          "count": 8,
+          "denominator": 112,
+          "share": 0.0714
         }
       },
       {
         "archetype_id": "sultai-doomsday",
+        "current": {
+          "count": 9,
+          "denominator": 115,
+          "share": 0.0783
+        },
+        "current_top8": {
+          "count": 3,
+          "denominator": 48,
+          "share": 0.0625
+        },
         "display_name": "Doomsday",
         "key_cards": [
           {
@@ -143,29 +89,29 @@
             "name": "Thassa's Oracle"
           }
         ],
-        "current": {
-          "count": 9,
-          "denominator": 115,
-          "share": 0.0783
-        },
-        "previous_week": {
-          "count": 7,
-          "denominator": 112,
-          "share": 0.0625
-        },
         "previous_four_weeks": {
           "count": 23,
           "denominator": 448,
           "share": 0.0513
         },
-        "current_top8": {
-          "count": 3,
-          "denominator": 48,
+        "previous_week": {
+          "count": 7,
+          "denominator": 112,
           "share": 0.0625
         }
       },
       {
         "archetype_id": "grixis-reanimator",
+        "current": {
+          "count": 8,
+          "denominator": 115,
+          "share": 0.0696
+        },
+        "current_top8": {
+          "count": 5,
+          "denominator": 48,
+          "share": 0.1042
+        },
         "display_name": "Grixis Reanimator",
         "key_cards": [
           {
@@ -175,29 +121,29 @@
             "name": "Faithless Looting"
           }
         ],
-        "current": {
-          "count": 8,
-          "denominator": 115,
-          "share": 0.0696
-        },
-        "previous_week": {
-          "count": 4,
-          "denominator": 112,
-          "share": 0.0357
-        },
         "previous_four_weeks": {
           "count": 17,
           "denominator": 448,
           "share": 0.0379
         },
-        "current_top8": {
-          "count": 5,
-          "denominator": 48,
-          "share": 0.1042
+        "previous_week": {
+          "count": 4,
+          "denominator": 112,
+          "share": 0.0357
         }
       },
       {
         "archetype_id": "sneak-and-show",
+        "current": {
+          "count": 7,
+          "denominator": 115,
+          "share": 0.0609
+        },
+        "current_top8": {
+          "count": 3,
+          "denominator": 48,
+          "share": 0.0625
+        },
         "display_name": "Sneak and Show",
         "key_cards": [
           {
@@ -207,29 +153,29 @@
             "name": "Show and Tell"
           }
         ],
-        "current": {
-          "count": 7,
-          "denominator": 115,
-          "share": 0.0609
-        },
-        "previous_week": {
-          "count": 2,
-          "denominator": 112,
-          "share": 0.0179
-        },
         "previous_four_weeks": {
           "count": 28,
           "denominator": 448,
           "share": 0.0625
         },
-        "current_top8": {
-          "count": 3,
-          "denominator": 48,
-          "share": 0.0625
+        "previous_week": {
+          "count": 2,
+          "denominator": 112,
+          "share": 0.0179
         }
       },
       {
         "archetype_id": "lands",
+        "current": {
+          "count": 6,
+          "denominator": 115,
+          "share": 0.0522
+        },
+        "current_top8": {
+          "count": 1,
+          "denominator": 48,
+          "share": 0.0208
+        },
         "display_name": "Lands",
         "key_cards": [
           {
@@ -239,29 +185,29 @@
             "name": "Life from the Loam"
           }
         ],
-        "current": {
-          "count": 6,
-          "denominator": 115,
-          "share": 0.0522
-        },
-        "previous_week": {
-          "count": 7,
-          "denominator": 112,
-          "share": 0.0625
-        },
         "previous_four_weeks": {
           "count": 22,
           "denominator": 448,
           "share": 0.0491
         },
-        "current_top8": {
-          "count": 1,
-          "denominator": 48,
-          "share": 0.0208
+        "previous_week": {
+          "count": 7,
+          "denominator": 112,
+          "share": 0.0625
         }
       },
       {
         "archetype_id": "mystic-forge-combo",
+        "current": {
+          "count": 6,
+          "denominator": 115,
+          "share": 0.0522
+        },
+        "current_top8": {
+          "count": 3,
+          "denominator": 48,
+          "share": 0.0625
+        },
         "display_name": "Mystic Forge Combo",
         "key_cards": [
           {
@@ -271,29 +217,29 @@
             "name": "Karn, the Great Creator"
           }
         ],
-        "current": {
-          "count": 6,
-          "denominator": 115,
-          "share": 0.0522
-        },
-        "previous_week": {
-          "count": 1,
-          "denominator": 112,
-          "share": 0.0089
-        },
         "previous_four_weeks": {
           "count": 14,
           "denominator": 448,
           "share": 0.0312
         },
-        "current_top8": {
-          "count": 3,
-          "denominator": 48,
-          "share": 0.0625
+        "previous_week": {
+          "count": 1,
+          "denominator": 112,
+          "share": 0.0089
         }
       },
       {
         "archetype_id": "elves",
+        "current": {
+          "count": 5,
+          "denominator": 115,
+          "share": 0.0435
+        },
+        "current_top8": {
+          "count": 2,
+          "denominator": 48,
+          "share": 0.0417
+        },
         "display_name": "Elves",
         "key_cards": [
           {
@@ -303,29 +249,29 @@
             "name": "Allosaurus Shepherd"
           }
         ],
-        "current": {
-          "count": 5,
-          "denominator": 115,
-          "share": 0.0435
-        },
-        "previous_week": {
-          "count": 2,
-          "denominator": 112,
-          "share": 0.0179
-        },
         "previous_four_weeks": {
           "count": 9,
           "denominator": 448,
           "share": 0.0201
         },
-        "current_top8": {
+        "previous_week": {
           "count": 2,
-          "denominator": 48,
-          "share": 0.0417
+          "denominator": 112,
+          "share": 0.0179
         }
       },
       {
         "archetype_id": "multicolor-beanstalk-control",
+        "current": {
+          "count": 4,
+          "denominator": 115,
+          "share": 0.0348
+        },
+        "current_top8": {
+          "count": 2,
+          "denominator": 48,
+          "share": 0.0417
+        },
         "display_name": "Multi-Color Beanstalk Control",
         "key_cards": [
           {
@@ -335,59 +281,28 @@
             "name": "Leyline Binding"
           }
         ],
-        "current": {
-          "count": 4,
-          "denominator": 115,
-          "share": 0.0348
-        },
-        "previous_week": {
-          "count": 5,
-          "denominator": 112,
-          "share": 0.0446
-        },
         "previous_four_weeks": {
           "count": 21,
           "denominator": 448,
           "share": 0.0469
         },
-        "current_top8": {
-          "count": 2,
-          "denominator": 48,
-          "share": 0.0417
+        "previous_week": {
+          "count": 5,
+          "denominator": 112,
+          "share": 0.0446
         }
       }
     ],
-    "other_classified": {
-      "current": {
-        "count": 50,
-        "denominator": 115,
-        "share": 0.4348
-      },
-      "previous_week": {
-        "count": 76,
-        "denominator": 112,
-        "share": 0.6786
-      },
-      "previous_four_weeks": {
-        "count": 252,
-        "denominator": 448,
-        "share": 0.5625
-      },
-      "current_top8": {
-        "count": 19,
-        "denominator": 48,
-        "share": 0.3958
-      }
-    },
+    "threshold": 0.03,
     "unknown": {
       "current": {
         "count": 0,
         "denominator": 115,
         "share": 0.0
       },
-      "previous_week": {
+      "current_top8": {
         "count": 0,
-        "denominator": 112,
+        "denominator": 48,
         "share": 0.0
       },
       "previous_four_weeks": {
@@ -395,98 +310,23 @@
         "denominator": 448,
         "share": 0.0
       },
-      "current_top8": {
+      "previous_week": {
         "count": 0,
-        "denominator": 48,
+        "denominator": 112,
         "share": 0.0
       }
     }
   },
-  "weekly_summary": {
-    "week": "2026-W47",
-    "items": [
-      {
-        "order": 1,
-        "text": {
-          "zh": "本周蓝黑霍佳葛重回榜首，也是唯一一套高分占比超过10%的套牌。一场302人的Showcase挑战赛最终由传统蓝白节奏席卷。",
-          "en": "Dimir Hogaak returned to the top this week as the only archetype to account for more than 10% of high-scoring decklists. Meanwhile, traditional Azorius Tempo took down the 302-player Showcase Challenge."
-        },
-        "deck_links": []
-      },
-      {
-        "order": 2,
-        "text": {
-          "zh": "人类学任务也来到了薪传，满编任务的TEG在这场300人SC中拿下八强（deck:5563ff007c4114d5946a）。算是直接给这牌补了一个引擎。",
-          "en": "[[card:Anthropological Mission|Anthropological Mission]] has found its way into Legacy too. A TEG list with a full playset reached the Top 8 at that 300-player Showcase (deck:5563ff007c4114d5946a), effectively giving the deck another engine."
-        },
-        "deck_links": [
-          {
-            "order": 1,
-            "token": "deck:5563ff007c4114d5946a",
-            "label": {
-              "zh": "TEG · ZeeSeeKay · 第5名",
-              "en": "The Epic Gamble (TEG) · ZeeSeeKay · Rank 5"
-            },
-            "deck": {
-              "archetype_id": "teg",
-              "display_name": "The Epic Gamble (TEG)",
-              "event_id": "12858913",
-              "deck_id": "5563ff007c4114d5946a",
-              "deck_fingerprint_sha256": "e1b980c3cdbeeea92367e919766b1e5769c3cdac8e36e4bbcd161466ba2c57b2",
-              "player": "ZeeSeeKay",
-              "final_rank": 5,
-              "starttime": "2026-11-22 16:00:00.0"
-            }
-          }
-        ]
-      },
-      {
-        "order": 3,
-        "text": {
-          "zh": "还有一套熔炉组合技放了[[card:Crystalline Entity|晶体实体]]进备牌作为卡恩工具箱，也在SC拿下八强（deck:6b430439664f765b3430）。",
-          "en": "Mystic Forge Combo also made the Top 8 at the Showcase with [[card:Crystalline Entity|Crystalline Entity]] in the sideboard as a Karn toolbox target (deck:6b430439664f765b3430)."
-        },
-        "deck_links": [
-          {
-            "order": 1,
-            "token": "deck:6b430439664f765b3430",
-            "label": {
-              "zh": "无色熔炉组合技 · cthulhudude23 · 第6名",
-              "en": "Colorless Mystic Forge Combo · cthulhudude23 · Rank 6"
-            },
-            "deck": {
-              "archetype_id": "mystic-forge-combo",
-              "display_name": "Colorless Mystic Forge Combo",
-              "event_id": "12858913",
-              "deck_id": "6b430439664f765b3430",
-              "deck_fingerprint_sha256": "ac81937cbe8bd99fdd91cf015257ffc8f082c0e6bb89338ad0da5bb733dd8cf5",
-              "player": "cthulhudude23",
-              "final_rank": 6,
-              "starttime": "2026-11-22 16:00:00.0"
-            }
-          }
-        ]
-      }
-    ]
-  },
   "features": {
-    "week": "2026-W47",
     "items": [
       {
-        "category": "new_technology",
-        "order": 1,
-        "destination_id": "deck:5563ff007c4114d5946a",
         "archetype_id": "teg",
-        "subtype_id": null,
-        "display_name": "The Epic Gamble (TEG)",
+        "category": "new_technology",
         "deck": {
-          "event_id": "12858913",
-          "deck_id": "5563ff007c4114d5946a",
           "deck_fingerprint_sha256": "e1b980c3cdbeeea92367e919766b1e5769c3cdac8e36e4bbcd161466ba2c57b2",
-          "player": "ZeeSeeKay",
+          "deck_id": "5563ff007c4114d5946a",
+          "event_id": "12858913",
           "final_rank": 5,
-          "player_count": 302,
-          "starttime": "2026-11-22 16:00:00.0",
           "main_deck": [
             {
               "name": "Ancient Tomb",
@@ -569,6 +409,8 @@
               "qty": 2
             }
           ],
+          "player": "ZeeSeeKay",
+          "player_count": 302,
           "side_deck": [
             {
               "name": "Aetherflux Reservoir",
@@ -614,16 +456,11 @@
               "name": "Wish",
               "qty": 1
             }
-          ]
+          ],
+          "starttime": "2026-11-22 16:00:00.0"
         },
-        "headline": {
-          "en": "The Epic Gamble (TEG)",
-          "zh": "TEG"
-        },
-        "positioning": {
-          "zh": "满编人类学任务，为TEG补充引擎。",
-          "en": "A full playset of Anthropological Mission gives TEG another engine."
-        },
+        "destination_id": "deck:5563ff007c4114d5946a",
+        "display_name": "The Epic Gamble (TEG)",
         "featured_cards": [
           {
             "name": "Anthropological Mission"
@@ -638,33 +475,36 @@
             "name": "Gamble"
           }
         ],
+        "headline": {
+          "en": "The Epic Gamble (TEG)",
+          "zh": "TEG"
+        },
+        "order": 1,
+        "positioning": {
+          "en": "A full playset of Anthropological Mission gives TEG another engine.",
+          "zh": "满编人类学任务，为TEG补充引擎。"
+        },
+        "subtype_id": null,
         "supporting_facts": [
           {
             "type": "new_card",
             "values": {
-              "set_code": "TRK",
               "cards": [
                 "Anthropological Mission"
-              ]
+              ],
+              "set_code": "TRK"
             }
           }
         ]
       },
       {
-        "category": "new_technology",
-        "order": 2,
-        "destination_id": "deck:6b430439664f765b3430",
         "archetype_id": "mystic-forge-combo",
-        "subtype_id": "colorless",
-        "display_name": "Colorless Mystic Forge Combo",
+        "category": "new_technology",
         "deck": {
-          "event_id": "12858913",
-          "deck_id": "6b430439664f765b3430",
           "deck_fingerprint_sha256": "ac81937cbe8bd99fdd91cf015257ffc8f082c0e6bb89338ad0da5bb733dd8cf5",
-          "player": "cthulhudude23",
+          "deck_id": "6b430439664f765b3430",
+          "event_id": "12858913",
           "final_rank": 6,
-          "player_count": 302,
-          "starttime": "2026-11-22 16:00:00.0",
           "main_deck": [
             {
               "name": "Ancient Tomb",
@@ -751,6 +591,8 @@
               "qty": 1
             }
           ],
+          "player": "cthulhudude23",
+          "player_count": 302,
           "side_deck": [
             {
               "name": "Crystalline Entity",
@@ -800,16 +642,11 @@
               "name": "Trinisphere",
               "qty": 1
             }
-          ]
+          ],
+          "starttime": "2026-11-22 16:00:00.0"
         },
-        "headline": {
-          "en": "Colorless Mystic Forge Combo",
-          "zh": "无色熔炉组合技"
-        },
-        "positioning": {
-          "zh": "备牌晶体实体作为卡恩工具箱组件。",
-          "en": "Crystalline Entity joins the sideboard as a Karn toolbox target."
-        },
+        "destination_id": "deck:6b430439664f765b3430",
+        "display_name": "Colorless Mystic Forge Combo",
         "featured_cards": [
           {
             "name": "Crystalline Entity"
@@ -824,21 +661,103 @@
             "name": "The One Ring"
           }
         ],
+        "headline": {
+          "en": "Colorless Mystic Forge Combo",
+          "zh": "无色熔炉组合技"
+        },
+        "order": 2,
+        "positioning": {
+          "en": "Crystalline Entity joins the sideboard as a Karn toolbox target.",
+          "zh": "备牌晶体实体作为卡恩工具箱组件。"
+        },
+        "subtype_id": "colorless",
         "supporting_facts": [
           {
             "type": "new_card",
             "values": {
-              "set_code": "TRK",
               "cards": [
                 "Crystalline Entity"
-              ]
+              ],
+              "set_code": "TRK"
             }
           }
         ]
       }
-    ]
+    ],
+    "week": "2026-W47"
   },
+  "format": "legacy",
+  "populations": {
+    "current": {
+      "end": "2026-11-22",
+      "event_count": 6,
+      "event_ids": [
+        "12858136",
+        "12858913",
+        "12858932",
+        "12858936",
+        "12858944",
+        "12858949"
+      ],
+      "high_score_count": 115,
+      "start": "2026-11-16",
+      "top8_count": 48
+    },
+    "previous_four_weeks": {
+      "end": "2026-11-15",
+      "event_count": 25,
+      "event_ids": [
+        "12856624",
+        "12856952",
+        "12856954",
+        "12856972",
+        "12856976",
+        "12856986",
+        "12856991",
+        "12857009",
+        "12857370",
+        "12857388",
+        "12857400",
+        "12857405",
+        "12857422",
+        "12857661",
+        "12857681",
+        "12857685",
+        "12857693",
+        "12857698",
+        "12857715",
+        "12857730",
+        "12858084",
+        "12858102",
+        "12858106",
+        "12858114",
+        "12858119"
+      ],
+      "high_score_count": 448,
+      "start": "2026-10-19",
+      "top8_count": 200
+    },
+    "previous_week": {
+      "end": "2026-11-15",
+      "event_count": 6,
+      "event_ids": [
+        "12857715",
+        "12858084",
+        "12858102",
+        "12858106",
+        "12858114",
+        "12858119"
+      ],
+      "high_score_count": 112,
+      "start": "2026-11-09",
+      "top8_count": 48
+    }
+  },
+  "product": "mtgo-landing",
   "review_binding": {
+    "classifier_digest": "a7e00b5f373b6d7e510845a585bd9cddd40cef424360024c8d4f335d86cee94f",
+    "machine_fact_digest": "33a9948d6fff7beb0fe8e911befba39d3d500e1b3654af76d622bef47d1e2761",
+    "pickup_document_digest": "d6c69b7f44ed33f2ffa6874099dcd0c6c719829ce0b27cb471a516cf992b3923",
     "source_event_ids": [
       "12858136",
       "12858913",
@@ -847,10 +766,97 @@
       "12858944",
       "12858949"
     ],
-    "classifier_digest": "59956d6689a8d8e2880f86381d12fb87198110278e1ead6d475ad7eaa57d6d98",
-    "visual_metadata_digest": "61f0b5a0179b4fa0ea1b449e0f733ae95c3d2b32b551dc682d86f8733d012265",
-    "machine_fact_digest": "27f911243afa496aa9db71b32343bc0e68da2745ffd7cea8b6dd9296dd3531bd",
-    "pickup_document_digest": "0aa4c0dceec7239e4ee8dfc9b814017d904b573fa17e3b06478cac7551daaa1c",
-    "summary_fact_digest": "ccf16b06374387993353617c49c98c524be1684d25093875a6f88c2e70347744"
+    "summary_fact_digest": "3f128d7426eb45b499573fa6758f97d1ffc3e4e5644a03ba88d94ddd521d666c",
+    "visual_metadata_digest": "1877a4dff8110792067d1bb73ef25e408d3aac8779bd89d7f06763bf3fdf65da"
+  },
+  "schema_version": "1.2.0",
+  "source": "mtgo",
+  "source_event_ids": [
+    "12858136",
+    "12858913",
+    "12858932",
+    "12858936",
+    "12858944",
+    "12858949"
+  ],
+  "state": "ready",
+  "thresholds": {
+    "build_reference_minimum": 8,
+    "build_shift": 20,
+    "environment_share": 0.03,
+    "exit_reference_share": 0.05,
+    "share_move_pp": 5.0
+  },
+  "week": {
+    "end": "2026-11-22",
+    "id": "2026-W47",
+    "start": "2026-11-16"
+  },
+  "weekly_summary": {
+    "items": [
+      {
+        "deck_links": [],
+        "order": 1,
+        "text": {
+          "en": "Dimir Hogaak returned to the top this week as the only archetype to account for more than 10% of high-scoring decklists. Meanwhile, traditional Azorius Tempo took down the 302-player Showcase Challenge.",
+          "zh": "本周蓝黑霍佳葛重回榜首，也是唯一一套高分占比超过10%的套牌。一场302人的Showcase挑战赛最终由传统蓝白节奏席卷。"
+        }
+      },
+      {
+        "deck_links": [
+          {
+            "deck": {
+              "archetype_id": "teg",
+              "deck_fingerprint_sha256": "e1b980c3cdbeeea92367e919766b1e5769c3cdac8e36e4bbcd161466ba2c57b2",
+              "deck_id": "5563ff007c4114d5946a",
+              "display_name": "The Epic Gamble (TEG)",
+              "event_id": "12858913",
+              "final_rank": 5,
+              "player": "ZeeSeeKay",
+              "starttime": "2026-11-22 16:00:00.0"
+            },
+            "label": {
+              "en": "The Epic Gamble (TEG) · ZeeSeeKay · Rank 5",
+              "zh": "TEG · ZeeSeeKay · 第5名"
+            },
+            "order": 1,
+            "token": "deck:5563ff007c4114d5946a"
+          }
+        ],
+        "order": 2,
+        "text": {
+          "en": "[[card:Anthropological Mission|Anthropological Mission]] has found its way into Legacy too. A TEG list with a full playset reached the Top 8 at that 300-player Showcase (deck:5563ff007c4114d5946a), effectively giving the deck another engine.",
+          "zh": "人类学任务也来到了薪传，满编任务的TEG在这场300人SC中拿下八强（deck:5563ff007c4114d5946a）。算是直接给这牌补了一个引擎。"
+        }
+      },
+      {
+        "deck_links": [
+          {
+            "deck": {
+              "archetype_id": "mystic-forge-combo",
+              "deck_fingerprint_sha256": "ac81937cbe8bd99fdd91cf015257ffc8f082c0e6bb89338ad0da5bb733dd8cf5",
+              "deck_id": "6b430439664f765b3430",
+              "display_name": "Colorless Mystic Forge Combo",
+              "event_id": "12858913",
+              "final_rank": 6,
+              "player": "cthulhudude23",
+              "starttime": "2026-11-22 16:00:00.0"
+            },
+            "label": {
+              "en": "Colorless Mystic Forge Combo · cthulhudude23 · Rank 6",
+              "zh": "无色熔炉组合技 · cthulhudude23 · 第6名"
+            },
+            "order": 1,
+            "token": "deck:6b430439664f765b3430"
+          }
+        ],
+        "order": 3,
+        "text": {
+          "en": "Mystic Forge Combo also made the Top 8 at the Showcase with [[card:Crystalline Entity|Crystalline Entity]] in the sideboard as a Karn toolbox target (deck:6b430439664f765b3430).",
+          "zh": "还有一套熔炉组合技放了[[card:Crystalline Entity|晶体实体]]进备牌作为卡恩工具箱，也在SC拿下八强（deck:6b430439664f765b3430）。"
+        }
+      }
+    ],
+    "week": "2026-W47"
   }
 }
