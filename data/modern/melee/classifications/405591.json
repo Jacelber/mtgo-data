@@ -6,7 +6,7 @@
   "classifier": {
     "name": "shared-rule-classifier",
     "contract_version": "1.0.0",
-    "digest": "af77b040eb6686196ddeaf9c4d095511415caeee4ff02ee8b204f89ea276f65e"
+    "digest": "67b04a908f822b6ec70f19d7c7428670536fa7801b45fffffa6404b6ccfd5c1b"
   },
   "input": {
     "event_path": "data/modern/melee/events/405591.json",
@@ -18,11 +18,11 @@
   },
   "taxonomy": {
     "rule_path": "my_archetypes/modern.yaml",
-    "rule_sha256": "ac7cff79b84c35686517f0811ef1b6279dc2e7bfa8795ccc6ed2045f40eb95ed",
+    "rule_sha256": "9cd00c95ddda5162f4dda55638b89900851101e9cad00a1a76c6504fe4cf05f0",
     "rule_schema_version": "1.2.0",
-    "archetype_count": 244,
-    "rule_count": 448,
-    "subtype_count": 125
+    "archetype_count": 250,
+    "rule_count": 462,
+    "subtype_count": 127
   },
   "summary": {
     "total_records": 1228,
@@ -32,8 +32,8 @@
     "invalid_decks": 0,
     "multiple_matches": 448,
     "overridden_matches": 448,
-    "selected_subtypes": 720,
-    "parent_only": 507,
+    "selected_subtypes": 727,
+    "parent_only": 500,
     "same_parent_multiple_subtype_matches": 8,
     "residual_subtype_violations": 0,
     "selected_by_parent": {
@@ -106,8 +106,8 @@
       "living-end": 16,
       "mardu-blink": 2,
       "mardu-energy": 1,
+      "merfolk": 7,
       "mono-blue-belcher": 10,
-      "mono-blue-merfolk": 7,
       "mono-blue-tron": 3,
       "mono-red-goblin-burn": 1,
       "necrodominance": 9,
@@ -159,6 +159,7 @@
       "living-end/four-color": 1,
       "living-end/sultai": 1,
       "living-end/temur": 14,
+      "merfolk/mono-blue": 7,
       "necrodominance/dimir": 1,
       "necrodominance/golgari": 5,
       "necrodominance/mono-black": 3,
@@ -7896,19 +7897,19 @@
       "participant_id": "participant-08ec60b53e60822c1a854e3f2416e0c9cd567a9f8844892aa06438b64c046b31",
       "classification_status": "classified",
       "selected": {
-        "archetype_id": "mono-blue-merfolk",
-        "archetype_name": "Mono-Blue Merfolk",
-        "subtype_id": null,
-        "subtype_name": null,
+        "archetype_id": "merfolk",
+        "archetype_name": "Merfolk",
+        "subtype_id": "mono-blue",
+        "subtype_name": "Mono-Blue Merfolk",
         "rule_id": "mono-blue-merfolk-two-lords",
         "priority": 101999
       },
       "matched_rules": [
         {
-          "archetype_id": "mono-blue-merfolk",
-          "archetype_name": "Mono-Blue Merfolk",
-          "subtype_id": null,
-          "subtype_name": null,
+          "archetype_id": "merfolk",
+          "archetype_name": "Merfolk",
+          "subtype_id": "mono-blue",
+          "subtype_name": "Mono-Blue Merfolk",
           "rule_id": "mono-blue-merfolk-two-lords",
           "priority": 101999,
           "evidence": [
@@ -7933,10 +7934,10 @@
       ],
       "top_priority_matches": [
         {
-          "archetype_id": "mono-blue-merfolk",
-          "archetype_name": "Mono-Blue Merfolk",
-          "subtype_id": null,
-          "subtype_name": null,
+          "archetype_id": "merfolk",
+          "archetype_name": "Merfolk",
+          "subtype_id": "mono-blue",
+          "subtype_name": "Mono-Blue Merfolk",
           "rule_id": "mono-blue-merfolk-two-lords",
           "priority": 101999,
           "evidence": [
@@ -29487,19 +29488,19 @@
       "participant_id": "participant-1e8a7c8caaffd829fc655979ba45a10eb0297da252a9c6ed406ce3730ec44a29",
       "classification_status": "classified",
       "selected": {
-        "archetype_id": "mono-blue-merfolk",
-        "archetype_name": "Mono-Blue Merfolk",
-        "subtype_id": null,
-        "subtype_name": null,
+        "archetype_id": "merfolk",
+        "archetype_name": "Merfolk",
+        "subtype_id": "mono-blue",
+        "subtype_name": "Mono-Blue Merfolk",
         "rule_id": "mono-blue-merfolk-primary",
         "priority": 102000
       },
       "matched_rules": [
         {
-          "archetype_id": "mono-blue-merfolk",
-          "archetype_name": "Mono-Blue Merfolk",
-          "subtype_id": null,
-          "subtype_name": null,
+          "archetype_id": "merfolk",
+          "archetype_name": "Merfolk",
+          "subtype_id": "mono-blue",
+          "subtype_name": "Mono-Blue Merfolk",
           "rule_id": "mono-blue-merfolk-primary",
           "priority": 102000,
           "evidence": [
@@ -29514,10 +29515,10 @@
           ]
         },
         {
-          "archetype_id": "mono-blue-merfolk",
-          "archetype_name": "Mono-Blue Merfolk",
-          "subtype_id": null,
-          "subtype_name": null,
+          "archetype_id": "merfolk",
+          "archetype_name": "Merfolk",
+          "subtype_id": "mono-blue",
+          "subtype_name": "Mono-Blue Merfolk",
           "rule_id": "mono-blue-merfolk-two-lords",
           "priority": 101999,
           "evidence": [
@@ -29542,10 +29543,10 @@
       ],
       "top_priority_matches": [
         {
-          "archetype_id": "mono-blue-merfolk",
-          "archetype_name": "Mono-Blue Merfolk",
-          "subtype_id": null,
-          "subtype_name": null,
+          "archetype_id": "merfolk",
+          "archetype_name": "Merfolk",
+          "subtype_id": "mono-blue",
+          "subtype_name": "Mono-Blue Merfolk",
           "rule_id": "mono-blue-merfolk-primary",
           "priority": 102000,
           "evidence": [
@@ -29562,10 +29563,10 @@
       ],
       "overridden_matches": [
         {
-          "archetype_id": "mono-blue-merfolk",
-          "archetype_name": "Mono-Blue Merfolk",
-          "subtype_id": null,
-          "subtype_name": null,
+          "archetype_id": "merfolk",
+          "archetype_name": "Merfolk",
+          "subtype_id": "mono-blue",
+          "subtype_name": "Mono-Blue Merfolk",
           "rule_id": "mono-blue-merfolk-two-lords",
           "priority": 101999,
           "evidence": [
@@ -137739,19 +137740,19 @@
       "participant_id": "participant-a424dede08402e94c8417bdf77537eed3dd8f7b26230846cad64dcd52d5bbfbd",
       "classification_status": "classified",
       "selected": {
-        "archetype_id": "mono-blue-merfolk",
-        "archetype_name": "Mono-Blue Merfolk",
-        "subtype_id": null,
-        "subtype_name": null,
+        "archetype_id": "merfolk",
+        "archetype_name": "Merfolk",
+        "subtype_id": "mono-blue",
+        "subtype_name": "Mono-Blue Merfolk",
         "rule_id": "mono-blue-merfolk-flare-harbinger",
         "priority": 690899
       },
       "matched_rules": [
         {
-          "archetype_id": "mono-blue-merfolk",
-          "archetype_name": "Mono-Blue Merfolk",
-          "subtype_id": null,
-          "subtype_name": null,
+          "archetype_id": "merfolk",
+          "archetype_name": "Merfolk",
+          "subtype_id": "mono-blue",
+          "subtype_name": "Mono-Blue Merfolk",
           "rule_id": "mono-blue-merfolk-flare-harbinger",
           "priority": 690899,
           "evidence": [
@@ -137790,10 +137791,10 @@
           ]
         },
         {
-          "archetype_id": "mono-blue-merfolk",
-          "archetype_name": "Mono-Blue Merfolk",
-          "subtype_id": null,
-          "subtype_name": null,
+          "archetype_id": "merfolk",
+          "archetype_name": "Merfolk",
+          "subtype_id": "mono-blue",
+          "subtype_name": "Mono-Blue Merfolk",
           "rule_id": "mono-blue-merfolk-primary",
           "priority": 102000,
           "evidence": [
@@ -137808,10 +137809,10 @@
           ]
         },
         {
-          "archetype_id": "mono-blue-merfolk",
-          "archetype_name": "Mono-Blue Merfolk",
-          "subtype_id": null,
-          "subtype_name": null,
+          "archetype_id": "merfolk",
+          "archetype_name": "Merfolk",
+          "subtype_id": "mono-blue",
+          "subtype_name": "Mono-Blue Merfolk",
           "rule_id": "mono-blue-merfolk-two-lords",
           "priority": 101999,
           "evidence": [
@@ -137836,10 +137837,10 @@
       ],
       "top_priority_matches": [
         {
-          "archetype_id": "mono-blue-merfolk",
-          "archetype_name": "Mono-Blue Merfolk",
-          "subtype_id": null,
-          "subtype_name": null,
+          "archetype_id": "merfolk",
+          "archetype_name": "Merfolk",
+          "subtype_id": "mono-blue",
+          "subtype_name": "Mono-Blue Merfolk",
           "rule_id": "mono-blue-merfolk-flare-harbinger",
           "priority": 690899,
           "evidence": [
@@ -137880,10 +137881,10 @@
       ],
       "overridden_matches": [
         {
-          "archetype_id": "mono-blue-merfolk",
-          "archetype_name": "Mono-Blue Merfolk",
-          "subtype_id": null,
-          "subtype_name": null,
+          "archetype_id": "merfolk",
+          "archetype_name": "Merfolk",
+          "subtype_id": "mono-blue",
+          "subtype_name": "Mono-Blue Merfolk",
           "rule_id": "mono-blue-merfolk-primary",
           "priority": 102000,
           "evidence": [
@@ -137898,10 +137899,10 @@
           ]
         },
         {
-          "archetype_id": "mono-blue-merfolk",
-          "archetype_name": "Mono-Blue Merfolk",
-          "subtype_id": null,
-          "subtype_name": null,
+          "archetype_id": "merfolk",
+          "archetype_name": "Merfolk",
+          "subtype_id": "mono-blue",
+          "subtype_name": "Mono-Blue Merfolk",
           "rule_id": "mono-blue-merfolk-two-lords",
           "priority": 101999,
           "evidence": [
@@ -147160,19 +147161,19 @@
       "participant_id": "participant-ac06a3af23b6ac838e8f87411f77bd89a6fbeae78ca5c4416070569415552a04",
       "classification_status": "classified",
       "selected": {
-        "archetype_id": "mono-blue-merfolk",
-        "archetype_name": "Mono-Blue Merfolk",
-        "subtype_id": null,
-        "subtype_name": null,
+        "archetype_id": "merfolk",
+        "archetype_name": "Merfolk",
+        "subtype_id": "mono-blue",
+        "subtype_name": "Mono-Blue Merfolk",
         "rule_id": "mono-blue-merfolk-primary",
         "priority": 102000
       },
       "matched_rules": [
         {
-          "archetype_id": "mono-blue-merfolk",
-          "archetype_name": "Mono-Blue Merfolk",
-          "subtype_id": null,
-          "subtype_name": null,
+          "archetype_id": "merfolk",
+          "archetype_name": "Merfolk",
+          "subtype_id": "mono-blue",
+          "subtype_name": "Mono-Blue Merfolk",
           "rule_id": "mono-blue-merfolk-primary",
           "priority": 102000,
           "evidence": [
@@ -147187,10 +147188,10 @@
           ]
         },
         {
-          "archetype_id": "mono-blue-merfolk",
-          "archetype_name": "Mono-Blue Merfolk",
-          "subtype_id": null,
-          "subtype_name": null,
+          "archetype_id": "merfolk",
+          "archetype_name": "Merfolk",
+          "subtype_id": "mono-blue",
+          "subtype_name": "Mono-Blue Merfolk",
           "rule_id": "mono-blue-merfolk-two-lords",
           "priority": 101999,
           "evidence": [
@@ -147215,10 +147216,10 @@
       ],
       "top_priority_matches": [
         {
-          "archetype_id": "mono-blue-merfolk",
-          "archetype_name": "Mono-Blue Merfolk",
-          "subtype_id": null,
-          "subtype_name": null,
+          "archetype_id": "merfolk",
+          "archetype_name": "Merfolk",
+          "subtype_id": "mono-blue",
+          "subtype_name": "Mono-Blue Merfolk",
           "rule_id": "mono-blue-merfolk-primary",
           "priority": 102000,
           "evidence": [
@@ -147235,10 +147236,10 @@
       ],
       "overridden_matches": [
         {
-          "archetype_id": "mono-blue-merfolk",
-          "archetype_name": "Mono-Blue Merfolk",
-          "subtype_id": null,
-          "subtype_name": null,
+          "archetype_id": "merfolk",
+          "archetype_name": "Merfolk",
+          "subtype_id": "mono-blue",
+          "subtype_name": "Mono-Blue Merfolk",
           "rule_id": "mono-blue-merfolk-two-lords",
           "priority": 101999,
           "evidence": [
@@ -176466,19 +176467,19 @@
       "participant_id": "participant-cad3b226f07d780522854c0a5dba5177ce2e2097a1fc0f2ee59348a06e57699d",
       "classification_status": "classified",
       "selected": {
-        "archetype_id": "mono-blue-merfolk",
-        "archetype_name": "Mono-Blue Merfolk",
-        "subtype_id": null,
-        "subtype_name": null,
+        "archetype_id": "merfolk",
+        "archetype_name": "Merfolk",
+        "subtype_id": "mono-blue",
+        "subtype_name": "Mono-Blue Merfolk",
         "rule_id": "mono-blue-merfolk-primary",
         "priority": 102000
       },
       "matched_rules": [
         {
-          "archetype_id": "mono-blue-merfolk",
-          "archetype_name": "Mono-Blue Merfolk",
-          "subtype_id": null,
-          "subtype_name": null,
+          "archetype_id": "merfolk",
+          "archetype_name": "Merfolk",
+          "subtype_id": "mono-blue",
+          "subtype_name": "Mono-Blue Merfolk",
           "rule_id": "mono-blue-merfolk-primary",
           "priority": 102000,
           "evidence": [
@@ -176493,10 +176494,10 @@
           ]
         },
         {
-          "archetype_id": "mono-blue-merfolk",
-          "archetype_name": "Mono-Blue Merfolk",
-          "subtype_id": null,
-          "subtype_name": null,
+          "archetype_id": "merfolk",
+          "archetype_name": "Merfolk",
+          "subtype_id": "mono-blue",
+          "subtype_name": "Mono-Blue Merfolk",
           "rule_id": "mono-blue-merfolk-two-lords",
           "priority": 101999,
           "evidence": [
@@ -176521,10 +176522,10 @@
       ],
       "top_priority_matches": [
         {
-          "archetype_id": "mono-blue-merfolk",
-          "archetype_name": "Mono-Blue Merfolk",
-          "subtype_id": null,
-          "subtype_name": null,
+          "archetype_id": "merfolk",
+          "archetype_name": "Merfolk",
+          "subtype_id": "mono-blue",
+          "subtype_name": "Mono-Blue Merfolk",
           "rule_id": "mono-blue-merfolk-primary",
           "priority": 102000,
           "evidence": [
@@ -176541,10 +176542,10 @@
       ],
       "overridden_matches": [
         {
-          "archetype_id": "mono-blue-merfolk",
-          "archetype_name": "Mono-Blue Merfolk",
-          "subtype_id": null,
-          "subtype_name": null,
+          "archetype_id": "merfolk",
+          "archetype_name": "Merfolk",
+          "subtype_id": "mono-blue",
+          "subtype_name": "Mono-Blue Merfolk",
           "rule_id": "mono-blue-merfolk-two-lords",
           "priority": 101999,
           "evidence": [
@@ -180794,7 +180795,7 @@
         "archetype_id": "living-end",
         "archetype_name": "Living End",
         "subtype_id": "four-color",
-        "subtype_name": "Four-Color",
+        "subtype_name": "4-Color Living End",
         "rule_id": "living-end-four-color",
         "priority": 113050
       },
@@ -180803,7 +180804,7 @@
           "archetype_id": "living-end",
           "archetype_name": "Living End",
           "subtype_id": "four-color",
-          "subtype_name": "Four-Color",
+          "subtype_name": "4-Color Living End",
           "rule_id": "living-end-four-color",
           "priority": 113050,
           "evidence": [
@@ -180847,7 +180848,7 @@
           "archetype_id": "living-end",
           "archetype_name": "Living End",
           "subtype_id": "four-color",
-          "subtype_name": "Four-Color",
+          "subtype_name": "4-Color Living End",
           "rule_id": "living-end-four-color",
           "priority": 113050,
           "evidence": [
@@ -187876,19 +187877,19 @@
       "participant_id": "participant-d87a81c7833cfb8c64bf218497e2515ee352e6664d13f790ce1eeb6e4e91d007",
       "classification_status": "classified",
       "selected": {
-        "archetype_id": "mono-blue-merfolk",
-        "archetype_name": "Mono-Blue Merfolk",
-        "subtype_id": null,
-        "subtype_name": null,
+        "archetype_id": "merfolk",
+        "archetype_name": "Merfolk",
+        "subtype_id": "mono-blue",
+        "subtype_name": "Mono-Blue Merfolk",
         "rule_id": "mono-blue-merfolk-primary",
         "priority": 102000
       },
       "matched_rules": [
         {
-          "archetype_id": "mono-blue-merfolk",
-          "archetype_name": "Mono-Blue Merfolk",
-          "subtype_id": null,
-          "subtype_name": null,
+          "archetype_id": "merfolk",
+          "archetype_name": "Merfolk",
+          "subtype_id": "mono-blue",
+          "subtype_name": "Mono-Blue Merfolk",
           "rule_id": "mono-blue-merfolk-primary",
           "priority": 102000,
           "evidence": [
@@ -187903,10 +187904,10 @@
           ]
         },
         {
-          "archetype_id": "mono-blue-merfolk",
-          "archetype_name": "Mono-Blue Merfolk",
-          "subtype_id": null,
-          "subtype_name": null,
+          "archetype_id": "merfolk",
+          "archetype_name": "Merfolk",
+          "subtype_id": "mono-blue",
+          "subtype_name": "Mono-Blue Merfolk",
           "rule_id": "mono-blue-merfolk-two-lords",
           "priority": 101999,
           "evidence": [
@@ -187931,10 +187932,10 @@
       ],
       "top_priority_matches": [
         {
-          "archetype_id": "mono-blue-merfolk",
-          "archetype_name": "Mono-Blue Merfolk",
-          "subtype_id": null,
-          "subtype_name": null,
+          "archetype_id": "merfolk",
+          "archetype_name": "Merfolk",
+          "subtype_id": "mono-blue",
+          "subtype_name": "Mono-Blue Merfolk",
           "rule_id": "mono-blue-merfolk-primary",
           "priority": 102000,
           "evidence": [
@@ -187951,10 +187952,10 @@
       ],
       "overridden_matches": [
         {
-          "archetype_id": "mono-blue-merfolk",
-          "archetype_name": "Mono-Blue Merfolk",
-          "subtype_id": null,
-          "subtype_name": null,
+          "archetype_id": "merfolk",
+          "archetype_name": "Merfolk",
+          "subtype_id": "mono-blue",
+          "subtype_name": "Mono-Blue Merfolk",
           "rule_id": "mono-blue-merfolk-two-lords",
           "priority": 101999,
           "evidence": [
@@ -189889,19 +189890,19 @@
       "participant_id": "participant-da687df5e1173d346fab01d32202a094181b3c071c1e81b153ee423a22f599f6",
       "classification_status": "classified",
       "selected": {
-        "archetype_id": "mono-blue-merfolk",
-        "archetype_name": "Mono-Blue Merfolk",
-        "subtype_id": null,
-        "subtype_name": null,
+        "archetype_id": "merfolk",
+        "archetype_name": "Merfolk",
+        "subtype_id": "mono-blue",
+        "subtype_name": "Mono-Blue Merfolk",
         "rule_id": "mono-blue-merfolk-primary",
         "priority": 102000
       },
       "matched_rules": [
         {
-          "archetype_id": "mono-blue-merfolk",
-          "archetype_name": "Mono-Blue Merfolk",
-          "subtype_id": null,
-          "subtype_name": null,
+          "archetype_id": "merfolk",
+          "archetype_name": "Merfolk",
+          "subtype_id": "mono-blue",
+          "subtype_name": "Mono-Blue Merfolk",
           "rule_id": "mono-blue-merfolk-primary",
           "priority": 102000,
           "evidence": [
@@ -189916,10 +189917,10 @@
           ]
         },
         {
-          "archetype_id": "mono-blue-merfolk",
-          "archetype_name": "Mono-Blue Merfolk",
-          "subtype_id": null,
-          "subtype_name": null,
+          "archetype_id": "merfolk",
+          "archetype_name": "Merfolk",
+          "subtype_id": "mono-blue",
+          "subtype_name": "Mono-Blue Merfolk",
           "rule_id": "mono-blue-merfolk-two-lords",
           "priority": 101999,
           "evidence": [
@@ -189944,10 +189945,10 @@
       ],
       "top_priority_matches": [
         {
-          "archetype_id": "mono-blue-merfolk",
-          "archetype_name": "Mono-Blue Merfolk",
-          "subtype_id": null,
-          "subtype_name": null,
+          "archetype_id": "merfolk",
+          "archetype_name": "Merfolk",
+          "subtype_id": "mono-blue",
+          "subtype_name": "Mono-Blue Merfolk",
           "rule_id": "mono-blue-merfolk-primary",
           "priority": 102000,
           "evidence": [
@@ -189964,10 +189965,10 @@
       ],
       "overridden_matches": [
         {
-          "archetype_id": "mono-blue-merfolk",
-          "archetype_name": "Mono-Blue Merfolk",
-          "subtype_id": null,
-          "subtype_name": null,
+          "archetype_id": "merfolk",
+          "archetype_name": "Merfolk",
+          "subtype_id": "mono-blue",
+          "subtype_name": "Mono-Blue Merfolk",
           "rule_id": "mono-blue-merfolk-two-lords",
           "priority": 101999,
           "evidence": [

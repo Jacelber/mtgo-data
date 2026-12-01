@@ -246,6 +246,12 @@ const manaIdentities = Object.freeze({
     "esper-midrange": Object.freeze(["w", "u", "b"]),
     "sultai-spider-man": Object.freeze(["u", "b", "g"]),
     "esper-toughness": Object.freeze(["w", "u", "b"]),
+    "abzan-yuna": Object.freeze(["w", "b", "g"]),
+    "boros-tune-up": Object.freeze(["w", "r"]),
+    "grixis-mission": Object.freeze(["u", "b", "r"]),
+    "izzet-twins": Object.freeze(["u", "r"]),
+    "mardu-darklight-phoenix": Object.freeze(["w", "b", "r"]),
+    "discover-combo": Object.freeze(["u", "r", "g"]),
   }),
   modern: Object.freeze({
     "simic-mission": Object.freeze(["u", "g"]),
@@ -620,6 +626,15 @@ const manaIdentities = Object.freeze({
     "jund-midrange": Object.freeze(["b", "r", "g"]),
     "kiki-chord": Object.freeze(["w", "r", "g"]),
     "infect/mono-green": Object.freeze(["g"]),
+    "four-color-copycat": Object.freeze(["w", "u", "r", "g"]),
+    "mono-blue-shape-anew": Object.freeze(["u"]),
+    "azorius-martyr": Object.freeze(["w", "u"]),
+    "goryos-sewer-combo": Object.freeze(["u", "b"]),
+    "bant-landfall": Object.freeze(["w", "u", "g"]),
+    "multi-color-aggro": Object.freeze(["w", "u", "b", "r", "g"]),
+    "merfolk": Object.freeze(["u"]),
+    "merfolk/mono-blue": Object.freeze(["u"]),
+    "merfolk/azorius": Object.freeze(["w", "u"]),
   }),
   pauper: Object.freeze({
     "dimir-self-bounce": Object.freeze(["u", "b"]),
@@ -737,6 +752,7 @@ const manaIdentities = Object.freeze({
     "azorius-familiars/azorius": Object.freeze(["w", "u"]),
     "golgari-gardens/golgari": Object.freeze(["b", "g"]),
     "golgari-gardens/sultai": Object.freeze(["u", "b", "g"]),
+    "four-color-wildfire": Object.freeze(["w", "u", "b", "r"]),
   }),
   pioneer: Object.freeze({
     "nine-lives-combo": Object.freeze(["w", "u"]),
@@ -897,6 +913,7 @@ const manaIdentities = Object.freeze({
     "bant-rhythm": Object.freeze(["w", "u", "g"]),
     "mono-blue-spirits": Object.freeze(["u"]),
     "rakdos-madness": Object.freeze(["b", "r"]),
+    "discover-combo": Object.freeze(["w", "r", "g"]),
   }),
   legacy: Object.freeze({
     "goblin-belcher": Object.freeze(["r", "g"]),
@@ -1316,6 +1333,10 @@ const representativeCards = Object.freeze({
       Object.freeze({"name": "Anthropological Mission", "image": "../images/representative-cards/standard/anthropological-mission.jpg"}),
       Object.freeze({"name": "Ral, Crackling Wit", "image": "../images/representative-cards/standard/ral-crackling-wit.jpg"}),
     ]),
+    "mono-red-aggro": Object.freeze([
+      Object.freeze({"name": "The Naked Time", "image": "../images/representative-cards/standard/the-naked-time.jpg"}),
+      Object.freeze({"name": "Captain James T. Kirk", "image": "../images/representative-cards/standard/captain-james-t-kirk.jpg"}),
+    ]),
   }),
   modern: Object.freeze({
     "affinity": Object.freeze([
@@ -1544,6 +1565,10 @@ const representativeCards = Object.freeze({
       Object.freeze({"name": "Tireless Tribe", "image": "../images/representative-cards/pauper/tireless-tribe.jpg"}),
       Object.freeze({"name": "Inside Out", "image": "../images/representative-cards/pauper/inside-out.jpg"}),
     ]),
+    "orzhov-midrange": Object.freeze([
+      Object.freeze({"name": "Glint Hawk", "image": "../images/representative-cards/pauper/glint-hawk.jpg"}),
+      Object.freeze({"name": "Refurbished Familiar", "image": "../images/representative-cards/pauper/refurbished-familiar.jpg"}),
+    ]),
   }),
   pioneer: Object.freeze({
     "izzet-prowess": Object.freeze([
@@ -1681,6 +1706,10 @@ const representativeCards = Object.freeze({
     "dimir-mission": Object.freeze([
       Object.freeze({"name": "Anthropological Mission", "image": "../images/representative-cards/pioneer/anthropological-mission.jpg"}),
       Object.freeze({"name": "Thoughtseize", "image": "../images/representative-cards/pioneer/thoughtseize.jpg"}),
+    ]),
+    "izzet-mission": Object.freeze([
+      Object.freeze({"name": "Anthropological Mission", "image": "../images/representative-cards/pioneer/anthropological-mission.jpg"}),
+      Object.freeze({"name": "Vivi Ornitier", "image": "../images/representative-cards/pioneer/vivi-ornitier.jpg"}),
     ]),
   }),
   legacy: Object.freeze({

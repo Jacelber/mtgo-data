@@ -225,7 +225,7 @@ archetypes:
         zone: main
         min_count: 3
 - id: cheerios
-  name: Cheerios
+  name: Cheeri0s
   priority: 683400
   rules:
   - id: cheerios-primary
@@ -242,6 +242,29 @@ archetypes:
       - card: Kite Shield
         zone: main
         min_count: 3
+  - id: cheerios-retract-puresteel
+    priority: 683400
+    subtype_id: null
+    conditions:
+      all:
+      - card: Sram, Senior Edificer
+        zone: main
+        min_count: 1
+      - card: Puresteel Paladin
+        zone: main
+        min_count: 1
+      - card: Retract
+        zone: main
+        min_count: 1
+      - card: Bone Saw
+        zone: main
+        min_count: 1
+      - card: Cathar's Shield
+        zone: main
+        min_count: 1
+      - card: Kite Shield
+        zone: main
+        max_count: 2
 - id: solemnity-blink
   name: Solemnity Blink
   priority: 673650
@@ -949,6 +972,7 @@ archetypes:
 - id: rakdos-delirium
   name: Rakdos Delirium
   priority: 620070
+  color_profile: default
   rules:
   - id: rakdos-delirium-primary
     priority: 620070
@@ -1101,9 +1125,42 @@ archetypes:
       - card: Death's Shadow
         zone: main
         exact_count: 0
+  - id: rakdos-delirium-souls-supplier
+    priority: 620063
+    subtype_id: null
+    conditions:
+      all:
+      - card: Souls of the Lost
+        zone: main
+        min_count: 1
+      - card: Stitcher's Supplier
+        zone: main
+        min_count: 1
+      - card: Nethergoyf
+        zone: main
+        min_count: 1
+      - card: Bloodghast
+        zone: main
+        min_count: 1
+      - card: Faithless Looting
+        zone: main
+        min_count: 1
+      - card: Mishra's Bauble
+        zone: main
+        max_count: 0
+      - card: Hollow One
+        zone: main
+        max_count: 0
+      - card: Death's Shadow
+        zone: main
+        max_count: 0
+    colors:
+    - black
+    - red
 - id: rakdos-midrange
   name: Rakdos Midrange
   priority: 620060
+  color_profile: default
   rules:
   - id: rakdos-midrange-primary
     priority: 620060
@@ -1154,6 +1211,32 @@ archetypes:
       - card: __classifier-semantic-main-red-source__
         zone: main
         min_count: 1
+  - id: rakdos-midrange-kroxa-pyromancer
+    priority: 620058
+    subtype_id: null
+    conditions:
+      all:
+      - card: Ragavan, Nimble Pilferer
+        zone: main
+        min_count: 1
+      - card: Kroxa, Titan of Death's Hunger
+        zone: main
+        min_count: 1
+      - card: Seasoned Pyromancer
+        zone: main
+        min_count: 1
+      - card: Orcish Bowmasters
+        zone: main
+        min_count: 1
+      - card: Thoughtseize
+        zone: main
+        min_count: 1
+      - card: Dauthi Voidwalker
+        zone: main
+        max_count: 2
+    colors:
+    - black
+    - red
 - id: rakdos-aggro
   name: Rakdos Aggro
   priority: 620050
@@ -3740,6 +3823,7 @@ archetypes:
     name: Mono-Green
   - id: selesnya
     name: Selesnya
+  color_profile: default
   rules:
   - id: eldrazi-ramp-temur-consign
     priority: 643500
@@ -3980,6 +4064,31 @@ archetypes:
       - card: Temple Garden
         zone: main
         min_count: 1
+  - id: eldrazi-ramp-mono-green-nexus
+    priority: 646001
+    subtype_id: mono-green
+    conditions:
+      all:
+      - card: Eldrazi Temple
+        zone: main
+        min_count: 1
+      - card: Ugin's Labyrinth
+        zone: main
+        min_count: 1
+      - card: Nexus of Becoming
+        zone: main
+        min_count: 1
+      - card: Ancient Stirrings
+        zone: main
+        min_count: 1
+      - card: Sowing Mycospawn
+        zone: main
+        max_count: 2
+      - card: Urza's Tower
+        zone: main
+        max_count: 0
+    colors:
+    - green
 - id: mono-green-trudge
   name: Mono-Green Trudge
   priority: 641050
@@ -4144,7 +4253,7 @@ archetypes:
   priority: 113050
   subtypes:
   - id: four-color
-    name: Four-Color
+    name: 4-Color Living End
   - id: temur
     name: Temur
   - id: sultai
@@ -4153,6 +4262,7 @@ archetypes:
     name: Bant
   - id: rakdos
     name: Rakdos
+  color_profile: default
   rules:
   - id: living-end-four-color
     priority: 113050
@@ -4245,6 +4355,31 @@ archetypes:
       - card: Overlord of the Balemurk
         zone: main
         exact_count: 0
+  - id: living-end-four-color-balemurk-light
+    priority: 113050
+    subtype_id: four-color
+    conditions:
+      all:
+      - card: Living End
+        zone: main
+        min_count: 1
+      - card: Shardless Agent
+        zone: main
+        min_count: 1
+      - card: Violent Outburst
+        zone: main
+        min_count: 1
+      - card: Overlord of the Balemurk
+        zone: main
+        min_count: 1
+      - card: Overlord of the Balemurk
+        zone: main
+        max_count: 2
+    colors:
+    - blue
+    - black
+    - red
+    - green
 - id: dimir-mill
   name: Dimir Mill
   priority: 211000
@@ -6508,13 +6643,19 @@ archetypes:
       - card: Prismatic Ending
         zone: main
         min_count: 3
-- id: mono-blue-merfolk
-  name: Mono-Blue Merfolk
-  priority: 102000
+- id: merfolk
+  name: Merfolk
+  priority: 690901
+  color_profile: default
+  subtypes:
+  - id: mono-blue
+    name: Mono-Blue Merfolk
+  - id: azorius
+    name: Azorius Merfolk
   rules:
   - id: mono-blue-merfolk-primary
     priority: 102000
-    subtype_id: null
+    subtype_id: mono-blue
     conditions:
       all:
       - card: Lord of Atlantis
@@ -6522,7 +6663,7 @@ archetypes:
         min_count: 3
   - id: mono-blue-merfolk-flare-namor
     priority: 690900
-    subtype_id: null
+    subtype_id: mono-blue
     conditions:
       all:
       - card: Master of the Pearl Trident
@@ -6539,7 +6680,7 @@ archetypes:
         min_count: 4
   - id: mono-blue-merfolk-flare-harbinger
     priority: 690899
-    subtype_id: null
+    subtype_id: mono-blue
     conditions:
       all:
       - card: Master of the Pearl Trident
@@ -6556,7 +6697,7 @@ archetypes:
         min_count: 4
   - id: mono-blue-merfolk-two-lords
     priority: 101999
-    subtype_id: null
+    subtype_id: mono-blue
     conditions:
       all:
       - card: Lord of Atlantis
@@ -6565,6 +6706,23 @@ archetypes:
       - card: Master of the Pearl Trident
         zone: main
         min_count: 2
+  - id: merfolk-azorius-lords
+    priority: 690901
+    subtype_id: azorius
+    conditions:
+      all:
+      - card: Lord of Atlantis
+        zone: main
+        min_count: 2
+      - card: Master of the Pearl Trident
+        zone: main
+        min_count: 2
+      - card: Hallowed Fountain
+        zone: main
+        min_count: 1
+    colors:
+    - white
+    - blue
 - id: jund-sagavan
   name: Jund Sagavan
   priority: 301000
@@ -6727,6 +6885,7 @@ archetypes:
 - id: esper-persist
   name: Esper Persist
   priority: 639700
+  color_profile: default
   rules:
   - id: esper-persist-primary
     priority: 639700
@@ -6742,6 +6901,30 @@ archetypes:
       - card: Faithful Mending
         zone: main
         min_count: 2
+  - id: esper-persist-fallaji-unearth
+    priority: 639700
+    subtype_id: null
+    conditions:
+      all:
+      - card: Persist
+        zone: main
+        min_count: 1
+      - card: Archon of Cruelty
+        zone: main
+        min_count: 1
+      - card: Fallaji Archaeologist
+        zone: main
+        min_count: 1
+      - card: Unearth
+        zone: main
+        min_count: 1
+      - card: Faithful Mending
+        zone: main
+        max_count: 1
+    colors:
+    - white
+    - blue
+    - black
 - id: rakdos-persist
   name: Rakdos Persist
   priority: 639600
@@ -6926,6 +7109,34 @@ archetypes:
       - card: Ephemerate
         zone: main
         exact_count: 0
+  - id: esper-goryos-six-sideboard
+    priority: 641201
+    subtype_id: esper
+    conditions:
+      all:
+      - card: Six
+        zone: side
+        exact_count: 1
+      - card: Six
+        zone: main
+        max_count: 0
+      - card: Breeding Pool
+        zone: main
+        exact_count: 1
+      - card: Quantum Riddler
+        zone: main
+        min_count: 2
+      - card: Faithful Mending
+        zone: main
+        min_count: 1
+      - card: Ephemerate
+        zone: main
+        min_count: 1
+    colors:
+    - white
+    - blue
+    - black
+    - green
   conditions:
     all:
     - card: Goryo's Vengeance
@@ -11118,4 +11329,168 @@ archetypes:
         exact_count: 0
     colors:
     - blue
+    - green
+- id: four-color-copycat
+  name: 4-Color Copycat
+  priority: 667502
+  color_profile: default
+  rules:
+  - id: four-color-copycat-shape-saheeli
+    priority: 667502
+    subtype_id: null
+    conditions:
+      all:
+      - card: Shape Anew
+        zone: main
+        min_count: 3
+      - card: Saheeli Rai
+        zone: main
+        min_count: 1
+      - card: Felidar Guardian
+        zone: main
+        min_count: 1
+    colors:
+    - white
+    - blue
+    - red
+    - green
+- id: mono-blue-shape-anew
+  name: Mono-Blue Shape Anew
+  priority: 667501
+  color_profile: default
+  rules:
+  - id: mono-blue-shape-anew-eldrazi
+    priority: 667501
+    subtype_id: null
+    conditions:
+      all:
+      - card: Shape Anew
+        zone: main
+        min_count: 3
+      - card: Karn, the Great Creator
+        zone: main
+        min_count: 1
+      - card: Eldrazi Temple
+        zone: main
+        min_count: 1
+      - card: Deep Space 9
+        zone: main
+        min_count: 1
+      - any:
+        - all:
+          - card: Deduce
+            zone: main
+            min_count: 1
+        - all:
+          - card: Depths of Desire
+            zone: main
+            min_count: 1
+    colors:
+    - blue
+- id: azorius-martyr
+  name: Azorius Martyr
+  priority: 692500
+  color_profile: default
+  rules:
+  - id: azorius-martyr-grace-emeria
+    priority: 692500
+    subtype_id: null
+    conditions:
+      all:
+      - card: Martyr of Sands
+        zone: main
+        min_count: 1
+      - card: Abiding Grace
+        zone: main
+        min_count: 1
+      - card: Emeria, the Sky Ruin
+        zone: main
+        min_count: 1
+      - card: Starfield Shepherd
+        zone: main
+        min_count: 1
+    colors:
+    - white
+    - blue
+- id: goryos-sewer-combo
+  name: Goryo's Sewer Combo
+  priority: 690972
+  color_profile: default
+  rules:
+  - id: goryos-sewer-combo-griselbrand
+    priority: 690972
+    subtype_id: null
+    conditions:
+      all:
+      - card: Goryo's Vengeance
+        zone: main
+        min_count: 1
+      - card: Griselbrand
+        zone: main
+        min_count: 1
+      - card: Grinding Station
+        zone: main
+        min_count: 1
+      - card: Sewer-veillance Cam
+        zone: main
+        min_count: 1
+    colors:
+    - blue
+    - black
+- id: bant-landfall
+  name: Bant Landfall
+  priority: 692501
+  color_profile: default
+  rules:
+  - id: bant-landfall-nantuko-avatar
+    priority: 692501
+    subtype_id: null
+    conditions:
+      all:
+      - card: Avatar of Burgeoning Echoes
+        zone: main
+        min_count: 1
+      - card: Springheart Nantuko
+        zone: main
+        min_count: 1
+      - card: Quirion Ranger
+        zone: main
+        min_count: 1
+      - card: Badgermole Cub
+        zone: main
+        min_count: 1
+    colors:
+    - white
+    - blue
+    - green
+- id: multi-color-aggro
+  name: Multi-Color Aggro
+  priority: 692502
+  color_profile: default
+  rules:
+  - id: multi-color-aggro-rhino-rider
+    priority: 692502
+    subtype_id: null
+    conditions:
+      all:
+      - card: Siege Rhino
+        zone: main
+        min_count: 1
+      - card: Mantis Rider
+        zone: main
+        min_count: 1
+      - card: Voice of Resurgence
+        zone: main
+        min_count: 1
+      - card: Figure of Fable
+        zone: main
+        min_count: 1
+      - card: Spell Queller
+        zone: main
+        min_count: 1
+    colors:
+    - white
+    - blue
+    - black
+    - red
     - green

@@ -1456,6 +1456,7 @@ archetypes:
 - id: mardu-discard
   name: Mardu Discard
   priority: 47000
+  color_profile: default
   rules:
   - id: mardu-discard-primary
     priority: 47000
@@ -1468,6 +1469,43 @@ archetypes:
         min_count: 3
       - card: Moonshadow
         min_count: 3
+  - id: mardu-discard-practiced-offense
+    priority: 47000
+    subtype_id: null
+    conditions:
+      all:
+      - card: Cool but Rude
+        zone: main
+        min_count: 2
+      - card: Masked Meower
+        zone: main
+        min_count: 2
+      - card: Carnage, Crimson Chaos
+        zone: main
+        min_count: 2
+      - card: Practiced Offense
+        zone: main
+        min_count: 1
+      - card: Darklight Phoenix
+        zone: main
+        max_count: 0
+      - any:
+        - all:
+          - card: Hardened Academic
+            zone: any
+            max_count: 2
+        - all:
+          - card: Marauding Mako
+            zone: any
+            max_count: 2
+        - all:
+          - card: Moonshadow
+            zone: any
+            max_count: 2
+    colors:
+    - white
+    - black
+    - red
 - id: rakdos-discard
   name: Rakdos Discard
   priority: 46000
@@ -2027,6 +2065,7 @@ archetypes:
 - id: jeskai-momo
   name: Jeskai Momo
   priority: 38005
+  color_profile: default
   rules:
   - id: jeskai-momo-primary
     priority: 38005
@@ -2045,6 +2084,40 @@ archetypes:
       - card: Frostcliff Siege
         zone: main
         min_count: 1
+  - id: jeskai-momo-starfield-riddler
+    priority: 38005
+    subtype_id: null
+    conditions:
+      all:
+      - card: Momo, Friendly Flier
+        zone: main
+        min_count: 1
+      - card: Sage of the Skies
+        zone: main
+        min_count: 2
+      - card: Starfield Shepherd
+        zone: main
+        min_count: 2
+      - card: Quantum Riddler
+        zone: main
+        min_count: 2
+      - any:
+        - all:
+          - card: Momo, Friendly Flier
+            zone: main
+            max_count: 2
+        - all:
+          - card: Springleaf Drum
+            zone: main
+            max_count: 1
+        - all:
+          - card: Frostcliff Siege
+            zone: main
+            max_count: 0
+    colors:
+    - white
+    - blue
+    - red
 - id: azorius-momo
   name: Azorius Momo
   priority: 37000
@@ -2263,24 +2336,45 @@ archetypes:
 - id: izzet-looting
   name: Izzet Looting
   priority: 29000
+  color_profile: default
   rules:
   - id: izzet-looting-primary
     priority: 29000
     subtype_id: null
-    conditions: &standard-looting-001
-      all: []
+    conditions: &standard-looting-002
+      all:
+      - card: Tiger-Seal
+        min_count: 1
+      - card: Duelist of the Mind
+        min_count: 1
+      - card: Fear of Missing Out
+        min_count: 1
     colors:
     - blue
     - red
-  color_profile: default
-  conditions: &standard-looting-002
-    all:
-    - card: Tiger-Seal
-      min_count: 1
-    - card: Duelist of the Mind
-      min_count: 1
-    - card: Fear of Missing Out
-      min_count: 1
+  - id: izzet-looting-naked-time
+    priority: 29000
+    subtype_id: null
+    conditions:
+      all:
+      - card: Tiger-Seal
+        zone: main
+        min_count: 1
+      - card: The Naked Time
+        zone: main
+        min_count: 2
+      - card: Fear of Missing Out
+        zone: main
+        min_count: 1
+      - card: Pompous Battlemage
+        zone: main
+        min_count: 2
+      - card: Duelist of the Mind
+        zone: any
+        max_count: 0
+    colors:
+    - blue
+    - red
 - id: jeskai-looting
   name: Jeskai Looting
   priority: 29000
@@ -2288,7 +2382,8 @@ archetypes:
   - id: jeskai-looting-primary
     priority: 29000
     subtype_id: null
-    conditions: *standard-looting-001
+    conditions:
+      all: []
     colors:
     - white
     - blue
@@ -2711,6 +2806,7 @@ archetypes:
 - id: sultai-control
   name: Sultai Control
   priority: 40010
+  color_profile: default
   rules:
   - id: sultai-control-primary
     priority: 13000
@@ -2783,6 +2879,27 @@ archetypes:
       - card: Stock Up
         zone: main
         min_count: 3
+  - id: sultai-control-countersculpt-coverup
+    priority: 40010
+    subtype_id: null
+    conditions:
+      all:
+      - card: Consult the Star Charts
+        zone: main
+        min_count: 2
+      - card: Deadly Cover-Up
+        zone: main
+        min_count: 2
+      - card: Countersculpt
+        zone: main
+        min_count: 2
+      - card: The Theorist, Jace Beleren
+        zone: main
+        min_count: 1
+    colors:
+    - blue
+    - black
+    - green
 - id: orzhov-repartee
   name: Orzhov Repartee
   priority: 11000
@@ -5484,8 +5601,9 @@ archetypes:
     - green
   color_profile: default
 - id: mono-blue-control
-  name: Mono-Blue Jace Control
+  name: Mono-Blue Control
   priority: 78101
+  color_profile: default
   rules:
   - id: mono-blue-control-core
     priority: 78101
@@ -5503,7 +5621,34 @@ archetypes:
         min_count: 1
     colors:
     - blue
-  color_profile: default
+  - id: mono-blue-control-countersculpt-consult
+    priority: 78101
+    subtype_id: null
+    conditions:
+      all:
+      - card: Jace's Machinations
+        zone: main
+        min_count: 1
+      - card: Countersculpt
+        zone: main
+        min_count: 2
+      - card: Consult the Star Charts
+        zone: main
+        min_count: 2
+      - card: The Theorist, Jace Beleren
+        zone: main
+        min_count: 1
+      - any:
+        - all:
+          - card: Jace, Reality Sculptor
+            zone: main
+            max_count: 0
+        - all:
+          - card: Long River's Pull
+            zone: main
+            max_count: 0
+    colors:
+    - blue
 - id: mono-red-ramp
   name: Mono-Red Ramp
   priority: 78102
@@ -6618,3 +6763,131 @@ archetypes:
     - blue
     - black
   color_profile: default
+- id: mardu-darklight-phoenix
+  name: Mardu Darklight Phoenix
+  priority: 78159
+  color_profile: default
+  rules:
+  - id: mardu-darklight-phoenix-core
+    priority: 78159
+    subtype_id: null
+    conditions:
+      all:
+      - card: Darklight Phoenix
+        zone: main
+        min_count: 1
+      - card: Dark Matter Manipulator
+        zone: main
+        min_count: 1
+    colors:
+    - white
+    - black
+    - red
+- id: abzan-yuna
+  name: Abzan Yuna
+  priority: 78160
+  color_profile: default
+  rules:
+  - id: abzan-yuna-core
+    priority: 78160
+    subtype_id: null
+    conditions:
+      all:
+      - card: Yuna, Hope of Spira
+        zone: main
+        min_count: 1
+      - card: Overlord of the Balemurk
+        zone: main
+        min_count: 1
+      - card: 'Summon: Fenrir'
+        zone: main
+        min_count: 1
+    colors:
+    - white
+    - black
+    - green
+- id: izzet-twins
+  name: Izzet Twins
+  priority: 78161
+  color_profile: default
+  rules:
+  - id: izzet-twins-core
+    priority: 78161
+    subtype_id: null
+    conditions:
+      all:
+      - card: Gray and Adira, Forever Joined
+        zone: main
+        min_count: 1
+      - card: The Naked Time
+        zone: main
+        min_count: 2
+      - card: Fear of Missing Out
+        zone: main
+        min_count: 2
+    colors:
+    - blue
+    - red
+- id: discover-combo
+  name: Discover Combo
+  priority: 78162
+  rules:
+  - id: discover-combo-core
+    priority: 78162
+    subtype_id: null
+    conditions:
+      all:
+      - card: U.S.S. Discovery, at Black Alert
+        zone: main
+        min_count: 1
+      - card: Dominion Saboteur
+        zone: main
+        min_count: 2
+      - card: Trumpeting Carnosaur
+        zone: main
+        min_count: 2
+      - card: Applied Geometry
+        zone: main
+        min_count: 2
+- id: grixis-mission
+  name: Grixix Mission
+  priority: 78163
+  color_profile: default
+  rules:
+  - id: grixis-mission-core
+    priority: 78163
+    subtype_id: null
+    conditions:
+      all:
+      - card: Anthropological Mission
+        zone: main
+        min_count: 1
+      - card: Flashback
+        zone: main
+        min_count: 1
+    colors:
+    - blue
+    - black
+    - red
+- id: boros-tune-up
+  name: Boros Tune Up
+  priority: 78164
+  color_profile: default
+  rules:
+  - id: boros-tune-up-core
+    priority: 78164
+    subtype_id: null
+    conditions:
+      all:
+      - card: Tune Up
+        zone: main
+        min_count: 1
+      - card: Melded Moxite
+        zone: main
+        min_count: 2
+      - card: Deep Space 9
+        zone: main
+        min_count: 1
+    colors:
+    - white
+    - red

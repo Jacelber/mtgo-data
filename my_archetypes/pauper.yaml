@@ -2383,6 +2383,7 @@ archetypes:
 - id: ephemerate
   name: Jeskai Ephemerate
   priority: 8300
+  color_profile: default
   subtypes:
   - id: four-color
     name: Four-Color
@@ -2493,6 +2494,20 @@ archetypes:
       - card: Mulldrifter
         zone: main
         min_count: 2
+  - id: jeskai-ephemerate-waterskin-relic
+    priority: 8194
+    subtype_id: jeskai
+    conditions:
+      all:
+      - {card: Ephemerate, zone: main, min_count: 2}
+      - {card: Archaeomancer, zone: main, min_count: 1}
+      - {card: Cleansing Wildfire, zone: main, min_count: 2}
+      - {card: Rustvale Bridge, zone: main, min_count: 1}
+      - {card: Silverbluff Bridge, zone: main, min_count: 1}
+      - {card: Mulldrifter, zone: main, min_count: 2}
+      - {card: "Bender's Waterskin", zone: main, min_count: 1}
+      - {card: Cryogen Relic, zone: main, min_count: 1}
+    colors: [white, blue, red]
 - id: domain-ephemerate
   name: "Domain Ephemerate"
   priority: 8290
@@ -3438,3 +3453,19 @@ archetypes:
     colors:
     - blue
     - black
+- id: four-color-wildfire
+  name: 4-Color Wildfire
+  priority: 7701
+  color_profile: default
+  rules:
+  - id: four-color-wildfire-strix-hawk
+    priority: 7701
+    subtype_id: null
+    conditions:
+      all:
+      - {card: Cleansing Wildfire, zone: main, min_count: 1}
+      - {card: Drossforge Bridge, zone: main, min_count: 1}
+      - {card: Glint Hawk, zone: main, min_count: 1}
+      - {card: Baleful Strix, zone: main, min_count: 1}
+      - {card: Refurbished Familiar, zone: main, min_count: 1}
+    colors: [white, blue, black, red]

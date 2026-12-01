@@ -93,6 +93,20 @@ archetypes:
     - white
     - blue
     - green
+  # The reviewed Bant shell keeps its subtype with a single red Avatar and
+  # Quark's Bar. Rule evidence still records all four observed spell colors.
+  - id: lotus-scapeshift-bant-north-wind-avatar
+    priority: 100
+    subtype_id: bant
+    conditions:
+      all:
+      - card: North Wind Avatar
+        zone: main
+        exact_count: 1
+      - card: Quark's Bar
+        zone: main
+        min_count: 1
+    colors: [white, blue, red, green]
   - id: lotus-scapeshift-sultai-primary
     priority: 100
     subtype_id: sultai
@@ -3623,3 +3637,24 @@ archetypes:
     - black
     - red
   color_profile: default
+- id: discover-combo
+  name: Discover Combo
+  priority: 100
+  rules:
+  - id: discover-combo-discovery-madcap
+    priority: 100
+    subtype_id: null
+    conditions:
+      all:
+      - card: U.S.S. Discovery, at Black Alert
+        zone: main
+        min_count: 1
+      - card: Quintorius Kand
+        zone: main
+        min_count: 1
+      - card: Trumpeting Carnosaur
+        zone: main
+        min_count: 1
+      - card: Madcap Experiment
+        zone: main
+        min_count: 1

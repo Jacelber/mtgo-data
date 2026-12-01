@@ -2,11 +2,11 @@
   "schema_version": "1.1.0",
   "format": "standard",
   "source": "mtgo",
-  "classifier_digest": "951ceab3a222131a5d0544eb7b6aaceb42b731990bb23bb7acbdcbf09e816051",
-  "rules_updated": "2026-11-23T19:18:05+09:00",
+  "classifier_digest": "f01046b7fcdbc1e175cf9ae66b717a81399e60cb334562965c743c52a51a9cf9",
+  "rules_updated": "2026-12-01T00:18:05Z",
   "summary": {
-    "parents": 208,
-    "leaves": 230,
+    "parents": 214,
+    "leaves": 236,
     "expandable_parents": 10
   },
   "parents": [
@@ -37,6 +37,12 @@
     {
       "id": "abzan-offense",
       "name": "Abzan Offense",
+      "expandable": false,
+      "subtype_ids": []
+    },
+    {
+      "id": "abzan-yuna",
+      "name": "Abzan Yuna",
       "expandable": false,
       "subtype_ids": []
     },
@@ -241,6 +247,12 @@
       "subtype_ids": []
     },
     {
+      "id": "boros-tune-up",
+      "name": "Boros Tune Up",
+      "expandable": false,
+      "subtype_ids": []
+    },
+    {
       "id": "break-out-aggro",
       "name": "Break Out Aggro",
       "expandable": false,
@@ -348,6 +360,12 @@
         "dimir-spider-man/grixis",
         "dimir-spider-man/sultai"
       ]
+    },
+    {
+      "id": "discover-combo",
+      "name": "Discover Combo",
+      "expandable": false,
+      "subtype_ids": []
     },
     {
       "id": "dwarves",
@@ -476,6 +494,12 @@
     {
       "id": "grixis-discard",
       "name": "Grixis Discard",
+      "expandable": false,
+      "subtype_ids": []
+    },
+    {
+      "id": "grixis-mission",
+      "name": "Grixix Mission",
       "expandable": false,
       "subtype_ids": []
     },
@@ -648,6 +672,12 @@
       "subtype_ids": []
     },
     {
+      "id": "izzet-twins",
+      "name": "Izzet Twins",
+      "expandable": false,
+      "subtype_ids": []
+    },
+    {
       "id": "jeskai-artifacts",
       "name": "Jeskai Artifacts",
       "expandable": true,
@@ -773,6 +803,12 @@
       ]
     },
     {
+      "id": "mardu-darklight-phoenix",
+      "name": "Mardu Darklight Phoenix",
+      "expandable": false,
+      "subtype_ids": []
+    },
+    {
       "id": "mardu-demons",
       "name": "Mardu Demons",
       "expandable": false,
@@ -840,7 +876,7 @@
     },
     {
       "id": "mono-blue-control",
-      "name": "Mono-Blue Jace Control",
+      "name": "Mono-Blue Control",
       "expandable": false,
       "subtype_ids": []
     },
@@ -1343,6 +1379,14 @@
       "subtype_id": null
     },
     {
+      "id": "abzan-yuna",
+      "kind": "archetype",
+      "name": "Abzan Yuna",
+      "display_name": "Abzan Yuna",
+      "parent_id": "abzan-yuna",
+      "subtype_id": null
+    },
+    {
       "id": "affinity",
       "kind": "archetype",
       "name": "Affinity",
@@ -1631,6 +1675,14 @@
       "subtype_id": null
     },
     {
+      "id": "boros-tune-up",
+      "kind": "archetype",
+      "name": "Boros Tune Up",
+      "display_name": "Boros Tune Up",
+      "parent_id": "boros-tune-up",
+      "subtype_id": null
+    },
+    {
       "id": "break-out-aggro",
       "kind": "archetype",
       "name": "Break Out Aggro",
@@ -1789,6 +1841,14 @@
       "display_name": "Sultai Spider-Man",
       "parent_id": "dimir-spider-man",
       "subtype_id": "sultai"
+    },
+    {
+      "id": "discover-combo",
+      "kind": "archetype",
+      "name": "Discover Combo",
+      "display_name": "Discover Combo",
+      "parent_id": "discover-combo",
+      "subtype_id": null
     },
     {
       "id": "dwarves/boros",
@@ -1972,6 +2032,14 @@
       "name": "Grixis Discard",
       "display_name": "Grixis Discard",
       "parent_id": "grixis-discard",
+      "subtype_id": null
+    },
+    {
+      "id": "grixis-mission",
+      "kind": "archetype",
+      "name": "Grixix Mission",
+      "display_name": "Grixix Mission",
+      "parent_id": "grixis-mission",
       "subtype_id": null
     },
     {
@@ -2196,6 +2264,14 @@
       "name": "Izzet Superfriends",
       "display_name": "Izzet Superfriends",
       "parent_id": "izzet-superfriends",
+      "subtype_id": null
+    },
+    {
+      "id": "izzet-twins",
+      "kind": "archetype",
+      "name": "Izzet Twins",
+      "display_name": "Izzet Twins",
+      "parent_id": "izzet-twins",
       "subtype_id": null
     },
     {
@@ -2439,6 +2515,14 @@
       "subtype_id": "orzhov"
     },
     {
+      "id": "mardu-darklight-phoenix",
+      "kind": "archetype",
+      "name": "Mardu Darklight Phoenix",
+      "display_name": "Mardu Darklight Phoenix",
+      "parent_id": "mardu-darklight-phoenix",
+      "subtype_id": null
+    },
+    {
       "id": "mardu-demons",
       "kind": "archetype",
       "name": "Mardu Demons",
@@ -2529,8 +2613,8 @@
     {
       "id": "mono-blue-control",
       "kind": "archetype",
-      "name": "Mono-Blue Jace Control",
-      "display_name": "Mono-Blue Jace Control",
+      "name": "Mono-Blue Control",
+      "display_name": "Mono-Blue Control",
       "parent_id": "mono-blue-control",
       "subtype_id": null
     },
