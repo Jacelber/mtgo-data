@@ -897,6 +897,7 @@ const manaIdentities = Object.freeze({
     "bant-rhythm": Object.freeze(["w", "u", "g"]),
     "mono-blue-spirits": Object.freeze(["u"]),
     "rakdos-madness": Object.freeze(["b", "r"]),
+    "discover-combo": Object.freeze(["w", "r", "g"]),
   }),
   legacy: Object.freeze({
     "goblin-belcher": Object.freeze(["r", "g"]),
