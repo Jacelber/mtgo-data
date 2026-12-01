@@ -10,13 +10,13 @@
     "event_sha256": "bb541a83f9c1e11a66344633847c7508bbc7282de294897f3ea709c836030448",
     "event_schema_version": "2.2.0",
     "classification_path": "data/modern/melee/classifications/459699.json",
-    "classification_sha256": "e5457e0da726139eefbb3dc0dd58684a798bd832eaaa82974411746355f326f0",
+    "classification_sha256": "8bf21f9054e1c9bd74423de130941afc8e578abc5b41569f34ef855b7c0df4c9",
     "classification_schema_version": "1.1.0",
     "opportunity_path": "data/modern/melee/opportunities/459699.json",
-    "opportunity_sha256": "2518e80812fa7eab2c2275a39fb5fab2116549d07fa1c08055ecce3b4e709d6d",
+    "opportunity_sha256": "2aef91624782746287db5934656dc90ca2ede87b0cd35c7d01bb4743f47bb409",
     "opportunity_schema_version": "1.1.0",
     "taxonomy_path": "my_archetypes/modern.yaml",
-    "taxonomy_sha256": "ac7cff79b84c35686517f0811ef1b6279dc2e7bfa8795ccc6ed2045f40eb95ed",
+    "taxonomy_sha256": "9cd00c95ddda5162f4dda55638b89900851101e9cad00a1a76c6504fe4cf05f0",
     "taxonomy_schema_version": "1.2.0"
   },
   "event": {
@@ -4484,8 +4484,8 @@
             {
               "group_id": "subtype:living-end/four-color",
               "subtype_id": "four-color",
-              "subtype_name": "Four-Color",
-              "display_name": "Four-Color Living End",
+              "subtype_name": "4-Color Living End",
+              "display_name": "4-Color Living End",
               "deck_count": 0,
               "metagame_share": 0.0,
               "constructed_points": 0,
@@ -6906,11 +6906,11 @@
           "subtypes": []
         },
         {
-          "group_id": "archetype:mono-blue-merfolk",
+          "group_id": "archetype:merfolk",
           "classification_status": "classified",
-          "archetype_id": "mono-blue-merfolk",
-          "archetype_name": "Mono-Blue Merfolk",
-          "expandable": false,
+          "archetype_id": "merfolk",
+          "archetype_name": "Merfolk",
+          "expandable": true,
           "deck_count": 3,
           "metagame_share": 0.006494,
           "constructed_points": 12,
@@ -6983,7 +6983,148 @@
             },
             "mirror_match_count": 0
           },
-          "subtypes": []
+          "subtypes": [
+            {
+              "group_id": "subtype:merfolk/mono-blue",
+              "subtype_id": "mono-blue",
+              "subtype_name": "Mono-Blue Merfolk",
+              "display_name": "Mono-Blue Merfolk",
+              "deck_count": 3,
+              "metagame_share": 0.006494,
+              "constructed_points": 12,
+              "theoretical_rounds": 27,
+              "effective_theoretical_rounds": 27,
+              "average_points_per_effective_round": 0.444444,
+              "completed_or_officially_exempt_rounds": 16,
+              "completion_rate": 0.592593,
+              "played_match_participations": 16,
+              "source_match_count": 16,
+              "result_counts": {
+                "drop_unplayed": 11,
+                "played_loss": 12,
+                "played_win": 4
+              },
+              "drop_player_count": 3,
+              "drop_unplayed_rounds": 11,
+              "intentional_draw_opportunities": 0,
+              "bye_count": 0,
+              "top8_lock_player_count": 0,
+              "top8_lock_exemptions": 0,
+              "disqualified_player_count": 0,
+              "high_score": null,
+              "match_record": {
+                "all_matches": {
+                  "wins": 4,
+                  "losses": 12,
+                  "draws": 0,
+                  "matches": 16,
+                  "win_rate": 0.25,
+                  "confidence_interval_95": {
+                    "lower": 0.101821,
+                    "upper": 0.494983
+                  },
+                  "literal_record": {
+                    "wins": 4,
+                    "losses": 12,
+                    "draws": 0,
+                    "matches": 16,
+                    "win_rate": 0.25,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": {
+                      "lower": 0.101819,
+                      "upper": 0.494988
+                    }
+                  }
+                },
+                "non_mirror": {
+                  "wins": 4,
+                  "losses": 12,
+                  "draws": 0,
+                  "matches": 16,
+                  "win_rate": 0.25,
+                  "confidence_interval_95": {
+                    "lower": 0.101821,
+                    "upper": 0.494983
+                  },
+                  "literal_record": {
+                    "wins": 4,
+                    "losses": 12,
+                    "draws": 0,
+                    "matches": 16,
+                    "win_rate": 0.25,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": {
+                      "lower": 0.101819,
+                      "upper": 0.494988
+                    }
+                  }
+                },
+                "mirror_match_count": 0
+              }
+            },
+            {
+              "group_id": "subtype:merfolk/azorius",
+              "subtype_id": "azorius",
+              "subtype_name": "Azorius Merfolk",
+              "display_name": "Azorius Merfolk",
+              "deck_count": 0,
+              "metagame_share": 0.0,
+              "constructed_points": 0,
+              "theoretical_rounds": 0,
+              "effective_theoretical_rounds": 0,
+              "average_points_per_effective_round": null,
+              "completed_or_officially_exempt_rounds": 0,
+              "completion_rate": null,
+              "played_match_participations": 0,
+              "source_match_count": 0,
+              "result_counts": {},
+              "drop_player_count": 0,
+              "drop_unplayed_rounds": 0,
+              "intentional_draw_opportunities": 0,
+              "bye_count": 0,
+              "top8_lock_player_count": 0,
+              "top8_lock_exemptions": 0,
+              "disqualified_player_count": 0,
+              "high_score": null,
+              "match_record": {
+                "all_matches": {
+                  "wins": 0,
+                  "losses": 0,
+                  "draws": 0,
+                  "matches": 0,
+                  "win_rate": null,
+                  "confidence_interval_95": null,
+                  "literal_record": {
+                    "wins": 0,
+                    "losses": 0,
+                    "draws": 0,
+                    "matches": 0,
+                    "win_rate": null,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": null
+                  }
+                },
+                "non_mirror": {
+                  "wins": 0,
+                  "losses": 0,
+                  "draws": 0,
+                  "matches": 0,
+                  "win_rate": null,
+                  "confidence_interval_95": null,
+                  "literal_record": {
+                    "wins": 0,
+                    "losses": 0,
+                    "draws": 0,
+                    "matches": 0,
+                    "win_rate": null,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": null
+                  }
+                },
+                "mirror_match_count": 0
+              }
+            }
+          ]
         },
         {
           "group_id": "archetype:necrodominance",
@@ -17844,8 +17985,8 @@
             {
               "group_id": "subtype:living-end/four-color",
               "subtype_id": "four-color",
-              "subtype_name": "Four-Color",
-              "display_name": "Four-Color Living End",
+              "subtype_name": "4-Color Living End",
+              "display_name": "4-Color Living End",
               "deck_count": 0,
               "metagame_share": 0.0,
               "constructed_points": 0,
@@ -18159,6 +18300,198 @@
           ]
         },
         {
+          "group_id": "archetype:merfolk",
+          "classification_status": "classified",
+          "archetype_id": "merfolk",
+          "archetype_name": "Merfolk",
+          "expandable": true,
+          "deck_count": 0,
+          "metagame_share": 0.0,
+          "constructed_points": 0,
+          "theoretical_rounds": 0,
+          "effective_theoretical_rounds": 0,
+          "average_points_per_effective_round": null,
+          "completed_or_officially_exempt_rounds": 0,
+          "completion_rate": null,
+          "played_match_participations": 0,
+          "source_match_count": 0,
+          "result_counts": {},
+          "drop_player_count": 0,
+          "drop_unplayed_rounds": 0,
+          "intentional_draw_opportunities": 0,
+          "bye_count": 0,
+          "top8_lock_player_count": 0,
+          "top8_lock_exemptions": 0,
+          "disqualified_player_count": 0,
+          "high_score": null,
+          "match_record": {
+            "all_matches": {
+              "wins": 0,
+              "losses": 0,
+              "draws": 0,
+              "matches": 0,
+              "win_rate": null,
+              "confidence_interval_95": null,
+              "literal_record": {
+                "wins": 0,
+                "losses": 0,
+                "draws": 0,
+                "matches": 0,
+                "win_rate": null,
+                "win_rate_method": "wins_over_valid_matches",
+                "confidence_interval_95": null
+              }
+            },
+            "non_mirror": {
+              "wins": 0,
+              "losses": 0,
+              "draws": 0,
+              "matches": 0,
+              "win_rate": null,
+              "confidence_interval_95": null,
+              "literal_record": {
+                "wins": 0,
+                "losses": 0,
+                "draws": 0,
+                "matches": 0,
+                "win_rate": null,
+                "win_rate_method": "wins_over_valid_matches",
+                "confidence_interval_95": null
+              }
+            },
+            "mirror_match_count": 0
+          },
+          "day2_conversion": 0.0,
+          "subtypes": [
+            {
+              "group_id": "subtype:merfolk/mono-blue",
+              "subtype_id": "mono-blue",
+              "subtype_name": "Mono-Blue Merfolk",
+              "display_name": "Mono-Blue Merfolk",
+              "deck_count": 0,
+              "metagame_share": 0.0,
+              "constructed_points": 0,
+              "theoretical_rounds": 0,
+              "effective_theoretical_rounds": 0,
+              "average_points_per_effective_round": null,
+              "completed_or_officially_exempt_rounds": 0,
+              "completion_rate": null,
+              "played_match_participations": 0,
+              "source_match_count": 0,
+              "result_counts": {},
+              "drop_player_count": 0,
+              "drop_unplayed_rounds": 0,
+              "intentional_draw_opportunities": 0,
+              "bye_count": 0,
+              "top8_lock_player_count": 0,
+              "top8_lock_exemptions": 0,
+              "disqualified_player_count": 0,
+              "high_score": null,
+              "match_record": {
+                "all_matches": {
+                  "wins": 0,
+                  "losses": 0,
+                  "draws": 0,
+                  "matches": 0,
+                  "win_rate": null,
+                  "confidence_interval_95": null,
+                  "literal_record": {
+                    "wins": 0,
+                    "losses": 0,
+                    "draws": 0,
+                    "matches": 0,
+                    "win_rate": null,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": null
+                  }
+                },
+                "non_mirror": {
+                  "wins": 0,
+                  "losses": 0,
+                  "draws": 0,
+                  "matches": 0,
+                  "win_rate": null,
+                  "confidence_interval_95": null,
+                  "literal_record": {
+                    "wins": 0,
+                    "losses": 0,
+                    "draws": 0,
+                    "matches": 0,
+                    "win_rate": null,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": null
+                  }
+                },
+                "mirror_match_count": 0
+              },
+              "day2_conversion": 0.0
+            },
+            {
+              "group_id": "subtype:merfolk/azorius",
+              "subtype_id": "azorius",
+              "subtype_name": "Azorius Merfolk",
+              "display_name": "Azorius Merfolk",
+              "deck_count": 0,
+              "metagame_share": 0.0,
+              "constructed_points": 0,
+              "theoretical_rounds": 0,
+              "effective_theoretical_rounds": 0,
+              "average_points_per_effective_round": null,
+              "completed_or_officially_exempt_rounds": 0,
+              "completion_rate": null,
+              "played_match_participations": 0,
+              "source_match_count": 0,
+              "result_counts": {},
+              "drop_player_count": 0,
+              "drop_unplayed_rounds": 0,
+              "intentional_draw_opportunities": 0,
+              "bye_count": 0,
+              "top8_lock_player_count": 0,
+              "top8_lock_exemptions": 0,
+              "disqualified_player_count": 0,
+              "high_score": null,
+              "match_record": {
+                "all_matches": {
+                  "wins": 0,
+                  "losses": 0,
+                  "draws": 0,
+                  "matches": 0,
+                  "win_rate": null,
+                  "confidence_interval_95": null,
+                  "literal_record": {
+                    "wins": 0,
+                    "losses": 0,
+                    "draws": 0,
+                    "matches": 0,
+                    "win_rate": null,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": null
+                  }
+                },
+                "non_mirror": {
+                  "wins": 0,
+                  "losses": 0,
+                  "draws": 0,
+                  "matches": 0,
+                  "win_rate": null,
+                  "confidence_interval_95": null,
+                  "literal_record": {
+                    "wins": 0,
+                    "losses": 0,
+                    "draws": 0,
+                    "matches": 0,
+                    "win_rate": null,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": null
+                  }
+                },
+                "mirror_match_count": 0
+              },
+              "day2_conversion": null
+            }
+          ]
+        },
+        {
           "group_id": "archetype:mono-black-discard",
           "classification_status": "classified",
           "archetype_id": "mono-black-discard",
@@ -18228,71 +18561,6 @@
           "classification_status": "classified",
           "archetype_id": "mono-blue-belcher",
           "archetype_name": "Mono-Blue Belcher",
-          "expandable": false,
-          "deck_count": 0,
-          "metagame_share": 0.0,
-          "constructed_points": 0,
-          "theoretical_rounds": 0,
-          "effective_theoretical_rounds": 0,
-          "average_points_per_effective_round": null,
-          "completed_or_officially_exempt_rounds": 0,
-          "completion_rate": null,
-          "played_match_participations": 0,
-          "source_match_count": 0,
-          "result_counts": {},
-          "drop_player_count": 0,
-          "drop_unplayed_rounds": 0,
-          "intentional_draw_opportunities": 0,
-          "bye_count": 0,
-          "top8_lock_player_count": 0,
-          "top8_lock_exemptions": 0,
-          "disqualified_player_count": 0,
-          "high_score": null,
-          "match_record": {
-            "all_matches": {
-              "wins": 0,
-              "losses": 0,
-              "draws": 0,
-              "matches": 0,
-              "win_rate": null,
-              "confidence_interval_95": null,
-              "literal_record": {
-                "wins": 0,
-                "losses": 0,
-                "draws": 0,
-                "matches": 0,
-                "win_rate": null,
-                "win_rate_method": "wins_over_valid_matches",
-                "confidence_interval_95": null
-              }
-            },
-            "non_mirror": {
-              "wins": 0,
-              "losses": 0,
-              "draws": 0,
-              "matches": 0,
-              "win_rate": null,
-              "confidence_interval_95": null,
-              "literal_record": {
-                "wins": 0,
-                "losses": 0,
-                "draws": 0,
-                "matches": 0,
-                "win_rate": null,
-                "win_rate_method": "wins_over_valid_matches",
-                "confidence_interval_95": null
-              }
-            },
-            "mirror_match_count": 0
-          },
-          "day2_conversion": 0.0,
-          "subtypes": []
-        },
-        {
-          "group_id": "archetype:mono-blue-merfolk",
-          "classification_status": "classified",
-          "archetype_id": "mono-blue-merfolk",
-          "archetype_name": "Mono-Blue Merfolk",
           "expandable": false,
           "deck_count": 0,
           "metagame_share": 0.0,
@@ -23265,8 +23533,8 @@
             {
               "group_id": "subtype:living-end/four-color",
               "subtype_id": "four-color",
-              "subtype_name": "Four-Color",
-              "display_name": "Four-Color Living End",
+              "subtype_name": "4-Color Living End",
+              "display_name": "4-Color Living End",
               "deck_count": 0,
               "metagame_share": 0.0,
               "constructed_points": 0,
@@ -25688,11 +25956,11 @@
           "subtypes": []
         },
         {
-          "group_id": "archetype:mono-blue-merfolk",
+          "group_id": "archetype:merfolk",
           "classification_status": "classified",
-          "archetype_id": "mono-blue-merfolk",
-          "archetype_name": "Mono-Blue Merfolk",
-          "expandable": false,
+          "archetype_id": "merfolk",
+          "archetype_name": "Merfolk",
+          "expandable": true,
           "deck_count": 3,
           "metagame_share": 0.006494,
           "constructed_points": 12,
@@ -25765,7 +26033,148 @@
             },
             "mirror_match_count": 0
           },
-          "subtypes": []
+          "subtypes": [
+            {
+              "group_id": "subtype:merfolk/mono-blue",
+              "subtype_id": "mono-blue",
+              "subtype_name": "Mono-Blue Merfolk",
+              "display_name": "Mono-Blue Merfolk",
+              "deck_count": 3,
+              "metagame_share": 0.006494,
+              "constructed_points": 12,
+              "theoretical_rounds": 27,
+              "effective_theoretical_rounds": 27,
+              "average_points_per_effective_round": 0.444444,
+              "completed_or_officially_exempt_rounds": 16,
+              "completion_rate": 0.592593,
+              "played_match_participations": 16,
+              "source_match_count": 16,
+              "result_counts": {
+                "drop_unplayed": 11,
+                "played_loss": 12,
+                "played_win": 4
+              },
+              "drop_player_count": 3,
+              "drop_unplayed_rounds": 11,
+              "intentional_draw_opportunities": 0,
+              "bye_count": 0,
+              "top8_lock_player_count": 0,
+              "top8_lock_exemptions": 0,
+              "disqualified_player_count": 0,
+              "high_score": null,
+              "match_record": {
+                "all_matches": {
+                  "wins": 4,
+                  "losses": 12,
+                  "draws": 0,
+                  "matches": 16,
+                  "win_rate": 0.25,
+                  "confidence_interval_95": {
+                    "lower": 0.101821,
+                    "upper": 0.494983
+                  },
+                  "literal_record": {
+                    "wins": 4,
+                    "losses": 12,
+                    "draws": 0,
+                    "matches": 16,
+                    "win_rate": 0.25,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": {
+                      "lower": 0.101819,
+                      "upper": 0.494988
+                    }
+                  }
+                },
+                "non_mirror": {
+                  "wins": 4,
+                  "losses": 12,
+                  "draws": 0,
+                  "matches": 16,
+                  "win_rate": 0.25,
+                  "confidence_interval_95": {
+                    "lower": 0.101821,
+                    "upper": 0.494983
+                  },
+                  "literal_record": {
+                    "wins": 4,
+                    "losses": 12,
+                    "draws": 0,
+                    "matches": 16,
+                    "win_rate": 0.25,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": {
+                      "lower": 0.101819,
+                      "upper": 0.494988
+                    }
+                  }
+                },
+                "mirror_match_count": 0
+              }
+            },
+            {
+              "group_id": "subtype:merfolk/azorius",
+              "subtype_id": "azorius",
+              "subtype_name": "Azorius Merfolk",
+              "display_name": "Azorius Merfolk",
+              "deck_count": 0,
+              "metagame_share": 0.0,
+              "constructed_points": 0,
+              "theoretical_rounds": 0,
+              "effective_theoretical_rounds": 0,
+              "average_points_per_effective_round": null,
+              "completed_or_officially_exempt_rounds": 0,
+              "completion_rate": null,
+              "played_match_participations": 0,
+              "source_match_count": 0,
+              "result_counts": {},
+              "drop_player_count": 0,
+              "drop_unplayed_rounds": 0,
+              "intentional_draw_opportunities": 0,
+              "bye_count": 0,
+              "top8_lock_player_count": 0,
+              "top8_lock_exemptions": 0,
+              "disqualified_player_count": 0,
+              "high_score": null,
+              "match_record": {
+                "all_matches": {
+                  "wins": 0,
+                  "losses": 0,
+                  "draws": 0,
+                  "matches": 0,
+                  "win_rate": null,
+                  "confidence_interval_95": null,
+                  "literal_record": {
+                    "wins": 0,
+                    "losses": 0,
+                    "draws": 0,
+                    "matches": 0,
+                    "win_rate": null,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": null
+                  }
+                },
+                "non_mirror": {
+                  "wins": 0,
+                  "losses": 0,
+                  "draws": 0,
+                  "matches": 0,
+                  "win_rate": null,
+                  "confidence_interval_95": null,
+                  "literal_record": {
+                    "wins": 0,
+                    "losses": 0,
+                    "draws": 0,
+                    "matches": 0,
+                    "win_rate": null,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": null
+                  }
+                },
+                "mirror_match_count": 0
+              }
+            }
+          ]
         },
         {
           "group_id": "archetype:necrodominance",

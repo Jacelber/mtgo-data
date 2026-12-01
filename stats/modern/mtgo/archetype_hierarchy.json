@@ -2,12 +2,12 @@
   "schema_version": "1.1.0",
   "format": "modern",
   "source": "mtgo",
-  "classifier_digest": "af77b040eb6686196ddeaf9c4d095511415caeee4ff02ee8b204f89ea276f65e",
-  "rules_updated": "2026-11-24T21:18:23+09:00",
+  "classifier_digest": "67b04a908f822b6ec70f19d7c7428670536fa7801b45fffffa6404b6ccfd5c1b",
+  "rules_updated": "2026-12-01T00:18:05Z",
   "summary": {
-    "parents": 244,
-    "leaves": 338,
-    "expandable_parents": 30
+    "parents": 250,
+    "leaves": 345,
+    "expandable_parents": 31
   },
   "parents": [
     {
@@ -119,6 +119,12 @@
       "subtype_ids": []
     },
     {
+      "id": "azorius-martyr",
+      "name": "Azorius Martyr",
+      "expandable": false,
+      "subtype_ids": []
+    },
+    {
       "id": "azorius-miracles",
       "name": "Azorius Miracles",
       "expandable": false,
@@ -156,6 +162,12 @@
     {
       "id": "bant-energy",
       "name": "Bant Energy",
+      "expandable": false,
+      "subtype_ids": []
+    },
+    {
+      "id": "bant-landfall",
+      "name": "Bant Landfall",
       "expandable": false,
       "subtype_ids": []
     },
@@ -256,7 +268,7 @@
     },
     {
       "id": "cheerios",
-      "name": "Cheerios",
+      "name": "Cheeri0s",
       "expandable": false,
       "subtype_ids": []
     },
@@ -628,6 +640,12 @@
       "subtype_ids": []
     },
     {
+      "id": "four-color-copycat",
+      "name": "4-Color Copycat",
+      "expandable": false,
+      "subtype_ids": []
+    },
+    {
       "id": "four-color-goryos",
       "name": "WUBR Goryo's",
       "expandable": false,
@@ -672,6 +690,12 @@
     {
       "id": "golgari-yawgmoth",
       "name": "Golgari Yawgmoth",
+      "expandable": false,
+      "subtype_ids": []
+    },
+    {
+      "id": "goryos-sewer-combo",
+      "name": "Goryo's Sewer Combo",
       "expandable": false,
       "subtype_ids": []
     },
@@ -1077,6 +1101,15 @@
       "subtype_ids": []
     },
     {
+      "id": "merfolk",
+      "name": "Merfolk",
+      "expandable": true,
+      "subtype_ids": [
+        "merfolk/azorius",
+        "merfolk/mono-blue"
+      ]
+    },
+    {
       "id": "mono-black-aggro",
       "name": "Mono-Black Aggro",
       "expandable": false,
@@ -1125,12 +1158,6 @@
       "subtype_ids": []
     },
     {
-      "id": "mono-blue-merfolk",
-      "name": "Mono-Blue Merfolk",
-      "expandable": false,
-      "subtype_ids": []
-    },
-    {
       "id": "mono-blue-namor",
       "name": "Mono-Blue Namor",
       "expandable": false,
@@ -1139,6 +1166,12 @@
     {
       "id": "mono-blue-selective-memory",
       "name": "Mono-Blue Selective Memory",
+      "expandable": false,
+      "subtype_ids": []
+    },
+    {
+      "id": "mono-blue-shape-anew",
+      "name": "Mono-Blue Shape Anew",
       "expandable": false,
       "subtype_ids": []
     },
@@ -1211,6 +1244,12 @@
     {
       "id": "mono-white-tron",
       "name": "Mono-White Tron",
+      "expandable": false,
+      "subtype_ids": []
+    },
+    {
+      "id": "multi-color-aggro",
+      "name": "Multi-Color Aggro",
       "expandable": false,
       "subtype_ids": []
     },
@@ -1777,6 +1816,14 @@
       "subtype_id": null
     },
     {
+      "id": "azorius-martyr",
+      "kind": "archetype",
+      "name": "Azorius Martyr",
+      "display_name": "Azorius Martyr",
+      "parent_id": "azorius-martyr",
+      "subtype_id": null
+    },
+    {
       "id": "azorius-miracles",
       "kind": "archetype",
       "name": "Azorius Miracles",
@@ -1846,6 +1893,14 @@
       "name": "Bant Energy",
       "display_name": "Bant Energy",
       "parent_id": "bant-energy",
+      "subtype_id": null
+    },
+    {
+      "id": "bant-landfall",
+      "kind": "archetype",
+      "name": "Bant Landfall",
+      "display_name": "Bant Landfall",
+      "parent_id": "bant-landfall",
       "subtype_id": null
     },
     {
@@ -2043,8 +2098,8 @@
     {
       "id": "cheerios",
       "kind": "archetype",
-      "name": "Cheerios",
-      "display_name": "Cheerios",
+      "name": "Cheeri0s",
+      "display_name": "Cheeri0s",
       "parent_id": "cheerios",
       "subtype_id": null
     },
@@ -2681,6 +2736,14 @@
       "subtype_id": null
     },
     {
+      "id": "four-color-copycat",
+      "kind": "archetype",
+      "name": "4-Color Copycat",
+      "display_name": "4-Color Copycat",
+      "parent_id": "four-color-copycat",
+      "subtype_id": null
+    },
+    {
       "id": "four-color-goryos",
       "kind": "archetype",
       "name": "WUBR Goryo's",
@@ -2742,6 +2805,14 @@
       "name": "Golgari Yawgmoth",
       "display_name": "Golgari Yawgmoth",
       "parent_id": "golgari-yawgmoth",
+      "subtype_id": null
+    },
+    {
+      "id": "goryos-sewer-combo",
+      "kind": "archetype",
+      "name": "Goryo's Sewer Combo",
+      "display_name": "Goryo's Sewer Combo",
+      "parent_id": "goryos-sewer-combo",
       "subtype_id": null
     },
     {
@@ -3291,8 +3362,8 @@
     {
       "id": "living-end/four-color",
       "kind": "subtype",
-      "name": "Four-Color",
-      "display_name": "Four-Color Living End",
+      "name": "4-Color Living End",
+      "display_name": "4-Color Living End",
       "parent_id": "living-end",
       "subtype_id": "four-color"
     },
@@ -3377,6 +3448,22 @@
       "subtype_id": null
     },
     {
+      "id": "merfolk/azorius",
+      "kind": "subtype",
+      "name": "Azorius Merfolk",
+      "display_name": "Azorius Merfolk",
+      "parent_id": "merfolk",
+      "subtype_id": "azorius"
+    },
+    {
+      "id": "merfolk/mono-blue",
+      "kind": "subtype",
+      "name": "Mono-Blue Merfolk",
+      "display_name": "Mono-Blue Merfolk",
+      "parent_id": "merfolk",
+      "subtype_id": "mono-blue"
+    },
+    {
       "id": "mono-black-aggro",
       "kind": "archetype",
       "name": "Mono-Black Aggro",
@@ -3441,14 +3528,6 @@
       "subtype_id": null
     },
     {
-      "id": "mono-blue-merfolk",
-      "kind": "archetype",
-      "name": "Mono-Blue Merfolk",
-      "display_name": "Mono-Blue Merfolk",
-      "parent_id": "mono-blue-merfolk",
-      "subtype_id": null
-    },
-    {
       "id": "mono-blue-namor",
       "kind": "archetype",
       "name": "Mono-Blue Namor",
@@ -3462,6 +3541,14 @@
       "name": "Mono-Blue Selective Memory",
       "display_name": "Mono-Blue Selective Memory",
       "parent_id": "mono-blue-selective-memory",
+      "subtype_id": null
+    },
+    {
+      "id": "mono-blue-shape-anew",
+      "kind": "archetype",
+      "name": "Mono-Blue Shape Anew",
+      "display_name": "Mono-Blue Shape Anew",
+      "parent_id": "mono-blue-shape-anew",
       "subtype_id": null
     },
     {
@@ -3558,6 +3645,14 @@
       "name": "Mono-White Tron",
       "display_name": "Mono-White Tron",
       "parent_id": "mono-white-tron",
+      "subtype_id": null
+    },
+    {
+      "id": "multi-color-aggro",
+      "kind": "archetype",
+      "name": "Multi-Color Aggro",
+      "display_name": "Multi-Color Aggro",
+      "parent_id": "multi-color-aggro",
       "subtype_id": null
     },
     {

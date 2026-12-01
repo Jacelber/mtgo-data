@@ -1333,6 +1333,10 @@ const representativeCards = Object.freeze({
       Object.freeze({"name": "Anthropological Mission", "image": "../images/representative-cards/standard/anthropological-mission.jpg"}),
       Object.freeze({"name": "Ral, Crackling Wit", "image": "../images/representative-cards/standard/ral-crackling-wit.jpg"}),
     ]),
+    "mono-red-aggro": Object.freeze([
+      Object.freeze({"name": "The Naked Time", "image": "../images/representative-cards/standard/the-naked-time.jpg"}),
+      Object.freeze({"name": "Captain James T. Kirk", "image": "../images/representative-cards/standard/captain-james-t-kirk.jpg"}),
+    ]),
   }),
   modern: Object.freeze({
     "affinity": Object.freeze([
@@ -1561,6 +1565,10 @@ const representativeCards = Object.freeze({
       Object.freeze({"name": "Tireless Tribe", "image": "../images/representative-cards/pauper/tireless-tribe.jpg"}),
       Object.freeze({"name": "Inside Out", "image": "../images/representative-cards/pauper/inside-out.jpg"}),
     ]),
+    "orzhov-midrange": Object.freeze([
+      Object.freeze({"name": "Glint Hawk", "image": "../images/representative-cards/pauper/glint-hawk.jpg"}),
+      Object.freeze({"name": "Refurbished Familiar", "image": "../images/representative-cards/pauper/refurbished-familiar.jpg"}),
+    ]),
   }),
   pioneer: Object.freeze({
     "izzet-prowess": Object.freeze([
@@ -1698,6 +1706,10 @@ const representativeCards = Object.freeze({
     "dimir-mission": Object.freeze([
       Object.freeze({"name": "Anthropological Mission", "image": "../images/representative-cards/pioneer/anthropological-mission.jpg"}),
       Object.freeze({"name": "Thoughtseize", "image": "../images/representative-cards/pioneer/thoughtseize.jpg"}),
+    ]),
+    "izzet-mission": Object.freeze([
+      Object.freeze({"name": "Anthropological Mission", "image": "../images/representative-cards/pioneer/anthropological-mission.jpg"}),
+      Object.freeze({"name": "Vivi Ornitier", "image": "../images/representative-cards/pioneer/vivi-ornitier.jpg"}),
     ]),
   }),
   legacy: Object.freeze({
