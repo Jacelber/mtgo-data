@@ -96,7 +96,7 @@ def audit_subtype(rules, parent, main, side):
     from ..classifier_cards import _mana_support
     from . import policy_counts
     from .card_data import shared_card
-    from .colors import FREE, ABILITIES, spellreq
+    from .colors import FREE
     from .nexus_colors import audit_color, DIRECT_TARGETS
 
     ORDER = "WUBRG"
@@ -153,62 +153,21 @@ def audit_subtype(rules, parent, main, side):
         excluded["Firespout"] = (
             "Owner: Blue Tron board wipe alone does not expand colors"
         )
-    planned = set()
-    evidence = []
-    issues = list(missing)
-    pending_hybrids = []
-    for zone, counts in [("main", main), ("side", side)]:
-        for n, qty in counts.items():
-            if n in excluded:
-                continue
-            colors, hybrid = spellreq(n)
-            if n in ABILITIES:
-                ac, _ = ABILITIES[n]
-                if n != "Boseiju, Who Endures" or any(
-                    s != "Boseiju, Who Endures" for s in fixed["G"]
-                ):
-                    colors.update(ac)
-                else:
-                    excluded[n] = (
-                        "Owner: no other non-rainbow green source for Boseiju channel"
-                    )
-            for color in colors:
-                if color in capacity:
-                    planned.add(color)
-                    evidence.append(
-                        dict(
-                            card=n,
-                            zone=zone,
-                            color=color,
-                            quantity=qty,
-                            fixed_support=fixed[color],
-                        )
-                    )
-                else:
-                    issues.append(n + ": no retained payment capability for " + color)
-            for options in hybrid:
-                pending_hybrids.append((n, zone, qty, options))
-    # A hybrid cost uses an already established color before considering a new
-    # color. Evaluate after fixed costs so input card order cannot affect this.
-    for n, zone, qty, options in pending_hybrids:
-        existing = options & planned
-        available = options & {c for c in ORDER if fixed[c]}
-        if existing or len(available) == 1:
-            choices = existing or available
-            color = next(c for c in ORDER if c in choices)
-            planned.add(color)
-            evidence.append(
-                dict(
-                    card=n,
-                    zone=zone,
-                    color=color,
-                    quantity=qty,
-                    fixed_support=fixed[color],
-                )
-            )
-        else:
-            issues.append(n + ": hybrid payment role needs review")
-    colors = "".join(c for c in ORDER if c in planned)
+    from ..classifier_cards import deck_colors, ColorUse, COLOR_NAMES
+    from .color_uses import scoped_uses
+    overrides, _ = scoped_uses(parent, main, side)
+    for zone, counts in [('main', main), ('side', side)]:
+        for name in counts:
+            if name in excluded:
+                overrides[zone, name] = ColorUse(excluded[name], mode='noncast')
+    payment = deck_colors(main, side, overrides=overrides)
+    letters = {name: letter for letter, name in COLOR_NAMES.items()}
+    planned = {letters[c] for c in payment.colors}
+    evidence = [dict(card=r.card, zone=r.zone, quantity=r.quantity, color=letters[c],
+                     fixed_support=fixed[letters[c]], use=r.reason)
+                for r in payment.contributions for c in r.colors]
+    issues = list(payment.missing) + list(payment.unresolved_uses)
+    colors = ''.join(c for c in ORDER if c in planned)
     supported = {c for c in planned if fixed[c]}
     if not planned:
         subtype = "colorless" if parent == "tron" else "mono-blue"

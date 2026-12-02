@@ -7,76 +7,6 @@ explicit color paths remain authoritative in private_candidate.
 
 from dataclasses import replace
 
-GREEN = {
-    "Questing Druid",
-    "Once Upon a Time",
-    "Gaddock Teeg",
-    "Veil of Summer",
-    "Nature's Claim",
-    "Reverent Silence",
-    "Witherbloom Apprentice",
-    "Assassin's Trophy",
-    "Abrupt Decay",
-    "Boseiju, Who Endures",
-    "Undermountain Adventurer",
-    "Collector Ouphe",
-    "Wear Down",
-    "Force of Vigor",
-}
-RED = {
-    "Pyroblast",
-    "Red Elemental Blast",
-    "Meltdown",
-    "Fire Magic",
-    "Ruination",
-    "Forth Eorlingas!",
-    "Magus of the Moon",
-    "Blood Moon",
-    "Faithless Looting",
-    "Lightning Bolt",
-    "Cori-Steel Cutter",
-    "Flame of Anor",
-    "Dreadhorde Arcanist",
-    "Abrade",
-    "Sudden Demise",
-    "Burning Wish",
-    "Shenanigans",
-}
-WHITE = {
-    "Portable Hole",
-    "Containment Priest",
-    "Rip Apart",
-    "Swords to Plowshares",
-    "Prismatic Ending",
-    "Rest in Peace",
-    "Deafening Silence",
-    "Lavinia, Azorius Renegade",
-    "Wrath of the Skies",
-    "Dispatch",
-    "March of Otherworldly Light",
-}
-BLUE = {
-    "Show and Tell",
-    "Daze",
-    "Brainstorm",
-    "Ponder",
-    "Flusterstorm",
-    "Consign to Memory",
-    "Force of Will",
-    "Force of Negation",
-    "Spell Pierce",
-    "Stifle",
-}
-BLACK = {
-    "Toxic Deluge",
-    "Thoughtseize",
-    "Orcish Bowmasters",
-    "Cabal Therapy",
-    "Fatal Push",
-    "Snuff Out",
-    "Molten Collapse",
-    "Baleful Strix",
-}
 BASE = {
     "gwx-depths": set("WG"),
     "rakdos-reanimator": set("BR"),
@@ -120,23 +50,14 @@ GUILD = {
 def infer(parent, main, side):
     if parent not in BASE:
         return None
-    cards = {c for c, n in main.items() if n} | {c for c, n in side.items() if n}
-    extra = set()
-    for color, names in [
-        ("W", WHITE),
-        ("U", BLUE),
-        ("B", BLACK),
-        ("R", RED),
-        ("G", GREEN),
-    ]:
-        if color not in BASE[parent] and cards & names:
-            extra.add(color)
+    from .color_uses import shared_audit
+    observed = shared_audit(parent, main, side)
+    if observed['issues']:
+        return None
+    extra = set(observed['colors']) - BASE[parent]
     if not extra:
-        return (
-            {"subtype": "selesnya", "subtypeName": "纯绿白", "evidence": []}
-            if parent == "gwx-depths"
-            else None
-        )
+        return ({"subtype": "selesnya", "subtypeName": "纯绿白", "evidence": []}
+                if parent == "gwx-depths" else None)
     order = "WUBRG"
     allcolors = "".join(c for c in order if c in BASE[parent] | extra)
     return {
@@ -146,22 +67,7 @@ def infer(parent, main, side):
             if len(allcolors) >= 4
             else "混" + "".join(LABEL[c] for c in order if c in extra)
         ),
-        "evidence": sorted(
-            cards
-            & set().union(
-                *(
-                    names
-                    for col, names in [
-                        ("W", WHITE),
-                        ("U", BLUE),
-                        ("B", BLACK),
-                        ("R", RED),
-                        ("G", GREEN),
-                    ]
-                    if col in extra
-                )
-            )
-        ),
+        "evidence": sorted({e['card'] for e in observed['evidence'] if e['color'] in extra}),
     }
 
 

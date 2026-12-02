@@ -353,6 +353,10 @@ def classify_with_review(rules, main, side):
         else "non-" + next(WORDS[c][1].lower() for c in "WUBRG" if c not in cs)
     )
     target = prefix + "-" + id_suffix
+    # The accepted Orzhov identity predates the color-prefix output IDs.
+    # Resolve to that existing identity instead of an unregistered alias.
+    if target == "orzhov-death-and-taxes":
+        target = "death-and-taxes-yorion-black-white"
     info.update(path="full-color-parent", nameZh=zh, nameEn=en)
     return remap(base, target, en), info
 

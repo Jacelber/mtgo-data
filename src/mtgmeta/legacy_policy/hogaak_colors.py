@@ -1,7 +1,5 @@
 """Role-based colors for the reviewed Hogaak branch, never a pure-UB default."""
 
-from .branch_colors import GREEN, RED, WHITE
-from .card_data import printed_spell_colors, known_neutral_payment
 from .colors import card_fact
 
 BRANCH = "w44-dimir-hogaak"
@@ -34,39 +32,21 @@ def audit_color(rules, main, side):
             for card in set(main) | set(side)
         )
     )
-    colors = {"blue", "black"}
-    evidence, issues = {}, []
-    for card in sorted(
-        c for c in set(main) | set(side) if main.get(c, 0) + side.get(c, 0) > 0
-    ):
-        if card == "Reverent Silence":
-            cs = set() if free_silence else {"green"}
-        elif card == "Once Upon a Time" and free_once:
-            cs = set()
-        elif card == "Hogaak, Arisen Necropolis":
-            cs = {"black"}  # Accepted convoke/delve use, never mandatory green.
-        elif card in {
-            "Faerie Macabre",
-            "Surgical Extraction",
-            "Nihil Spellbomb",
-            "Dismember",
-        }:
-            cs = set()  # Preserve existing reviewed non-color tool roles.
-        else:
-            # Existing paid-tool markers include abilities such as Boseiju and
-            # activated abilities; do not rely solely on printed spell colors.
-            cs = {
-                color
-                for color, names in [("green", GREEN), ("red", RED), ("white", WHITE)]
-                if card in names
-            }
-            printed = printed_spell_colors(card)
-            if printed is not None:
-                cs.update({"W": "white", "U": "blue", "B": "black", "R": "red", "G": "green"}[c] for c in printed)
-            if not cs and not known_neutral_payment(card):
-                issues.append(card + ": unreviewed payment role")
-        colors.update(cs)
-        evidence[card] = sorted(cs)
+    from ..classifier_cards import deck_colors, ColorUse
+    from .color_uses import scoped_uses
+    overrides, _ = scoped_uses('dimir-tempo', main, side)
+    for zone, counts in [('main', main), ('side', side)]:
+        if counts.get('Hogaak, Arisen Necropolis'):
+            overrides[zone, 'Hogaak, Arisen Necropolis'] = ColorUse(
+                'reviewed Hogaak convoke/delve black role', paid_colors=frozenset('B'))
+        if free_once and counts.get('Once Upon a Time'):
+            overrides[zone, 'Once Upon a Time'] = ColorUse('reviewed free Once Upon a Time', mode='noncast')
+        if free_silence and zone == 'side' and counts.get('Reverent Silence'):
+            overrides[zone, 'Reverent Silence'] = ColorUse('reviewed free sideboard Silence', mode='noncast')
+    payment = deck_colors(main, side, overrides=overrides)
+    colors = set(payment.colors)
+    evidence = {c.card: list(c.colors) for c in payment.contributions}
+    issues = list(payment.missing) + list(payment.unresolved_uses)
     extra = colors - {"blue", "black"}
     if issues:
         subtype, label = None, None

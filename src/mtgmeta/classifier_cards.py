@@ -240,17 +240,32 @@ class ColorContribution:
 
 
 @dataclass(frozen=True)
+class ColorUse:
+    """Scoped use resolved from structural evidence, not a format-wide policy."""
+
+    reason: str
+    mode: str | None = None
+    support: frozenset[str] = frozenset()
+    abilities: frozenset[str] = frozenset()
+    paid_colors: frozenset[str] | None = None
+
+
+@dataclass(frozen=True)
 class DeckColors:
     colors: frozenset[str]
     contributions: tuple[ColorContribution, ...]
     missing: tuple[str, ...]
     mana_support: frozenset[str]
     basic_land_types: frozenset[str]
+    payment_issues: tuple[str, ...] = ()
 
     @property
     def unresolved_uses(self) -> tuple[str, ...]:
         """Only undecided uses that can change the deck's actual color group."""
-        unresolved = set()
+        # A known absence of payment support excludes that color and is a
+        # separate review diagnostic. It is not an ambiguous color choice.
+        # Missing facts and genuinely unresolved uses still block selection.
+        unresolved = {issue for issue in self.payment_issues if ':ambiguous-hybrid:' in issue}
         for contribution in self.contributions:
             if not contribution.reason.startswith("fling-secondary:unreviewed-source-count:"):
                 continue
@@ -318,6 +333,7 @@ def _cost_colors(
 ) -> set[str]:
     symbols = re.findall(r"\{([^}]+)\}", face.mana_cost)
     colors: set[str] = set()
+    hybrids: list[set[str]] = []
     for symbol in symbols:
         options = set(symbol.split("/")) & COLOR_NAMES.keys()
         if "/" in symbol:
@@ -328,6 +344,9 @@ def _cost_colors(
                 options &= established
             elif options & established:
                 options &= established
+            else:
+                hybrids.append(options)
+                options = set()
             # Mana-spent effects (Firespout) can make the optional color a
             # meaningful use even when another color pays the hybrid cost.
             options |= {
@@ -337,9 +356,45 @@ def _cost_colors(
                 )
             }
         colors.update(options)
+    choices: set[frozenset[str]] = {frozenset()}
+    for options in hybrids:
+        choices = {choice | {c} for choice in choices for c in options}
+    # Only an unambiguous minimal extra payment set establishes new colors.
+    # Four different {color/G} symbols may all use G; standalone {G/W} with
+    # both sources remains unresolved. Never choose by WUBRG ordering.
+    if choices:
+        minimum = min(map(len, choices))
+        choices = {choice for choice in choices if len(choice) == minimum}
+        if len(choices) == 1:
+            colors.update(next(iter(choices)))
     if not symbols:  # e.g. a suspend spell with a color indicator
         colors.update(face.colors)
     return colors
+
+
+def _ambiguous_hybrid(face: CardFace, support: frozenset[str], established: frozenset[str]) -> bool:
+    choices: set[frozenset[str]] = {frozenset()}
+    for symbol in re.findall(r"\{([^}]+)\}", face.mana_cost):
+        parts = set(symbol.split("/"))
+        options = parts & COLOR_NAMES.keys() & support
+        if "/" not in symbol or parts & {"P", "2"} or options & established:
+            continue
+        choices = {choice | {c} for choice in choices for c in options}
+    if not choices:
+        return False
+    minimum = min(map(len, choices))
+    return sum(len(choice) == minimum for choice in choices) > 1
+
+
+def payment_capacity(cards: list[tuple[CardFact, int]]) -> set[str]:
+    """Theoretical capability for diagnostics, not color establishment."""
+    capacity = set().union(*(set(card.produced_mana) for card, _ in cards))
+    names = {card.key for card, qty in cards if qty}
+    if "Elvish Spirit Guide" in names:
+        capacity.add("G")
+    if "Simian Spirit Guide" in names:
+        capacity.add("R")
+    return capacity & COLOR_NAMES.keys()
 
 
 def _has_color_payment(face: CardFace, support: set[str]) -> bool:
@@ -352,7 +407,9 @@ def _has_color_payment(face: CardFace, support: set[str]) -> bool:
     return True
 
 
-def _additional_casting_colors(face: CardFace, support: frozenset[str]) -> set[str]:
+def _additional_casting_colors(
+    face: CardFace, support: frozenset[str], *, flashback_only: bool = False
+) -> set[str]:
     """Count supported flashback and kicker payments used to cast a spell.
 
     Read only the mana cost immediately following the keyword, not arbitrary
@@ -360,13 +417,22 @@ def _additional_casting_colors(face: CardFace, support: frozenset[str]) -> set[s
     Nonmana flashback costs, such as Battle Screech, contribute no extra color.
     """
     colors: set[str] = set()
-    for cost in re.findall(
-        r"\b(?:Flashback|Kicker) ((?:\{[^}]+\})+)", face.oracle_text
-    ):
+    keywords = "Flashback" if flashback_only else "(?:Flashback|Kicker)"
+    for cost in re.findall(rf"\b{keywords} ((?:\{{[^}}]+\}})+)", face.oracle_text):
         payment = CardFace(face.name, cost, face.type_line, "", frozenset())
         if _has_color_payment(payment, set(support)):
             colors.update(set(re.findall(r"\{([WUBRG])\}", cost)) & support)
     return colors
+
+
+def _has_casting_route(card: CardFact, faces: tuple[CardFace, ...], support: set[str]) -> bool:
+    # Unsupported halves of an otherwise usable split/adventure card do not
+    # make the card impossible to use. A modal land is also an available role.
+    if card.layout == "modal_dfc" and any("Land" in f.type_line for f in card.faces):
+        return True
+    return any(_has_color_payment(face, support) or
+               bool(_additional_casting_colors(face, frozenset(support), flashback_only=True))
+               for face in faces)
 
 
 def _mana_support(cards: list[tuple[CardFact, int]]) -> set[str]:
@@ -446,10 +512,19 @@ def deck_colors(
     profile: str = "default",
     facts: CardFacts | None = None,
     uses: Mapping[str, str] | None = None,
+    overrides: Mapping[tuple[str, str], ColorUse] | None = None,
 ) -> DeckColors:
     if profile not in COLOR_PROFILES:
         raise ValueError(f"unknown color profile: {profile}")
     facts = facts or card_facts()
+    overrides = overrides or {}
+    for (zone, name), declared_override in overrides.items():
+        if zone not in {"main", "side"} or name not in facts.cards or not declared_override.reason:
+            raise ValueError("color use requires a known canonical card, zone and reason")
+        if declared_override.mode is not None and declared_override.mode not in CARD_USES:
+            raise ValueError("unknown scoped color use mode")
+        if (declared_override.support | declared_override.abilities | (declared_override.paid_colors or frozenset())) - COLOR_NAMES.keys():
+            raise ValueError("unknown scoped payment color")
     resolved_uses: dict[str, str] = {}
     for name, declared_use in (uses or {}).items():
         key = facts.names.get(normalize_card_name(name), normalize_card_name(name))
@@ -532,6 +607,7 @@ def deck_colors(
             if card is not None and card.key != "Memorial to Folly"
         ])
     )
+    capability = payment_capacity([(card, qty) for _, _, qty, card in rows if card is not None])
     # Reviewed Battle Screech route: chosen Gate colors support Grudge's
     # green flashback only. Do not grant green to unrelated spells or families.
     gates_grudge = (
@@ -588,32 +664,42 @@ def deck_colors(
     # This still records those cards' colored payment in an established color.
     established: set[str] = set()
     for zone, _, _, card in rows:
+        override = overrides.get((zone, card.key)) if card else None
+        mode = override.mode if override and override.mode else uses.get(card.key) if card else None
         if (
             card is None
             or card.layout == "modal_dfc"
-            or uses.get(card.key) == "noncast"
+            or mode == "noncast"
             or (
                 card.key in (targets | NONCAST_WITHOUT_SUPPORT)
-                and uses.get(card.key) != "normal_cast"
+                and mode != "normal_cast"
             )
         ):
             continue
-        for face in _used_faces(card, uses.get(card.key)):
-            payment_support = ordinary_support if card.key in lesson_targets else support
+        if override and override.paid_colors is not None:
+            established.update(override.paid_colors)
+            continue
+        payment_support = ordinary_support if card.key in lesson_targets else support
+        if override:
+            payment_support = payment_support | override.support
+            established.update(override.abilities & payment_support)
+        for face in _used_faces(card, mode):
             if (
-                uses.get(card.key) != "normal_cast"
+                mode != "normal_cast"
                 and not _has_color_payment(face, payment_support)
             ):
                 continue
             established.update(re.findall(r"\{([WUBRG])\}", face.mana_cost))
     evidence = []
+    payment_issues = set()
     combined: set[str] = set()
     for zone, name, qty, card in rows:
         if card is None:
             continue
         colors: set[str] = set()
         reason = "castable-spell-faces"
-        use = uses.get(card.key)
+        override = overrides.get((zone, card.key))
+        use = override.mode if override and override.mode else uses.get(card.key)
         if use == "noncast" or (card.key in targets and use != "normal_cast"):
             reason = (
                 "explicit-noncast-use"
@@ -623,6 +709,8 @@ def deck_colors(
         else:
             unsupported = False
             payment_support = ordinary_support if card.key in lesson_targets else support
+            if override:
+                payment_support = payment_support | override.support
             grudge_support = gates_grudge and card.key == "Ancient Grudge"
             if grudge_support:
                 payment_support = payment_support | {"G"}
@@ -633,7 +721,14 @@ def deck_colors(
                     and not _has_color_payment(face, payment_support)
                 ):
                     unsupported = True
+                    alternate = _additional_casting_colors(face, payment_frozen, flashback_only=True)
+                    colors.update(alternate)
+                    if card.key not in NONCAST_WITHOUT_SUPPORT and use != "noncast_without_support":
+                        if not _has_casting_route(card, _used_faces(card, use), capability | set(payment_support)):
+                            payment_issues.add(f"{zone}:{card.key}:no-payment-support:{face.name}")
                     continue
+                if use != "normal_cast" and _ambiguous_hybrid(face, payment_frozen, frozenset(established)):
+                    payment_issues.add(f"{zone}:{card.key}:ambiguous-hybrid:{face.name}")
                 contribution = _cost_colors(
                     face, payment_frozen, frozenset(established)
                 )
@@ -673,6 +768,13 @@ def deck_colors(
             ):
                 colors.clear()
                 reason = "noncast-without-established-supported-color"
+        if override:
+            if override.paid_colors is not None:
+                colors = set(override.paid_colors)
+                payment_issues = {issue for issue in payment_issues if not issue.startswith(f"{zone}:{card.key}:")}
+            if override.abilities:
+                colors.update(override.abilities & (support | override.support))
+            reason = override.reason
         named = tuple(COLOR_NAMES[c] for c in COLOR_NAMES if c in colors)
         if card.key in charm_uses:
             reason = "standard-fling:sideboard-charm"
@@ -692,12 +794,16 @@ def deck_colors(
         missing,
         frozenset(COLOR_NAMES[c] for c in support),
         frozenset(land_types),
+        tuple(sorted(payment_issues)),
     )
 
 
 def color_policy_subject() -> dict[str, object]:
     """Include maintained per-card policies independently of an engine bump."""
     return {
+        "unified_payment": "supported-independent-flashback-or-face-scoped-uses-v2",
+        "unified_hybrid": "minimal-unambiguous-new-payments-after-independent-uses-v1",
+        "unresolved_payment": "hybrid-blocks-no-capability-separate-review-v2",
         "spell_payment": "main-and-side-non-rainbow-land-support-v2",
         "rainbow_sources": "capability-does-not-establish-color-v1",
         "learn_targets": "sideboard-only-lesson-needs-ordinary-land-support-v1",

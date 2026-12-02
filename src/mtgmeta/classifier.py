@@ -29,7 +29,7 @@ ConflictKind = Literal["parent_archetype", "subtype"]
 
 # Bump this only when classifier evaluation semantics change.  Rule and
 # semantic-feature changes are independently included in each rule digest.
-CLASSIFIER_ENGINE_VERSION = "1.2.4"
+CLASSIFIER_ENGINE_VERSION = "1.3.0-color-integration-draft"
 NO_SIDEBOARD_REASON = "deck_data:60_main_without_sideboard"
 
 
