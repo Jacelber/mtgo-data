@@ -205,12 +205,17 @@ function activeTabletopSubtypes(parent) {
   return (parent.subtypes || []).filter(subtype => Number(subtype.deck_count) > 0);
 }
 
+function tabletopExpandable(parent) {
+  const count = activeTabletopSubtypes(parent).length;
+  return count >= 2 || (count > 0 && Number(parent.direct_members?.deck_count) > 0);
+}
+
 function tabletopGroups(scope) {
   return sortedTabletopArchetypes(scope.archetypes).map(parent => {
     const subtypes = activeTabletopSubtypes(parent);
-    const expandable = subtypes.length >= 2;
+    const expandable = tabletopExpandable(parent);
     const open = expandable && state.tabletopExpanded.has(parent.archetype_id);
-    const directIdentity = subtypes.length === 1
+    const directIdentity = subtypes.length === 1 && !parent.direct_members?.deck_count
       ? `${parent.archetype_id}/${subtypes[0].subtype_id}`
       : parent.archetype_id;
     return { parent, subtypes, expandable, open, directIdentity };
@@ -248,8 +253,12 @@ function tabletopOverview(scope, presentation) {
             aria-expanded="${state.tabletopDetailIdentity === directIdentity}">
             ${manaIdentityHtml(directIdentity || parent.archetype_id)}<span class="identity-label">${escapeHtml(classifierName(parent.archetype_id))}</span></button>`
         : `<span class="identity-label">${escapeHtml(classifierName(tabletopParentIdentity(parent)))}</span>`;
-    const output = [tabletopRow({ ...parent, nameHtml }, "", advancementMetric)];
-    if (!expandable && directIdentity && state.tabletopDetailIdentity === directIdentity) {
+    const parentDetail = expandable && parent.direct_members?.deck_count
+      ? `<button class="name-button" type="button" data-tabletop-detail="${escapeHtml(parent.archetype_id)}"
+          aria-expanded="${state.tabletopDetailIdentity === parent.archetype_id}">${t("mobile.view_deck")}</button>`
+      : "";
+    const output = [tabletopRow({ ...parent, nameHtml: nameHtml + parentDetail }, "", advancementMetric)];
+    if ((!expandable || parent.direct_members?.deck_count) && directIdentity && state.tabletopDetailIdentity === directIdentity) {
       output.push(tabletopDetailRow(directIdentity, columnCount));
     }
     if (open) {
@@ -491,11 +500,12 @@ async function tabletopView(request) {
     }
     state.tabletopWasMultiEvent = scopeState.multi_event;
     const scope = overview.scopes[state.tabletopScope];
-    const expandableIds = new Set(scope.archetypes.filter(parent => activeTabletopSubtypes(parent).length >= 2).map(parent => parent.archetype_id));
+    const expandableIds = new Set(scope.archetypes.filter(tabletopExpandable).map(parent => parent.archetype_id));
     state.tabletopExpanded = new Set([...state.tabletopExpanded].filter(id => expandableIds.has(id)));
     const detailIdentities = new Set();
     scope.archetypes.forEach(parent => {
       const subtypes = activeTabletopSubtypes(parent);
+      if (parent.direct_members?.deck_count) detailIdentities.add(parent.archetype_id);
       if (subtypes.length === 1) {
         detailIdentities.add(`${parent.archetype_id}/${subtypes[0].subtype_id}`);
       } else if (subtypes.length >= 2) {

@@ -107,6 +107,10 @@ function statsMobileCard(record, {
         ${subtype ? `<span class="mobile-subtype-label">${t("mobile.subtype")}</span>` : ""}
         <h3 id="${escapeHtml(titleId)}">${escapeHtml(displayName)}</h3></div></div>
       ${action}
+      ${expandable && record.direct_members?.count ? `<button type="button" class="mobile-card-action"
+        data-mobile-stats-detail="${escapeHtml(identityId)}" aria-expanded="${detailOpen}"
+        aria-controls="stats-mobile-detail-${escapeHtml(identityId)}">
+        ${detailOpen ? t("mobile.close_deck") : t("mobile.view_deck")}</button>` : ""}
     </div>
     <dl class="mobile-primary-metrics">
       ${mobileMetricHtml(t("stats.high_share"), pct(record.high_score_share), "hero-metric")}
@@ -199,6 +203,10 @@ function tabletopMobileCard(record, {
         ${subtype ? `<span class="mobile-subtype-label">${t("mobile.subtype")}</span>` : ""}
         <h3 id="${escapeHtml(titleId)}">${escapeHtml(displayName)}</h3></div></div>
       ${action}
+      ${expandable && record.direct_members?.deck_count ? `<button type="button" class="mobile-card-action"
+        data-mobile-tabletop-detail="${escapeHtml(identityId)}" aria-expanded="${detailOpen}"
+        aria-controls="tabletop-mobile-detail-${escapeHtml(identityId)}">
+        ${detailOpen ? t("mobile.close_deck") : t("mobile.view_deck")}</button>` : ""}
     </div>
     <dl class="mobile-primary-metrics">
       ${mobileMetricHtml(t("tabletop.metagame_share"), `${pct(record.metagame_share)}<small>${record.deck_count} ${t("tabletop.deck_count")}</small>`, "hero-metric")}
