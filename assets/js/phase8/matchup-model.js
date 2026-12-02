@@ -1046,7 +1046,7 @@
       return {
         ...parent,
         subtype_ids: subtypeIds,
-        expandable: subtypeIds.length >= 2,
+        expandable: subtypeIds.length >= 2 || (subtypeIds.length > 0 && activeLeaves.has(parent.id)),
       };
     });
     const leaves = (document.hierarchy?.leaves || []).filter(leaf => activeLeaves.has(leaf.id));

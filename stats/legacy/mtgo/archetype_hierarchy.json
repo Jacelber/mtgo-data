@@ -2,12 +2,12 @@
   "schema_version": "1.1.0",
   "format": "legacy",
   "source": "mtgo",
-  "classifier_digest": "327a4424c48e679e29c148f7107a34670c5dd40acc2369170a6d220ba4163d20",
-  "rules_updated": "2026-11-29T09:45:02Z",
+  "classifier_digest": "aba61c90d8ee68b4f42f8599b8d9f54859d729670b1326e963dab5d7d9a03759",
+  "rules_updated": "2026-12-02T04:57:35Z",
   "summary": {
-    "parents": 213,
-    "leaves": 245,
-    "expandable_parents": 7
+    "parents": 214,
+    "leaves": 261,
+    "expandable_parents": 10
   },
   "parents": [
     {
@@ -37,8 +37,15 @@
     {
       "id": "affinity-stompy",
       "name": "Affinity",
-      "expandable": false,
-      "subtype_ids": []
+      "expandable": true,
+      "subtype_ids": [
+        "affinity-stompy/azorius",
+        "affinity-stompy/esper",
+        "affinity-stompy/izzet",
+        "affinity-stompy/jeskai",
+        "affinity-stompy/mono-blue",
+        "affinity-stompy/temur"
+      ]
     },
     {
       "id": "aggro-loam",
@@ -238,6 +245,12 @@
       "subtype_ids": []
     },
     {
+      "id": "boros-stoneblade",
+      "name": "Boros Stoneblade",
+      "expandable": false,
+      "subtype_ids": []
+    },
+    {
       "id": "boros-stoneblade-welder",
       "name": "Boros Stoneblade Welder",
       "expandable": false,
@@ -408,8 +421,12 @@
     {
       "id": "elves",
       "name": "Elves",
-      "expandable": false,
-      "subtype_ids": []
+      "expandable": true,
+      "subtype_ids": [
+        "elves/golgari",
+        "elves/gruul",
+        "elves/selesnya"
+      ]
     },
     {
       "id": "enchantress",
@@ -485,7 +502,7 @@
     },
     {
       "id": "five-color-post",
-      "name": "Five-Color Post",
+      "name": "5-Color Post",
       "expandable": false,
       "subtype_ids": []
     },
@@ -862,9 +879,11 @@
     },
     {
       "id": "mono-red-prison",
-      "name": "Mono-Red Prison",
+      "name": "Red Prison",
       "expandable": false,
-      "subtype_ids": []
+      "subtype_ids": [
+        "mono-red-prison/mono-red"
+      ]
     },
     {
       "id": "mono-red-prowess",
@@ -1003,13 +1022,13 @@
     },
     {
       "id": "non-blue-energy",
-      "name": "Energy (Non-Blue)",
+      "name": "Energy",
       "expandable": false,
       "subtype_ids": []
     },
     {
       "id": "non-green-control",
-      "name": "Control (Non-Green)",
+      "name": "Control",
       "expandable": false,
       "subtype_ids": []
     },
@@ -1027,7 +1046,7 @@
     },
     {
       "id": "non-red-post",
-      "name": "Post (Non-Red)",
+      "name": "Post",
       "expandable": false,
       "subtype_ids": []
     },
@@ -1244,8 +1263,17 @@
     {
       "id": "stiflenought",
       "name": "Stiflenought",
-      "expandable": false,
-      "subtype_ids": []
+      "expandable": true,
+      "subtype_ids": [
+        "stiflenought/azorius",
+        "stiflenought/dimir",
+        "stiflenought/esper",
+        "stiflenought/four-color-non-black",
+        "stiflenought/four-color-non-green",
+        "stiflenought/four-color-non-red",
+        "stiflenought/jeskai",
+        "stiflenought/mono-blue"
+      ]
     },
     {
       "id": "storm-fantasticar",
@@ -1389,12 +1417,52 @@
       "subtype_id": null
     },
     {
-      "id": "affinity-stompy",
-      "kind": "archetype",
-      "name": "Affinity",
-      "display_name": "Affinity",
+      "id": "affinity-stompy/azorius",
+      "kind": "subtype",
+      "name": "Azorius Affinity",
+      "display_name": "Azorius Affinity",
       "parent_id": "affinity-stompy",
-      "subtype_id": null
+      "subtype_id": "azorius"
+    },
+    {
+      "id": "affinity-stompy/esper",
+      "kind": "subtype",
+      "name": "Esper Affinity",
+      "display_name": "Esper Affinity",
+      "parent_id": "affinity-stompy",
+      "subtype_id": "esper"
+    },
+    {
+      "id": "affinity-stompy/izzet",
+      "kind": "subtype",
+      "name": "Izzet Affinity",
+      "display_name": "Izzet Affinity",
+      "parent_id": "affinity-stompy",
+      "subtype_id": "izzet"
+    },
+    {
+      "id": "affinity-stompy/jeskai",
+      "kind": "subtype",
+      "name": "Jeskai Affinity",
+      "display_name": "Jeskai Affinity",
+      "parent_id": "affinity-stompy",
+      "subtype_id": "jeskai"
+    },
+    {
+      "id": "affinity-stompy/mono-blue",
+      "kind": "subtype",
+      "name": "Mono-Blue Affinity",
+      "display_name": "Mono-Blue Affinity",
+      "parent_id": "affinity-stompy",
+      "subtype_id": "mono-blue"
+    },
+    {
+      "id": "affinity-stompy/temur",
+      "kind": "subtype",
+      "name": "Temur Affinity",
+      "display_name": "Temur Affinity",
+      "parent_id": "affinity-stompy",
+      "subtype_id": "temur"
     },
     {
       "id": "aggro-loam",
@@ -1677,6 +1745,14 @@
       "subtype_id": null
     },
     {
+      "id": "boros-stoneblade",
+      "kind": "archetype",
+      "name": "Boros Stoneblade",
+      "display_name": "Boros Stoneblade",
+      "parent_id": "boros-stoneblade",
+      "subtype_id": null
+    },
+    {
       "id": "boros-stoneblade-welder",
       "kind": "archetype",
       "name": "Boros Stoneblade Welder",
@@ -1909,6 +1985,30 @@
       "subtype_id": null
     },
     {
+      "id": "elves/golgari",
+      "kind": "subtype",
+      "name": "Golgari Elves",
+      "display_name": "Golgari Elves",
+      "parent_id": "elves",
+      "subtype_id": "golgari"
+    },
+    {
+      "id": "elves/gruul",
+      "kind": "subtype",
+      "name": "Gruul Elves",
+      "display_name": "Gruul Elves",
+      "parent_id": "elves",
+      "subtype_id": "gruul"
+    },
+    {
+      "id": "elves/selesnya",
+      "kind": "subtype",
+      "name": "Selesnya Elves",
+      "display_name": "Selesnya Elves",
+      "parent_id": "elves",
+      "subtype_id": "selesnya"
+    },
+    {
       "id": "elves",
       "kind": "archetype",
       "name": "Elves",
@@ -2015,8 +2115,8 @@
     {
       "id": "five-color-post",
       "kind": "archetype",
-      "name": "Five-Color Post",
-      "display_name": "Five-Color Post",
+      "name": "5-Color Post",
+      "display_name": "5-Color Post",
       "parent_id": "five-color-post",
       "subtype_id": null
     },
@@ -2525,12 +2625,12 @@
       "subtype_id": null
     },
     {
-      "id": "mono-red-prison",
-      "kind": "archetype",
+      "id": "mono-red-prison/mono-red",
+      "kind": "subtype",
       "name": "Mono-Red Prison",
       "display_name": "Mono-Red Prison",
       "parent_id": "mono-red-prison",
-      "subtype_id": null
+      "subtype_id": "mono-red"
     },
     {
       "id": "mono-red-prowess",
@@ -2631,8 +2731,8 @@
     {
       "id": "multicolor-beanstalk-control/wubrg",
       "kind": "subtype",
-      "name": "Five-Color Beanstalk Control",
-      "display_name": "Five-Color Beanstalk Control",
+      "name": "5-Color Beanstalk Control",
+      "display_name": "5-Color Beanstalk Control Multi-Color Beanstalk Control",
       "parent_id": "multicolor-beanstalk-control",
       "subtype_id": "wubrg"
     },
@@ -2767,16 +2867,16 @@
     {
       "id": "non-blue-energy",
       "kind": "archetype",
-      "name": "Energy (Non-Blue)",
-      "display_name": "Energy (Non-Blue)",
+      "name": "Energy",
+      "display_name": "Energy",
       "parent_id": "non-blue-energy",
       "subtype_id": null
     },
     {
       "id": "non-green-control",
       "kind": "archetype",
-      "name": "Control (Non-Green)",
-      "display_name": "Control (Non-Green)",
+      "name": "Control",
+      "display_name": "Control",
       "parent_id": "non-green-control",
       "subtype_id": null
     },
@@ -2799,8 +2899,8 @@
     {
       "id": "non-red-post",
       "kind": "archetype",
-      "name": "Post (Non-Red)",
-      "display_name": "Post (Non-Red)",
+      "name": "Post",
+      "display_name": "Post",
       "parent_id": "non-red-post",
       "subtype_id": null
     },
@@ -3109,12 +3209,68 @@
       "subtype_id": null
     },
     {
-      "id": "stiflenought",
-      "kind": "archetype",
-      "name": "Stiflenought",
-      "display_name": "Stiflenought",
+      "id": "stiflenought/azorius",
+      "kind": "subtype",
+      "name": "Azorius Stiflenought",
+      "display_name": "Azorius Stiflenought",
       "parent_id": "stiflenought",
-      "subtype_id": null
+      "subtype_id": "azorius"
+    },
+    {
+      "id": "stiflenought/dimir",
+      "kind": "subtype",
+      "name": "Dimir Stiflenought",
+      "display_name": "Dimir Stiflenought",
+      "parent_id": "stiflenought",
+      "subtype_id": "dimir"
+    },
+    {
+      "id": "stiflenought/esper",
+      "kind": "subtype",
+      "name": "Esper Stiflenought",
+      "display_name": "Esper Stiflenought",
+      "parent_id": "stiflenought",
+      "subtype_id": "esper"
+    },
+    {
+      "id": "stiflenought/four-color-non-black",
+      "kind": "subtype",
+      "name": "4-Color Stiflenought (Non-Black)",
+      "display_name": "4-Color Stiflenought (Non-Black)",
+      "parent_id": "stiflenought",
+      "subtype_id": "four-color-non-black"
+    },
+    {
+      "id": "stiflenought/four-color-non-green",
+      "kind": "subtype",
+      "name": "4-Color Stiflenought (Non-Green)",
+      "display_name": "4-Color Stiflenought (Non-Green)",
+      "parent_id": "stiflenought",
+      "subtype_id": "four-color-non-green"
+    },
+    {
+      "id": "stiflenought/four-color-non-red",
+      "kind": "subtype",
+      "name": "4-Color Stiflenought (Non-Red)",
+      "display_name": "4-Color Stiflenought (Non-Red)",
+      "parent_id": "stiflenought",
+      "subtype_id": "four-color-non-red"
+    },
+    {
+      "id": "stiflenought/jeskai",
+      "kind": "subtype",
+      "name": "Jeskai Stiflenought",
+      "display_name": "Jeskai Stiflenought",
+      "parent_id": "stiflenought",
+      "subtype_id": "jeskai"
+    },
+    {
+      "id": "stiflenought/mono-blue",
+      "kind": "subtype",
+      "name": "Mono-Blue Stiflenought",
+      "display_name": "Mono-Blue Stiflenought",
+      "parent_id": "stiflenought",
+      "subtype_id": "mono-blue"
     },
     {
       "id": "storm-fantasticar",

@@ -802,7 +802,7 @@ document.addEventListener("click", async event => {
     queueUrlWrite();
     await renderView();
   } else if (button.id === "stats-expand-all") {
-    const expandable = currentContext.range.archetypes.filter(item => activeStatisticsSubtypes(item).length >= 2);
+    const expandable = currentContext.range.archetypes.filter(statisticsExpandable);
     if (state.statsExpanded.size) state.statsExpanded.clear();
     else expandable.forEach(item => state.statsExpanded.add(item.id));
     setCompositionSelection(null);
@@ -943,7 +943,7 @@ document.addEventListener("click", async event => {
     await renderView();
   } else if (button.id === "tabletop-expand-all") {
     const parents = currentContext.overview.scopes[state.tabletopScope].archetypes
-      .filter(item => activeTabletopSubtypes(item).length >= 2);
+      .filter(tabletopExpandable);
     if (state.tabletopExpanded.size) state.tabletopExpanded.clear();
     else parents.forEach(item => state.tabletopExpanded.add(item.archetype_id));
     state.tabletopDetailIdentity = null;

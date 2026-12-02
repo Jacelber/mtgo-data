@@ -469,7 +469,8 @@ def _display_english(parent_name: str, subtype_name: str | None) -> str:
     if subtype_name is None:
         return parent_name
     from ..legacy_policy import is_full_subtype_name
-    if is_full_subtype_name(parent_name, subtype_name):
+    from ..color_policy import is_full_subtype_name as unified_full_name
+    if is_full_subtype_name(parent_name, subtype_name) or unified_full_name(parent_name, subtype_name):
         return subtype_name
     if parent_name in subtype_name:
         return subtype_name

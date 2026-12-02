@@ -1,155 +1,53 @@
 {
-  "schema_version": "1.2.0",
-  "product": "mtgo-landing",
-  "format": "modern",
-  "source": "mtgo",
-  "week": {
-    "id": "2026-W48",
-    "start": "2026-11-23",
-    "end": "2026-11-29"
-  },
-  "state": "ready",
-  "source_event_ids": [
-    "12858955",
-    "12858957",
-    "12858963",
-    "12858964",
-    "12858970",
-    "12858972",
-    "12858975",
-    "12859861",
-    "12859866",
-    "12859867",
-    "12859880",
-    "12860062",
-    "12860158"
-  ],
   "classifier": {
-    "digest": "67b04a908f822b6ec70f19d7c7428670536fa7801b45fffffa6404b6ccfd5c1b"
+    "digest": "a254e9139cb338d005be57d3c374b27b5b872d4ecd13c16485e365301f3fb29a"
   },
   "comparison": {
     "available": true,
     "unavailable_reason": null
   },
-  "thresholds": {
-    "environment_share": 0.03,
-    "share_move_pp": 5.0,
-    "exit_reference_share": 0.05,
-    "build_shift": 20,
-    "build_reference_minimum": 8
-  },
-  "populations": {
-    "current": {
-      "start": "2026-11-23",
-      "end": "2026-11-29",
-      "event_ids": [
-        "12858955",
-        "12858957",
-        "12858963",
-        "12858964",
-        "12858970",
-        "12858972",
-        "12858975",
-        "12859861",
-        "12859866",
-        "12859867",
-        "12859880",
-        "12860062",
-        "12860158"
-      ],
-      "event_count": 13,
-      "high_score_count": 265,
-      "top8_count": 104
-    },
-    "previous_week": {
-      "start": "2026-11-16",
-      "end": "2026-11-22",
-      "event_ids": [
-        "12858125",
-        "12858127",
-        "12858133",
-        "12858134",
-        "12858918",
-        "12858928",
-        "12858933",
-        "12858934",
-        "12858938",
-        "12858942",
-        "12858947",
-        "12858988"
-      ],
-      "event_count": 12,
-      "high_score_count": 198,
-      "top8_count": 96
-    },
-    "previous_four_weeks": {
-      "start": "2026-10-26",
-      "end": "2026-11-22",
-      "event_ids": [
-        "12856997",
-        "12857006",
-        "12857007",
-        "12857013",
-        "12857015",
-        "12857018",
-        "12857259",
-        "12857374",
-        "12857384",
-        "12857389",
-        "12857390",
-        "12857394",
-        "12857398",
-        "12857403",
-        "12857411",
-        "12857413",
-        "12857419",
-        "12857420",
-        "12857426",
-        "12857428",
-        "12857667",
-        "12857677",
-        "12857682",
-        "12857683",
-        "12857687",
-        "12857691",
-        "12857696",
-        "12857704",
-        "12857706",
-        "12857712",
-        "12857713",
-        "12857725",
-        "12858077",
-        "12858079",
-        "12858082",
-        "12858088",
-        "12858098",
-        "12858103",
-        "12858104",
-        "12858108",
-        "12858112",
-        "12858125",
-        "12858127",
-        "12858133",
-        "12858134",
-        "12858918",
-        "12858928",
-        "12858933",
-        "12858934",
-        "12858938",
-        "12858942",
-        "12858947",
-        "12858988"
-      ],
-      "event_count": 53,
-      "high_score_count": 875,
-      "top8_count": 424
-    }
+  "data_files": {
+    "completeness": "weeks/2026-W48/completeness.json",
+    "environment_decks": "weeks/2026-W48/environment_decks.json",
+    "feature_decks": "weeks/2026-W48/feature_decks.json",
+    "range": "weeks/2026-W48/range.json"
   },
   "environment": {
-    "threshold": 0.03,
+    "other_classified": {
+      "current": {
+        "count": 75,
+        "denominator": 265,
+        "share": 0.283
+      },
+      "current_top8": {
+        "count": 31,
+        "denominator": 104,
+        "share": 0.2981
+      },
+      "previous_four_weeks": {
+        "count": 224,
+        "denominator": 875,
+        "share": 0.256
+      },
+      "previous_week": {
+        "count": 50,
+        "denominator": 198,
+        "share": 0.2525
+      }
+    },
     "rows": [
       {
         "archetype_id": "broodscale-combo",
+        "current": {
+          "count": 28,
+          "denominator": 265,
+          "share": 0.1057
+        },
+        "current_top8": {
+          "count": 13,
+          "denominator": 104,
+          "share": 0.125
+        },
         "display_name": "Broodscale Combo",
         "key_cards": [
           {
@@ -159,29 +57,29 @@
             "name": "Blade of the Bloodchief"
           }
         ],
-        "current": {
-          "count": 28,
-          "denominator": 265,
-          "share": 0.1057
-        },
-        "previous_week": {
-          "count": 22,
-          "denominator": 198,
-          "share": 0.1111
-        },
         "previous_four_weeks": {
           "count": 122,
           "denominator": 875,
           "share": 0.1394
         },
-        "current_top8": {
-          "count": 13,
-          "denominator": 104,
-          "share": 0.125
+        "previous_week": {
+          "count": 22,
+          "denominator": 198,
+          "share": 0.1111
         }
       },
       {
         "archetype_id": "boros-energy",
+        "current": {
+          "count": 26,
+          "denominator": 265,
+          "share": 0.0981
+        },
+        "current_top8": {
+          "count": 9,
+          "denominator": 104,
+          "share": 0.0865
+        },
         "display_name": "Boros Energy",
         "key_cards": [
           {
@@ -191,29 +89,29 @@
             "name": "Ocelot Pride"
           }
         ],
-        "current": {
-          "count": 26,
-          "denominator": 265,
-          "share": 0.0981
-        },
-        "previous_week": {
-          "count": 24,
-          "denominator": 198,
-          "share": 0.1212
-        },
         "previous_four_weeks": {
           "count": 54,
           "denominator": 875,
           "share": 0.0617
         },
-        "current_top8": {
-          "count": 9,
-          "denominator": 104,
-          "share": 0.0865
+        "previous_week": {
+          "count": 24,
+          "denominator": 198,
+          "share": 0.1212
         }
       },
       {
         "archetype_id": "ruby-storm",
+        "current": {
+          "count": 19,
+          "denominator": 265,
+          "share": 0.0717
+        },
+        "current_top8": {
+          "count": 9,
+          "denominator": 104,
+          "share": 0.0865
+        },
         "display_name": "Ruby Storm",
         "key_cards": [
           {
@@ -223,29 +121,61 @@
             "name": "Ral, Monsoon Mage"
           }
         ],
-        "current": {
-          "count": 19,
-          "denominator": 265,
-          "share": 0.0717
-        },
-        "previous_week": {
-          "count": 7,
-          "denominator": 198,
-          "share": 0.0354
-        },
         "previous_four_weeks": {
           "count": 35,
           "denominator": 875,
           "share": 0.04
         },
+        "previous_week": {
+          "count": 7,
+          "denominator": 198,
+          "share": 0.0354
+        }
+      },
+      {
+        "archetype_id": "rakdos-delirium",
+        "current": {
+          "count": 17,
+          "denominator": 265,
+          "share": 0.0642
+        },
         "current_top8": {
-          "count": 9,
+          "count": 5,
           "denominator": 104,
-          "share": 0.0865
+          "share": 0.0481
+        },
+        "display_name": "Delirium",
+        "key_cards": [
+          {
+            "name": "Dark Matter Manipulator"
+          },
+          {
+            "name": "Detective's Phoenix"
+          }
+        ],
+        "previous_four_weeks": {
+          "count": 92,
+          "denominator": 875,
+          "share": 0.1051
+        },
+        "previous_week": {
+          "count": 17,
+          "denominator": 198,
+          "share": 0.0859
         }
       },
       {
         "archetype_id": "amulet-titan",
+        "current": {
+          "count": 16,
+          "denominator": 265,
+          "share": 0.0604
+        },
+        "current_top8": {
+          "count": 3,
+          "denominator": 104,
+          "share": 0.0288
+        },
         "display_name": "Amulet Titan",
         "key_cards": [
           {
@@ -255,61 +185,29 @@
             "name": "Primeval Titan"
           }
         ],
-        "current": {
-          "count": 16,
-          "denominator": 265,
-          "share": 0.0604
-        },
-        "previous_week": {
-          "count": 14,
-          "denominator": 198,
-          "share": 0.0707
-        },
         "previous_four_weeks": {
           "count": 57,
           "denominator": 875,
           "share": 0.0651
         },
-        "current_top8": {
-          "count": 3,
-          "denominator": 104,
-          "share": 0.0288
-        }
-      },
-      {
-        "archetype_id": "rakdos-delirium",
-        "display_name": "Rakdos Delirium",
-        "key_cards": [
-          {
-            "name": "Dark Matter Manipulator"
-          },
-          {
-            "name": "Detective's Phoenix"
-          }
-        ],
-        "current": {
-          "count": 16,
-          "denominator": 265,
-          "share": 0.0604
-        },
         "previous_week": {
-          "count": 17,
+          "count": 14,
           "denominator": 198,
-          "share": 0.0859
-        },
-        "previous_four_weeks": {
-          "count": 89,
-          "denominator": 875,
-          "share": 0.1017
-        },
-        "current_top8": {
-          "count": 5,
-          "denominator": 104,
-          "share": 0.0481
+          "share": 0.0707
         }
       },
       {
         "archetype_id": "affinity",
+        "current": {
+          "count": 14,
+          "denominator": 265,
+          "share": 0.0528
+        },
+        "current_top8": {
+          "count": 4,
+          "denominator": 104,
+          "share": 0.0385
+        },
         "display_name": "Affinity",
         "key_cards": [
           {
@@ -319,29 +217,29 @@
             "name": "Kappa Cannoneer"
           }
         ],
-        "current": {
-          "count": 14,
-          "denominator": 265,
-          "share": 0.0528
-        },
-        "previous_week": {
-          "count": 13,
-          "denominator": 198,
-          "share": 0.0657
-        },
         "previous_four_weeks": {
           "count": 61,
           "denominator": 875,
           "share": 0.0697
         },
-        "current_top8": {
-          "count": 4,
-          "denominator": 104,
-          "share": 0.0385
+        "previous_week": {
+          "count": 13,
+          "denominator": 198,
+          "share": 0.0657
         }
       },
       {
         "archetype_id": "chant-control",
+        "current": {
+          "count": 14,
+          "denominator": 265,
+          "share": 0.0528
+        },
+        "current_top8": {
+          "count": 5,
+          "denominator": 104,
+          "share": 0.0481
+        },
         "display_name": "Chant Control",
         "key_cards": [
           {
@@ -351,61 +249,29 @@
             "name": "Isochron Scepter"
           }
         ],
-        "current": {
-          "count": 14,
-          "denominator": 265,
-          "share": 0.0528
-        },
-        "previous_week": {
-          "count": 15,
-          "denominator": 198,
-          "share": 0.0758
-        },
         "previous_four_weeks": {
           "count": 69,
           "denominator": 875,
           "share": 0.0789
         },
-        "current_top8": {
-          "count": 5,
-          "denominator": 104,
-          "share": 0.0481
-        }
-      },
-      {
-        "archetype_id": "prowess",
-        "display_name": "Prowess",
-        "key_cards": [
-          {
-            "name": "Cori-Steel Cutter"
-          },
-          {
-            "name": "Dragon's Rage Channeler"
-          }
-        ],
-        "current": {
-          "count": 12,
-          "denominator": 265,
-          "share": 0.0453
-        },
         "previous_week": {
-          "count": 12,
+          "count": 15,
           "denominator": 198,
-          "share": 0.0606
-        },
-        "previous_four_weeks": {
-          "count": 42,
-          "denominator": 875,
-          "share": 0.048
-        },
-        "current_top8": {
-          "count": 6,
-          "denominator": 104,
-          "share": 0.0577
+          "share": 0.0758
         }
       },
       {
         "archetype_id": "esper-goryos",
+        "current": {
+          "count": 10,
+          "denominator": 265,
+          "share": 0.0377
+        },
+        "current_top8": {
+          "count": 5,
+          "denominator": 104,
+          "share": 0.0481
+        },
         "display_name": "Esper Goryo's",
         "key_cards": [
           {
@@ -415,29 +281,29 @@
             "name": "Atraxa, Grand Unifier"
           }
         ],
-        "current": {
-          "count": 10,
-          "denominator": 265,
-          "share": 0.0377
-        },
-        "previous_week": {
-          "count": 8,
-          "denominator": 198,
-          "share": 0.0404
-        },
         "previous_four_weeks": {
           "count": 19,
           "denominator": 875,
           "share": 0.0217
         },
-        "current_top8": {
-          "count": 5,
-          "denominator": 104,
-          "share": 0.0481
+        "previous_week": {
+          "count": 8,
+          "denominator": 198,
+          "share": 0.0404
         }
       },
       {
         "archetype_id": "living-end",
+        "current": {
+          "count": 10,
+          "denominator": 265,
+          "share": 0.0377
+        },
+        "current_top8": {
+          "count": 6,
+          "denominator": 104,
+          "share": 0.0577
+        },
         "display_name": "Living End",
         "key_cards": [
           {
@@ -447,29 +313,61 @@
             "name": "Shardless Agent"
           }
         ],
-        "current": {
-          "count": 10,
-          "denominator": 265,
-          "share": 0.0377
-        },
-        "previous_week": {
-          "count": 3,
-          "denominator": 198,
-          "share": 0.0152
-        },
         "previous_four_weeks": {
           "count": 27,
           "denominator": 875,
           "share": 0.0309
         },
+        "previous_week": {
+          "count": 3,
+          "denominator": 198,
+          "share": 0.0152
+        }
+      },
+      {
+        "archetype_id": "prowess",
+        "current": {
+          "count": 10,
+          "denominator": 265,
+          "share": 0.0377
+        },
         "current_top8": {
-          "count": 6,
+          "count": 5,
           "denominator": 104,
-          "share": 0.0577
+          "share": 0.0481
+        },
+        "display_name": "Prowess",
+        "key_cards": [
+          {
+            "name": "Cori-Steel Cutter"
+          },
+          {
+            "name": "Dragon's Rage Channeler"
+          }
+        ],
+        "previous_four_weeks": {
+          "count": 41,
+          "denominator": 875,
+          "share": 0.0469
+        },
+        "previous_week": {
+          "count": 11,
+          "denominator": 198,
+          "share": 0.0556
         }
       },
       {
         "archetype_id": "eldrazi-tron",
+        "current": {
+          "count": 9,
+          "denominator": 265,
+          "share": 0.034
+        },
+        "current_top8": {
+          "count": 1,
+          "denominator": 104,
+          "share": 0.0096
+        },
         "display_name": "Eldrazi Tron",
         "key_cards": [
           {
@@ -479,29 +377,29 @@
             "name": "Karn, the Great Creator"
           }
         ],
-        "current": {
-          "count": 9,
-          "denominator": 265,
-          "share": 0.034
-        },
-        "previous_week": {
-          "count": 3,
-          "denominator": 198,
-          "share": 0.0152
-        },
         "previous_four_weeks": {
           "count": 38,
           "denominator": 875,
           "share": 0.0434
         },
-        "current_top8": {
-          "count": 1,
-          "denominator": 104,
-          "share": 0.0096
+        "previous_week": {
+          "count": 3,
+          "denominator": 198,
+          "share": 0.0152
         }
       },
       {
         "archetype_id": "grixis-persist",
+        "current": {
+          "count": 9,
+          "denominator": 265,
+          "share": 0.034
+        },
+        "current_top8": {
+          "count": 4,
+          "denominator": 104,
+          "share": 0.0385
+        },
         "display_name": "Grixis Persist",
         "key_cards": [
           {
@@ -511,29 +409,29 @@
             "name": "Archon of Cruelty"
           }
         ],
-        "current": {
-          "count": 9,
-          "denominator": 265,
-          "share": 0.034
-        },
-        "previous_week": {
-          "count": 4,
-          "denominator": 198,
-          "share": 0.0202
-        },
         "previous_four_weeks": {
           "count": 12,
           "denominator": 875,
           "share": 0.0137
         },
-        "current_top8": {
+        "previous_week": {
           "count": 4,
-          "denominator": 104,
-          "share": 0.0385
+          "denominator": 198,
+          "share": 0.0202
         }
       },
       {
         "archetype_id": "jeskai-energy",
+        "current": {
+          "count": 8,
+          "denominator": 265,
+          "share": 0.0302
+        },
+        "current_top8": {
+          "count": 4,
+          "denominator": 104,
+          "share": 0.0385
+        },
         "display_name": "Jeskai Energy",
         "key_cards": [
           {
@@ -543,59 +441,28 @@
             "name": "Quantum Riddler"
           }
         ],
-        "current": {
-          "count": 8,
-          "denominator": 265,
-          "share": 0.0302
-        },
-        "previous_week": {
-          "count": 7,
-          "denominator": 198,
-          "share": 0.0354
-        },
         "previous_four_weeks": {
           "count": 24,
           "denominator": 875,
           "share": 0.0274
         },
-        "current_top8": {
-          "count": 4,
-          "denominator": 104,
-          "share": 0.0385
+        "previous_week": {
+          "count": 7,
+          "denominator": 198,
+          "share": 0.0354
         }
       }
     ],
-    "other_classified": {
-      "current": {
-        "count": 74,
-        "denominator": 265,
-        "share": 0.2792
-      },
-      "previous_week": {
-        "count": 49,
-        "denominator": 198,
-        "share": 0.2475
-      },
-      "previous_four_weeks": {
-        "count": 226,
-        "denominator": 875,
-        "share": 0.2583
-      },
-      "current_top8": {
-        "count": 30,
-        "denominator": 104,
-        "share": 0.2885
-      }
-    },
+    "threshold": 0.03,
     "unknown": {
       "current": {
         "count": 0,
         "denominator": 265,
         "share": 0.0
       },
-      "previous_week": {
+      "current_top8": {
         "count": 0,
-        "denominator": 198,
+        "denominator": 104,
         "share": 0.0
       },
       "previous_four_weeks": {
@@ -603,187 +470,23 @@
         "denominator": 875,
         "share": 0.0
       },
-      "current_top8": {
+      "previous_week": {
         "count": 0,
-        "denominator": 104,
+        "denominator": 198,
         "share": 0.0
       }
     }
   },
-  "weekly_summary": {
-    "week": "2026-W48",
-    "items": [
-      {
-        "order": 1,
-        "text": {
-          "zh": "摩登在11月30日被禁掉了[[card:Basking Broodscale|沐日孳巢蜥]]与[[card:Malevolent Rumble|恶意隆响]]。官方认为孳巢蜥与[[card:Blade of the Bloodchief|血侯之刃]]的组合费用低、组件少，又能持续施加压力，给很多玩家带来了不好的体验，官方听到了玩家的呼声；[[card:Malevolent Rumble|恶意隆响]]则效率超标，不禁未来可能被迫追加更多禁牌。另外还提到了[[card:Anthropological Mission|人类学任务]]也在重点观察。",
-          "en": "Modern banned [[card:Basking Broodscale|Basking Broodscale]] and [[card:Malevolent Rumble|Malevolent Rumble]] on November 30. Wizards cited player feedback about the Broodscale and [[card:Blade of the Bloodchief|Blade of the Bloodchief]] combo: it is cheap, takes few pieces, and can keep up the pressure. Wizards also considered [[card:Malevolent Rumble|Malevolent Rumble]] too efficient and said keeping it legal could force more bans later. [[card:Anthropological Mission|Anthropological Mission]] is on their watch list as well."
-        },
-        "deck_links": []
-      },
-      {
-        "order": 2,
-        "text": {
-          "zh": "本周是禁牌前的最后环境，孳巢蜥组合技仍以10.6%的高分占比排第一，拿下十三个八强、一冠。不过在本周两场大赛（140人RCQ，266人Showcase）中，都只有一套孳巢蜥打进八强，并且没能最终席卷。禁牌之后孳巢蜥计划肯定是没了，也不太能直接转成奥Ramp，因为Ramp同时也在使用隆响伊莫库一套，没有了隆响同样强度会有大幅下滑，很可能无法继续使用伊莫库作为终结手段。不知道竞指套牌除了塔脉炉和现在的[[card:Deep Space 9|深空九号]]绿ramp思路之外还会有什么新构筑出现。",
-          "en": "In the final week before the bans, Broodscale Combo still led at 10.6% of high-scoring finishes, with thirteen Top 8s and one win. At the week's two largest events, the 140-player RCQ and 266-player Showcase, it put just one list in each Top 8 and won neither. The Broodscale plan is gone, and switching straight to Eldrazi Ramp looks difficult. Ramp also used the Rumble and Emrakul package. Losing Rumble takes away a lot of that package's power and may make Emrakul impractical as a finisher. I'm curious what else will emerge for [[card:Kozilek's Command|Kozilek's Command]] decks alongside Tron and the new green [[card:Deep Space 9|Deep Space 9]] ramp builds."
-        },
-        "deck_links": []
-      },
-      {
-        "order": 3,
-        "text": {
-          "zh": "不用禁牌的新科技方面，本周有三套新的[[card:Shape Anew|重塑形体]]拉[[card:Deep Space 9|深空九号]]的构筑。首先是加入了[[card:Shape Anew|重塑形体]]拉[[card:Deep Space 9|深空九号]]的配合的复制猫套牌。查看牌表deck:fc511707e8ec1067a671。复制猫牌当年在标准被禁，但在摩登一直都没有什么水花。但这两个组合技组件都和[[card:Deep Space 9|深空九号]]配合良好。[[card:Shape Anew|重塑形体]]的主要目标是[[card:Gingerbread Cabin|姜饼木房]]造的食物，一旦[[card:Deep Space 9|深空九号]]进场，拉出[[card:Saheeli Rai|莎希莉]]和[[card:Felidar Guardian|晶角兽]]都可以再造一个[[card:Deep Space 9|深空九号]]的复制，再看4张。最好情况下结算一个[[card:Shape Anew|重塑形体]]就可以直接找到复制猫获胜。[[card:Saheeli Rai|莎希莉]]最差情况还可以复制[[card:Omnath, Locus of Creation|欧那斯]]或者[[card:Solitude|幽寂]]赚价值，或者给[[card:Shape Anew|重塑形体]]目标。[[card:Shape Anew|重塑形体]]这一套可以说是给套牌补上了一个维度。本周拿下两个八强多个高分。",
-          "en": "Among the new builds unaffected by the bans, three decks used Shape Anew to find [[card:Deep Space 9|Deep Space 9]]. The first adds the package to Copycat. See the decklistdeck:fc511707e8ec1067a671. The Copycat combo drew bans in Standard back in the day and has made little impact in Modern. Both combo pieces work well with [[card:Deep Space 9|Deep Space 9]]. Shape Anew usually targets a Food from [[card:Gingerbread Cabin|Gingerbread Cabin]]. Once [[card:Deep Space 9|Deep Space 9]] is in play, hitting either [[card:Saheeli Rai|Saheeli Rai]] or [[card:Felidar Guardian|Felidar Guardian]] can get another trigger and another look at four cards. At best, a single Shape Anew can find the Copycat combo and win. Saheeli can also copy [[card:Omnath, Locus of Creation|Omnath, Locus of Creation]] or Solitude for value, or supply an artifact for Shape Anew. The package gives the deck another angle, and it put up two Top 8s and several high finishes this week."
-        },
-        "deck_links": [
-          {
-            "order": 1,
-            "token": "deck:fc511707e8ec1067a671",
-            "label": {
-              "zh": "四色复制猫 · xfile · 第5名",
-              "en": "4-Color Copycat · xfile · Rank 5"
-            },
-            "deck": {
-              "archetype_id": "four-color-copycat",
-              "display_name": "4-Color Copycat",
-              "event_id": "12858970",
-              "deck_id": "fc511707e8ec1067a671",
-              "deck_fingerprint_sha256": "6c3870f6bd8b7b4a1e2f04891f1abf45af221b4e6ba89fc223f10743589ac2c2",
-              "player": "xfile",
-              "final_rank": 5,
-              "starttime": "2026-11-24 21:00:00.0"
-            }
-          }
-        ]
-      },
-      {
-        "order": 4,
-        "text": {
-          "zh": "而另一套构筑是在蓝白云移的体系中加入了[[card:Shape Anew|重塑形体]]。查看牌表deck:a591f1f0dc19779ea921。神器主要靠多美代和[[card:Thraben Inspector|瑟班巡检官]]来提供。这套牌没有直接制胜的组合技，[[card:Deep Space 9|深空九号]]单纯是强力价值组件。",
-          "en": "The second list adds Shape Anew to Azorius Blink. See the decklistdeck:a591f1f0dc19779ea921. Tamiyo and [[card:Thraben Inspector|Thraben Inspector]] are its main artifact sources. This build uses [[card:Deep Space 9|Deep Space 9]] as a powerful value engine and has no combo that wins on the spot."
-        },
-        "deck_links": [
-          {
-            "order": 1,
-            "token": "deck:a591f1f0dc19779ea921",
-            "label": {
-              "zh": "重塑型体 · xfile · 第2名",
-              "en": "Shape Anew · xfile · Rank 2"
-            },
-            "deck": {
-              "archetype_id": "shape-anew",
-              "display_name": "Shape Anew",
-              "event_id": "12859866",
-              "deck_id": "a591f1f0dc19779ea921",
-              "deck_fingerprint_sha256": "70236d01412a1ae81b0bcb22eed5eb1016c8b28b25b4121ab9671d341f3a9b49",
-              "player": "xfile",
-              "final_rank": 2,
-              "starttime": "2026-11-28 02:00:00.0"
-            }
-          }
-        ]
-      },
-      {
-        "order": 5,
-        "text": {
-          "zh": "第三套是把[[card:Shape Anew|重塑形体]]和[[card:Deep Space 9|深空九号]]加入奥札奇Ramp体系。查看牌表deck:330a5039d66db83414c2。神器目标靠[[card:Deduce|常理推断]]、[[card:Depths of Desire|欲望深渊]]以及[[card:Volatile Fault|动荡断层]]提供。本身可以喂给[[card:Ugin's Labyrinth|乌金迷宫]]，后期生拍也不是完全不可能。",
-          "en": "The third builds Shape Anew and [[card:Deep Space 9|Deep Space 9]] into Eldrazi Ramp. See the decklistdeck:330a5039d66db83414c2. [[card:Deduce|Deduce]], [[card:Depths of Desire|Depths of Desire]], and [[card:Volatile Fault|Volatile Fault]] supply artifact targets. [[card:Deep Space 9|Deep Space 9]] can be imprinted on [[card:Ugin's Labyrinth|Ugin's Labyrinth]], and hard-casting it in the late game is possible."
-        },
-        "deck_links": [
-          {
-            "order": 1,
-            "token": "deck:330a5039d66db83414c2",
-            "label": {
-              "zh": "纯蓝重塑形体 · tailorman · 第7名",
-              "en": "Mono-Blue Shape Anew · tailorman · Rank 7"
-            },
-            "deck": {
-              "archetype_id": "mono-blue-shape-anew",
-              "display_name": "Mono-Blue Shape Anew",
-              "event_id": "12858972",
-              "deck_id": "330a5039d66db83414c2",
-              "deck_fingerprint_sha256": "902576c0e5bd465cea612a9c8d57b800d4f27fad6df20e5af331e3a0a4331aef",
-              "player": "tailorman",
-              "final_rank": 7,
-              "starttime": "2026-11-25 01:30:00.0"
-            }
-          }
-        ]
-      },
-      {
-        "order": 6,
-        "text": {
-          "zh": "另外纯黑死冥加入三张[[card:Khan, Vengeful Heart|复仇之心可汗]]，取得一个八强。查看牌表deck:ca97a0a5aee817ec8f79。可汗可以从放逐区施放，因此被[[card:Soul Spike|灵魂穿刺]]、[[card:March of Wretched Sorrow|伤悲行进]]放逐之后可以用，死冥霸权的放逐效果同样也可以配合，是一个新维度的威胁和资源点。",
-          "en": "Mono-Black Necrodominance made a Top 8 with three copies of [[card:Khan, Vengeful Heart|Khan, Vengeful Heart]]. See the decklistdeck:ca97a0a5aee817ec8f79. Khan can be cast from exile after being pitched to [[card:Soul Spike|Soul Spike]] or [[card:March of Wretched Sorrow|March of Wretched Sorrow]]. It also works with Necrodominance's exile effect, giving the deck another threat and source of value."
-        },
-        "deck_links": [
-          {
-            "order": 1,
-            "token": "deck:ca97a0a5aee817ec8f79",
-            "label": {
-              "zh": "纯黑死冥 · CarlosZ · 第6名",
-              "en": "Mono-Black Necrodominance · CarlosZ · Rank 6"
-            },
-            "deck": {
-              "archetype_id": "necrodominance",
-              "display_name": "Mono-Black Necrodominance",
-              "event_id": "12858975",
-              "deck_id": "ca97a0a5aee817ec8f79",
-              "deck_fingerprint_sha256": "d4a2cf5901aec519e5de3855ac92eaf3b2fccf798acb24c84bcf948fe12258a5",
-              "player": "CarlosZ",
-              "final_rank": 6,
-              "starttime": "2026-11-25 17:00:00.0"
-            }
-          }
-        ]
-      },
-      {
-        "order": 7,
-        "text": {
-          "zh": "还有一套混蓝满编[[card:Avatar of Burgeoning Echoes|繁响化身]]的班特地落席卷一场。查看牌表deck:85a81a3b24cdc6260f46。是曾经出现过的[[card:Quirion Ranger|流浪汉]]、[[card:Ashaya, Soul of the Wild|艾莎娅]]，[[card:Springheart Nantuko|螳人]][[card:Nissa, Resurgent Animist|妮莎]]运土[[card:Forest|树林]]的组合技体系，套牌很容易有大量地落，造的杰斯token没达成组合技时可以抓牌找组件，达成组合技后开大斩杀。",
-          "en": "A Bant Landfall list with four copies of [[card:Avatar of Burgeoning Echoes|Avatar of Burgeoning Echoes]] won an event. See the decklistdeck:85a81a3b24cdc6260f46. It revisits the [[card:Quirion Ranger|Quirion Ranger]], [[card:Ashaya, Soul of the Wild|Ashaya, Soul of the Wild]], [[card:Springheart Nantuko|Springheart Nantuko]], and Nissa landfall engine built around replaying a Forest. The deck can generate a lot of landfall triggers. The Jace tokens can dig for pieces while the combo is coming together, then finish the game with their ultimate once it is running."
-        },
-        "deck_links": [
-          {
-            "order": 1,
-            "token": "deck:85a81a3b24cdc6260f46",
-            "label": {
-              "zh": "班特地落 · ghostcherries_ · 第1名",
-              "en": "Bant Landfall · ghostcherries_ · Rank 1"
-            },
-            "deck": {
-              "archetype_id": "bant-landfall",
-              "display_name": "Bant Landfall",
-              "event_id": "12859861",
-              "deck_id": "85a81a3b24cdc6260f46",
-              "deck_fingerprint_sha256": "b7f52854c337e217a9130d63828890529de07a126e8ab974f6aa0c9a1594efb4",
-              "player": "ghostcherries_",
-              "final_rank": 1,
-              "starttime": "2026-11-27 16:00:00.0"
-            }
-          }
-        ]
-      }
-    ]
-  },
   "features": {
-    "week": "2026-W48",
     "items": [
       {
-        "category": "new_deck",
-        "order": 1,
-        "destination_id": "deck:fc511707e8ec1067a671",
         "archetype_id": "four-color-copycat",
-        "subtype_id": null,
-        "display_name": "4-Color Copycat",
+        "category": "new_deck",
         "deck": {
-          "event_id": "12858970",
-          "deck_id": "fc511707e8ec1067a671",
           "deck_fingerprint_sha256": "6c3870f6bd8b7b4a1e2f04891f1abf45af221b4e6ba89fc223f10743589ac2c2",
-          "player": "xfile",
+          "deck_id": "fc511707e8ec1067a671",
+          "event_id": "12858970",
           "final_rank": 5,
-          "player_count": 62,
-          "starttime": "2026-11-24 21:00:00.0",
           "main_deck": [
             {
               "name": "Breeding Pool",
@@ -878,6 +581,8 @@
               "qty": 1
             }
           ],
+          "player": "xfile",
+          "player_count": 62,
           "side_deck": [
             {
               "name": "Acidic Slime",
@@ -911,16 +616,11 @@
               "name": "Temporary Lockdown",
               "qty": 2
             }
-          ]
+          ],
+          "starttime": "2026-11-24 21:00:00.0"
         },
-        "headline": {
-          "en": "4-Color Copycat",
-          "zh": "四色复制猫"
-        },
-        "positioning": {
-          "zh": "重塑型体拉出深空九号，配合复制猫组件继续展开。",
-          "en": "Shape Anew finds Deep Space 9, which can keep the chain going with either Copycat piece."
-        },
+        "destination_id": "deck:fc511707e8ec1067a671",
+        "display_name": "4-Color Copycat",
         "featured_cards": [
           {
             "name": "Shape Anew"
@@ -935,6 +635,16 @@
             "name": "Felidar Guardian"
           }
         ],
+        "headline": {
+          "en": "4-Color Copycat",
+          "zh": "四色复制猫"
+        },
+        "order": 1,
+        "positioning": {
+          "en": "Shape Anew finds Deep Space 9, which can keep the chain going with either Copycat piece.",
+          "zh": "重塑型体拉出深空九号，配合复制猫组件继续展开。"
+        },
+        "subtype_id": null,
         "supporting_facts": [
           {
             "type": "new_archetype",
@@ -945,20 +655,13 @@
         ]
       },
       {
-        "category": "new_deck",
-        "order": 2,
-        "destination_id": "deck:a591f1f0dc19779ea921",
         "archetype_id": "shape-anew",
-        "subtype_id": null,
-        "display_name": "Shape Anew",
+        "category": "new_deck",
         "deck": {
-          "event_id": "12859866",
-          "deck_id": "a591f1f0dc19779ea921",
           "deck_fingerprint_sha256": "70236d01412a1ae81b0bcb22eed5eb1016c8b28b25b4121ab9671d341f3a9b49",
-          "player": "xfile",
+          "deck_id": "a591f1f0dc19779ea921",
+          "event_id": "12859866",
           "final_rank": 2,
-          "player_count": 50,
-          "starttime": "2026-11-28 02:00:00.0",
           "main_deck": [
             {
               "name": "Consign to Memory",
@@ -1037,6 +740,8 @@
               "qty": 4
             }
           ],
+          "player": "xfile",
+          "player_count": 50,
           "side_deck": [
             {
               "name": "Clarion Conqueror",
@@ -1062,16 +767,11 @@
               "name": "Wrath of the Skies",
               "qty": 2
             }
-          ]
+          ],
+          "starttime": "2026-11-28 02:00:00.0"
         },
-        "headline": {
-          "en": "Shape Anew",
-          "zh": "重塑型体"
-        },
-        "positioning": {
-          "zh": "蓝白云移加入重塑型体，以线索换出深空九号。",
-          "en": "Azorius Blink adds Shape Anew to turn Clues into Deep Space 9."
-        },
+        "destination_id": "deck:a591f1f0dc19779ea921",
+        "display_name": "Azorius Shape Anew",
         "featured_cards": [
           {
             "name": "Shape Anew"
@@ -1086,23 +786,26 @@
             "name": "Phelia, Exuberant Shepherd"
           }
         ],
+        "headline": {
+          "en": "Azorius Shape Anew",
+          "zh": "蓝白重塑形体"
+        },
+        "order": 2,
+        "positioning": {
+          "en": "Azorius Blink adds Shape Anew to turn Clues into Deep Space 9.",
+          "zh": "蓝白云移加入重塑型体，以线索换出深空九号。"
+        },
+        "subtype_id": "azorius",
         "supporting_facts": []
       },
       {
+        "archetype_id": "shape-anew",
         "category": "new_deck",
-        "order": 3,
-        "destination_id": "deck:330a5039d66db83414c2",
-        "archetype_id": "mono-blue-shape-anew",
-        "subtype_id": null,
-        "display_name": "Mono-Blue Shape Anew",
         "deck": {
-          "event_id": "12858972",
-          "deck_id": "330a5039d66db83414c2",
           "deck_fingerprint_sha256": "902576c0e5bd465cea612a9c8d57b800d4f27fad6df20e5af331e3a0a4331aef",
-          "player": "tailorman",
+          "deck_id": "330a5039d66db83414c2",
+          "event_id": "12858972",
           "final_rank": 7,
-          "player_count": 58,
-          "starttime": "2026-11-25 01:30:00.0",
           "main_deck": [
             {
               "name": "Adarkar Wastes",
@@ -1181,6 +884,8 @@
               "qty": 4
             }
           ],
+          "player": "tailorman",
+          "player_count": 58,
           "side_deck": [
             {
               "name": "Cursed Totem",
@@ -1238,16 +943,11 @@
               "name": "Walking Ballista",
               "qty": 1
             }
-          ]
+          ],
+          "starttime": "2026-11-25 01:30:00.0"
         },
-        "headline": {
-          "en": "Mono-Blue Shape Anew",
-          "zh": "纯蓝重塑形体"
-        },
-        "positioning": {
-          "zh": "奥札奇Ramp加入重塑型体，以衍生神器换出深空九号。",
-          "en": "Eldrazi Ramp adds Shape Anew to turn artifact tokens into Deep Space 9."
-        },
+        "destination_id": "deck:330a5039d66db83414c2",
+        "display_name": "Mono-Blue Shape Anew",
         "featured_cards": [
           {
             "name": "Shape Anew"
@@ -1262,6 +962,16 @@
             "name": "Karn, the Great Creator"
           }
         ],
+        "headline": {
+          "en": "Mono-Blue Shape Anew",
+          "zh": "纯蓝重塑形体"
+        },
+        "order": 3,
+        "positioning": {
+          "en": "Eldrazi Ramp adds Shape Anew to turn artifact tokens into Deep Space 9.",
+          "zh": "奥札奇Ramp加入重塑型体，以衍生神器换出深空九号。"
+        },
+        "subtype_id": "mono-blue",
         "supporting_facts": [
           {
             "type": "new_archetype",
@@ -1272,20 +982,13 @@
         ]
       },
       {
-        "category": "new_technology",
-        "order": 1,
-        "destination_id": "deck:ca97a0a5aee817ec8f79",
         "archetype_id": "necrodominance",
-        "subtype_id": "mono-black",
-        "display_name": "Mono-Black Necrodominance",
+        "category": "new_technology",
         "deck": {
-          "event_id": "12858975",
-          "deck_id": "ca97a0a5aee817ec8f79",
           "deck_fingerprint_sha256": "d4a2cf5901aec519e5de3855ac92eaf3b2fccf798acb24c84bcf948fe12258a5",
-          "player": "CarlosZ",
+          "deck_id": "ca97a0a5aee817ec8f79",
+          "event_id": "12858975",
           "final_rank": 6,
-          "player_count": 76,
-          "starttime": "2026-11-25 17:00:00.0",
           "main_deck": [
             {
               "name": "Boggart Trawler",
@@ -1360,6 +1063,8 @@
               "qty": 1
             }
           ],
+          "player": "CarlosZ",
+          "player_count": 76,
           "side_deck": [
             {
               "name": "Break the Ice",
@@ -1389,16 +1094,11 @@
               "name": "Toxic Deluge",
               "qty": 1
             }
-          ]
+          ],
+          "starttime": "2026-11-25 17:00:00.0"
         },
-        "headline": {
-          "en": "Mono-Black Necrodominance",
-          "zh": "纯黑死冥"
-        },
-        "positioning": {
-          "zh": "加入三张复仇之心可汗，配合死冥霸权及放逐手牌的咒语。",
-          "en": "Three Khan, Vengeful Heart work with Necrodominance and spells that exile cards from hand."
-        },
+        "destination_id": "deck:ca97a0a5aee817ec8f79",
+        "display_name": "Mono-Black Necrodominance",
         "featured_cards": [
           {
             "name": "Khan, Vengeful Heart"
@@ -1413,23 +1113,26 @@
             "name": "March of Wretched Sorrow"
           }
         ],
+        "headline": {
+          "en": "Mono-Black Necrodominance",
+          "zh": "纯黑死冥"
+        },
+        "order": 1,
+        "positioning": {
+          "en": "Three Khan, Vengeful Heart work with Necrodominance and spells that exile cards from hand.",
+          "zh": "加入三张复仇之心可汗，配合死冥霸权及放逐手牌的咒语。"
+        },
+        "subtype_id": "mono-black",
         "supporting_facts": []
       },
       {
-        "category": "new_technology",
-        "order": 2,
-        "destination_id": "deck:85a81a3b24cdc6260f46",
         "archetype_id": "bant-landfall",
-        "subtype_id": null,
-        "display_name": "Bant Landfall",
+        "category": "new_technology",
         "deck": {
-          "event_id": "12859861",
-          "deck_id": "85a81a3b24cdc6260f46",
           "deck_fingerprint_sha256": "b7f52854c337e217a9130d63828890529de07a126e8ab974f6aa0c9a1594efb4",
-          "player": "ghostcherries_",
+          "deck_id": "85a81a3b24cdc6260f46",
+          "event_id": "12859861",
           "final_rank": 1,
-          "player_count": 69,
-          "starttime": "2026-11-27 16:00:00.0",
           "main_deck": [
             {
               "name": "Ashaya, Soul of the Wild",
@@ -1512,6 +1215,8 @@
               "qty": 4
             }
           ],
+          "player": "ghostcherries_",
+          "player_count": 69,
           "side_deck": [
             {
               "name": "Chomping Changeling",
@@ -1549,16 +1254,11 @@
               "name": "Test of Talents",
               "qty": 2
             }
-          ]
+          ],
+          "starttime": "2026-11-27 16:00:00.0"
         },
-        "headline": {
-          "en": "Bant Landfall",
-          "zh": "班特地落"
-        },
-        "positioning": {
-          "zh": "满编繁响化身，配合奎利恩流浪汉、荒野之魂艾莎娅与春溢螳人实现大量地落。",
-          "en": "Four Avatar of Burgeoning Echoes join Quirion Ranger, Ashaya, Soul of the Wild, and Springheart Nantuko to generate a flood of landfall triggers."
-        },
+        "destination_id": "deck:85a81a3b24cdc6260f46",
+        "display_name": "Bant Landfall",
         "featured_cards": [
           {
             "name": "Avatar of Burgeoning Echoes"
@@ -1573,6 +1273,16 @@
             "name": "Springheart Nantuko"
           }
         ],
+        "headline": {
+          "en": "Bant Landfall",
+          "zh": "班特地落"
+        },
+        "order": 2,
+        "positioning": {
+          "en": "Four Avatar of Burgeoning Echoes join Quirion Ranger, Ashaya, Soul of the Wild, and Springheart Nantuko to generate a flood of landfall triggers.",
+          "zh": "满编繁响化身，配合奎利恩流浪汉、荒野之魂艾莎娅与春溢螳人实现大量地落。"
+        },
+        "subtype_id": null,
         "supporting_facts": [
           {
             "type": "new_archetype",
@@ -1582,9 +1292,122 @@
           }
         ]
       }
-    ]
+    ],
+    "week": "2026-W48"
   },
+  "format": "modern",
+  "populations": {
+    "current": {
+      "end": "2026-11-29",
+      "event_count": 13,
+      "event_ids": [
+        "12858955",
+        "12858957",
+        "12858963",
+        "12858964",
+        "12858970",
+        "12858972",
+        "12858975",
+        "12859861",
+        "12859866",
+        "12859867",
+        "12859880",
+        "12860062",
+        "12860158"
+      ],
+      "high_score_count": 265,
+      "start": "2026-11-23",
+      "top8_count": 104
+    },
+    "previous_four_weeks": {
+      "end": "2026-11-22",
+      "event_count": 53,
+      "event_ids": [
+        "12856997",
+        "12857006",
+        "12857007",
+        "12857013",
+        "12857015",
+        "12857018",
+        "12857259",
+        "12857374",
+        "12857384",
+        "12857389",
+        "12857390",
+        "12857394",
+        "12857398",
+        "12857403",
+        "12857411",
+        "12857413",
+        "12857419",
+        "12857420",
+        "12857426",
+        "12857428",
+        "12857667",
+        "12857677",
+        "12857682",
+        "12857683",
+        "12857687",
+        "12857691",
+        "12857696",
+        "12857704",
+        "12857706",
+        "12857712",
+        "12857713",
+        "12857725",
+        "12858077",
+        "12858079",
+        "12858082",
+        "12858088",
+        "12858098",
+        "12858103",
+        "12858104",
+        "12858108",
+        "12858112",
+        "12858125",
+        "12858127",
+        "12858133",
+        "12858134",
+        "12858918",
+        "12858928",
+        "12858933",
+        "12858934",
+        "12858938",
+        "12858942",
+        "12858947",
+        "12858988"
+      ],
+      "high_score_count": 875,
+      "start": "2026-10-26",
+      "top8_count": 424
+    },
+    "previous_week": {
+      "end": "2026-11-22",
+      "event_count": 12,
+      "event_ids": [
+        "12858125",
+        "12858127",
+        "12858133",
+        "12858134",
+        "12858918",
+        "12858928",
+        "12858933",
+        "12858934",
+        "12858938",
+        "12858942",
+        "12858947",
+        "12858988"
+      ],
+      "high_score_count": 198,
+      "start": "2026-11-16",
+      "top8_count": 96
+    }
+  },
+  "product": "mtgo-landing",
   "review_binding": {
+    "classifier_digest": "a254e9139cb338d005be57d3c374b27b5b872d4ecd13c16485e365301f3fb29a",
+    "machine_fact_digest": "97e5fba474dd0c721d7ac94553052795580dc1404a727a5d08f43dae5f430f10",
+    "pickup_document_digest": "9c00d756e5560c07410990f9ad7091e44320876148545746305085c85b78c933",
     "source_event_ids": [
       "12858955",
       "12858957",
@@ -1600,16 +1423,193 @@
       "12860062",
       "12860158"
     ],
-    "classifier_digest": "67b04a908f822b6ec70f19d7c7428670536fa7801b45fffffa6404b6ccfd5c1b",
-    "visual_metadata_digest": "61f0b5a0179b4fa0ea1b449e0f733ae95c3d2b32b551dc682d86f8733d012265",
-    "machine_fact_digest": "514a4aaf4c550d965ad4fe907a2a703a1454e479e17322c0473622ab133be2fe",
-    "pickup_document_digest": "990fc5596c473738d4e9c51aeb38fdf51dffa7f52afc178dcdcb7b04b84513f6",
-    "summary_fact_digest": "f6a74ee8263c58515b70cbfb3cf1e56b4e98c56943ac7c5b47ad963d821138f3"
+    "summary_fact_digest": "9edd00c70e3b6cc3cb9f1673dd2f0d3eb6f006331c0e508e44f234f680f3bf93",
+    "visual_metadata_digest": "c26dbb2d63f63cf1e4d92f6357b574819ef3bdf97d7c5dfbd7a1833b37f9399c"
   },
-  "data_files": {
-    "range": "weeks/2026-W48/range.json",
-    "completeness": "weeks/2026-W48/completeness.json",
-    "environment_decks": "weeks/2026-W48/environment_decks.json",
-    "feature_decks": "weeks/2026-W48/feature_decks.json"
+  "schema_version": "1.2.0",
+  "source": "mtgo",
+  "source_event_ids": [
+    "12858955",
+    "12858957",
+    "12858963",
+    "12858964",
+    "12858970",
+    "12858972",
+    "12858975",
+    "12859861",
+    "12859866",
+    "12859867",
+    "12859880",
+    "12860062",
+    "12860158"
+  ],
+  "state": "ready",
+  "thresholds": {
+    "build_reference_minimum": 8,
+    "build_shift": 20,
+    "environment_share": 0.03,
+    "exit_reference_share": 0.05,
+    "share_move_pp": 5.0
+  },
+  "week": {
+    "end": "2026-11-29",
+    "id": "2026-W48",
+    "start": "2026-11-23"
+  },
+  "weekly_summary": {
+    "items": [
+      {
+        "deck_links": [],
+        "order": 1,
+        "text": {
+          "en": "Modern banned [[card:Basking Broodscale|Basking Broodscale]] and [[card:Malevolent Rumble|Malevolent Rumble]] on November 30. Wizards cited player feedback about the Broodscale and [[card:Blade of the Bloodchief|Blade of the Bloodchief]] combo: it is cheap, takes few pieces, and can keep up the pressure. Wizards also considered [[card:Malevolent Rumble|Malevolent Rumble]] too efficient and said keeping it legal could force more bans later. [[card:Anthropological Mission|Anthropological Mission]] is on their watch list as well.",
+          "zh": "摩登在11月30日被禁掉了[[card:Basking Broodscale|沐日孳巢蜥]]与[[card:Malevolent Rumble|恶意隆响]]。官方认为孳巢蜥与[[card:Blade of the Bloodchief|血侯之刃]]的组合费用低、组件少，又能持续施加压力，给很多玩家带来了不好的体验，官方听到了玩家的呼声；[[card:Malevolent Rumble|恶意隆响]]则效率超标，不禁未来可能被迫追加更多禁牌。另外还提到了[[card:Anthropological Mission|人类学任务]]也在重点观察。"
+        }
+      },
+      {
+        "deck_links": [],
+        "order": 2,
+        "text": {
+          "en": "In the final week before the bans, Broodscale Combo still led at 10.6% of high-scoring finishes, with thirteen Top 8s and one win. At the week's two largest events, the 140-player RCQ and 266-player Showcase, it put just one list in each Top 8 and won neither. The Broodscale plan is gone, and switching straight to Eldrazi Ramp looks difficult. Ramp also used the Rumble and Emrakul package. Losing Rumble takes away a lot of that package's power and may make Emrakul impractical as a finisher. I'm curious what else will emerge for [[card:Kozilek's Command|Kozilek's Command]] decks alongside Tron and the new green [[card:Deep Space 9|Deep Space 9]] ramp builds.",
+          "zh": "本周是禁牌前的最后环境，孳巢蜥组合技仍以10.6%的高分占比排第一，拿下十三个八强、一冠。不过在本周两场大赛（140人RCQ，266人Showcase）中，都只有一套孳巢蜥打进八强，并且没能最终席卷。禁牌之后孳巢蜥计划肯定是没了，也不太能直接转成奥Ramp，因为Ramp同时也在使用隆响伊莫库一套，没有了隆响同样强度会有大幅下滑，很可能无法继续使用伊莫库作为终结手段。不知道竞指套牌除了塔脉炉和现在的[[card:Deep Space 9|深空九号]]绿ramp思路之外还会有什么新构筑出现。"
+        }
+      },
+      {
+        "deck_links": [
+          {
+            "deck": {
+              "archetype_id": "four-color-copycat",
+              "deck_fingerprint_sha256": "6c3870f6bd8b7b4a1e2f04891f1abf45af221b4e6ba89fc223f10743589ac2c2",
+              "deck_id": "fc511707e8ec1067a671",
+              "display_name": "4-Color Copycat",
+              "event_id": "12858970",
+              "final_rank": 5,
+              "player": "xfile",
+              "starttime": "2026-11-24 21:00:00.0"
+            },
+            "label": {
+              "en": "4-Color Copycat · xfile · Rank 5",
+              "zh": "四色复制猫 · xfile · 第5名"
+            },
+            "order": 1,
+            "token": "deck:fc511707e8ec1067a671"
+          }
+        ],
+        "order": 3,
+        "text": {
+          "en": "Among the new builds unaffected by the bans, three decks used Shape Anew to find [[card:Deep Space 9|Deep Space 9]]. The first adds the package to Copycat. See the decklistdeck:fc511707e8ec1067a671. The Copycat combo drew bans in Standard back in the day and has made little impact in Modern. Both combo pieces work well with [[card:Deep Space 9|Deep Space 9]]. Shape Anew usually targets a Food from [[card:Gingerbread Cabin|Gingerbread Cabin]]. Once [[card:Deep Space 9|Deep Space 9]] is in play, hitting either [[card:Saheeli Rai|Saheeli Rai]] or [[card:Felidar Guardian|Felidar Guardian]] can get another trigger and another look at four cards. At best, a single Shape Anew can find the Copycat combo and win. Saheeli can also copy [[card:Omnath, Locus of Creation|Omnath, Locus of Creation]] or Solitude for value, or supply an artifact for Shape Anew. The package gives the deck another angle, and it put up two Top 8s and several high finishes this week.",
+          "zh": "不用禁牌的新科技方面，本周有三套新的[[card:Shape Anew|重塑形体]]拉[[card:Deep Space 9|深空九号]]的构筑。首先是加入了[[card:Shape Anew|重塑形体]]拉[[card:Deep Space 9|深空九号]]的配合的复制猫套牌。查看牌表deck:fc511707e8ec1067a671。复制猫牌当年在标准被禁，但在摩登一直都没有什么水花。但这两个组合技组件都和[[card:Deep Space 9|深空九号]]配合良好。[[card:Shape Anew|重塑形体]]的主要目标是[[card:Gingerbread Cabin|姜饼木房]]造的食物，一旦[[card:Deep Space 9|深空九号]]进场，拉出[[card:Saheeli Rai|莎希莉]]和[[card:Felidar Guardian|晶角兽]]都可以再造一个[[card:Deep Space 9|深空九号]]的复制，再看4张。最好情况下结算一个[[card:Shape Anew|重塑形体]]就可以直接找到复制猫获胜。[[card:Saheeli Rai|莎希莉]]最差情况还可以复制[[card:Omnath, Locus of Creation|欧那斯]]或者[[card:Solitude|幽寂]]赚价值，或者给[[card:Shape Anew|重塑形体]]目标。[[card:Shape Anew|重塑形体]]这一套可以说是给套牌补上了一个维度。本周拿下两个八强多个高分。"
+        }
+      },
+      {
+        "deck_links": [
+          {
+            "deck": {
+              "archetype_id": "shape-anew",
+              "deck_fingerprint_sha256": "70236d01412a1ae81b0bcb22eed5eb1016c8b28b25b4121ab9671d341f3a9b49",
+              "deck_id": "a591f1f0dc19779ea921",
+              "display_name": "Azorius Shape Anew",
+              "event_id": "12859866",
+              "final_rank": 2,
+              "player": "xfile",
+              "starttime": "2026-11-28 02:00:00.0"
+            },
+            "label": {
+              "en": "Azorius Shape Anew · xfile · Rank 2",
+              "zh": "蓝白重塑形体 · xfile · 第2名"
+            },
+            "order": 1,
+            "token": "deck:a591f1f0dc19779ea921"
+          }
+        ],
+        "order": 4,
+        "text": {
+          "en": "The second list adds Shape Anew to Azorius Blink. See the decklistdeck:a591f1f0dc19779ea921. Tamiyo and [[card:Thraben Inspector|Thraben Inspector]] are its main artifact sources. This build uses [[card:Deep Space 9|Deep Space 9]] as a powerful value engine and has no combo that wins on the spot.",
+          "zh": "而另一套构筑是在蓝白云移的体系中加入了[[card:Shape Anew|重塑形体]]。查看牌表deck:a591f1f0dc19779ea921。神器主要靠多美代和[[card:Thraben Inspector|瑟班巡检官]]来提供。这套牌没有直接制胜的组合技，[[card:Deep Space 9|深空九号]]单纯是强力价值组件。"
+        }
+      },
+      {
+        "deck_links": [
+          {
+            "deck": {
+              "archetype_id": "shape-anew",
+              "deck_fingerprint_sha256": "902576c0e5bd465cea612a9c8d57b800d4f27fad6df20e5af331e3a0a4331aef",
+              "deck_id": "330a5039d66db83414c2",
+              "display_name": "Mono-Blue Shape Anew",
+              "event_id": "12858972",
+              "final_rank": 7,
+              "player": "tailorman",
+              "starttime": "2026-11-25 01:30:00.0"
+            },
+            "label": {
+              "en": "Mono-Blue Shape Anew · tailorman · Rank 7",
+              "zh": "纯蓝重塑形体 · tailorman · 第7名"
+            },
+            "order": 1,
+            "token": "deck:330a5039d66db83414c2"
+          }
+        ],
+        "order": 5,
+        "text": {
+          "en": "The third builds Shape Anew and [[card:Deep Space 9|Deep Space 9]] into Eldrazi Ramp. See the decklistdeck:330a5039d66db83414c2. [[card:Deduce|Deduce]], [[card:Depths of Desire|Depths of Desire]], and [[card:Volatile Fault|Volatile Fault]] supply artifact targets. [[card:Deep Space 9|Deep Space 9]] can be imprinted on [[card:Ugin's Labyrinth|Ugin's Labyrinth]], and hard-casting it in the late game is possible.",
+          "zh": "第三套是把[[card:Shape Anew|重塑形体]]和[[card:Deep Space 9|深空九号]]加入奥札奇Ramp体系。查看牌表deck:330a5039d66db83414c2。神器目标靠[[card:Deduce|常理推断]]、[[card:Depths of Desire|欲望深渊]]以及[[card:Volatile Fault|动荡断层]]提供。本身可以喂给[[card:Ugin's Labyrinth|乌金迷宫]]，后期生拍也不是完全不可能。"
+        }
+      },
+      {
+        "deck_links": [
+          {
+            "deck": {
+              "archetype_id": "necrodominance",
+              "deck_fingerprint_sha256": "d4a2cf5901aec519e5de3855ac92eaf3b2fccf798acb24c84bcf948fe12258a5",
+              "deck_id": "ca97a0a5aee817ec8f79",
+              "display_name": "Mono-Black Necrodominance",
+              "event_id": "12858975",
+              "final_rank": 6,
+              "player": "CarlosZ",
+              "starttime": "2026-11-25 17:00:00.0"
+            },
+            "label": {
+              "en": "Mono-Black Necrodominance · CarlosZ · Rank 6",
+              "zh": "纯黑死冥 · CarlosZ · 第6名"
+            },
+            "order": 1,
+            "token": "deck:ca97a0a5aee817ec8f79"
+          }
+        ],
+        "order": 6,
+        "text": {
+          "en": "Mono-Black Necrodominance made a Top 8 with three copies of [[card:Khan, Vengeful Heart|Khan, Vengeful Heart]]. See the decklistdeck:ca97a0a5aee817ec8f79. Khan can be cast from exile after being pitched to [[card:Soul Spike|Soul Spike]] or [[card:March of Wretched Sorrow|March of Wretched Sorrow]]. It also works with Necrodominance's exile effect, giving the deck another threat and source of value.",
+          "zh": "另外纯黑死冥加入三张[[card:Khan, Vengeful Heart|复仇之心可汗]]，取得一个八强。查看牌表deck:ca97a0a5aee817ec8f79。可汗可以从放逐区施放，因此被[[card:Soul Spike|灵魂穿刺]]、[[card:March of Wretched Sorrow|伤悲行进]]放逐之后可以用，死冥霸权的放逐效果同样也可以配合，是一个新维度的威胁和资源点。"
+        }
+      },
+      {
+        "deck_links": [
+          {
+            "deck": {
+              "archetype_id": "bant-landfall",
+              "deck_fingerprint_sha256": "b7f52854c337e217a9130d63828890529de07a126e8ab974f6aa0c9a1594efb4",
+              "deck_id": "85a81a3b24cdc6260f46",
+              "display_name": "Bant Landfall",
+              "event_id": "12859861",
+              "final_rank": 1,
+              "player": "ghostcherries_",
+              "starttime": "2026-11-27 16:00:00.0"
+            },
+            "label": {
+              "en": "Bant Landfall · ghostcherries_ · Rank 1",
+              "zh": "班特地落 · ghostcherries_ · 第1名"
+            },
+            "order": 1,
+            "token": "deck:85a81a3b24cdc6260f46"
+          }
+        ],
+        "order": 7,
+        "text": {
+          "en": "A Bant Landfall list with four copies of [[card:Avatar of Burgeoning Echoes|Avatar of Burgeoning Echoes]] won an event. See the decklistdeck:85a81a3b24cdc6260f46. It revisits the [[card:Quirion Ranger|Quirion Ranger]], [[card:Ashaya, Soul of the Wild|Ashaya, Soul of the Wild]], [[card:Springheart Nantuko|Springheart Nantuko]], and Nissa landfall engine built around replaying a Forest. The deck can generate a lot of landfall triggers. The Jace tokens can dig for pieces while the combo is coming together, then finish the game with their ultimate once it is running.",
+          "zh": "还有一套混蓝满编[[card:Avatar of Burgeoning Echoes|繁响化身]]的班特地落席卷一场。查看牌表deck:85a81a3b24cdc6260f46。是曾经出现过的[[card:Quirion Ranger|流浪汉]]、[[card:Ashaya, Soul of the Wild|艾莎娅]]，[[card:Springheart Nantuko|螳人]][[card:Nissa, Resurgent Animist|妮莎]]运土[[card:Forest|树林]]的组合技体系，套牌很容易有大量地落，造的杰斯token没达成组合技时可以抓牌找组件，达成组合技后开大斩杀。"
+        }
+      }
+    ],
+    "week": "2026-W48"
   }
 }

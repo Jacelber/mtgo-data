@@ -1,41 +1,363 @@
 {
-  "schema_version": "1.2.0",
-  "product": "mtgo-landing",
-  "format": "pauper",
-  "source": "mtgo",
-  "week": {
-    "id": "2026-W48",
-    "start": "2026-11-23",
-    "end": "2026-11-29"
-  },
-  "state": "ready",
-  "source_event_ids": [
-    "12858958",
-    "12858965",
-    "12858974",
-    "12859855",
-    "12859860",
-    "12859868",
-    "12859883"
-  ],
   "classifier": {
-    "digest": "8aeaedf5cb6117b100be467ea6dddf5792a626011a9112bd18d5d691ac8e58b6"
+    "digest": "05969c43916f1e8597914c0463b15846892b71d0bc97c2a39398ca0942124e1c"
   },
   "comparison": {
     "available": true,
     "unavailable_reason": null
   },
-  "thresholds": {
-    "environment_share": 0.03,
-    "share_move_pp": 5.0,
-    "exit_reference_share": 0.05,
-    "build_shift": 20,
-    "build_reference_minimum": 8
+  "data_files": {
+    "completeness": "weeks/2026-W48/completeness.json",
+    "environment_decks": "weeks/2026-W48/environment_decks.json",
+    "feature_decks": "weeks/2026-W48/feature_decks.json",
+    "range": "weeks/2026-W48/range.json"
   },
+  "environment": {
+    "other_classified": {
+      "current": {
+        "count": 30,
+        "denominator": 110,
+        "share": 0.2727
+      },
+      "current_top8": {
+        "count": 13,
+        "denominator": 56,
+        "share": 0.2321
+      },
+      "previous_four_weeks": {
+        "count": 167,
+        "denominator": 419,
+        "share": 0.3986
+      },
+      "previous_week": {
+        "count": 42,
+        "denominator": 99,
+        "share": 0.4242
+      }
+    },
+    "rows": [
+      {
+        "archetype_id": "dimir-faeries",
+        "current": {
+          "count": 17,
+          "denominator": 110,
+          "share": 0.1545
+        },
+        "current_top8": {
+          "count": 10,
+          "denominator": 56,
+          "share": 0.1786
+        },
+        "display_name": "Dimir Faeries",
+        "key_cards": [
+          {
+            "name": "Spellstutter Sprite"
+          },
+          {
+            "name": "Snuff Out"
+          }
+        ],
+        "previous_four_weeks": {
+          "count": 52,
+          "denominator": 419,
+          "share": 0.1241
+        },
+        "previous_week": {
+          "count": 11,
+          "denominator": 99,
+          "share": 0.1111
+        }
+      },
+      {
+        "archetype_id": "mono-blue-terror",
+        "current": {
+          "count": 15,
+          "denominator": 110,
+          "share": 0.1364
+        },
+        "current_top8": {
+          "count": 11,
+          "denominator": 56,
+          "share": 0.1964
+        },
+        "display_name": "Mono-Blue Terror",
+        "key_cards": [
+          {
+            "name": "Tolarian Terror"
+          },
+          {
+            "name": "Thought Scour"
+          }
+        ],
+        "previous_four_weeks": {
+          "count": 43,
+          "denominator": 419,
+          "share": 0.1026
+        },
+        "previous_week": {
+          "count": 12,
+          "denominator": 99,
+          "share": 0.1212
+        }
+      },
+      {
+        "archetype_id": "mono-red-madness",
+        "current": {
+          "count": 11,
+          "denominator": 110,
+          "share": 0.1
+        },
+        "current_top8": {
+          "count": 2,
+          "denominator": 56,
+          "share": 0.0357
+        },
+        "display_name": "Mono-Red Madness",
+        "key_cards": [
+          {
+            "name": "Grab the Prize"
+          },
+          {
+            "name": "Fiery Temper"
+          }
+        ],
+        "previous_four_weeks": {
+          "count": 66,
+          "denominator": 419,
+          "share": 0.1575
+        },
+        "previous_week": {
+          "count": 12,
+          "denominator": 99,
+          "share": 0.1212
+        }
+      },
+      {
+        "archetype_id": "mono-red-rally",
+        "current": {
+          "count": 9,
+          "denominator": 110,
+          "share": 0.0818
+        },
+        "current_top8": {
+          "count": 7,
+          "denominator": 56,
+          "share": 0.125
+        },
+        "display_name": "Mono-Red Rally",
+        "key_cards": [
+          {
+            "name": "Rally at the Hornburg"
+          },
+          {
+            "name": "Burning-Tree Emissary"
+          }
+        ],
+        "previous_four_weeks": {
+          "count": 6,
+          "denominator": 419,
+          "share": 0.0143
+        },
+        "previous_week": {
+          "count": 2,
+          "denominator": 99,
+          "share": 0.0202
+        }
+      },
+      {
+        "archetype_id": "grixis-affinity",
+        "current": {
+          "count": 8,
+          "denominator": 110,
+          "share": 0.0727
+        },
+        "current_top8": {
+          "count": 3,
+          "denominator": 56,
+          "share": 0.0536
+        },
+        "display_name": "Grixis Affinity",
+        "key_cards": [
+          {
+            "name": "Myr Enforcer"
+          },
+          {
+            "name": "Refurbished Familiar"
+          }
+        ],
+        "previous_four_weeks": {
+          "count": 19,
+          "denominator": 419,
+          "share": 0.0453
+        },
+        "previous_week": {
+          "count": 8,
+          "denominator": 99,
+          "share": 0.0808
+        }
+      },
+      {
+        "archetype_id": "orzhov-midrange",
+        "current": {
+          "count": 7,
+          "denominator": 110,
+          "share": 0.0636
+        },
+        "current_top8": {
+          "count": 4,
+          "denominator": 56,
+          "share": 0.0714
+        },
+        "display_name": "Orzhov Midrange",
+        "key_cards": [
+          {
+            "name": "Glint Hawk"
+          },
+          {
+            "name": "Refurbished Familiar"
+          }
+        ],
+        "previous_four_weeks": {
+          "count": 2,
+          "denominator": 419,
+          "share": 0.0048
+        },
+        "previous_week": {
+          "count": 2,
+          "denominator": 99,
+          "share": 0.0202
+        }
+      },
+      {
+        "archetype_id": "ruby-storm",
+        "current": {
+          "count": 5,
+          "denominator": 110,
+          "share": 0.0455
+        },
+        "current_top8": {
+          "count": 3,
+          "denominator": 56,
+          "share": 0.0536
+        },
+        "display_name": "Ruby Storm",
+        "key_cards": [
+          {
+            "name": "Goblin Anarchomancer"
+          },
+          {
+            "name": "Thornscape Familiar"
+          }
+        ],
+        "previous_four_weeks": {
+          "count": 45,
+          "denominator": 419,
+          "share": 0.1074
+        },
+        "previous_week": {
+          "count": 7,
+          "denominator": 99,
+          "share": 0.0707
+        }
+      },
+      {
+        "archetype_id": "dimir-control",
+        "current": {
+          "count": 4,
+          "denominator": 110,
+          "share": 0.0364
+        },
+        "current_top8": {
+          "count": 2,
+          "denominator": 56,
+          "share": 0.0357
+        },
+        "display_name": "Dimir Control",
+        "key_cards": [
+          {
+            "name": "Baleful Strix"
+          },
+          {
+            "name": "Counterspell"
+          }
+        ],
+        "previous_four_weeks": {
+          "count": 9,
+          "denominator": 419,
+          "share": 0.0215
+        },
+        "previous_week": {
+          "count": 2,
+          "denominator": 99,
+          "share": 0.0202
+        }
+      },
+      {
+        "archetype_id": "golgari-gardens",
+        "current": {
+          "count": 4,
+          "denominator": 110,
+          "share": 0.0364
+        },
+        "current_top8": {
+          "count": 1,
+          "denominator": 56,
+          "share": 0.0179
+        },
+        "display_name": "Golgari Gardens",
+        "key_cards": [
+          {
+            "name": "Khalni Garden"
+          },
+          {
+            "name": "Tithing Blade"
+          }
+        ],
+        "previous_four_weeks": {
+          "count": 10,
+          "denominator": 419,
+          "share": 0.0239
+        },
+        "previous_week": {
+          "count": 1,
+          "denominator": 99,
+          "share": 0.0101
+        }
+      }
+    ],
+    "threshold": 0.03,
+    "unknown": {
+      "current": {
+        "count": 0,
+        "denominator": 110,
+        "share": 0.0
+      },
+      "current_top8": {
+        "count": 0,
+        "denominator": 56,
+        "share": 0.0
+      },
+      "previous_four_weeks": {
+        "count": 0,
+        "denominator": 419,
+        "share": 0.0
+      },
+      "previous_week": {
+        "count": 0,
+        "denominator": 99,
+        "share": 0.0
+      }
+    }
+  },
+  "features": {
+    "items": [],
+    "week": "2026-W48"
+  },
+  "format": "pauper",
   "populations": {
     "current": {
-      "start": "2026-11-23",
       "end": "2026-11-29",
+      "event_count": 7,
       "event_ids": [
         "12858958",
         "12858965",
@@ -45,28 +367,13 @@
         "12859868",
         "12859883"
       ],
-      "event_count": 7,
       "high_score_count": 110,
+      "start": "2026-11-23",
       "top8_count": 56
     },
-    "previous_week": {
-      "start": "2026-11-16",
-      "end": "2026-11-22",
-      "event_ids": [
-        "12858128",
-        "12858135",
-        "12858922",
-        "12858927",
-        "12858935",
-        "12858950"
-      ],
-      "event_count": 6,
-      "high_score_count": 99,
-      "top8_count": 48
-    },
     "previous_four_weeks": {
-      "start": "2026-10-26",
       "end": "2026-11-22",
+      "event_count": 26,
       "event_ids": [
         "12857001",
         "12857008",
@@ -95,366 +402,31 @@
         "12858935",
         "12858950"
       ],
-      "event_count": 26,
       "high_score_count": 419,
+      "start": "2026-10-26",
       "top8_count": 208
-    }
-  },
-  "environment": {
-    "threshold": 0.03,
-    "rows": [
-      {
-        "archetype_id": "dimir-faeries",
-        "display_name": "Dimir Faeries",
-        "key_cards": [
-          {
-            "name": "Spellstutter Sprite"
-          },
-          {
-            "name": "Snuff Out"
-          }
-        ],
-        "current": {
-          "count": 17,
-          "denominator": 110,
-          "share": 0.1545
-        },
-        "previous_week": {
-          "count": 11,
-          "denominator": 99,
-          "share": 0.1111
-        },
-        "previous_four_weeks": {
-          "count": 52,
-          "denominator": 419,
-          "share": 0.1241
-        },
-        "current_top8": {
-          "count": 10,
-          "denominator": 56,
-          "share": 0.1786
-        }
-      },
-      {
-        "archetype_id": "mono-blue-terror",
-        "display_name": "Mono-Blue Terror",
-        "key_cards": [
-          {
-            "name": "Tolarian Terror"
-          },
-          {
-            "name": "Thought Scour"
-          }
-        ],
-        "current": {
-          "count": 15,
-          "denominator": 110,
-          "share": 0.1364
-        },
-        "previous_week": {
-          "count": 12,
-          "denominator": 99,
-          "share": 0.1212
-        },
-        "previous_four_weeks": {
-          "count": 43,
-          "denominator": 419,
-          "share": 0.1026
-        },
-        "current_top8": {
-          "count": 11,
-          "denominator": 56,
-          "share": 0.1964
-        }
-      },
-      {
-        "archetype_id": "mono-red-madness",
-        "display_name": "Mono-Red Madness",
-        "key_cards": [
-          {
-            "name": "Grab the Prize"
-          },
-          {
-            "name": "Fiery Temper"
-          }
-        ],
-        "current": {
-          "count": 11,
-          "denominator": 110,
-          "share": 0.1
-        },
-        "previous_week": {
-          "count": 12,
-          "denominator": 99,
-          "share": 0.1212
-        },
-        "previous_four_weeks": {
-          "count": 66,
-          "denominator": 419,
-          "share": 0.1575
-        },
-        "current_top8": {
-          "count": 2,
-          "denominator": 56,
-          "share": 0.0357
-        }
-      },
-      {
-        "archetype_id": "mono-red-rally",
-        "display_name": "Mono-Red Rally",
-        "key_cards": [
-          {
-            "name": "Rally at the Hornburg"
-          },
-          {
-            "name": "Burning-Tree Emissary"
-          }
-        ],
-        "current": {
-          "count": 9,
-          "denominator": 110,
-          "share": 0.0818
-        },
-        "previous_week": {
-          "count": 2,
-          "denominator": 99,
-          "share": 0.0202
-        },
-        "previous_four_weeks": {
-          "count": 6,
-          "denominator": 419,
-          "share": 0.0143
-        },
-        "current_top8": {
-          "count": 7,
-          "denominator": 56,
-          "share": 0.125
-        }
-      },
-      {
-        "archetype_id": "grixis-affinity",
-        "display_name": "Grixis Affinity",
-        "key_cards": [
-          {
-            "name": "Myr Enforcer"
-          },
-          {
-            "name": "Refurbished Familiar"
-          }
-        ],
-        "current": {
-          "count": 8,
-          "denominator": 110,
-          "share": 0.0727
-        },
-        "previous_week": {
-          "count": 8,
-          "denominator": 99,
-          "share": 0.0808
-        },
-        "previous_four_weeks": {
-          "count": 19,
-          "denominator": 419,
-          "share": 0.0453
-        },
-        "current_top8": {
-          "count": 3,
-          "denominator": 56,
-          "share": 0.0536
-        }
-      },
-      {
-        "archetype_id": "orzhov-midrange",
-        "display_name": "Orzhov Midrange",
-        "key_cards": [
-          {
-            "name": "Glint Hawk"
-          },
-          {
-            "name": "Refurbished Familiar"
-          }
-        ],
-        "current": {
-          "count": 7,
-          "denominator": 110,
-          "share": 0.0636
-        },
-        "previous_week": {
-          "count": 2,
-          "denominator": 99,
-          "share": 0.0202
-        },
-        "previous_four_weeks": {
-          "count": 2,
-          "denominator": 419,
-          "share": 0.0048
-        },
-        "current_top8": {
-          "count": 4,
-          "denominator": 56,
-          "share": 0.0714
-        }
-      },
-      {
-        "archetype_id": "ruby-storm",
-        "display_name": "Ruby Storm",
-        "key_cards": [
-          {
-            "name": "Goblin Anarchomancer"
-          },
-          {
-            "name": "Thornscape Familiar"
-          }
-        ],
-        "current": {
-          "count": 5,
-          "denominator": 110,
-          "share": 0.0455
-        },
-        "previous_week": {
-          "count": 7,
-          "denominator": 99,
-          "share": 0.0707
-        },
-        "previous_four_weeks": {
-          "count": 45,
-          "denominator": 419,
-          "share": 0.1074
-        },
-        "current_top8": {
-          "count": 3,
-          "denominator": 56,
-          "share": 0.0536
-        }
-      },
-      {
-        "archetype_id": "dimir-control",
-        "display_name": "Dimir Control",
-        "key_cards": [
-          {
-            "name": "Baleful Strix"
-          },
-          {
-            "name": "Counterspell"
-          }
-        ],
-        "current": {
-          "count": 4,
-          "denominator": 110,
-          "share": 0.0364
-        },
-        "previous_week": {
-          "count": 2,
-          "denominator": 99,
-          "share": 0.0202
-        },
-        "previous_four_weeks": {
-          "count": 9,
-          "denominator": 419,
-          "share": 0.0215
-        },
-        "current_top8": {
-          "count": 2,
-          "denominator": 56,
-          "share": 0.0357
-        }
-      },
-      {
-        "archetype_id": "golgari-gardens",
-        "display_name": "Golgari Gardens",
-        "key_cards": [
-          {
-            "name": "Khalni Garden"
-          },
-          {
-            "name": "Tithing Blade"
-          }
-        ],
-        "current": {
-          "count": 4,
-          "denominator": 110,
-          "share": 0.0364
-        },
-        "previous_week": {
-          "count": 1,
-          "denominator": 99,
-          "share": 0.0101
-        },
-        "previous_four_weeks": {
-          "count": 10,
-          "denominator": 419,
-          "share": 0.0239
-        },
-        "current_top8": {
-          "count": 1,
-          "denominator": 56,
-          "share": 0.0179
-        }
-      }
-    ],
-    "other_classified": {
-      "current": {
-        "count": 30,
-        "denominator": 110,
-        "share": 0.2727
-      },
-      "previous_week": {
-        "count": 42,
-        "denominator": 99,
-        "share": 0.4242
-      },
-      "previous_four_weeks": {
-        "count": 167,
-        "denominator": 419,
-        "share": 0.3986
-      },
-      "current_top8": {
-        "count": 13,
-        "denominator": 56,
-        "share": 0.2321
-      }
     },
-    "unknown": {
-      "current": {
-        "count": 0,
-        "denominator": 110,
-        "share": 0.0
-      },
-      "previous_week": {
-        "count": 0,
-        "denominator": 99,
-        "share": 0.0
-      },
-      "previous_four_weeks": {
-        "count": 0,
-        "denominator": 419,
-        "share": 0.0
-      },
-      "current_top8": {
-        "count": 0,
-        "denominator": 56,
-        "share": 0.0
-      }
+    "previous_week": {
+      "end": "2026-11-22",
+      "event_count": 6,
+      "event_ids": [
+        "12858128",
+        "12858135",
+        "12858922",
+        "12858927",
+        "12858935",
+        "12858950"
+      ],
+      "high_score_count": 99,
+      "start": "2026-11-16",
+      "top8_count": 48
     }
   },
-  "weekly_summary": {
-    "week": "2026-W48",
-    "items": [
-      {
-        "order": 1,
-        "text": {
-          "zh": "纯铁在这次禁牌表中没有调整。MO环境整体变化也不算太大，不过禁牌公告提到的疯魔套牌表现不佳，虽然高分占比还能有两位数但八强仅有两个。四周平均暂时还没有明显变化，属于波动范围内。",
-          "en": "Pauper had no changes in this banned and restricted announcement. The MTGO metagame was fairly steady, although Madness, which the announcement mentioned, had a weak week. It still had a double-digit share of high-scoring finishes but managed only two Top 8s. The four-week average has yet to move beyond its usual range."
-        },
-        "deck_links": []
-      }
-    ]
-  },
-  "features": {
-    "week": "2026-W48",
-    "items": []
-  },
+  "product": "mtgo-landing",
   "review_binding": {
+    "classifier_digest": "05969c43916f1e8597914c0463b15846892b71d0bc97c2a39398ca0942124e1c",
+    "machine_fact_digest": "d770b1e00c8ccd923fb8f3dba21aff5904ec2fb207c608ae217061716382d93e",
+    "pickup_document_digest": "8fe6b9b1afa57aad9b0f891a1376ad1c69e282022a073376a6de768f10b7f53e",
     "source_event_ids": [
       "12858958",
       "12858965",
@@ -464,16 +436,44 @@
       "12859868",
       "12859883"
     ],
-    "classifier_digest": "8aeaedf5cb6117b100be467ea6dddf5792a626011a9112bd18d5d691ac8e58b6",
-    "visual_metadata_digest": "61f0b5a0179b4fa0ea1b449e0f733ae95c3d2b32b551dc682d86f8733d012265",
-    "machine_fact_digest": "fddbd84f03f1e3b41a5953262fe84ffda2461e859c06725862381618473068b8",
-    "pickup_document_digest": "03e164319ccbce9fc3bd6e8a7aeccab0fde0f42c1e6ad7b229b5ea1f05c34af9",
-    "summary_fact_digest": "3bd0cf3771ee0f7eba250d082955aa79681b2ff107514f93e6faf881d53afbca"
+    "summary_fact_digest": "d8d385bde556186ba4a9acfacad96a008d856e68c2621135b05ebb01cd8b2fca",
+    "visual_metadata_digest": "baeeaee03a4f4e69280377e0cf50bf3a6cbb2e1b6bd8ffdbb755eb2a4d27a7f3"
   },
-  "data_files": {
-    "range": "weeks/2026-W48/range.json",
-    "completeness": "weeks/2026-W48/completeness.json",
-    "environment_decks": "weeks/2026-W48/environment_decks.json",
-    "feature_decks": "weeks/2026-W48/feature_decks.json"
+  "schema_version": "1.2.0",
+  "source": "mtgo",
+  "source_event_ids": [
+    "12858958",
+    "12858965",
+    "12858974",
+    "12859855",
+    "12859860",
+    "12859868",
+    "12859883"
+  ],
+  "state": "ready",
+  "thresholds": {
+    "build_reference_minimum": 8,
+    "build_shift": 20,
+    "environment_share": 0.03,
+    "exit_reference_share": 0.05,
+    "share_move_pp": 5.0
+  },
+  "week": {
+    "end": "2026-11-29",
+    "id": "2026-W48",
+    "start": "2026-11-23"
+  },
+  "weekly_summary": {
+    "items": [
+      {
+        "deck_links": [],
+        "order": 1,
+        "text": {
+          "en": "Pauper had no changes in this banned and restricted announcement. The MTGO metagame was fairly steady, although Madness, which the announcement mentioned, had a weak week. It still had a double-digit share of high-scoring finishes but managed only two Top 8s. The four-week average has yet to move beyond its usual range.",
+          "zh": "纯铁在这次禁牌表中没有调整。MO环境整体变化也不算太大，不过禁牌公告提到的疯魔套牌表现不佳，虽然高分占比还能有两位数但八强仅有两个。四周平均暂时还没有明显变化，属于波动范围内。"
+        }
+      }
+    ],
+    "week": "2026-W48"
   }
 }

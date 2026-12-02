@@ -39,15 +39,20 @@ function activeStatisticsSubtypes(parent) {
   ));
 }
 
+function statisticsExpandable(parent) {
+  const count = activeStatisticsSubtypes(parent).length;
+  return count >= 2 || (count > 0 && Number(parent.direct_members?.count) > 0);
+}
+
 function compositionAction(parent) {
   const subtypes = activeStatisticsSubtypes(parent);
-  if (subtypes.length === 1) {
+  if (subtypes.length === 1 && !parent.direct_members?.count) {
     return {
       kind: "detail",
       identity: `${parent.id}/${subtypes[0].id}`,
     };
   }
-  if (subtypes.length >= 2) {
+  if (subtypes.length >= 2 || (subtypes.length && parent.direct_members?.count)) {
     return {
       kind: "subtypes",
       parentId: parent.id,
@@ -398,9 +403,9 @@ async function landingView(request) {
 function statisticsGroups(archetypes) {
   return archetypes.map(parent => {
     const subtypes = activeStatisticsSubtypes(parent);
-    const expandable = subtypes.length >= 2;
+    const expandable = statisticsExpandable(parent);
     const open = expandable && state.statsExpanded.has(parent.id);
-    const directId = subtypes.length === 1
+    const directId = subtypes.length === 1 && !parent.direct_members?.count
       ? `${parent.id}/${subtypes[0].id}`
       : parent.id;
     return { parent, subtypes, expandable, open, directId };
@@ -419,7 +424,11 @@ function statsRows(groups) {
           data-responsive-key="stats-action:${escapeHtml(directId)}" aria-expanded="${state.detailIdentity === directId}"
           data-stats-parent="${escapeHtml(parent.id)}">
           ${parentIdentity}</button>`;
-    const rows = [statsRow(parent, parentName, "")];
+    const parentDetail = expandable && parent.direct_members?.count
+      ? `<button class="name-button" type="button" data-detail-identity="${escapeHtml(parent.id)}"
+          aria-expanded="${state.detailIdentity === parent.id}">${t("mobile.view_deck")}</button>`
+      : "";
+    const rows = [statsRow(parent, parentName + parentDetail, "")];
     if (state.detailIdentity === parent.id) rows.push(statsDetailRow(parent.id));
     else if (!expandable && state.detailIdentity === directId) rows.push(statsDetailRow(directId));
     if (open) {
@@ -524,7 +533,7 @@ async function statsView(request) {
     });
   return request.commit(() => {
     const archetypes = sortedArchetypes(range.archetypes);
-    const expandableIds = new Set(range.archetypes.filter(parent => activeStatisticsSubtypes(parent).length >= 2).map(parent => parent.id));
+    const expandableIds = new Set(range.archetypes.filter(statisticsExpandable).map(parent => parent.id));
     state.statsExpanded = new Set([...state.statsExpanded].filter(id => expandableIds.has(id)));
     const identityNames = new Map();
     const detailIdentities = new Set();

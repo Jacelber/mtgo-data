@@ -1,10 +1,10 @@
 {
   "schema_version": "1.1.0",
-  "construction_digest": "97d738291458d1a38c0b99440a1fd4a8abada1678b8f8a2ef04013df66cbe69c",
+  "construction_digest": "96c0977ebcc3845e8db402545ec489203546b55ccfc9532c07f40da3acebf686",
   "document_type": "top8_comparison_bases",
   "source": "mtgo",
   "format": "pauper",
-  "classifier_digest": "8aeaedf5cb6117b100be467ea6dddf5792a626011a9112bd18d5d691ac8e58b6",
+  "classifier_digest": "05969c43916f1e8597914c0463b15846892b71d0bc97c2a39398ca0942124e1c",
   "week": {
     "start": "2026-11-16",
     "end": "2026-11-22"
@@ -1405,12 +1405,12 @@
         "recent_change_reason": null
       }
     },
-    "elves": {
-      "identity_id": "elves",
-      "display_name": "Elves",
+    "elves/mono-green": {
+      "identity_id": "elves/mono-green",
+      "display_name": "Mono-Green Elves",
       "base_status": "available",
       "average_deck": {
-        "sample_size": 26,
+        "sample_size": 24,
         "medoid": {
           "player": "Shiib",
           "event_id": "12858922",
@@ -1507,7 +1507,7 @@
         "core": [
           {
             "name": "Forest",
-            "mean_qty": 10.7,
+            "mean_qty": 10.9,
             "rate": 1.0
           },
           {
@@ -1517,6 +1517,16 @@
           },
           {
             "name": "Lead the Stampede",
+            "mean_qty": 4.0,
+            "rate": 1.0
+          },
+          {
+            "name": "Masked Vandal",
+            "mean_qty": 4.0,
+            "rate": 1.0
+          },
+          {
+            "name": "Nyxborn Hydra",
             "mean_qty": 4.0,
             "rate": 1.0
           },
@@ -1536,44 +1546,34 @@
             "rate": 1.0
           },
           {
-            "name": "Masked Vandal",
-            "mean_qty": 3.8,
-            "rate": 1.0
-          },
-          {
             "name": "Timberwatch Elf",
             "mean_qty": 3.8,
             "rate": 1.0
           },
           {
-            "name": "Nyxborn Hydra",
-            "mean_qty": 3.7,
-            "rate": 0.923
-          },
-          {
             "name": "Avenging Hunter",
-            "mean_qty": 3.6,
+            "mean_qty": 3.7,
             "rate": 1.0
           },
           {
             "name": "Elvish Mystic",
-            "mean_qty": 3.0,
-            "rate": 0.885
+            "mean_qty": 3.2,
+            "rate": 0.958
           },
           {
             "name": "Fyndhorn Elves",
-            "mean_qty": 3.0,
-            "rate": 0.923
+            "mean_qty": 3.2,
+            "rate": 1.0
           },
           {
             "name": "Llanowar Elves",
-            "mean_qty": 2.1,
-            "rate": 0.885
+            "mean_qty": 2.3,
+            "rate": 0.958
           },
           {
             "name": "Sagu Wildling",
-            "mean_qty": 2.0,
-            "rate": 0.923
+            "mean_qty": 2.1,
+            "rate": 1.0
           },
           {
             "name": "Gingerbread Cabin",
@@ -1584,42 +1584,30 @@
         "flex": [
           {
             "name": "Land Grant",
-            "mean_qty": 1.5,
-            "rate": 0.654
-          },
-          {
-            "name": "Birchlore Rangers",
-            "mean_qty": 0.3,
-            "rate": 0.077
+            "mean_qty": 1.2,
+            "rate": 0.625
           },
           {
             "name": "Gigantosaurus",
             "mean_qty": 0.3,
-            "rate": 0.308
-          },
-          {
-            "name": "Rift Sower",
-            "mean_qty": 0.3,
-            "rate": 0.077
-          },
-          {
-            "name": "Arbor Elf",
-            "mean_qty": 0.2,
-            "rate": 0.077
-          },
-          {
-            "name": "Jaspera Sentinel",
-            "mean_qty": 0.2,
-            "rate": 0.077
-          },
-          {
-            "name": "Pegasus Guardian",
-            "mean_qty": 0.2,
-            "rate": 0.077
+            "rate": 0.333
           }
         ],
-        "recent_change": 10,
+        "recent_change": 2,
         "recent_change_reason": null
+      }
+    },
+    "elves/selesnya": {
+      "identity_id": "elves/selesnya",
+      "display_name": "Selesnya Elves",
+      "base_status": "unavailable",
+      "average_deck": {
+        "sample_size": 0,
+        "medoid": null,
+        "core": [],
+        "flex": [],
+        "recent_change": null,
+        "recent_change_reason": "nobase"
       }
     },
     "esper-affinity": {
@@ -2517,9 +2505,9 @@
         "recent_change_reason": "nobase"
       }
     },
-    "inside-out": {
-      "identity_id": "inside-out",
-      "display_name": "Inside Out",
+    "inside-out/boros": {
+      "identity_id": "inside-out/boros",
+      "display_name": "Boros Inside Out",
       "base_status": "available",
       "average_deck": {
         "sample_size": 11,

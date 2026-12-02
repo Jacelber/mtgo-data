@@ -25,6 +25,7 @@ from ..classifier import (
     RuleMatch,
     classifier_digest,
     color_diagnostics_payload,
+    identity_review_payload,
     classify_deck,
 )
 from ..classifier_cards import classifier_card_name, with_rule_facts
@@ -208,6 +209,7 @@ def _classification_record(
         "priority_tie": result.priority_tie,
         "errors": list(result.errors),
         "unknown_deck": unknown_deck,
+        **({"identity_review": identity_review_payload(result)} if result.identity_diagnostics else {}),
         **({"color_diagnostics": color_diagnostics_payload(result)}
            if result.status == "unknown" and result.color_diagnostics else {}),
     }
@@ -336,7 +338,9 @@ def build_classification_overlay(
             assert result.archetype_id is not None
             parents[result.archetype_id] += 1
             if result.subtype_id is None:
-                if result.archetype_id in subtype_parents:
+                if result.archetype_id in subtype_parents and not any(
+                    p.id == result.archetype_id and p.allow_parent_members for p in rule_set.archetypes
+                ):
                     residual_subtype_violations += 1
             else:
                 subtypes[f"{result.archetype_id}/{result.subtype_id}"] += 1

@@ -6,7 +6,7 @@ from collections.abc import Mapping
 from dataclasses import asdict, dataclass, replace
 from hashlib import sha256
 import json
-from typing import Any, Literal
+from typing import Any, Literal, cast
 
 from .classifier_features import SemanticFeatureError, augment_semantic_counts
 from .deck import count_card, deck_to_counts
@@ -29,7 +29,7 @@ ConflictKind = Literal["parent_archetype", "subtype"]
 
 # Bump this only when classifier evaluation semantics change.  Rule and
 # semantic-feature changes are independently included in each rule digest.
-CLASSIFIER_ENGINE_VERSION = "1.2.4"
+CLASSIFIER_ENGINE_VERSION = "1.3.0"
 NO_SIDEBOARD_REASON = "deck_data:60_main_without_sideboard"
 
 
@@ -80,6 +80,11 @@ def classifier_digest(rules: RuleSet) -> str:
             item['subtypes'] = [asdict(s) for s in sorted(parent.subtypes, key=lambda s: s.id)]
             source_parents.append(item)
         subject['recognition_archetypes'] = canonical(source_parents)
+    if rules.color_policy:
+        from .color_policy import context_for
+        context = context_for(rules)
+        subject['color_identity_policy'] = context.subject()
+        subject['recognition_digest'] = classifier_digest(context.base)
     encoded = json.dumps(
         subject,
         ensure_ascii=False,
@@ -128,6 +133,7 @@ class ClassificationResult:
     priority_tie: bool
     errors: tuple[str, ...] = ()
     color_diagnostics: tuple[tuple[str, DeckColors], ...] = ()
+    identity_diagnostics: dict[str, Any] | None = None
 
 
 def _condition_evidence(
@@ -324,7 +330,7 @@ def evaluate_matches(
     rule_set: RuleSet, main_counts: Mapping[str, int], side_counts: Mapping[str, int]
 ) -> tuple[RuleMatch, ...]:
     """Return every successful inherited rule in deterministic priority order."""
-    if rule_set.identity_policy:
+    if rule_set.identity_policy or rule_set.color_policy:
         return classify_counts(rule_set, main_counts, side_counts).matched_rules
     return _evaluate(rule_set, main_counts, side_counts)[0]
 
@@ -367,12 +373,17 @@ def classify_counts(
     side_counts: Mapping[str, int],
 ) -> ClassificationResult:
     """Classify through the explicitly configured family identity policy."""
+    if rule_set.color_policy:
+        from .color_policy import context_for
+        context = context_for(rule_set)
+        base = classify_counts(context.base, main_counts, side_counts)
+        return cast(ClassificationResult, context.resolve(base, main_counts, side_counts))
     if rule_set.identity_policy:
         from .legacy_policy import classify
         errors = _count_errors('main', main_counts) + _count_errors('side', side_counts)
         if errors:
             return _invalid_result(*dict.fromkeys(errors))
-        return classify(rule_set, main_counts, side_counts)
+        return cast(ClassificationResult, classify(rule_set, main_counts, side_counts))
     return _classify_counts(rule_set, main_counts, side_counts)
 
 
@@ -531,3 +542,20 @@ def color_diagnostics_payload(result: ClassificationResult) -> list[dict[str, An
         }
         for parent, colors in result.color_diagnostics
     ]
+
+
+def identity_review_payload(result: ClassificationResult) -> dict[str, Any]:
+    """Compact internal evidence; never used as a public name or indicator."""
+    evidence = result.identity_diagnostics
+    if not evidence:
+        return {}
+    observation = evidence['observation']
+    return {
+        'colors': observation['colors'],
+        'internal_colors': observation['internal_colors'],
+        'source_colors': observation['source_colors'],
+        'policy': evidence['policy'],
+        'review_checks': evidence['review_checks'],
+        'missing': observation['missing'],
+        'unresolved': observation['unresolved'],
+    }

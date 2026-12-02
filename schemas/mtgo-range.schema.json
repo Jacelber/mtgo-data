@@ -32,6 +32,15 @@
           "conversion": {"type": ["number", "null"], "minimum": 0, "maximum": 1},
           "avg_points_per_round": {"type": "number", "minimum": 0, "maximum": 3},
           "avg_deviation": {"type": ["number", "null"], "minimum": 0},
+          "direct_members": {
+            "type": "object", "additionalProperties": false,
+            "required": ["count", "high_score_count", "top8_count"],
+            "properties": {
+              "count": {"type": "integer", "minimum": 0},
+              "high_score_count": {"type": "integer", "minimum": 0},
+              "top8_count": {"type": "integer", "minimum": 0}
+            }
+          },
           "subtypes": {
             "type": "array",
             "items": {"$ref": "#/$defs/subtypeStatistics"}

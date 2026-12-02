@@ -1475,6 +1475,15 @@ under the approved no-residual policy. The generator must not silently omit the
 deck, attribute it to another subtype, or invent an `Other` or `Unspecified`
 subtype.
 
+The explicitly approved Legacy Elves exception also permits direct parent members
+(`subtype_id: null`), without inventing a Mono-Green or residual subtype. Its
+parent total includes those members and every maintained child. `direct_members`
+records the parent-only population separately for conservation; direct members
+plus children, rather than children alone, must reproduce parent totals. The
+matchup hierarchy retains an archetype leaf alongside its subtype leaves, so
+collapsed and expanded parent cells include every match. That leaf is not a
+new subtype or public color label. Other families retain the no-residual rule.
+
 Unknown archetypes remain governed by section 11.3. A subtype is never treated
 as an unrelated parent archetype.
 

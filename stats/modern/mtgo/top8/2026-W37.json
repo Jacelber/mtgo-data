@@ -1,10 +1,10 @@
 {
   "schema_version": "1.1.0",
-  "construction_digest": "97d738291458d1a38c0b99440a1fd4a8abada1678b8f8a2ef04013df66cbe69c",
+  "construction_digest": "96c0977ebcc3845e8db402545ec489203546b55ccfc9532c07f40da3acebf686",
   "document_type": "top8_week",
   "source": "mtgo",
   "format": "modern",
-  "classifier_digest": "67b04a908f822b6ec70f19d7c7428670536fa7801b45fffffa6404b6ccfd5c1b",
+  "classifier_digest": "a254e9139cb338d005be57d3c374b27b5b872d4ecd13c16485e365301f3fb29a",
   "week": {
     "start": "2026-09-07",
     "end": "2026-09-13"
@@ -21,11 +21,11 @@
           "rank": 1,
           "deck_status": "available",
           "identity": {
-            "identity_id": "boros-land-destruction",
+            "identity_id": "boros-land-destruction/boros",
             "parent_id": "boros-land-destruction",
-            "subtype_id": null,
+            "subtype_id": "boros",
             "display_name": "Boros Ponza",
-            "detail_id": "boros-land-destruction"
+            "detail_id": "boros-land-destruction/boros"
           },
           "exact_deck": {
             "player": "renatoaraujo",
@@ -141,7 +141,7 @@
                 "qty": 2
               }
             ],
-            "deviation": 7,
+            "deviation": 6,
             "deviation_diff": {
               "fewer": [
                 {
@@ -155,14 +155,14 @@
                   "typical_qty": 3.6
                 },
                 {
-                  "name": "Avengers Disassembled",
-                  "deck_qty": 3,
-                  "typical_qty": 3.0
-                },
-                {
                   "name": "The Legend of Roku",
                   "deck_qty": 1,
                   "typical_qty": 1.0
+                },
+                {
+                  "name": "Avengers Disassembled",
+                  "deck_qty": 3,
+                  "typical_qty": 3.0
                 },
                 {
                   "name": "Mountain",
@@ -179,7 +179,7 @@
                 {
                   "name": "Sunken Citadel",
                   "deck_qty": 4,
-                  "typical_qty": 3.2
+                  "typical_qty": 3.3
                 },
                 {
                   "name": "Castle Ardenvale",
@@ -202,24 +202,24 @@
                   "typical_qty": 3.9
                 },
                 {
-                  "name": "Sacred Foundry",
-                  "deck_qty": 3,
-                  "typical_qty": 2.9
-                },
-                {
                   "name": "Field of Ruin",
                   "deck_qty": 4,
                   "typical_qty": 4.0
+                },
+                {
+                  "name": "Sacred Foundry",
+                  "deck_qty": 3,
+                  "typical_qty": 3.0
                 }
               ]
             }
           },
           "comparison": {
-            "identity_id": "boros-land-destruction",
+            "identity_id": "boros-land-destruction/boros",
             "base_period": "4w",
             "base_period_end": "2026-09-13",
             "base_status": "available",
-            "average_deck_ref": "2026-W37-bases.json#identity/boros-land-destruction"
+            "average_deck_ref": "2026-W37-bases.json#identity/boros-land-destruction/boros"
           }
         },
         {
@@ -645,12 +645,12 @@
                   "typical_qty": 1.2
                 },
                 {
-                  "name": "Watery Grave",
+                  "name": "Swamp",
                   "deck_qty": 1,
                   "typical_qty": 1.0
                 },
                 {
-                  "name": "Swamp",
+                  "name": "Watery Grave",
                   "deck_qty": 1,
                   "typical_qty": 1.0
                 }
@@ -687,14 +687,14 @@
                   "typical_qty": 1.9
                 },
                 {
+                  "name": "Quantum Riddler",
+                  "deck_qty": 4,
+                  "typical_qty": 3.9
+                },
+                {
                   "name": "Teferi, Time Raveler",
                   "deck_qty": 2,
                   "typical_qty": 1.9
-                },
-                {
-                  "name": "Fatal Push",
-                  "deck_qty": 4,
-                  "typical_qty": 3.9
                 }
               ]
             }
@@ -2261,12 +2261,12 @@
                   "typical_qty": 1.2
                 },
                 {
-                  "name": "Watery Grave",
+                  "name": "Swamp",
                   "deck_qty": 1,
                   "typical_qty": 1.0
                 },
                 {
-                  "name": "Swamp",
+                  "name": "Watery Grave",
                   "deck_qty": 1,
                   "typical_qty": 1.0
                 }
@@ -2303,14 +2303,14 @@
                   "typical_qty": 1.9
                 },
                 {
+                  "name": "Quantum Riddler",
+                  "deck_qty": 4,
+                  "typical_qty": 3.9
+                },
+                {
                   "name": "Teferi, Time Raveler",
                   "deck_qty": 2,
                   "typical_qty": 1.9
-                },
-                {
-                  "name": "Fatal Push",
-                  "deck_qty": 4,
-                  "typical_qty": 3.9
                 }
               ]
             }
@@ -4053,65 +4053,55 @@
                 "qty": 4
               }
             ],
-            "deviation": 13,
+            "deviation": 9,
             "deviation_diff": {
               "fewer": [
                 {
-                  "name": "Striped Riverwinder",
+                  "name": "Brazen Borrower",
                   "deck_qty": 0,
-                  "typical_qty": 2.5
+                  "typical_qty": 1.1
+                },
+                {
+                  "name": "Formidable Speaker",
+                  "deck_qty": 0,
+                  "typical_qty": 1.0
                 },
                 {
                   "name": "Waker of Waves",
                   "deck_qty": 0,
-                  "typical_qty": 1.7
+                  "typical_qty": 0.9
                 },
                 {
-                  "name": "Temple Garden",
+                  "name": "Flooded Grove",
                   "deck_qty": 0,
-                  "typical_qty": 0.8
+                  "typical_qty": 0.5
                 },
                 {
-                  "name": "Valakut Awakening",
+                  "name": "Quantum Riddler",
                   "deck_qty": 0,
-                  "typical_qty": 0.8
+                  "typical_qty": 0.4
                 },
                 {
-                  "name": "Sacred Foundry",
-                  "deck_qty": 0,
-                  "typical_qty": 0.7
-                },
-                {
-                  "name": "Brazen Borrower",
+                  "name": "Mountain",
                   "deck_qty": 0,
                   "typical_qty": 0.2
                 },
                 {
-                  "name": "Formidable Speaker",
+                  "name": "Striped Riverwinder",
                   "deck_qty": 0,
                   "typical_qty": 0.2
                 },
                 {
                   "name": "Breeding Pool",
                   "deck_qty": 1,
-                  "typical_qty": 1.0
+                  "typical_qty": 1.1
                 }
               ],
               "more": [
                 {
                   "name": "Curator of Mysteries",
                   "deck_qty": 4,
-                  "typical_qty": 0.4
-                },
-                {
-                  "name": "Boseiju, Who Endures",
-                  "deck_qty": 1,
-                  "typical_qty": 0.0
-                },
-                {
-                  "name": "Oliphaunt",
-                  "deck_qty": 4,
-                  "typical_qty": 3.0
+                  "typical_qty": 1.5
                 },
                 {
                   "name": "Otawara, Soaring City",
@@ -4119,24 +4109,34 @@
                   "typical_qty": 0.0
                 },
                 {
-                  "name": "Mistrise Village",
+                  "name": "Boseiju, Who Endures",
                   "deck_qty": 1,
-                  "typical_qty": 0.2
+                  "typical_qty": 0.4
                 },
                 {
                   "name": "Colossal Skyturtle",
+                  "deck_qty": 1,
+                  "typical_qty": 0.5
+                },
+                {
+                  "name": "Oliphaunt",
+                  "deck_qty": 4,
+                  "typical_qty": 3.6
+                },
+                {
+                  "name": "Mistrise Village",
+                  "deck_qty": 1,
+                  "typical_qty": 0.8
+                },
+                {
+                  "name": "Island",
                   "deck_qty": 1,
                   "typical_qty": 0.9
                 },
                 {
                   "name": "Street Wraith",
                   "deck_qty": 4,
-                  "typical_qty": 4.0
-                },
-                {
-                  "name": "Island",
-                  "deck_qty": 1,
-                  "typical_qty": 1.0
+                  "typical_qty": 3.9
                 }
               ]
             }
@@ -6039,46 +6039,46 @@
                 "qty": 1
               }
             ],
-            "deviation": 15,
+            "deviation": 11,
             "deviation_diff": {
               "fewer": [
                 {
-                  "name": "Striped Riverwinder",
+                  "name": "Brazen Borrower",
                   "deck_qty": 0,
-                  "typical_qty": 2.5
+                  "typical_qty": 1.1
+                },
+                {
+                  "name": "Formidable Speaker",
+                  "deck_qty": 0,
+                  "typical_qty": 1.0
                 },
                 {
                   "name": "Waker of Waves",
                   "deck_qty": 0,
-                  "typical_qty": 1.7
+                  "typical_qty": 0.9
+                },
+                {
+                  "name": "Mistrise Village",
+                  "deck_qty": 0,
+                  "typical_qty": 0.8
+                },
+                {
+                  "name": "Oliphaunt",
+                  "deck_qty": 3,
+                  "typical_qty": 3.6
                 },
                 {
                   "name": "Colossal Skyturtle",
                   "deck_qty": 0,
-                  "typical_qty": 0.9
+                  "typical_qty": 0.5
                 },
                 {
-                  "name": "Temple Garden",
+                  "name": "Flooded Grove",
                   "deck_qty": 0,
-                  "typical_qty": 0.8
+                  "typical_qty": 0.5
                 },
                 {
-                  "name": "Valakut Awakening",
-                  "deck_qty": 0,
-                  "typical_qty": 0.8
-                },
-                {
-                  "name": "Sacred Foundry",
-                  "deck_qty": 0,
-                  "typical_qty": 0.7
-                },
-                {
-                  "name": "Brazen Borrower",
-                  "deck_qty": 0,
-                  "typical_qty": 0.2
-                },
-                {
-                  "name": "Formidable Speaker",
+                  "name": "Striped Riverwinder",
                   "deck_qty": 0,
                   "typical_qty": 0.2
                 }
@@ -6087,42 +6087,42 @@
                 {
                   "name": "Quantum Riddler",
                   "deck_qty": 3,
-                  "typical_qty": 0.0
-                },
-                {
-                  "name": "Curator of Mysteries",
-                  "deck_qty": 2,
                   "typical_qty": 0.4
-                },
-                {
-                  "name": "Boseiju, Who Endures",
-                  "deck_qty": 1,
-                  "typical_qty": 0.0
-                },
-                {
-                  "name": "Mountain",
-                  "deck_qty": 1,
-                  "typical_qty": 0.0
-                },
-                {
-                  "name": "Sink into Stupor",
-                  "deck_qty": 2,
-                  "typical_qty": 1.0
                 },
                 {
                   "name": "Hedge Maze",
                   "deck_qty": 2,
-                  "typical_qty": 1.0
+                  "typical_qty": 1.1
                 },
                 {
-                  "name": "Street Wraith",
-                  "deck_qty": 4,
-                  "typical_qty": 4.0
+                  "name": "Sink into Stupor",
+                  "deck_qty": 2,
+                  "typical_qty": 1.1
+                },
+                {
+                  "name": "Mountain",
+                  "deck_qty": 1,
+                  "typical_qty": 0.2
+                },
+                {
+                  "name": "Boseiju, Who Endures",
+                  "deck_qty": 1,
+                  "typical_qty": 0.4
+                },
+                {
+                  "name": "Curator of Mysteries",
+                  "deck_qty": 2,
+                  "typical_qty": 1.5
                 },
                 {
                   "name": "Island",
                   "deck_qty": 1,
-                  "typical_qty": 1.0
+                  "typical_qty": 0.9
+                },
+                {
+                  "name": "Street Wraith",
+                  "deck_qty": 4,
+                  "typical_qty": 3.9
                 }
               ]
             }
@@ -7016,12 +7016,12 @@
                   "typical_qty": 1.2
                 },
                 {
-                  "name": "Watery Grave",
+                  "name": "Swamp",
                   "deck_qty": 1,
                   "typical_qty": 1.0
                 },
                 {
-                  "name": "Swamp",
+                  "name": "Watery Grave",
                   "deck_qty": 1,
                   "typical_qty": 1.0
                 }
@@ -7058,14 +7058,14 @@
                   "typical_qty": 1.9
                 },
                 {
+                  "name": "Quantum Riddler",
+                  "deck_qty": 4,
+                  "typical_qty": 3.9
+                },
+                {
                   "name": "Teferi, Time Raveler",
                   "deck_qty": 2,
                   "typical_qty": 1.9
-                },
-                {
-                  "name": "Fatal Push",
-                  "deck_qty": 4,
-                  "typical_qty": 3.9
                 }
               ]
             }
@@ -7610,7 +7610,7 @@
             "identity_id": "five-color-elementals",
             "parent_id": "five-color-elementals",
             "subtype_id": null,
-            "display_name": "Five-Color Elementals",
+            "display_name": "5-Color Elementals",
             "detail_id": "five-color-elementals"
           },
           "exact_deck": {
@@ -7855,11 +7855,11 @@
           "rank": 3,
           "deck_status": "available",
           "identity": {
-            "identity_id": "boros-land-destruction",
+            "identity_id": "boros-land-destruction/boros",
             "parent_id": "boros-land-destruction",
-            "subtype_id": null,
+            "subtype_id": "boros",
             "display_name": "Boros Ponza",
-            "detail_id": "boros-land-destruction"
+            "detail_id": "boros-land-destruction/boros"
           },
           "exact_deck": {
             "player": "Reiam",
@@ -7975,7 +7975,7 @@
                 "qty": 2
               }
             ],
-            "deviation": 7,
+            "deviation": 6,
             "deviation_diff": {
               "fewer": [
                 {
@@ -7989,14 +7989,14 @@
                   "typical_qty": 3.6
                 },
                 {
-                  "name": "Avengers Disassembled",
-                  "deck_qty": 3,
-                  "typical_qty": 3.0
-                },
-                {
                   "name": "The Legend of Roku",
                   "deck_qty": 1,
                   "typical_qty": 1.0
+                },
+                {
+                  "name": "Avengers Disassembled",
+                  "deck_qty": 3,
+                  "typical_qty": 3.0
                 },
                 {
                   "name": "Mountain",
@@ -8013,7 +8013,7 @@
                 {
                   "name": "Sunken Citadel",
                   "deck_qty": 4,
-                  "typical_qty": 3.2
+                  "typical_qty": 3.3
                 },
                 {
                   "name": "Castle Ardenvale",
@@ -8036,24 +8036,24 @@
                   "typical_qty": 3.9
                 },
                 {
-                  "name": "Sacred Foundry",
-                  "deck_qty": 3,
-                  "typical_qty": 2.9
-                },
-                {
                   "name": "Field of Ruin",
                   "deck_qty": 4,
                   "typical_qty": 4.0
+                },
+                {
+                  "name": "Sacred Foundry",
+                  "deck_qty": 3,
+                  "typical_qty": 3.0
                 }
               ]
             }
           },
           "comparison": {
-            "identity_id": "boros-land-destruction",
+            "identity_id": "boros-land-destruction/boros",
             "base_period": "4w",
             "base_period_end": "2026-09-13",
             "base_status": "available",
-            "average_deck_ref": "2026-W37-bases.json#identity/boros-land-destruction"
+            "average_deck_ref": "2026-W37-bases.json#identity/boros-land-destruction/boros"
           }
         },
         {
@@ -8215,12 +8215,12 @@
                   "typical_qty": 1.2
                 },
                 {
-                  "name": "Watery Grave",
+                  "name": "Swamp",
                   "deck_qty": 1,
                   "typical_qty": 1.0
                 },
                 {
-                  "name": "Swamp",
+                  "name": "Watery Grave",
                   "deck_qty": 1,
                   "typical_qty": 1.0
                 }
@@ -8257,14 +8257,14 @@
                   "typical_qty": 1.9
                 },
                 {
+                  "name": "Quantum Riddler",
+                  "deck_qty": 4,
+                  "typical_qty": 3.9
+                },
+                {
                   "name": "Teferi, Time Raveler",
                   "deck_qty": 2,
                   "typical_qty": 1.9
-                },
-                {
-                  "name": "Fatal Push",
-                  "deck_qty": 4,
-                  "typical_qty": 3.9
                 }
               ]
             }
@@ -9364,12 +9364,12 @@
                   "typical_qty": 1.2
                 },
                 {
-                  "name": "Watery Grave",
+                  "name": "Swamp",
                   "deck_qty": 1,
                   "typical_qty": 1.0
                 },
                 {
-                  "name": "Swamp",
+                  "name": "Watery Grave",
                   "deck_qty": 1,
                   "typical_qty": 1.0
                 }
@@ -9406,14 +9406,14 @@
                   "typical_qty": 1.9
                 },
                 {
+                  "name": "Quantum Riddler",
+                  "deck_qty": 4,
+                  "typical_qty": 3.9
+                },
+                {
                   "name": "Teferi, Time Raveler",
                   "deck_qty": 2,
                   "typical_qty": 1.9
-                },
-                {
-                  "name": "Fatal Push",
-                  "deck_qty": 4,
-                  "typical_qty": 3.9
                 }
               ]
             }
@@ -10430,11 +10430,11 @@
           "rank": 6,
           "deck_status": "available",
           "identity": {
-            "identity_id": "boros-land-destruction",
+            "identity_id": "boros-land-destruction/boros",
             "parent_id": "boros-land-destruction",
-            "subtype_id": null,
+            "subtype_id": "boros",
             "display_name": "Boros Ponza",
-            "detail_id": "boros-land-destruction"
+            "detail_id": "boros-land-destruction/boros"
           },
           "exact_deck": {
             "player": "LucasG1ggs",
@@ -10550,7 +10550,7 @@
                 "qty": 2
               }
             ],
-            "deviation": 7,
+            "deviation": 6,
             "deviation_diff": {
               "fewer": [
                 {
@@ -10564,14 +10564,14 @@
                   "typical_qty": 3.6
                 },
                 {
-                  "name": "Avengers Disassembled",
-                  "deck_qty": 3,
-                  "typical_qty": 3.0
-                },
-                {
                   "name": "The Legend of Roku",
                   "deck_qty": 1,
                   "typical_qty": 1.0
+                },
+                {
+                  "name": "Avengers Disassembled",
+                  "deck_qty": 3,
+                  "typical_qty": 3.0
                 },
                 {
                   "name": "Mountain",
@@ -10588,7 +10588,7 @@
                 {
                   "name": "Sunken Citadel",
                   "deck_qty": 4,
-                  "typical_qty": 3.2
+                  "typical_qty": 3.3
                 },
                 {
                   "name": "Castle Ardenvale",
@@ -10611,24 +10611,24 @@
                   "typical_qty": 3.9
                 },
                 {
-                  "name": "Sacred Foundry",
-                  "deck_qty": 3,
-                  "typical_qty": 2.9
-                },
-                {
                   "name": "Field of Ruin",
                   "deck_qty": 4,
                   "typical_qty": 4.0
+                },
+                {
+                  "name": "Sacred Foundry",
+                  "deck_qty": 3,
+                  "typical_qty": 3.0
                 }
               ]
             }
           },
           "comparison": {
-            "identity_id": "boros-land-destruction",
+            "identity_id": "boros-land-destruction/boros",
             "base_period": "4w",
             "base_period_end": "2026-09-13",
             "base_status": "available",
-            "average_deck_ref": "2026-W37-bases.json#identity/boros-land-destruction"
+            "average_deck_ref": "2026-W37-bases.json#identity/boros-land-destruction/boros"
           }
         },
         {
@@ -12464,12 +12464,12 @@
                   "typical_qty": 1.2
                 },
                 {
-                  "name": "Watery Grave",
+                  "name": "Swamp",
                   "deck_qty": 1,
                   "typical_qty": 1.0
                 },
                 {
-                  "name": "Swamp",
+                  "name": "Watery Grave",
                   "deck_qty": 1,
                   "typical_qty": 1.0
                 }
@@ -12506,14 +12506,14 @@
                   "typical_qty": 1.9
                 },
                 {
+                  "name": "Quantum Riddler",
+                  "deck_qty": 4,
+                  "typical_qty": 3.9
+                },
+                {
                   "name": "Teferi, Time Raveler",
                   "deck_qty": 2,
                   "typical_qty": 1.9
-                },
-                {
-                  "name": "Fatal Push",
-                  "deck_qty": 4,
-                  "typical_qty": 3.9
                 }
               ]
             }
@@ -13450,12 +13450,12 @@
                   "typical_qty": 0.3
                 },
                 {
-                  "name": "Watery Grave",
+                  "name": "Swamp",
                   "deck_qty": 1,
                   "typical_qty": 1.0
                 },
                 {
-                  "name": "Swamp",
+                  "name": "Watery Grave",
                   "deck_qty": 1,
                   "typical_qty": 1.0
                 }
@@ -13492,14 +13492,14 @@
                   "typical_qty": 1.9
                 },
                 {
+                  "name": "Quantum Riddler",
+                  "deck_qty": 4,
+                  "typical_qty": 3.9
+                },
+                {
                   "name": "Teferi, Time Raveler",
                   "deck_qty": 2,
                   "typical_qty": 1.9
-                },
-                {
-                  "name": "Fatal Push",
-                  "deck_qty": 4,
-                  "typical_qty": 3.9
                 }
               ]
             }
@@ -13732,11 +13732,11 @@
           "rank": 5,
           "deck_status": "available",
           "identity": {
-            "identity_id": "boros-land-destruction",
+            "identity_id": "boros-land-destruction/boros",
             "parent_id": "boros-land-destruction",
-            "subtype_id": null,
+            "subtype_id": "boros",
             "display_name": "Boros Ponza",
-            "detail_id": "boros-land-destruction"
+            "detail_id": "boros-land-destruction/boros"
           },
           "exact_deck": {
             "player": "Martin_Dominguez",
@@ -13856,7 +13856,7 @@
                 "qty": 2
               }
             ],
-            "deviation": 6,
+            "deviation": 5,
             "deviation_diff": {
               "fewer": [
                 {
@@ -13870,14 +13870,14 @@
                   "typical_qty": 3.6
                 },
                 {
-                  "name": "Avengers Disassembled",
-                  "deck_qty": 3,
-                  "typical_qty": 3.0
-                },
-                {
                   "name": "The Legend of Roku",
                   "deck_qty": 1,
                   "typical_qty": 1.0
+                },
+                {
+                  "name": "Avengers Disassembled",
+                  "deck_qty": 3,
+                  "typical_qty": 3.0
                 },
                 {
                   "name": "Mountain",
@@ -13894,7 +13894,7 @@
                 {
                   "name": "Sunken Citadel",
                   "deck_qty": 4,
-                  "typical_qty": 3.2
+                  "typical_qty": 3.3
                 },
                 {
                   "name": "Castle Ardenvale",
@@ -13917,24 +13917,24 @@
                   "typical_qty": 3.9
                 },
                 {
-                  "name": "Sacred Foundry",
-                  "deck_qty": 3,
-                  "typical_qty": 2.9
-                },
-                {
                   "name": "Field of Ruin",
                   "deck_qty": 4,
                   "typical_qty": 4.0
+                },
+                {
+                  "name": "Sacred Foundry",
+                  "deck_qty": 3,
+                  "typical_qty": 3.0
                 }
               ]
             }
           },
           "comparison": {
-            "identity_id": "boros-land-destruction",
+            "identity_id": "boros-land-destruction/boros",
             "base_period": "4w",
             "base_period_end": "2026-09-13",
             "base_status": "available",
-            "average_deck_ref": "2026-W37-bases.json#identity/boros-land-destruction"
+            "average_deck_ref": "2026-W37-bases.json#identity/boros-land-destruction/boros"
           }
         },
         {
@@ -16099,12 +16099,12 @@
                   "typical_qty": 1.2
                 },
                 {
-                  "name": "Watery Grave",
+                  "name": "Swamp",
                   "deck_qty": 1,
                   "typical_qty": 1.0
                 },
                 {
-                  "name": "Swamp",
+                  "name": "Watery Grave",
                   "deck_qty": 1,
                   "typical_qty": 1.0
                 }
@@ -16141,14 +16141,14 @@
                   "typical_qty": 1.9
                 },
                 {
+                  "name": "Quantum Riddler",
+                  "deck_qty": 4,
+                  "typical_qty": 3.9
+                },
+                {
                   "name": "Teferi, Time Raveler",
                   "deck_qty": 2,
                   "typical_qty": 1.9
-                },
-                {
-                  "name": "Fatal Push",
-                  "deck_qty": 4,
-                  "typical_qty": 3.9
                 }
               ]
             }
@@ -16422,11 +16422,11 @@
           "rank": 1,
           "deck_status": "available",
           "identity": {
-            "identity_id": "affinity",
+            "identity_id": "affinity/izzet",
             "parent_id": "affinity",
-            "subtype_id": null,
-            "display_name": "Affinity",
-            "detail_id": "affinity"
+            "subtype_id": "izzet",
+            "display_name": "Izzet Affinity",
+            "detail_id": "affinity/izzet"
           },
           "exact_deck": {
             "player": "yama33",
@@ -16570,48 +16570,48 @@
                 "qty": 1
               }
             ],
-            "deviation": 10,
+            "deviation": 6,
             "deviation_diff": {
               "fewer": [
                 {
                   "name": "Welding Jar",
                   "deck_qty": 1,
-                  "typical_qty": 1.5
-                },
-                {
-                  "name": "Memnite",
-                  "deck_qty": 0,
-                  "typical_qty": 0.5
+                  "typical_qty": 1.6
                 },
                 {
                   "name": "Salvage Titan",
                   "deck_qty": 0,
-                  "typical_qty": 0.4
-                },
-                {
-                  "name": "Tamiyo, Inquisitive Student",
-                  "deck_qty": 0,
-                  "typical_qty": 0.4
-                },
-                {
-                  "name": "Scalding Tarn",
-                  "deck_qty": 0,
-                  "typical_qty": 0.4
-                },
-                {
-                  "name": "Darkslick Shores",
-                  "deck_qty": 0,
-                  "typical_qty": 0.3
-                },
-                {
-                  "name": "Ornithopter",
-                  "deck_qty": 0,
-                  "typical_qty": 0.3
+                  "typical_qty": 0.5
                 },
                 {
                   "name": "Arcbound Ravager",
                   "deck_qty": 0,
                   "typical_qty": 0.3
+                },
+                {
+                  "name": "Scalding Tarn",
+                  "deck_qty": 0,
+                  "typical_qty": 0.3
+                },
+                {
+                  "name": "Thoughtcast",
+                  "deck_qty": 0,
+                  "typical_qty": 0.3
+                },
+                {
+                  "name": "Experimental Synthesizer",
+                  "deck_qty": 0,
+                  "typical_qty": 0.3
+                },
+                {
+                  "name": "Shivan Reef",
+                  "deck_qty": 1,
+                  "typical_qty": 1.2
+                },
+                {
+                  "name": "Memnite",
+                  "deck_qty": 0,
+                  "typical_qty": 0.2
                 }
               ],
               "more": [
@@ -16621,49 +16621,49 @@
                   "typical_qty": 0.0
                 },
                 {
-                  "name": "Preordain",
-                  "deck_qty": 2,
-                  "typical_qty": 1.1
-                },
-                {
                   "name": "Galvanic Blast",
                   "deck_qty": 1,
                   "typical_qty": 0.2
                 },
                 {
+                  "name": "Preordain",
+                  "deck_qty": 2,
+                  "typical_qty": 1.3
+                },
+                {
                   "name": "Fiery Islet",
                   "deck_qty": 4,
-                  "typical_qty": 3.2
-                },
-                {
-                  "name": "Weapons Manufacturing",
-                  "deck_qty": 4,
-                  "typical_qty": 3.3
-                },
-                {
-                  "name": "Spirebluff Canal",
-                  "deck_qty": 4,
-                  "typical_qty": 3.4
+                  "typical_qty": 3.7
                 },
                 {
                   "name": "Claws of Gix",
                   "deck_qty": 3,
-                  "typical_qty": 2.4
+                  "typical_qty": 2.8
                 },
                 {
-                  "name": "Engineered Explosives",
+                  "name": "Weapons Manufacturing",
                   "deck_qty": 4,
-                  "typical_qty": 3.6
+                  "typical_qty": 3.8
+                },
+                {
+                  "name": "Tormod's Crypt",
+                  "deck_qty": 4,
+                  "typical_qty": 3.8
+                },
+                {
+                  "name": "Sink into Stupor",
+                  "deck_qty": 1,
+                  "typical_qty": 0.8
                 }
               ]
             }
           },
           "comparison": {
-            "identity_id": "affinity",
+            "identity_id": "affinity/izzet",
             "base_period": "4w",
             "base_period_end": "2026-09-13",
             "base_status": "available",
-            "average_deck_ref": "2026-W37-bases.json#identity/affinity"
+            "average_deck_ref": "2026-W37-bases.json#identity/affinity/izzet"
           }
         },
         {
@@ -19526,7 +19526,7 @@
                 {
                   "name": "Wooded Foothills",
                   "deck_qty": 2,
-                  "typical_qty": 1.9
+                  "typical_qty": 1.8
                 },
                 {
                   "name": "Arena of Glory",
@@ -20204,12 +20204,12 @@
                   "typical_qty": 1.2
                 },
                 {
-                  "name": "Watery Grave",
+                  "name": "Swamp",
                   "deck_qty": 1,
                   "typical_qty": 1.0
                 },
                 {
-                  "name": "Swamp",
+                  "name": "Watery Grave",
                   "deck_qty": 1,
                   "typical_qty": 1.0
                 }
@@ -20246,14 +20246,14 @@
                   "typical_qty": 1.9
                 },
                 {
+                  "name": "Quantum Riddler",
+                  "deck_qty": 4,
+                  "typical_qty": 3.9
+                },
+                {
                   "name": "Teferi, Time Raveler",
                   "deck_qty": 2,
                   "typical_qty": 1.9
-                },
-                {
-                  "name": "Fatal Push",
-                  "deck_qty": 4,
-                  "typical_qty": 3.9
                 }
               ]
             }
@@ -23468,12 +23468,12 @@
                   "typical_qty": 1.2
                 },
                 {
-                  "name": "Watery Grave",
+                  "name": "Swamp",
                   "deck_qty": 1,
                   "typical_qty": 1.0
                 },
                 {
-                  "name": "Swamp",
+                  "name": "Watery Grave",
                   "deck_qty": 1,
                   "typical_qty": 1.0
                 }
@@ -23510,14 +23510,14 @@
                   "typical_qty": 1.9
                 },
                 {
+                  "name": "Quantum Riddler",
+                  "deck_qty": 4,
+                  "typical_qty": 3.9
+                },
+                {
                   "name": "Teferi, Time Raveler",
                   "deck_qty": 2,
                   "typical_qty": 1.9
-                },
-                {
-                  "name": "Fatal Push",
-                  "deck_qty": 4,
-                  "typical_qty": 3.9
                 }
               ]
             }

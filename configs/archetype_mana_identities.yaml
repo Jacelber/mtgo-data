@@ -2,9 +2,19 @@ schema_version: '1.0'
 formats:
   standard:
     approved:
-      izzet-kobayashi-maru: [u, r]
-      dark-jeskai-control/non-white: [u, b, r, g]
-      dark-jeskai-control/non-green: [w, u, b, r]
+      izzet-kobayashi-maru:
+      - u
+      - r
+      dark-jeskai-control/non-white:
+      - u
+      - b
+      - r
+      - g
+      dark-jeskai-control/non-green:
+      - w
+      - u
+      - b
+      - r
       bant-offense:
       - w
       - u
@@ -781,25 +791,90 @@ formats:
       - b
       mono-red-midrange:
       - r
-      selesnya-kona: [w, g]
-      orzhov-self-mill: [w, b]
-      esper-midrange: [w, u, b]
-      sultai-spider-man: [u, b, g]
-      esper-toughness: [w, u, b]
-      abzan-yuna: [w, b, g]
-      boros-tune-up: [w, r]
-      grixis-mission: [u, b, r]
-      izzet-twins: [u, r]
-      mardu-darklight-phoenix: [w, b, r]
-      discover-combo: [u, r, g]
+      selesnya-kona:
+      - w
+      - g
+      orzhov-self-mill:
+      - w
+      - b
+      esper-midrange:
+      - w
+      - u
+      - b
+      sultai-spider-man:
+      - u
+      - b
+      - g
+      esper-toughness:
+      - w
+      - u
+      - b
+      abzan-yuna:
+      - w
+      - b
+      - g
+      boros-tune-up:
+      - w
+      - r
+      grixis-mission:
+      - u
+      - b
+      - r
+      izzet-twins:
+      - u
+      - r
+      mardu-darklight-phoenix:
+      - w
+      - b
+      - r
+      discover-combo:
+      - u
+      - r
+      - g
+      four-color-lessons:
+      - w
+      - u
+      - b
+      - r
+      four-color-reanimator:
+      - u
+      - b
+      - r
+      - g
+      jund-demon:
+      - b
+      - r
+      - g
+      changelings/four-color-non-white:
+      - u
+      - b
+      - r
+      - g
+      changelings/five-color:
+      - w
+      - u
+      - b
+      - r
+      - g
     candidates: {}
   modern:
     approved:
-      simic-mission: [u, g]
-      burn/rakdos-cutter: [b, r]
-      burn/naya: [w, r, g]
-      titan-canopy-ramp/mono-green: [g]
-      titan-canopy-ramp/naya: [w, r, g]
+      simic-mission:
+      - u
+      - g
+      burn/rakdos-cutter:
+      - b
+      - r
+      burn/naya:
+      - w
+      - r
+      - g
+      titan-canopy-ramp/mono-green:
+      - g
+      titan-canopy-ramp/naya:
+      - w
+      - r
+      - g
       grixis-delirium:
       - u
       - b
@@ -822,7 +897,8 @@ formats:
       rakdos-vampires:
       - b
       - r
-      burn/mono-red-cutter: [r]
+      burn/mono-red-cutter:
+      - r
       hammer-time/esper:
       - w
       - u
@@ -832,10 +908,18 @@ formats:
       - b
       mono-green-landfall:
       - g
-      phoenix-prowess: [r]
-      mono-white-tron: [w]
-      mardu-goryos: [w, b, r]
-      sphinx-approach: [u, b, r]
+      phoenix-prowess:
+      - r
+      mono-white-tron:
+      - w
+      mardu-goryos:
+      - w
+      - b
+      - r
+      sphinx-approach:
+      - u
+      - b
+      - r
       abzan-blink:
       - w
       - b
@@ -855,7 +939,6 @@ formats:
       asmo-persist:
       - b
       - r
-      - g
       azorius-control:
       - w
       - u
@@ -1015,7 +1098,9 @@ formats:
       eight-rack:
       - b
       eldrazi-aggro:
-      - c
+      - u
+      - r
+      - g
       eldrazi-ramp:
       - c
       eldrazi-ramp-chant:
@@ -1048,7 +1133,6 @@ formats:
       - g
       erayo:
       - u
-      - b
       esper-blink:
       - w
       - u
@@ -1105,6 +1189,7 @@ formats:
       - r
       - g
       fling-goyf:
+      - b
       - r
       - g
       glimpse-of-tomorrow:
@@ -1210,8 +1295,15 @@ formats:
       - b
       - r
       - g
-      jund-creativity/jund: [b, r, g]
-      jund-creativity/four-color: [u, b, r, g]
+      jund-creativity/jund:
+      - b
+      - r
+      - g
+      jund-creativity/four-color:
+      - u
+      - b
+      - r
+      - g
       rakdos-creativity:
       - b
       - r
@@ -1444,7 +1536,10 @@ formats:
       - u
       - b
       - g
-      steel-cutter/temur: [u, r, g]
+      steel-cutter/temur:
+      - u
+      - r
+      - g
       steel-cutter/izzet:
       - u
       - r
@@ -1570,8 +1665,15 @@ formats:
       izzet-twin:
       - u
       - r
-      jeskai-ascendancy-combo/jeskai: [w, u, r]
-      jeskai-ascendancy-combo/four-color: [w, u, r, g]
+      jeskai-ascendancy-combo/jeskai:
+      - w
+      - u
+      - r
+      jeskai-ascendancy-combo/four-color:
+      - w
+      - u
+      - r
+      - g
       jeskai-ascendancy-combo:
       - w
       - u
@@ -1858,8 +1960,15 @@ formats:
       invigorator-scapeshift:
       - r
       - g
-      esper-goryos/esper: [w, u, b]
-      esper-goryos/wubg: [w, u, b, g]
+      esper-goryos/esper:
+      - w
+      - u
+      - b
+      esper-goryos/wubg:
+      - w
+      - u
+      - b
+      - g
       four-color-goryos:
       - w
       - u
@@ -1902,27 +2011,75 @@ formats:
       - b
       - r
       - g
-      allies: [w, u, g]
-      bant-ritual-blink: [w, u, g]
-      darklight-phoenix: [b]
-      darklight-phoenix/rakdos: [b, r]
-      darklight-phoenix/golgari: [b, g]
-      darklight-phoenix/grixis: [u, b, r]
-      darklight-phoenix/sultai: [u, b, g]
-      darklight-vengevine: [b, r]
-      death-and-taxes: [w]
-      eldrazi-forge: [u]
-      esper-unearth: [w, u, b]
-      hollowvine/boros: [w, r]
-      hollowvine/mardu: [w, b, r]
-      hollowvine/rakdos: [b, r]
-      jeskai-twin: [w, u, r]
-      mono-red-goblin-burn: [r]
-      orzhov-lifegain: [w, b]
-      sewer-combo/jeskai: [w, u, r]
-      sewer-combo/temur: [u, r, g]
-      sewer-combo/bant: [w, u, g]
-      shifting-omni: [u, g]
+      allies:
+      - w
+      - u
+      - g
+      bant-ritual-blink:
+      - w
+      - u
+      - g
+      darklight-phoenix:
+      - b
+      darklight-phoenix/rakdos:
+      - b
+      - r
+      darklight-phoenix/golgari:
+      - b
+      - g
+      darklight-phoenix/grixis:
+      - u
+      - b
+      - r
+      darklight-phoenix/sultai:
+      - u
+      - b
+      - g
+      darklight-vengevine:
+      - b
+      - r
+      death-and-taxes:
+      - w
+      eldrazi-forge:
+      - u
+      esper-unearth:
+      - w
+      - u
+      - b
+      hollowvine/boros:
+      - w
+      - r
+      hollowvine/mardu:
+      - w
+      - b
+      - r
+      hollowvine/rakdos:
+      - b
+      - r
+      jeskai-twin:
+      - w
+      - u
+      - r
+      mono-red-goblin-burn:
+      - r
+      orzhov-lifegain:
+      - w
+      - b
+      sewer-combo/jeskai:
+      - w
+      - u
+      - r
+      sewer-combo/temur:
+      - u
+      - r
+      - g
+      sewer-combo/bant:
+      - w
+      - u
+      - g
+      shifting-omni:
+      - u
+      - g
       gruul-ponza:
       - r
       - g
@@ -1932,26 +2089,346 @@ formats:
       - w
       - b
       - r
-      grixis-twin: [u, b, r]
-      jund-midrange: [b, r, g]
-      kiki-chord: [w, r, g]
-      infect/mono-green: [g]
-      four-color-copycat: [w, u, r, g]
-      mono-blue-shape-anew: [u]
-      azorius-martyr: [w, u]
-      goryos-sewer-combo: [u, b]
-      bant-landfall: [w, u, g]
-      multi-color-aggro: [w, u, b, r, g]
-      merfolk: [u]
-      merfolk/mono-blue: [u]
-      merfolk/azorius: [w, u]
+      grixis-twin:
+      - u
+      - b
+      - r
+      jund-midrange:
+      - b
+      - r
+      - g
+      kiki-chord:
+      - w
+      - r
+      - g
+      infect/mono-green:
+      - g
+      four-color-copycat:
+      - w
+      - u
+      - r
+      - g
+      mono-blue-shape-anew:
+      - u
+      azorius-martyr:
+      - w
+      - u
+      goryos-sewer-combo:
+      - u
+      - b
+      bant-landfall:
+      - w
+      - u
+      - g
+      multi-color-aggro:
+      - w
+      - u
+      - b
+      - r
+      - g
+      merfolk:
+      - u
+      merfolk/mono-blue:
+      - u
+      merfolk/azorius:
+      - w
+      - u
+      electro-living-end:
+      - b
+      - r
+      neoform-oops:
+      - u
+      - g
+      conspiracy-reanimator:
+      - u
+      - b
+      - r
+      domain-energy:
+      - w
+      - u
+      - b
+      - r
+      - g
+      affinity/izzet:
+      - u
+      - r
+      affinity/grixis:
+      - u
+      - b
+      - r
+      affinity/jeskai:
+      - w
+      - u
+      - r
+      affinity/temur:
+      - u
+      - r
+      - g
+      affinity/four-color-non-green:
+      - w
+      - u
+      - b
+      - r
+      sam-combo/abzan:
+      - w
+      - b
+      - g
+      sam-combo/four-color-non-blue:
+      - w
+      - b
+      - r
+      - g
+      sam-combo/four-color-non-red:
+      - w
+      - u
+      - b
+      - g
+      living-end/four-color-non-black:
+      - w
+      - u
+      - r
+      - g
+      living-end/four-color-non-red:
+      - w
+      - u
+      - b
+      - g
+      living-end/five-color:
+      - w
+      - u
+      - b
+      - r
+      - g
+      darklight-vengevine/golgari:
+      - b
+      - g
+      darklight-vengevine/rakdos:
+      - b
+      - r
+      hardened-scales/mono-green:
+      - g
+      hardened-scales/gruul:
+      - r
+      - g
+      hardened-scales/simic:
+      - u
+      - g
+      dimir-mill/dimir:
+      - u
+      - b
+      dimir-mill/esper:
+      - w
+      - u
+      - b
+      dimir-mill/azorius:
+      - w
+      - u
+      hollowvine/grixis:
+      - u
+      - b
+      - r
+      hollowvine/gruul:
+      - r
+      - g
+      hollowvine/naya:
+      - w
+      - r
+      - g
+      hollowvine/jund:
+      - b
+      - r
+      - g
+      hollowvine/four-color-non-blue:
+      - w
+      - b
+      - r
+      - g
+      hollowvine/four-color-non-green:
+      - w
+      - u
+      - b
+      - r
+      devoted-druid-combo/four-color-non-red:
+      - w
+      - u
+      - b
+      - g
+      agadeem-persist/golgari:
+      - b
+      - g
+      agadeem-persist/rakdos:
+      - b
+      - r
+      agadeem-persist/sultai:
+      - u
+      - b
+      - g
+      cremator-goryos/rakdos:
+      - b
+      - r
+      cremator-goryos/grixis:
+      - u
+      - b
+      - r
+      cremator-goryos/jund:
+      - b
+      - r
+      - g
+      leyline-fling/rakdos:
+      - b
+      - r
+      leyline-fling/gruul:
+      - r
+      - g
+      elves/mono-green:
+      - g
+      elves/selesnya:
+      - w
+      - g
+      elves/golgari:
+      - b
+      - g
+      azorius-miracles/azorius:
+      - w
+      - u
+      azorius-miracles/bant:
+      - w
+      - u
+      - g
+      azorius-miracles/four-color-non-black:
+      - w
+      - u
+      - r
+      - g
+      rakdos-delirium/rakdos:
+      - b
+      - r
+      rakdos-delirium/mardu:
+      - w
+      - b
+      - r
+      rakdos-delirium/grixis:
+      - u
+      - b
+      - r
+      shape-anew/izzet:
+      - u
+      - r
+      shape-anew/grixis:
+      - u
+      - b
+      - r
+      shape-anew/four-color-non-black:
+      - w
+      - u
+      - r
+      - g
+      shape-anew/azorius:
+      - w
+      - u
+      shape-anew/mono-blue:
+      - u
+      chant-control/four-color-non-black:
+      - w
+      - u
+      - r
+      - g
+      chant-control/four-color-non-green:
+      - w
+      - u
+      - b
+      - r
+      electro-living-end/rakdos:
+      - b
+      - r
+      electro-living-end/jund:
+      - b
+      - r
+      - g
+      neoform-oops/simic:
+      - u
+      - g
+      neoform-oops/golgari:
+      - b
+      - g
+      boros-land-destruction/boros:
+      - w
+      - r
+      boros-land-destruction/jeskai:
+      - w
+      - u
+      - r
+      boros-land-destruction/naya:
+      - w
+      - r
+      - g
+      boros-land-destruction/mono-red:
+      - r
+      soultrader/rakdos:
+      - b
+      - r
+      soultrader/mardu:
+      - w
+      - b
+      - r
+      necrodominance/sultai:
+      - u
+      - b
+      - g
+      eldrazi-tron/mono-white:
+      - w
+      eldrazi-tron/mono-red:
+      - r
+      eldrazi-tron/gruul:
+      - r
+      - g
+      eldrazi-tron/golgari:
+      - b
+      - g
+      naya-energy:
+      - w
+      - r
+      - g
+      erayo/mono-blue:
+      - u
+      erayo/dimir:
+      - u
+      - b
+      erayo/izzet:
+      - u
+      - r
+      erayo/azorius:
+      - w
+      - u
+      erayo/jeskai:
+      - w
+      - u
+      - r
+      jeskai-stoneforge/azorius:
+      - w
+      - u
+      jeskai-stoneforge/jeskai:
+      - w
+      - u
+      - r
+      burn/boros-cutter:
+      - w
+      - r
+      colorless-eldrazi-ramp:
+      - c
+      burn/izzet-cutter:
+      - u
+      - r
     candidates: {}
   pauper:
     approved:
       dimir-self-bounce:
       - u
       - b
-      sultai-control: [u, b, g]
+      sultai-control:
+      - u
+      - b
+      - g
       affinity-combo:
       - u
       altar-tron:
@@ -2250,7 +2727,6 @@ formats:
       rakdos-synthesizer:
       - b
       - r
-      # Owner confirmed red-green on 2026-10-17.
       ruby-storm:
       - r
       - g
@@ -2322,14 +2798,176 @@ formats:
       - u
       - b
       - g
-      four-color-wildfire: [w, u, b, r]
+      four-color-wildfire:
+      - w
+      - u
+      - b
+      - r
+      inside-out/azorius:
+      - w
+      - u
+      inside-out/boros:
+      - w
+      - r
+      inside-out/jeskai:
+      - w
+      - u
+      - r
+      inside-out/four-color-non-black:
+      - w
+      - u
+      - r
+      - g
+      jeskai-caw-gates/azorius:
+      - w
+      - u
+      jeskai-caw-gates/jeskai:
+      - w
+      - u
+      - r
+      jeskai-caw-gates/esper:
+      - w
+      - u
+      - b
+      jeskai-caw-gates/bant:
+      - w
+      - u
+      - g
+      jeskai-caw-gates/four-color-non-green:
+      - w
+      - u
+      - b
+      - r
+      jeskai-caw-gates/four-color-non-black:
+      - w
+      - u
+      - r
+      - g
+      jeskai-caw-gates/five-color:
+      - w
+      - u
+      - b
+      - r
+      - g
+      turbo-fog/simic:
+      - u
+      - g
+      turbo-fog/golgari:
+      - b
+      - g
+      snacker-gates/boros:
+      - w
+      - r
+      snacker-gates/naya:
+      - w
+      - r
+      - g
+      snacker-gates/jeskai:
+      - w
+      - u
+      - r
+      snacker-gates/mardu:
+      - w
+      - b
+      - r
+      snacker-gates/four-color-nonblack:
+      - w
+      - u
+      - r
+      - g
+      elves/mono-green:
+      - g
+      elves/sultai:
+      - u
+      - b
+      - g
+      elves/simic:
+      - u
+      - g
+      elves/gruul:
+      - r
+      - g
+      elves/temur:
+      - u
+      - r
+      - g
+      elves/selesnya:
+      - w
+      - g
+      ephemerate/four-color-non-green:
+      - w
+      - u
+      - b
+      - r
+      ephemerate/four-color-non-black:
+      - w
+      - u
+      - r
+      - g
+      ephemerate/five-color:
+      - w
+      - u
+      - b
+      - r
+      - g
+      abzan-gates:
+      - w
+      - b
+      - g
+      bant-gates:
+      - w
+      - u
+      - g
+      four-color-gates-non-blue:
+      - w
+      - b
+      - r
+      - g
+      four-color-gates-non-black:
+      - w
+      - u
+      - r
+      - g
+      five-color-gates:
+      - w
+      - u
+      - b
+      - r
+      - g
+      jund-hawkeye:
+      - b
+      - r
+      - g
+      four-color-hawkeye-non-blue:
+      - w
+      - b
+      - r
+      - g
+      four-color-snacker-non-white:
+      - u
+      - b
+      - r
+      - g
+      battle-screech/selesnya:
+      - w
+      - g
     candidates: {}
   pioneer:
     approved:
-      nine-lives-combo: [w, u]
-      izzet-mission: [u, r]
-      dimir-mission: [u, b]
-      four-color-beanstalk: [w, u, b, g]
+      nine-lives-combo:
+      - w
+      - u
+      izzet-mission:
+      - u
+      - r
+      dimir-mission:
+      - u
+      - b
+      four-color-beanstalk:
+      - w
+      - u
+      - b
+      - g
       lotus-scapeshift/bant:
       - w
       - u
@@ -2343,11 +2981,22 @@ formats:
       gruul-naked:
       - r
       - g
-      jeskai-cauldron: [w, u, r]
-      jund-delirium: [b, r, g]
-      mono-green-devotion/mono-green: [g]
-      mono-green-devotion/selesnya: [w, g]
-      mono-green-devotion/gruul: [r, g]
+      jeskai-cauldron:
+      - w
+      - u
+      - r
+      jund-delirium:
+      - b
+      - r
+      - g
+      mono-green-devotion/mono-green:
+      - g
+      mono-green-devotion/selesnya:
+      - w
+      - g
+      mono-green-devotion/gruul:
+      - r
+      - g
       esper-control:
       - w
       - u
@@ -2375,11 +3024,20 @@ formats:
       gruul-creativity:
       - r
       - g
-      mono-black-phoenix: [b]
-      bant-airbending: [w, u, g]
-      orzhov-midrange: [w, b]
-      boros-discard: [w, r]
-      mono-green-landfall: [g]
+      mono-black-phoenix:
+      - b
+      bant-airbending:
+      - w
+      - u
+      - g
+      orzhov-midrange:
+      - w
+      - b
+      boros-discard:
+      - w
+      - r
+      mono-green-landfall:
+      - g
       izzet-prowess:
       - u
       - r
@@ -2663,9 +3321,7 @@ formats:
       - r
       - g
       lotus-field:
-      - w
       - u
-      - b
       - g
       lotus-scapeshift/simic:
       - u
@@ -2817,40 +3473,106 @@ formats:
       - w
       - u
       - g
-      boros-aggro: [w, r]
-      orzhov-self-mill: [w, b]
-      bant-rhythm: [w, u, g]
-      mono-blue-spirits: [u]
-      rakdos-madness: [b, r]
-      discover-combo: [w, r, g]
+      boros-aggro:
+      - w
+      - r
+      orzhov-self-mill:
+      - w
+      - b
+      bant-rhythm:
+      - w
+      - u
+      - g
+      mono-blue-spirits:
+      - u
+      rakdos-madness:
+      - b
+      - r
+      discover-combo:
+      - w
+      - r
+      - g
     candidates: {}
   legacy:
     approved:
-      goblin-belcher: [r, g]
-      thought-lash-oracles: [u]
-      azorius-paradigm-shift-oracles: [w, u]
-      mono-black-necrodominance: [b]
-      mono-black-dreadnought: [b]
-      mono-white-lifegain: [w]
-      copycat: [w, u, r]
-      dimir-vial: [u, b]
-      power-artifact: [u]
-      mono-red-sneak-attack: [r]
-      boros-equipments: [w, r]
-      bant-toughness: [w, u, g]
-      jund-delirium: [b, r, g]
-      goblins/jund: [b, r, g]
-      selesnya-post: [w, g]
-      boros-stoneblade-welder: [w, r]
-      non-black-miracles: [w, u, r, g]
-      painters-storm: [w, b, r]
-      mono-black-darklight-phoenix: [b]
-      mono-blue-mission: [u]
-      esper-humans: [w, u, b]
-      jeskai-surveillance: [w, u, r]
-      non-red-depths: [w, u, b, g]
-      # Owner confirmed Multi-Color Cloudpost on 2026-11-18.
-      multicolor-post: [w, u, b, r, g]
+      goblin-belcher:
+      - r
+      - g
+      thought-lash-oracles:
+      - u
+      azorius-paradigm-shift-oracles:
+      - w
+      - u
+      mono-black-necrodominance:
+      - b
+      mono-black-dreadnought:
+      - b
+      mono-white-lifegain:
+      - w
+      copycat:
+      - w
+      - u
+      - r
+      dimir-vial:
+      - u
+      - b
+      power-artifact:
+      - u
+      mono-red-sneak-attack:
+      - r
+      boros-equipments:
+      - w
+      - r
+      bant-toughness:
+      - w
+      - u
+      - g
+      jund-delirium:
+      - b
+      - r
+      - g
+      goblins/jund:
+      - b
+      - r
+      - g
+      selesnya-post:
+      - w
+      - g
+      boros-stoneblade-welder:
+      - w
+      - r
+      non-black-miracles:
+      - w
+      - u
+      - r
+      - g
+      painters-storm:
+      - w
+      - b
+      - r
+      mono-black-darklight-phoenix:
+      - b
+      mono-blue-mission:
+      - u
+      esper-humans:
+      - w
+      - u
+      - b
+      jeskai-surveillance:
+      - w
+      - u
+      - r
+      non-red-depths:
+      - w
+      - u
+      - b
+      - g
+      multicolor-post:
+      - w
+      - u
+      - b
+      - r
+      - g
       dimir-opposition:
       - u
       - b
@@ -2862,44 +3584,134 @@ formats:
       - u
       mono-white-stax:
       - w
-      tron/multicolor: [w, u, b, r, g]
-      blue-tron/multicolor: [w, u, b, r, g]
-      blue-tron/azorius: [w, u]
-      simic-beanstalk: [u, g]
-      bant-natural-order: [w, u, g]
-      food-chain: [u, r, g]
-      esper-midrange: [w, u, b]
-      worldgorger-combo: [u, b]
-      orzhov-curses: [w, b]
-      devoted-reconfiguration: [w, g]
-      bant-midrange: [w, u, g]
-      azorius-blink: [w, u]
-      gruul-depths: [r, g]
-      mono-black-helm: [b]
-      orzhov-aggro: [w, b]
-      sultai-control: [u, b, g]
-      mono-red-artifacts: [r]
-      non-green-control: [w, u, b, r]
-      golgari-midrange: [b, g]
-      shared-fate: [u, r, g]
-      opalescence: [w, g]
-      bant-tempo: [w, u, g]
-      sultai-natural-order: [u, b, g]
-      esper-stoneblade: [w, u, b]
-      mono-black-control: [b]
-      mystic-forge-combo/colorless: [c]
-      mystic-forge-combo/mono-blue: [u]
-      mystic-forge-combo/mono-white: [w]
-      mystic-forge-combo/mono-red: [r]
-      goblins/mono-red: [r]
-      goblins/rakdos: [b, r]
-      goblins/gruul: [r, g]
-      esper-death-and-taxes: [w, u, b]
-      sultai-tempo: [u, b, g]
-      blue-tron/esper: [w, u, b]
-      azorius-mill: [w, u]
-      infect: [u, g]
-      blue-tron/non-red: [w, u, b, g]
+      tron/multicolor:
+      - w
+      - u
+      - b
+      - r
+      - g
+      blue-tron/multicolor:
+      - w
+      - u
+      - b
+      - r
+      - g
+      blue-tron/azorius:
+      - w
+      - u
+      simic-beanstalk:
+      - u
+      - g
+      bant-natural-order:
+      - w
+      - u
+      - g
+      food-chain:
+      - u
+      - r
+      - g
+      esper-midrange:
+      - w
+      - u
+      - b
+      worldgorger-combo:
+      - u
+      - b
+      orzhov-curses:
+      - w
+      - b
+      devoted-reconfiguration:
+      - w
+      - g
+      bant-midrange:
+      - w
+      - u
+      - g
+      azorius-blink:
+      - w
+      - u
+      gruul-depths:
+      - r
+      - g
+      mono-black-helm:
+      - b
+      orzhov-aggro:
+      - w
+      - b
+      sultai-control:
+      - u
+      - b
+      - g
+      mono-red-artifacts:
+      - r
+      non-green-control:
+      - w
+      - u
+      - b
+      - r
+      golgari-midrange:
+      - b
+      - g
+      shared-fate:
+      - u
+      - r
+      - g
+      opalescence:
+      - w
+      - g
+      bant-tempo:
+      - w
+      - u
+      - g
+      sultai-natural-order:
+      - u
+      - b
+      - g
+      esper-stoneblade:
+      - w
+      - u
+      - b
+      mono-black-control:
+      - b
+      mystic-forge-combo/colorless:
+      - c
+      mystic-forge-combo/mono-blue:
+      - u
+      mystic-forge-combo/mono-white:
+      - w
+      mystic-forge-combo/mono-red:
+      - r
+      goblins/mono-red:
+      - r
+      goblins/rakdos:
+      - b
+      - r
+      goblins/gruul:
+      - r
+      - g
+      esper-death-and-taxes:
+      - w
+      - u
+      - b
+      sultai-tempo:
+      - u
+      - b
+      - g
+      blue-tron/esper:
+      - w
+      - u
+      - b
+      azorius-mill:
+      - w
+      - u
+      infect:
+      - u
+      - g
+      blue-tron/non-red:
+      - w
+      - u
+      - b
+      - g
       dimir-tempo:
       - u
       - b
@@ -2913,7 +3725,9 @@ formats:
       - u
       - b
       eldrazi:
-      - c
+      - u
+      - r
+      - g
       lands:
       - g
       sneak-and-show:
@@ -2946,7 +3760,6 @@ formats:
       - w
       - r
       elves:
-      - b
       - g
       grixis-reanimator:
       - u
@@ -3075,9 +3888,7 @@ formats:
       - u
       - r
       saga-storm:
-      - u
       - b
-      - g
       abzan-death-and-taxes:
       - w
       - b
@@ -3463,7 +4274,6 @@ formats:
       - g
       teg:
       - u
-      - b
       - r
       tibalts-trickery:
       - u
@@ -3575,3 +4385,68 @@ formats:
       tron/selesnya:
       - w
       - g
+      elves/golgari:
+      - b
+      - g
+      elves/selesnya:
+      - w
+      - g
+      elves/gruul:
+      - r
+      - g
+      affinity-stompy/mono-blue:
+      - u
+      affinity-stompy/izzet:
+      - u
+      - r
+      affinity-stompy/azorius:
+      - w
+      - u
+      affinity-stompy/esper:
+      - w
+      - u
+      - b
+      affinity-stompy/jeskai:
+      - w
+      - u
+      - r
+      affinity-stompy/temur:
+      - u
+      - r
+      - g
+      mono-red-prison/mono-red:
+      - r
+      stiflenought/esper:
+      - w
+      - u
+      - b
+      stiflenought/azorius:
+      - w
+      - u
+      stiflenought/dimir:
+      - u
+      - b
+      stiflenought/jeskai:
+      - w
+      - u
+      - r
+      stiflenought/four-color-non-green:
+      - w
+      - u
+      - b
+      - r
+      stiflenought/four-color-non-black:
+      - w
+      - u
+      - r
+      - g
+      stiflenought/four-color-non-red:
+      - w
+      - u
+      - b
+      - g
+      stiflenought/mono-blue:
+      - u
+      boros-stoneblade:
+      - w
+      - r

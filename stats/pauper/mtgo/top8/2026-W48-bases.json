@@ -1,10 +1,10 @@
 {
   "schema_version": "1.1.0",
-  "construction_digest": "97d738291458d1a38c0b99440a1fd4a8abada1678b8f8a2ef04013df66cbe69c",
+  "construction_digest": "96c0977ebcc3845e8db402545ec489203546b55ccfc9532c07f40da3acebf686",
   "document_type": "top8_comparison_bases",
   "source": "mtgo",
   "format": "pauper",
-  "classifier_digest": "8aeaedf5cb6117b100be467ea6dddf5792a626011a9112bd18d5d691ac8e58b6",
+  "classifier_digest": "05969c43916f1e8597914c0463b15846892b71d0bc97c2a39398ca0942124e1c",
   "week": {
     "start": "2026-11-23",
     "end": "2026-11-29"
@@ -1194,12 +1194,12 @@
         "recent_change_reason": null
       }
     },
-    "elves": {
-      "identity_id": "elves",
-      "display_name": "Elves",
+    "elves/mono-green": {
+      "identity_id": "elves/mono-green",
+      "display_name": "Mono-Green Elves",
       "base_status": "available",
       "average_deck": {
-        "sample_size": 29,
+        "sample_size": 27,
         "medoid": {
           "player": "Shiib",
           "event_id": "12858922",
@@ -1296,7 +1296,7 @@
         "core": [
           {
             "name": "Forest",
-            "mean_qty": 11.0,
+            "mean_qty": 11.2,
             "rate": 1.0
           },
           {
@@ -1306,6 +1306,11 @@
           },
           {
             "name": "Lead the Stampede",
+            "mean_qty": 4.0,
+            "rate": 1.0
+          },
+          {
+            "name": "Nyxborn Hydra",
             "mean_qty": 4.0,
             "rate": 1.0
           },
@@ -1326,43 +1331,38 @@
           },
           {
             "name": "Masked Vandal",
-            "mean_qty": 3.7,
-            "rate": 0.966
-          },
-          {
-            "name": "Nyxborn Hydra",
-            "mean_qty": 3.7,
-            "rate": 0.931
+            "mean_qty": 3.9,
+            "rate": 0.963
           },
           {
             "name": "Timberwatch Elf",
             "mean_qty": 3.7,
-            "rate": 0.966
+            "rate": 0.963
           },
           {
             "name": "Avenging Hunter",
             "mean_qty": 3.6,
-            "rate": 0.966
+            "rate": 0.963
           },
           {
             "name": "Fyndhorn Elves",
-            "mean_qty": 2.8,
-            "rate": 0.862
+            "mean_qty": 3.0,
+            "rate": 0.926
           },
           {
             "name": "Elvish Mystic",
-            "mean_qty": 2.7,
-            "rate": 0.862
+            "mean_qty": 2.9,
+            "rate": 0.926
           },
           {
             "name": "Llanowar Elves",
-            "mean_qty": 2.3,
-            "rate": 0.897
+            "mean_qty": 2.4,
+            "rate": 0.963
           },
           {
             "name": "Sagu Wildling",
-            "mean_qty": 2.1,
-            "rate": 0.931
+            "mean_qty": 2.2,
+            "rate": 1.0
           },
           {
             "name": "Gingerbread Cabin",
@@ -1373,36 +1373,16 @@
         "flex": [
           {
             "name": "Land Grant",
-            "mean_qty": 1.3,
-            "rate": 0.552
-          },
-          {
-            "name": "Arbor Elf",
-            "mean_qty": 0.3,
-            "rate": 0.103
-          },
-          {
-            "name": "Birchlore Rangers",
-            "mean_qty": 0.3,
-            "rate": 0.069
+            "mean_qty": 1.1,
+            "rate": 0.519
           },
           {
             "name": "Gigantosaurus",
-            "mean_qty": 0.3,
-            "rate": 0.241
-          },
-          {
-            "name": "Rift Sower",
-            "mean_qty": 0.3,
-            "rate": 0.069
-          },
-          {
-            "name": "Pegasus Guardian",
-            "mean_qty": 0.2,
-            "rate": 0.069
+            "mean_qty": 0.4,
+            "rate": 0.259
           }
         ],
-        "recent_change": 9,
+        "recent_change": 8,
         "recent_change_reason": null
       }
     },
@@ -2555,9 +2535,9 @@
         "recent_change_reason": null
       }
     },
-    "inside-out": {
-      "identity_id": "inside-out",
-      "display_name": "Inside Out",
+    "inside-out/boros": {
+      "identity_id": "inside-out/boros",
+      "display_name": "Boros Inside Out",
       "base_status": "available",
       "average_deck": {
         "sample_size": 17,
@@ -4236,12 +4216,12 @@
         "recent_change_reason": null
       }
     },
-    "turbo-fog": {
-      "identity_id": "turbo-fog",
-      "display_name": "Turbo Fog",
+    "turbo-fog/simic": {
+      "identity_id": "turbo-fog/simic",
+      "display_name": "Simic Turbo Fog",
       "base_status": "available",
       "average_deck": {
-        "sample_size": 14,
+        "sample_size": 13,
         "medoid": {
           "player": "Tyerube1618",
           "event_id": "12858105",
@@ -4390,11 +4370,16 @@
         "core": [
           {
             "name": "Island",
-            "mean_qty": 5.0,
-            "rate": 0.929
+            "mean_qty": 5.4,
+            "rate": 1.0
           },
           {
             "name": "Moment's Peace",
+            "mean_qty": 4.0,
+            "rate": 1.0
+          },
+          {
+            "name": "Simic Growth Chamber",
             "mean_qty": 4.0,
             "rate": 1.0
           },
@@ -4404,191 +4389,166 @@
             "rate": 1.0
           },
           {
-            "name": "Simic Growth Chamber",
-            "mean_qty": 3.7,
-            "rate": 0.929
-          },
-          {
             "name": "Arcane Denial",
-            "mean_qty": 3.6,
-            "rate": 0.929
+            "mean_qty": 3.9,
+            "rate": 1.0
           },
           {
             "name": "Behold the Multiverse",
-            "mean_qty": 3.6,
-            "rate": 0.929
+            "mean_qty": 3.9,
+            "rate": 1.0
           },
           {
             "name": "Lórien Revealed",
-            "mean_qty": 3.6,
-            "rate": 0.929
+            "mean_qty": 3.9,
+            "rate": 1.0
           },
           {
             "name": "Plunder the Trollshaws",
-            "mean_qty": 3.6,
-            "rate": 0.929
+            "mean_qty": 3.9,
+            "rate": 1.0
           },
           {
             "name": "Thornwood Falls",
-            "mean_qty": 3.4,
-            "rate": 0.857
+            "mean_qty": 3.7,
+            "rate": 0.923
           },
           {
             "name": "Tangle",
-            "mean_qty": 2.9,
+            "mean_qty": 2.8,
             "rate": 1.0
           },
           {
             "name": "Forest",
-            "mean_qty": 2.4,
-            "rate": 0.857
+            "mean_qty": 2.5,
+            "rate": 0.923
           },
           {
             "name": "Stream of Thought",
-            "mean_qty": 1.9,
+            "mean_qty": 2.0,
             "rate": 1.0
           },
           {
             "name": "Tangled Islet",
-            "mean_qty": 1.8,
-            "rate": 0.929
-          },
-          {
-            "name": "Bojuka Bog",
-            "mean_qty": 1.4,
+            "mean_qty": 1.9,
             "rate": 1.0
           },
           {
             "name": "Fog",
+            "mean_qty": 1.4,
+            "rate": 0.923
+          },
+          {
+            "name": "Bojuka Bog",
             "mean_qty": 1.3,
-            "rate": 0.857
+            "rate": 1.0
           }
         ],
         "flex": [
           {
             "name": "Campfire",
             "mean_qty": 1.6,
-            "rate": 0.714
+            "rate": 0.692
           },
           {
             "name": "Radiant Fountain",
-            "mean_qty": 1.2,
-            "rate": 0.643
+            "mean_qty": 1.3,
+            "rate": 0.692
           },
           {
             "name": "Growth Spiral",
-            "mean_qty": 1.1,
-            "rate": 0.286
+            "mean_qty": 1.2,
+            "rate": 0.308
           },
           {
             "name": "Desert",
-            "mean_qty": 0.7,
-            "rate": 0.286
+            "mean_qty": 0.8,
+            "rate": 0.308
           },
           {
             "name": "Counterspell",
-            "mean_qty": 0.6,
-            "rate": 0.643
+            "mean_qty": 0.7,
+            "rate": 0.692
           },
           {
             "name": "Echoing Truth",
-            "mean_qty": 0.6,
-            "rate": 0.643
+            "mean_qty": 0.7,
+            "rate": 0.692
           },
           {
             "name": "Respite",
-            "mean_qty": 0.6,
-            "rate": 0.643
+            "mean_qty": 0.7,
+            "rate": 0.692
           },
           {
             "name": "Thought Vessel",
-            "mean_qty": 0.6,
-            "rate": 0.643
+            "mean_qty": 0.7,
+            "rate": 0.692
           },
           {
             "name": "Embrace the Paradox",
             "mean_qty": 0.5,
-            "rate": 0.214
+            "rate": 0.231
           },
           {
             "name": "Oona's Grace",
-            "mean_qty": 0.4,
-            "rate": 0.429
+            "mean_qty": 0.5,
+            "rate": 0.462
           },
           {
             "name": "Opt",
-            "mean_qty": 0.4,
-            "rate": 0.429
-          },
-          {
-            "name": "Black Dragon Gate",
-            "mean_qty": 0.3,
-            "rate": 0.071
-          },
-          {
-            "name": "Eviscerator's Insight",
-            "mean_qty": 0.3,
-            "rate": 0.071
-          },
-          {
-            "name": "Fanatical Offering",
-            "mean_qty": 0.3,
-            "rate": 0.071
-          },
-          {
-            "name": "Heap Gate",
-            "mean_qty": 0.3,
-            "rate": 0.071
-          },
-          {
-            "name": "Ichor Wellspring",
-            "mean_qty": 0.3,
-            "rate": 0.071
-          },
-          {
-            "name": "Khalni Garden",
-            "mean_qty": 0.3,
-            "rate": 0.071
+            "mean_qty": 0.5,
+            "rate": 0.462
           },
           {
             "name": "Lakeside Shack",
             "mean_qty": 0.3,
-            "rate": 0.071
-          },
-          {
-            "name": "Lembas",
-            "mean_qty": 0.3,
-            "rate": 0.071
+            "rate": 0.077
           },
           {
             "name": "Memory Leak",
             "mean_qty": 0.3,
-            "rate": 0.143
+            "rate": 0.154
           },
           {
             "name": "Preordain",
             "mean_qty": 0.3,
-            "rate": 0.071
+            "rate": 0.077
           },
           {
-            "name": "Swamp",
-            "mean_qty": 0.3,
-            "rate": 0.071
-          },
-          {
-            "name": "Crypt Rats",
+            "name": "Bonder's Ornament",
             "mean_qty": 0.2,
-            "rate": 0.071
+            "rate": 0.077
+          },
+          {
+            "name": "Dimir Aqueduct",
+            "mean_qty": 0.2,
+            "rate": 0.077
+          },
+          {
+            "name": "Ice Tunnel",
+            "mean_qty": 0.2,
+            "rate": 0.154
           },
           {
             "name": "Keep Watch",
             "mean_qty": 0.2,
-            "rate": 0.214
+            "rate": 0.231
           },
           {
-            "name": "Nihil Spellbomb",
+            "name": "Meditation Pools",
             "mean_qty": 0.2,
-            "rate": 0.071
+            "rate": 0.077
+          },
+          {
+            "name": "Pieces of the Puzzle",
+            "mean_qty": 0.2,
+            "rate": 0.154
+          },
+          {
+            "name": "Twinned Vision",
+            "mean_qty": 0.2,
+            "rate": 0.077
           }
         ],
         "recent_change": null,

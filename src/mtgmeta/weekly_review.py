@@ -10,7 +10,7 @@ from typing import Any
 
 import yaml  # type: ignore[import-untyped]
 
-from .classifier import NO_SIDEBOARD_REASON, ClassificationResult, classifier_digest, classify_deck
+from .classifier import NO_SIDEBOARD_REASON, ClassificationResult, classifier_digest, classify_deck, identity_review_payload
 from .config import load_rule_set
 from .mtgo import load_mtgo_event_collection_context
 from .mtgo.classification import load_mtgo_events_for_format
@@ -99,6 +99,7 @@ def _classification(result: ClassificationResult) -> dict[str, Any]:
         "overridden_matches": len(result.overridden_matches),
         "conflict_kind": result.conflict_kind,
         "errors": list(result.errors),
+        **({"identity_review": identity_review_payload(result)} if result.identity_diagnostics else {}),
     }
 
 
@@ -151,6 +152,8 @@ def _priority_reasons(result: ClassificationResult) -> list[str]:
         reasons.append("overridden_matches")
     if result.conflict_kind == "subtype":
         reasons.append("subtype_conflict")
+    if result.identity_diagnostics:
+        reasons.extend(result.identity_diagnostics["review_checks"])
     return reasons
 
 
@@ -472,8 +475,11 @@ def build_melee_review(
             reasons.append("multiple_matches")
         if record.get("overridden_matches"):
             reasons.append("overridden_matches")
+        identity_review = record.get("identity_review", {})
+        reasons.extend(identity_review.get("review_checks", []))
         rows.append(
             {
+                **({"identity_review": identity_review} if identity_review else {}),
                 "source": "melee",
                 "format": format_id,
                 "event_id": event_id,

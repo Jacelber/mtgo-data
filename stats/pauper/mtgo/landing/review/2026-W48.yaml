@@ -14,10 +14,10 @@ bindings:
   - '12859860'
   - '12859868'
   - '12859883'
-  classifier_digest: 8aeaedf5cb6117b100be467ea6dddf5792a626011a9112bd18d5d691ac8e58b6
+  classifier_digest: 05969c43916f1e8597914c0463b15846892b71d0bc97c2a39398ca0942124e1c
   selection_policy_digest: 4990e767a5371313d2f0e16c5ff6b9c97439e6e6f34e13f8dac5c8a6ee80adca
-  machine_fact_digest: fddbd84f03f1e3b41a5953262fe84ffda2461e859c06725862381618473068b8
-  link_catalog_digest: 07c55e14f889267ac5f65fc494613772e444074536137deff4b4539e8771a0c3
+  machine_fact_digest: d770b1e00c8ccd923fb8f3dba21aff5904ec2fb207c608ae217061716382d93e
+  link_catalog_digest: 036f0c127a36e930ac0cfb5eb46576b87ecf4afdbdbce2caecefd9c091f35d81
   bilingual_catalog_digest: 2aff1f623106f3ee93a2b14570feb55ac168a68025421537308613b8d07ffef8
   content_sha256: f03247d5612ef37fbe084825f4235e9ec5bc3302803a04563985a31e3af73c0d
 candidate_evidence:
@@ -3880,7 +3880,10 @@ review:
     - order: 1
       text:
         zh: 纯铁在这次禁牌表中没有调整。MO环境整体变化也不算太大，不过禁牌公告提到的疯魔套牌表现不佳，虽然高分占比还能有两位数但八强仅有两个。四周平均暂时还没有明显变化，属于波动范围内。
-        en: Pauper had no changes in this banned and restricted announcement. The MTGO metagame was fairly steady, although Madness, which the announcement mentioned, had a weak week. It still had a double-digit share of high-scoring finishes but managed only two Top 8s. The four-week average has yet to move beyond its usual range.
+        en: Pauper had no changes in this banned and restricted announcement. The MTGO metagame was fairly steady,
+          although Madness, which the announcement mentioned, had a weak week. It still had a double-digit share
+          of high-scoring finishes but managed only two Top 8s. The four-week average has yet to move beyond its
+          usual range.
     reviewed: true
   features:
     explicit_empty: true
@@ -3935,10 +3938,10 @@ acceptance:
       - '12859860'
       - '12859868'
       - '12859883'
-      classifier_digest: 8aeaedf5cb6117b100be467ea6dddf5792a626011a9112bd18d5d691ac8e58b6
+      classifier_digest: 05969c43916f1e8597914c0463b15846892b71d0bc97c2a39398ca0942124e1c
       selection_policy_digest: 4990e767a5371313d2f0e16c5ff6b9c97439e6e6f34e13f8dac5c8a6ee80adca
-      machine_fact_digest: fddbd84f03f1e3b41a5953262fe84ffda2461e859c06725862381618473068b8
-      link_catalog_digest: 07c55e14f889267ac5f65fc494613772e444074536137deff4b4539e8771a0c3
+      machine_fact_digest: d770b1e00c8ccd923fb8f3dba21aff5904ec2fb207c608ae217061716382d93e
+      link_catalog_digest: 036f0c127a36e930ac0cfb5eb46576b87ecf4afdbdbce2caecefd9c091f35d81
       established_names:
         name.pauper|ruby-storm|none.zh: 红风暴
         name.pauper|ruby-storm|none.en: Ruby Storm
@@ -3958,14 +3961,17 @@ acceptance:
         name.pauper|orzhov-midrange|none.en: Orzhov Midrange
         name.pauper|mono-red-rally|none.zh: 奋威小红
         name.pauper|mono-red-rally|none.en: Mono-Red Rally
-      material_digest: 9ada70aabeb6cb9b138baeac55e50dc9526bda85d2ae2e17ae99b04987bca449
+      material_digest: f23bf59f46732097d8cc52e849c7a0c224039076de7f8f865cab2d2df7090b3a
     dimensions:
       copy.zh:
       - order: 1
         text: 纯铁在这次禁牌表中没有调整。MO环境整体变化也不算太大，不过禁牌公告提到的疯魔套牌表现不佳，虽然高分占比还能有两位数但八强仅有两个。四周平均暂时还没有明显变化，属于波动范围内。
       copy.en:
       - order: 1
-        text: Pauper had no changes in this banned and restricted announcement. The MTGO metagame was fairly steady, although Madness, which the announcement mentioned, had a weak week. It still had a double-digit share of high-scoring finishes but managed only two Top 8s. The four-week average has yet to move beyond its usual range.
+        text: Pauper had no changes in this banned and restricted announcement. The MTGO metagame was fairly steady,
+          although Madness, which the announcement mentioned, had a weak week. It still had a double-digit share
+          of high-scoring finishes but managed only two Top 8s. The four-week average has yet to move beyond its
+          usual range.
       features: []
       visual.environment.dimir-faeries:
         colors:
@@ -4046,7 +4052,7 @@ acceptance:
       name.pauper|orzhov-midrange|none.en: Orzhov Midrange
       name.pauper|ruby-storm|none.zh: 红风暴
       name.pauper|ruby-storm|none.en: Ruby Storm
-    digest: 7fb97b386107851493406cc96a8e973ae3db510229e0497594da0286cb0b38b6
+    digest: e6d8f9c82e29201edc665319d22838cdc1f9703675da3f3df39d7f2d0993545f
   decisions:
     format: pauper
     week: 2026-W48
@@ -4054,181 +4060,241 @@ acceptance:
     decisions:
       copy.zh:
         subject: e7c673e1b761a322e2d9972d0349525269502881c4264ece8c2a026bc70e6083
-        evidence: 'Owner 2026-12-02 approved the W48 five-format bilingual Landing and Feature with two precise edits: use fired for the nine Standard events and remove the MTGO event-reference parentheses in both languages, then publish.'
+        evidence: 'Owner 2026-12-02 approved the W48 five-format bilingual Landing and Feature with two precise
+          edits: use fired for the nine Standard events and remove the MTGO event-reference parentheses in both
+          languages, then publish.'
         accepted_on: '2026-12-02'
         entrypoint: conversation:2026-12-02/W48-Landing-Feature-pauper
         submitted_digest: 7fb97b386107851493406cc96a8e973ae3db510229e0497594da0286cb0b38b6
       copy.en:
         subject: 12168d9a431321250fb37f718b7ba0e13a81c019dc2c844f9d48016f9e5da76e
-        evidence: 'Owner 2026-12-02 approved the W48 five-format bilingual Landing and Feature with two precise edits: use fired for the nine Standard events and remove the MTGO event-reference parentheses in both languages, then publish.'
+        evidence: 'Owner 2026-12-02 approved the W48 five-format bilingual Landing and Feature with two precise
+          edits: use fired for the nine Standard events and remove the MTGO event-reference parentheses in both
+          languages, then publish.'
         accepted_on: '2026-12-02'
         entrypoint: conversation:2026-12-02/W48-Landing-Feature-pauper
         submitted_digest: 7fb97b386107851493406cc96a8e973ae3db510229e0497594da0286cb0b38b6
       features:
         subject: e3d0f6595738f8ec7053e14ff8629dca7f82589da6380be43d240c5ebb86caa2
-        evidence: 'Owner 2026-12-02 approved the W48 five-format bilingual Landing and Feature with two precise edits: use fired for the nine Standard events and remove the MTGO event-reference parentheses in both languages, then publish.'
+        evidence: 'Owner 2026-12-02 approved the W48 five-format bilingual Landing and Feature with two precise
+          edits: use fired for the nine Standard events and remove the MTGO event-reference parentheses in both
+          languages, then publish.'
         accepted_on: '2026-12-02'
         entrypoint: conversation:2026-12-02/W48-Landing-Feature-pauper
         submitted_digest: 7fb97b386107851493406cc96a8e973ae3db510229e0497594da0286cb0b38b6
       visual.environment.dimir-faeries:
         subject: c044a2f0292c761111088ba3aa379d58bdd74fca788ee15c30899d61cfb4357d
-        evidence: 'Owner 2026-12-02 approved the W48 five-format bilingual Landing and Feature with two precise edits: use fired for the nine Standard events and remove the MTGO event-reference parentheses in both languages, then publish.'
+        evidence: 'Owner 2026-12-02 approved the W48 five-format bilingual Landing and Feature with two precise
+          edits: use fired for the nine Standard events and remove the MTGO event-reference parentheses in both
+          languages, then publish.'
         accepted_on: '2026-12-02'
         entrypoint: conversation:2026-12-02/W48-Landing-Feature-pauper
         submitted_digest: 7fb97b386107851493406cc96a8e973ae3db510229e0497594da0286cb0b38b6
       visual.environment.mono-blue-terror:
         subject: edb252caf9f74883564adf99f15b2776aa68c1146007a1d5c20bdfe17ac5daf7
-        evidence: 'Owner 2026-12-02 approved the W48 five-format bilingual Landing and Feature with two precise edits: use fired for the nine Standard events and remove the MTGO event-reference parentheses in both languages, then publish.'
+        evidence: 'Owner 2026-12-02 approved the W48 five-format bilingual Landing and Feature with two precise
+          edits: use fired for the nine Standard events and remove the MTGO event-reference parentheses in both
+          languages, then publish.'
         accepted_on: '2026-12-02'
         entrypoint: conversation:2026-12-02/W48-Landing-Feature-pauper
         submitted_digest: 7fb97b386107851493406cc96a8e973ae3db510229e0497594da0286cb0b38b6
       visual.environment.mono-red-madness:
         subject: ef14d5173ccf1d2f5e3c8c00d983f1768ed620a22d6463841341167919249356
-        evidence: 'Owner 2026-12-02 approved the W48 five-format bilingual Landing and Feature with two precise edits: use fired for the nine Standard events and remove the MTGO event-reference parentheses in both languages, then publish.'
+        evidence: 'Owner 2026-12-02 approved the W48 five-format bilingual Landing and Feature with two precise
+          edits: use fired for the nine Standard events and remove the MTGO event-reference parentheses in both
+          languages, then publish.'
         accepted_on: '2026-12-02'
         entrypoint: conversation:2026-12-02/W48-Landing-Feature-pauper
         submitted_digest: 7fb97b386107851493406cc96a8e973ae3db510229e0497594da0286cb0b38b6
       visual.environment.mono-red-rally:
         subject: 0d81c74c71acc515deba0e7a9313100eab0d1d68043d5b7e643c070541c685ba
-        evidence: 'Owner 2026-12-02 approved the W48 five-format bilingual Landing and Feature with two precise edits: use fired for the nine Standard events and remove the MTGO event-reference parentheses in both languages, then publish.'
+        evidence: 'Owner 2026-12-02 approved the W48 five-format bilingual Landing and Feature with two precise
+          edits: use fired for the nine Standard events and remove the MTGO event-reference parentheses in both
+          languages, then publish.'
         accepted_on: '2026-12-02'
         entrypoint: conversation:2026-12-02/W48-Landing-Feature-pauper
         submitted_digest: 7fb97b386107851493406cc96a8e973ae3db510229e0497594da0286cb0b38b6
       visual.environment.grixis-affinity:
         subject: 0c8d63e5485b5a4a42ed839267a9e28fb82f5ff630cb1ea2223698c11dee82f4
-        evidence: 'Owner 2026-12-02 approved the W48 five-format bilingual Landing and Feature with two precise edits: use fired for the nine Standard events and remove the MTGO event-reference parentheses in both languages, then publish.'
+        evidence: 'Owner 2026-12-02 approved the W48 five-format bilingual Landing and Feature with two precise
+          edits: use fired for the nine Standard events and remove the MTGO event-reference parentheses in both
+          languages, then publish.'
         accepted_on: '2026-12-02'
         entrypoint: conversation:2026-12-02/W48-Landing-Feature-pauper
         submitted_digest: 7fb97b386107851493406cc96a8e973ae3db510229e0497594da0286cb0b38b6
       visual.environment.orzhov-midrange:
         subject: f136a031ff055cca3854bc068456b7311d1db7fa066268bb398fd9dfa44abcda
-        evidence: 'Owner 2026-12-02 approved the W48 five-format bilingual Landing and Feature with two precise edits: use fired for the nine Standard events and remove the MTGO event-reference parentheses in both languages, then publish.'
+        evidence: 'Owner 2026-12-02 approved the W48 five-format bilingual Landing and Feature with two precise
+          edits: use fired for the nine Standard events and remove the MTGO event-reference parentheses in both
+          languages, then publish.'
         accepted_on: '2026-12-02'
         entrypoint: conversation:2026-12-02/W48-Landing-Feature-pauper
         submitted_digest: 7fb97b386107851493406cc96a8e973ae3db510229e0497594da0286cb0b38b6
       visual.environment.ruby-storm:
         subject: 736088970d68a46c5ec507da14e9ff5d3bc462b34b8c3e5218cb61cd8c3ebf16
-        evidence: 'Owner 2026-12-02 approved the W48 five-format bilingual Landing and Feature with two precise edits: use fired for the nine Standard events and remove the MTGO event-reference parentheses in both languages, then publish.'
+        evidence: 'Owner 2026-12-02 approved the W48 five-format bilingual Landing and Feature with two precise
+          edits: use fired for the nine Standard events and remove the MTGO event-reference parentheses in both
+          languages, then publish.'
         accepted_on: '2026-12-02'
         entrypoint: conversation:2026-12-02/W48-Landing-Feature-pauper
         submitted_digest: 7fb97b386107851493406cc96a8e973ae3db510229e0497594da0286cb0b38b6
       visual.environment.dimir-control:
         subject: 4f43e009ff361c8c0cbe838a5ca68b887b9130da7a9f3e2ecafc5b98d519f1e8
-        evidence: 'Owner 2026-12-02 approved the W48 five-format bilingual Landing and Feature with two precise edits: use fired for the nine Standard events and remove the MTGO event-reference parentheses in both languages, then publish.'
+        evidence: 'Owner 2026-12-02 approved the W48 five-format bilingual Landing and Feature with two precise
+          edits: use fired for the nine Standard events and remove the MTGO event-reference parentheses in both
+          languages, then publish.'
         accepted_on: '2026-12-02'
         entrypoint: conversation:2026-12-02/W48-Landing-Feature-pauper
         submitted_digest: 7fb97b386107851493406cc96a8e973ae3db510229e0497594da0286cb0b38b6
       visual.environment.golgari-gardens:
         subject: 950ca167b70ac29d4547462fbadb2e0245e868bc993479926c887f66ab3cd3fb
-        evidence: 'Owner 2026-12-02 approved the W48 five-format bilingual Landing and Feature with two precise edits: use fired for the nine Standard events and remove the MTGO event-reference parentheses in both languages, then publish.'
+        evidence: 'Owner 2026-12-02 approved the W48 five-format bilingual Landing and Feature with two precise
+          edits: use fired for the nine Standard events and remove the MTGO event-reference parentheses in both
+          languages, then publish.'
         accepted_on: '2026-12-02'
         entrypoint: conversation:2026-12-02/W48-Landing-Feature-pauper
         submitted_digest: 7fb97b386107851493406cc96a8e973ae3db510229e0497594da0286cb0b38b6
       name.pauper|dimir-control|none.zh:
         subject: b61a120038048d1e14619548ae6d5306345689d745c971085bb74d21f2f79735
-        evidence: 'Owner 2026-12-02 approved the W48 five-format bilingual Landing and Feature with two precise edits: use fired for the nine Standard events and remove the MTGO event-reference parentheses in both languages, then publish.'
+        evidence: 'Owner 2026-12-02 approved the W48 five-format bilingual Landing and Feature with two precise
+          edits: use fired for the nine Standard events and remove the MTGO event-reference parentheses in both
+          languages, then publish.'
         accepted_on: '2026-12-02'
         entrypoint: conversation:2026-12-02/W48-Landing-Feature-pauper
         submitted_digest: 7fb97b386107851493406cc96a8e973ae3db510229e0497594da0286cb0b38b6
       name.pauper|dimir-control|none.en:
         subject: c9b369527692220a83c6d69e8de58bbdd423a89454287f0994d9b09f3e628b7d
-        evidence: 'Owner 2026-12-02 approved the W48 five-format bilingual Landing and Feature with two precise edits: use fired for the nine Standard events and remove the MTGO event-reference parentheses in both languages, then publish.'
+        evidence: 'Owner 2026-12-02 approved the W48 five-format bilingual Landing and Feature with two precise
+          edits: use fired for the nine Standard events and remove the MTGO event-reference parentheses in both
+          languages, then publish.'
         accepted_on: '2026-12-02'
         entrypoint: conversation:2026-12-02/W48-Landing-Feature-pauper
         submitted_digest: 7fb97b386107851493406cc96a8e973ae3db510229e0497594da0286cb0b38b6
       name.pauper|dimir-faeries|none.zh:
         subject: 09407dc929d67159585d03e0ab803d6f2c7b0916180163e1c97f9858df8edd43
-        evidence: 'Owner 2026-12-02 approved the W48 five-format bilingual Landing and Feature with two precise edits: use fired for the nine Standard events and remove the MTGO event-reference parentheses in both languages, then publish.'
+        evidence: 'Owner 2026-12-02 approved the W48 five-format bilingual Landing and Feature with two precise
+          edits: use fired for the nine Standard events and remove the MTGO event-reference parentheses in both
+          languages, then publish.'
         accepted_on: '2026-12-02'
         entrypoint: conversation:2026-12-02/W48-Landing-Feature-pauper
         submitted_digest: 7fb97b386107851493406cc96a8e973ae3db510229e0497594da0286cb0b38b6
       name.pauper|dimir-faeries|none.en:
         subject: 8c3aa173d4980073378803abae7279f7c986380d3e714daa44bec03b75c83daf
-        evidence: 'Owner 2026-12-02 approved the W48 five-format bilingual Landing and Feature with two precise edits: use fired for the nine Standard events and remove the MTGO event-reference parentheses in both languages, then publish.'
+        evidence: 'Owner 2026-12-02 approved the W48 five-format bilingual Landing and Feature with two precise
+          edits: use fired for the nine Standard events and remove the MTGO event-reference parentheses in both
+          languages, then publish.'
         accepted_on: '2026-12-02'
         entrypoint: conversation:2026-12-02/W48-Landing-Feature-pauper
         submitted_digest: 7fb97b386107851493406cc96a8e973ae3db510229e0497594da0286cb0b38b6
       name.pauper|golgari-gardens|none.zh:
         subject: f7d1c3b58c3ca7127522c92d59d57d8a2eef52b10367e42d57902a61ac520d1b
-        evidence: 'Owner 2026-12-02 approved the W48 five-format bilingual Landing and Feature with two precise edits: use fired for the nine Standard events and remove the MTGO event-reference parentheses in both languages, then publish.'
+        evidence: 'Owner 2026-12-02 approved the W48 five-format bilingual Landing and Feature with two precise
+          edits: use fired for the nine Standard events and remove the MTGO event-reference parentheses in both
+          languages, then publish.'
         accepted_on: '2026-12-02'
         entrypoint: conversation:2026-12-02/W48-Landing-Feature-pauper
         submitted_digest: 7fb97b386107851493406cc96a8e973ae3db510229e0497594da0286cb0b38b6
       name.pauper|golgari-gardens|none.en:
         subject: a9716790a376774186cda7909daa97698fa989f7e1821aea357923482f2cd0f5
-        evidence: 'Owner 2026-12-02 approved the W48 five-format bilingual Landing and Feature with two precise edits: use fired for the nine Standard events and remove the MTGO event-reference parentheses in both languages, then publish.'
+        evidence: 'Owner 2026-12-02 approved the W48 five-format bilingual Landing and Feature with two precise
+          edits: use fired for the nine Standard events and remove the MTGO event-reference parentheses in both
+          languages, then publish.'
         accepted_on: '2026-12-02'
         entrypoint: conversation:2026-12-02/W48-Landing-Feature-pauper
         submitted_digest: 7fb97b386107851493406cc96a8e973ae3db510229e0497594da0286cb0b38b6
       name.pauper|grixis-affinity|none.zh:
         subject: d0e008a474d5fa21d6b94bc3dacc75f1886bee82de39c534ba5efad725e745b1
-        evidence: 'Owner 2026-12-02 approved the W48 five-format bilingual Landing and Feature with two precise edits: use fired for the nine Standard events and remove the MTGO event-reference parentheses in both languages, then publish.'
+        evidence: 'Owner 2026-12-02 approved the W48 five-format bilingual Landing and Feature with two precise
+          edits: use fired for the nine Standard events and remove the MTGO event-reference parentheses in both
+          languages, then publish.'
         accepted_on: '2026-12-02'
         entrypoint: conversation:2026-12-02/W48-Landing-Feature-pauper
         submitted_digest: 7fb97b386107851493406cc96a8e973ae3db510229e0497594da0286cb0b38b6
       name.pauper|grixis-affinity|none.en:
         subject: de0f8d9aeb1fb5bb546bad832a4bea6278d615cfae56a02b1443cced948efb88
-        evidence: 'Owner 2026-12-02 approved the W48 five-format bilingual Landing and Feature with two precise edits: use fired for the nine Standard events and remove the MTGO event-reference parentheses in both languages, then publish.'
+        evidence: 'Owner 2026-12-02 approved the W48 five-format bilingual Landing and Feature with two precise
+          edits: use fired for the nine Standard events and remove the MTGO event-reference parentheses in both
+          languages, then publish.'
         accepted_on: '2026-12-02'
         entrypoint: conversation:2026-12-02/W48-Landing-Feature-pauper
         submitted_digest: 7fb97b386107851493406cc96a8e973ae3db510229e0497594da0286cb0b38b6
       name.pauper|mono-blue-terror|none.zh:
         subject: 5eb332c4f4362924f0b38ad956f60d56b27677ab591cde92433c7df146c2ffce
-        evidence: 'Owner 2026-12-02 approved the W48 five-format bilingual Landing and Feature with two precise edits: use fired for the nine Standard events and remove the MTGO event-reference parentheses in both languages, then publish.'
+        evidence: 'Owner 2026-12-02 approved the W48 five-format bilingual Landing and Feature with two precise
+          edits: use fired for the nine Standard events and remove the MTGO event-reference parentheses in both
+          languages, then publish.'
         accepted_on: '2026-12-02'
         entrypoint: conversation:2026-12-02/W48-Landing-Feature-pauper
         submitted_digest: 7fb97b386107851493406cc96a8e973ae3db510229e0497594da0286cb0b38b6
       name.pauper|mono-blue-terror|none.en:
         subject: bc1224c66276bf56e4a343cacb3706287fb81bc3f3473d7d5015e0832726b851
-        evidence: 'Owner 2026-12-02 approved the W48 five-format bilingual Landing and Feature with two precise edits: use fired for the nine Standard events and remove the MTGO event-reference parentheses in both languages, then publish.'
+        evidence: 'Owner 2026-12-02 approved the W48 five-format bilingual Landing and Feature with two precise
+          edits: use fired for the nine Standard events and remove the MTGO event-reference parentheses in both
+          languages, then publish.'
         accepted_on: '2026-12-02'
         entrypoint: conversation:2026-12-02/W48-Landing-Feature-pauper
         submitted_digest: 7fb97b386107851493406cc96a8e973ae3db510229e0497594da0286cb0b38b6
       name.pauper|mono-red-madness|none.zh:
         subject: 376c2d575864a4e043462e268c9dafe77094aee7cbec10152e08f778ab347c05
-        evidence: 'Owner 2026-12-02 approved the W48 five-format bilingual Landing and Feature with two precise edits: use fired for the nine Standard events and remove the MTGO event-reference parentheses in both languages, then publish.'
+        evidence: 'Owner 2026-12-02 approved the W48 five-format bilingual Landing and Feature with two precise
+          edits: use fired for the nine Standard events and remove the MTGO event-reference parentheses in both
+          languages, then publish.'
         accepted_on: '2026-12-02'
         entrypoint: conversation:2026-12-02/W48-Landing-Feature-pauper
         submitted_digest: 7fb97b386107851493406cc96a8e973ae3db510229e0497594da0286cb0b38b6
       name.pauper|mono-red-madness|none.en:
         subject: efb8aca02d234ae5cd851ecc786ce0c8306d98f2115d7d8163cb8832ba6fd9ad
-        evidence: 'Owner 2026-12-02 approved the W48 five-format bilingual Landing and Feature with two precise edits: use fired for the nine Standard events and remove the MTGO event-reference parentheses in both languages, then publish.'
+        evidence: 'Owner 2026-12-02 approved the W48 five-format bilingual Landing and Feature with two precise
+          edits: use fired for the nine Standard events and remove the MTGO event-reference parentheses in both
+          languages, then publish.'
         accepted_on: '2026-12-02'
         entrypoint: conversation:2026-12-02/W48-Landing-Feature-pauper
         submitted_digest: 7fb97b386107851493406cc96a8e973ae3db510229e0497594da0286cb0b38b6
       name.pauper|mono-red-rally|none.zh:
         subject: c10b94fa4557cbcf876347ed39fa000995f87f337b3162b395e12164781ba744
-        evidence: 'Owner 2026-12-02 approved the W48 five-format bilingual Landing and Feature with two precise edits: use fired for the nine Standard events and remove the MTGO event-reference parentheses in both languages, then publish.'
+        evidence: 'Owner 2026-12-02 approved the W48 five-format bilingual Landing and Feature with two precise
+          edits: use fired for the nine Standard events and remove the MTGO event-reference parentheses in both
+          languages, then publish.'
         accepted_on: '2026-12-02'
         entrypoint: conversation:2026-12-02/W48-Landing-Feature-pauper
         submitted_digest: 7fb97b386107851493406cc96a8e973ae3db510229e0497594da0286cb0b38b6
       name.pauper|mono-red-rally|none.en:
         subject: 158aad510a4aa7ed4afb2332526d6a16eb5df8959d067585793a861c7df777b3
-        evidence: 'Owner 2026-12-02 approved the W48 five-format bilingual Landing and Feature with two precise edits: use fired for the nine Standard events and remove the MTGO event-reference parentheses in both languages, then publish.'
+        evidence: 'Owner 2026-12-02 approved the W48 five-format bilingual Landing and Feature with two precise
+          edits: use fired for the nine Standard events and remove the MTGO event-reference parentheses in both
+          languages, then publish.'
         accepted_on: '2026-12-02'
         entrypoint: conversation:2026-12-02/W48-Landing-Feature-pauper
         submitted_digest: 7fb97b386107851493406cc96a8e973ae3db510229e0497594da0286cb0b38b6
       name.pauper|orzhov-midrange|none.zh:
         subject: 222bc1e687da09562de40d71576e05d2a960aedd337ae80506711d3bdd70d9f4
-        evidence: 'Owner 2026-12-02 approved the W48 five-format bilingual Landing and Feature with two precise edits: use fired for the nine Standard events and remove the MTGO event-reference parentheses in both languages, then publish.'
+        evidence: 'Owner 2026-12-02 approved the W48 five-format bilingual Landing and Feature with two precise
+          edits: use fired for the nine Standard events and remove the MTGO event-reference parentheses in both
+          languages, then publish.'
         accepted_on: '2026-12-02'
         entrypoint: conversation:2026-12-02/W48-Landing-Feature-pauper
         submitted_digest: 7fb97b386107851493406cc96a8e973ae3db510229e0497594da0286cb0b38b6
       name.pauper|orzhov-midrange|none.en:
         subject: 510abd6419923005939c79ee5ce70d40f8c334b9a89a3ae7d935b7b98a0bbf0a
-        evidence: 'Owner 2026-12-02 approved the W48 five-format bilingual Landing and Feature with two precise edits: use fired for the nine Standard events and remove the MTGO event-reference parentheses in both languages, then publish.'
+        evidence: 'Owner 2026-12-02 approved the W48 five-format bilingual Landing and Feature with two precise
+          edits: use fired for the nine Standard events and remove the MTGO event-reference parentheses in both
+          languages, then publish.'
         accepted_on: '2026-12-02'
         entrypoint: conversation:2026-12-02/W48-Landing-Feature-pauper
         submitted_digest: 7fb97b386107851493406cc96a8e973ae3db510229e0497594da0286cb0b38b6
       name.pauper|ruby-storm|none.zh:
         subject: fe641f0eda6f31b38a85e3334cc26b7e2026fc75397fa27971d6449d96ea2e7b
-        evidence: 'Owner 2026-12-02 approved the W48 five-format bilingual Landing and Feature with two precise edits: use fired for the nine Standard events and remove the MTGO event-reference parentheses in both languages, then publish.'
+        evidence: 'Owner 2026-12-02 approved the W48 five-format bilingual Landing and Feature with two precise
+          edits: use fired for the nine Standard events and remove the MTGO event-reference parentheses in both
+          languages, then publish.'
         accepted_on: '2026-12-02'
         entrypoint: conversation:2026-12-02/W48-Landing-Feature-pauper
         submitted_digest: 7fb97b386107851493406cc96a8e973ae3db510229e0497594da0286cb0b38b6
       name.pauper|ruby-storm|none.en:
         subject: 0463efc96fbb9dae3ac82a46986b761e77e54df7535fbf88d02e067b2fb4ce95
-        evidence: 'Owner 2026-12-02 approved the W48 five-format bilingual Landing and Feature with two precise edits: use fired for the nine Standard events and remove the MTGO event-reference parentheses in both languages, then publish.'
+        evidence: 'Owner 2026-12-02 approved the W48 five-format bilingual Landing and Feature with two precise
+          edits: use fired for the nine Standard events and remove the MTGO event-reference parentheses in both
+          languages, then publish.'
         accepted_on: '2026-12-02'
         entrypoint: conversation:2026-12-02/W48-Landing-Feature-pauper
         submitted_digest: 7fb97b386107851493406cc96a8e973ae3db510229e0497594da0286cb0b38b6
@@ -4591,7 +4657,9 @@ acceptance:
           decisions:
             final_page:
               subject: c0843d1d455417c5ebd823a4e72ebc829e7a69c1c3ec199c98096b5759a6b95f
-              evidence: 'Owner 2026-12-02 approved the W48 five-format bilingual Landing and Feature with two precise edits: use fired for the nine Standard events and remove the MTGO event-reference parentheses in both languages, then publish.'
+              evidence: 'Owner 2026-12-02 approved the W48 five-format bilingual Landing and Feature with two precise
+                edits: use fired for the nine Standard events and remove the MTGO event-reference parentheses in
+                both languages, then publish.'
               accepted_on: '2026-12-02'
               entrypoint: conversation:2026-12-02/W48-Landing-Feature-pauper
               submitted_digest: ffc9170f1ac228346a832921bfc9b7645c3fb6276ef1a02634afe700a9fc9189

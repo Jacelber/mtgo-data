@@ -166,7 +166,11 @@ def load_rule_set(path: str | Path) -> RuleSet:
         raise RuleConfigError([RuleValidationFailure("card_facts_sha256", "resume interrupted fact preparation before loading rules")])
     facts = repository_card_facts(root) if root is not None else card_facts()
     with use_card_facts(facts):
-        return replace(_load_rule_set(source), facts=facts)
+        result = replace(_load_rule_set(source), facts=facts)
+        if result.color_policy:
+            from .color_policy import prepare
+            result = prepare(result, root)
+        return result
 
 
 def _load_rule_set(path: str | Path) -> RuleSet:

@@ -99,28 +99,6 @@ def audit_color(rules, parent, main, side):
     )
     once_regular = once_regular or (green_post and main.get("Once Upon a Time", 0) >= 3)
     combo = main.get("Show and Tell", 0) >= 3 or main.get("Portent of Calamity", 0) >= 3
-    # W44 reviewed Emry/Foundry Nexus shell: printed blue creatures and
-    # activated blue/green tools, not the artifacts' printed color identity.
-    emry_nexus = parent == "mono-blue-tron" and all(
-        main.get(c, 0) >= 3
-        for c in [
-            "Planar Nexus",
-            "Urza's Tower",
-            "Emry, Lurker of the Loch",
-            "Retrofitter Foundry",
-            "Force of Will",
-        ]
-    )
-    tool_colors = (
-        {
-            "Aether Spellbomb": {"blue"},
-            "Emry, Lurker of the Loch": {"blue"},
-            "Plagon, Lord of the Beach": {"blue"},
-            "Shadowspear": set(),
-        }
-        if emry_nexus
-        else {}
-    )
     for card in sorted(cards):
         if card in free_tools:
             excluded[card] = (
@@ -137,28 +115,20 @@ def audit_color(rules, parent, main, side):
             continue
         if card in CONDITIONAL and not (card == "Once Upon a Time" and once_regular):
             continue
-        if card == "Boseiju, Who Endures":
-            cs = {"green"}  # Reviewed channel role, not its mana-production line.
-        elif card == "Chaos Defiler":
-            cs = {"black", "red"}
-        elif transmute_tron and card == "Mishra's Research Desk":
-            cs = {"red"}  # Accepted recurring resource use, not printed cost.
-        elif transmute_tron and card == "Otawara, Soaring City":
-            cs = {"blue"}
-        elif card in tool_colors:
-            cs = tool_colors[card]
-        elif card in DIRECT_TARGETS:
-            cs = set()
-        else:
-            printed = printed_spell_colors(card)
-            if printed is None:
-                cs = set()
-                issues.append(card + ": missing or ambiguous shared payment evidence")
-            else:
-                cs = {LETTERS[c] for c in printed}
-        if cs:
-            evidence[card] = sorted(cs)
-            colors.update(cs)
+        if card in DIRECT_TARGETS:
+            excluded[card] = 'reviewed direct-entry target'
+    from ..classifier_cards import deck_colors, ColorUse
+    from .color_uses import scoped_uses
+    overrides, _ = scoped_uses(parent, main, side)
+    for zone, counts in [('main', main), ('side', side)]:
+        for card in counts:
+            if card in excluded:
+                overrides[zone, card] = ColorUse(excluded[card], mode='noncast')
+    payment = deck_colors(main, side, overrides=overrides)
+    colors = set(payment.colors)
+    evidence = {c.card: list(c.colors) for c in payment.contributions if c.colors}
+    issues.extend(payment.missing)
+    issues.extend(payment.unresolved_uses)
     for card, cs in CONDITIONAL.items():
         if card in free_tools or (card == "Once Upon a Time" and once_regular):
             continue

@@ -330,7 +330,7 @@ def _classify_identity(
         raise MTGOMatchupError(
             f"classified archetype {result.archetype_id!r} is absent from the rule set"
         )
-    if definition.subtypes and result.subtype_id is None:
+    if definition.subtypes and result.subtype_id is None and not definition.allow_parent_members:
         raise MTGOMatchupError(
             f"classified archetype {definition.id!r} defines subtypes but selected none"
         )
@@ -430,7 +430,7 @@ def build_matchup_hierarchy(rule_set: RuleSet) -> dict[str, Any]:
                         "subtype_id": subtype.id,
                     }
                 )
-        else:
+        if not archetype.subtypes or archetype.allow_parent_members:
             leaves.append(
                 {
                     "id": archetype.id,

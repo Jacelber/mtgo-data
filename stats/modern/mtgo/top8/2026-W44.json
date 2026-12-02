@@ -1,10 +1,10 @@
 {
   "schema_version": "1.1.0",
-  "construction_digest": "97d738291458d1a38c0b99440a1fd4a8abada1678b8f8a2ef04013df66cbe69c",
+  "construction_digest": "96c0977ebcc3845e8db402545ec489203546b55ccfc9532c07f40da3acebf686",
   "document_type": "top8_week",
   "source": "mtgo",
   "format": "modern",
-  "classifier_digest": "67b04a908f822b6ec70f19d7c7428670536fa7801b45fffffa6404b6ccfd5c1b",
+  "classifier_digest": "a254e9139cb338d005be57d3c374b27b5b872d4ecd13c16485e365301f3fb29a",
   "week": {
     "start": "2026-10-26",
     "end": "2026-11-01"
@@ -444,7 +444,7 @@
                 {
                   "name": "Yavimaya, Cradle of Growth",
                   "deck_qty": 0,
-                  "typical_qty": 0.2
+                  "typical_qty": 0.3
                 },
                 {
                   "name": "Delighted Halfling",
@@ -513,11 +513,11 @@
           "rank": 3,
           "deck_status": "available",
           "identity": {
-            "identity_id": "affinity",
+            "identity_id": "affinity/izzet",
             "parent_id": "affinity",
-            "subtype_id": null,
-            "display_name": "Affinity",
-            "detail_id": "affinity"
+            "subtype_id": "izzet",
+            "display_name": "Izzet Affinity",
+            "detail_id": "affinity/izzet"
           },
           "exact_deck": {
             "player": "Tree42o",
@@ -657,33 +657,13 @@
                 "qty": 1
               }
             ],
-            "deviation": 11,
+            "deviation": 5,
             "deviation_diff": {
               "fewer": [
-                {
-                  "name": "Darkslick Shores",
-                  "deck_qty": 0,
-                  "typical_qty": 0.6
-                },
                 {
                   "name": "Preordain",
                   "deck_qty": 1,
                   "typical_qty": 1.6
-                },
-                {
-                  "name": "Polluted Delta",
-                  "deck_qty": 0,
-                  "typical_qty": 0.6
-                },
-                {
-                  "name": "Basim Ibn Ishaq",
-                  "deck_qty": 0,
-                  "typical_qty": 0.4
-                },
-                {
-                  "name": "Emry, Lurker of the Loch",
-                  "deck_qty": 2,
-                  "typical_qty": 2.3
                 },
                 {
                   "name": "Galvanic Blast",
@@ -691,66 +671,86 @@
                   "typical_qty": 0.3
                 },
                 {
-                  "name": "Mox Amber",
-                  "deck_qty": 0,
-                  "typical_qty": 0.3
-                },
-                {
                   "name": "Arcbound Ravager",
                   "deck_qty": 0,
                   "typical_qty": 0.3
+                },
+                {
+                  "name": "Pyrite Spellbomb",
+                  "deck_qty": 0,
+                  "typical_qty": 0.2
+                },
+                {
+                  "name": "Ornithopter",
+                  "deck_qty": 0,
+                  "typical_qty": 0.2
+                },
+                {
+                  "name": "Ravenous Robots",
+                  "deck_qty": 0,
+                  "typical_qty": 0.2
+                },
+                {
+                  "name": "Emry, Lurker of the Loch",
+                  "deck_qty": 2,
+                  "typical_qty": 2.1
+                },
+                {
+                  "name": "Metallic Rebuke",
+                  "deck_qty": 2,
+                  "typical_qty": 2.1
                 }
               ],
               "more": [
-                {
-                  "name": "Fiery Islet",
-                  "deck_qty": 4,
-                  "typical_qty": 3.1
-                },
-                {
-                  "name": "Spirebluff Canal",
-                  "deck_qty": 4,
-                  "typical_qty": 3.2
-                },
-                {
-                  "name": "Weapons Manufacturing",
-                  "deck_qty": 4,
-                  "typical_qty": 3.2
-                },
-                {
-                  "name": "Salvage Titan",
-                  "deck_qty": 1,
-                  "typical_qty": 0.4
-                },
-                {
-                  "name": "Shivan Reef",
-                  "deck_qty": 2,
-                  "typical_qty": 1.4
-                },
                 {
                   "name": "Welding Jar",
                   "deck_qty": 2,
                   "typical_qty": 1.5
                 },
                 {
-                  "name": "Claws of Gix",
-                  "deck_qty": 3,
-                  "typical_qty": 2.5
+                  "name": "Salvage Titan",
+                  "deck_qty": 1,
+                  "typical_qty": 0.5
+                },
+                {
+                  "name": "Fiery Islet",
+                  "deck_qty": 4,
+                  "typical_qty": 3.7
+                },
+                {
+                  "name": "Shivan Reef",
+                  "deck_qty": 2,
+                  "typical_qty": 1.7
+                },
+                {
+                  "name": "Shadowspear",
+                  "deck_qty": 1,
+                  "typical_qty": 0.8
+                },
+                {
+                  "name": "Spirebluff Canal",
+                  "deck_qty": 4,
+                  "typical_qty": 3.8
+                },
+                {
+                  "name": "Weapons Manufacturing",
+                  "deck_qty": 4,
+                  "typical_qty": 3.8
                 },
                 {
                   "name": "Sink into Stupor",
                   "deck_qty": 1,
-                  "typical_qty": 0.7
+                  "typical_qty": 0.9
                 }
               ]
             }
           },
           "comparison": {
-            "identity_id": "affinity",
+            "identity_id": "affinity/izzet",
             "base_period": "4w",
             "base_period_end": "2026-11-01",
             "base_status": "available",
-            "average_deck_ref": "2026-W44-bases.json#identity/affinity"
+            "average_deck_ref": "2026-W44-bases.json#identity/affinity/izzet"
           }
         },
         {
@@ -914,7 +914,7 @@
                 {
                   "name": "Yavimaya, Cradle of Growth",
                   "deck_qty": 0,
-                  "typical_qty": 0.2
+                  "typical_qty": 0.3
                 },
                 {
                   "name": "Delighted Halfling",
@@ -1153,23 +1153,23 @@
                 "qty": 4
               }
             ],
-            "deviation": 7,
+            "deviation": 8,
             "deviation_diff": {
               "fewer": [
                 {
                   "name": "Steamcore Scholar",
                   "deck_qty": 0,
-                  "typical_qty": 1.2
+                  "typical_qty": 1.3
                 },
                 {
                   "name": "Polluted Delta",
                   "deck_qty": 0,
-                  "typical_qty": 0.7
+                  "typical_qty": 0.8
                 },
                 {
                   "name": "Flare of Denial",
                   "deck_qty": 2,
-                  "typical_qty": 2.6
+                  "typical_qty": 2.7
                 },
                 {
                   "name": "Colossal Skyturtle",
@@ -1186,15 +1186,20 @@
                 {
                   "name": "Seasoned Cryomancer",
                   "deck_qty": 4,
-                  "typical_qty": 2.6
+                  "typical_qty": 2.7
                 },
                 {
-                  "name": "Sunken Ruins",
-                  "deck_qty": 1,
-                  "typical_qty": 0.6
+                  "name": "Living End",
+                  "deck_qty": 3,
+                  "typical_qty": 2.7
                 },
                 {
                   "name": "Flooded Grove",
+                  "deck_qty": 1,
+                  "typical_qty": 0.7
+                },
+                {
+                  "name": "Formidable Speaker",
                   "deck_qty": 1,
                   "typical_qty": 0.7
                 },
@@ -1209,14 +1214,9 @@
                   "typical_qty": 0.7
                 },
                 {
-                  "name": "Living End",
-                  "deck_qty": 3,
-                  "typical_qty": 2.7
-                },
-                {
-                  "name": "Formidable Speaker",
+                  "name": "Sunken Ruins",
                   "deck_qty": 1,
-                  "typical_qty": 0.8
+                  "typical_qty": 0.7
                 },
                 {
                   "name": "Misty Rainforest",
@@ -1412,7 +1412,7 @@
                 {
                   "name": "Yavimaya, Cradle of Growth",
                   "deck_qty": 0,
-                  "typical_qty": 0.2
+                  "typical_qty": 0.3
                 },
                 {
                   "name": "Delighted Halfling",
@@ -1891,7 +1891,7 @@
                 {
                   "name": "Yavimaya, Cradle of Growth",
                   "deck_qty": 0,
-                  "typical_qty": 0.2
+                  "typical_qty": 0.3
                 },
                 {
                   "name": "Delighted Halfling",
@@ -2827,7 +2827,7 @@
                 {
                   "name": "Yavimaya, Cradle of Growth",
                   "deck_qty": 0,
-                  "typical_qty": 0.2
+                  "typical_qty": 0.3
                 },
                 {
                   "name": "Delighted Halfling",
@@ -3394,11 +3394,11 @@
           "rank": 7,
           "deck_status": "available",
           "identity": {
-            "identity_id": "affinity",
+            "identity_id": "affinity/grixis",
             "parent_id": "affinity",
-            "subtype_id": null,
-            "display_name": "Affinity",
-            "detail_id": "affinity"
+            "subtype_id": "grixis",
+            "display_name": "Grixis Affinity",
+            "detail_id": "affinity/grixis"
           },
           "exact_deck": {
             "player": "sioutis_kk",
@@ -3522,111 +3522,111 @@
                 "qty": 1
               }
             ],
-            "deviation": 34,
+            "deviation": 7,
             "deviation_diff": {
               "fewer": [
                 {
-                  "name": "Weapons Manufacturing",
-                  "deck_qty": 0,
-                  "typical_qty": 3.2
-                },
-                {
-                  "name": "Spirebluff Canal",
-                  "deck_qty": 0,
-                  "typical_qty": 3.2
-                },
-                {
-                  "name": "Fiery Islet",
-                  "deck_qty": 0,
-                  "typical_qty": 3.1
-                },
-                {
-                  "name": "Claws of Gix",
-                  "deck_qty": 0,
-                  "typical_qty": 2.5
-                },
-                {
-                  "name": "Shivan Reef",
-                  "deck_qty": 0,
-                  "typical_qty": 1.4
-                },
-                {
-                  "name": "Sink into Stupor",
-                  "deck_qty": 0,
-                  "typical_qty": 0.7
-                },
-                {
-                  "name": "Salvage Titan",
+                  "name": "Ornithopter",
                   "deck_qty": 0,
                   "typical_qty": 0.4
                 },
                 {
-                  "name": "Galvanic Blast",
+                  "name": "Cranial Plating",
                   "deck_qty": 0,
                   "typical_qty": 0.3
-                }
-              ],
-              "more": [
-                {
-                  "name": "Polluted Delta",
-                  "deck_qty": 4,
-                  "typical_qty": 0.6
                 },
                 {
-                  "name": "Darkslick Shores",
-                  "deck_qty": 4,
-                  "typical_qty": 0.6
-                },
-                {
-                  "name": "Metallic Rebuke",
-                  "deck_qty": 4,
-                  "typical_qty": 2.3
-                },
-                {
-                  "name": "Mox Amber",
-                  "deck_qty": 2,
+                  "name": "Memnite",
+                  "deck_qty": 0,
                   "typical_qty": 0.3
                 },
                 {
-                  "name": "Emry, Lurker of the Loch",
-                  "deck_qty": 4,
-                  "typical_qty": 2.3
+                  "name": "Misty Rainforest",
+                  "deck_qty": 0,
+                  "typical_qty": 0.3
                 },
                 {
-                  "name": "Basim Ibn Ishaq",
-                  "deck_qty": 2,
-                  "typical_qty": 0.4
-                },
-                {
-                  "name": "Scalding Tarn",
-                  "deck_qty": 1,
-                  "typical_qty": 0.2
+                  "name": "Tamiyo, Inquisitive Student",
+                  "deck_qty": 0,
+                  "typical_qty": 0.3
                 },
                 {
                   "name": "Watery Grave",
                   "deck_qty": 1,
+                  "typical_qty": 1.3
+                },
+                {
+                  "name": "Aether Spellbomb",
+                  "deck_qty": 0,
                   "typical_qty": 0.2
+                },
+                {
+                  "name": "Claws of Gix",
+                  "deck_qty": 0,
+                  "typical_qty": 0.2
+                }
+              ],
+              "more": [
+                {
+                  "name": "Metallic Rebuke",
+                  "deck_qty": 4,
+                  "typical_qty": 3.2
+                },
+                {
+                  "name": "Emry, Lurker of the Loch",
+                  "deck_qty": 4,
+                  "typical_qty": 3.4
+                },
+                {
+                  "name": "Polluted Delta",
+                  "deck_qty": 4,
+                  "typical_qty": 3.5
+                },
+                {
+                  "name": "Welding Jar",
+                  "deck_qty": 2,
+                  "typical_qty": 1.6
+                },
+                {
+                  "name": "Mox Amber",
+                  "deck_qty": 2,
+                  "typical_qty": 1.7
+                },
+                {
+                  "name": "Engineered Explosives",
+                  "deck_qty": 4,
+                  "typical_qty": 3.8
+                },
+                {
+                  "name": "Preordain",
+                  "deck_qty": 2,
+                  "typical_qty": 1.8
+                },
+                {
+                  "name": "Darkslick Shores",
+                  "deck_qty": 4,
+                  "typical_qty": 3.9
                 }
               ]
             }
           },
           "comparison": {
-            "identity_id": "affinity",
+            "identity_id": "affinity/grixis",
             "base_period": "4w",
             "base_period_end": "2026-11-01",
             "base_status": "available",
-            "average_deck_ref": "2026-W44-bases.json#identity/affinity"
+            "average_deck_ref": "2026-W44-bases.json#identity/affinity/grixis"
           }
         },
         {
           "rank": 8,
           "deck_status": "available",
           "identity": {
-            "identity_id": "rakdos-delirium",
+            "identity_id": "rakdos-delirium/rakdos",
             "parent_id": "rakdos-delirium",
-            "subtype_id": null,
+            "subtype_id": "rakdos",
             "display_name": "Rakdos Delirium",
-            "detail_id": "rakdos-delirium"
+            "detail_id": "rakdos-delirium/rakdos"
           },
           "exact_deck": {
             "player": "Misplacedginger",
@@ -3851,11 +3851,11 @@
             }
           },
           "comparison": {
-            "identity_id": "rakdos-delirium",
+            "identity_id": "rakdos-delirium/rakdos",
             "base_period": "4w",
             "base_period_end": "2026-11-01",
             "base_status": "available",
-            "average_deck_ref": "2026-W44-bases.json#identity/rakdos-delirium"
+            "average_deck_ref": "2026-W44-bases.json#identity/rakdos-delirium/rakdos"
           }
         }
       ]
@@ -4045,7 +4045,7 @@
                 {
                   "name": "Yavimaya, Cradle of Growth",
                   "deck_qty": 0,
-                  "typical_qty": 0.2
+                  "typical_qty": 0.3
                 },
                 {
                   "name": "Delighted Halfling",
@@ -5004,11 +5004,11 @@
           "rank": 6,
           "deck_status": "available",
           "identity": {
-            "identity_id": "rakdos-delirium",
+            "identity_id": "rakdos-delirium/rakdos",
             "parent_id": "rakdos-delirium",
-            "subtype_id": null,
+            "subtype_id": "rakdos",
             "display_name": "Rakdos Delirium",
-            "detail_id": "rakdos-delirium"
+            "detail_id": "rakdos-delirium/rakdos"
           },
           "exact_deck": {
             "player": "komattaman",
@@ -5241,11 +5241,11 @@
             }
           },
           "comparison": {
-            "identity_id": "rakdos-delirium",
+            "identity_id": "rakdos-delirium/rakdos",
             "base_period": "4w",
             "base_period_end": "2026-11-01",
             "base_status": "available",
-            "average_deck_ref": "2026-W44-bases.json#identity/rakdos-delirium"
+            "average_deck_ref": "2026-W44-bases.json#identity/rakdos-delirium/rakdos"
           }
         },
         {
@@ -5418,7 +5418,7 @@
                 {
                   "name": "Yavimaya, Cradle of Growth",
                   "deck_qty": 0,
-                  "typical_qty": 0.2
+                  "typical_qty": 0.3
                 },
                 {
                   "name": "Delighted Halfling",
@@ -7212,11 +7212,11 @@
           "rank": 7,
           "deck_status": "available",
           "identity": {
-            "identity_id": "rakdos-delirium",
+            "identity_id": "rakdos-delirium/rakdos",
             "parent_id": "rakdos-delirium",
-            "subtype_id": null,
+            "subtype_id": "rakdos",
             "display_name": "Rakdos Delirium",
-            "detail_id": "rakdos-delirium"
+            "detail_id": "rakdos-delirium/rakdos"
           },
           "exact_deck": {
             "player": "fradev1988",
@@ -7449,11 +7449,11 @@
             }
           },
           "comparison": {
-            "identity_id": "rakdos-delirium",
+            "identity_id": "rakdos-delirium/rakdos",
             "base_period": "4w",
             "base_period_end": "2026-11-01",
             "base_status": "available",
-            "average_deck_ref": "2026-W44-bases.json#identity/rakdos-delirium"
+            "average_deck_ref": "2026-W44-bases.json#identity/rakdos-delirium/rakdos"
           }
         },
         {
@@ -7639,7 +7639,7 @@
                 {
                   "name": "Yavimaya, Cradle of Growth",
                   "deck_qty": 0,
-                  "typical_qty": 0.2
+                  "typical_qty": 0.3
                 },
                 {
                   "name": "Delighted Halfling",
@@ -8229,11 +8229,11 @@
           "rank": 3,
           "deck_status": "available",
           "identity": {
-            "identity_id": "affinity",
+            "identity_id": "affinity/grixis",
             "parent_id": "affinity",
-            "subtype_id": null,
-            "display_name": "Affinity",
-            "detail_id": "affinity"
+            "subtype_id": "grixis",
+            "display_name": "Grixis Affinity",
+            "detail_id": "affinity/grixis"
           },
           "exact_deck": {
             "player": "sioutis_kk",
@@ -8357,100 +8357,100 @@
                 "qty": 1
               }
             ],
-            "deviation": 34,
+            "deviation": 7,
             "deviation_diff": {
               "fewer": [
                 {
-                  "name": "Weapons Manufacturing",
-                  "deck_qty": 0,
-                  "typical_qty": 3.2
-                },
-                {
-                  "name": "Spirebluff Canal",
-                  "deck_qty": 0,
-                  "typical_qty": 3.2
-                },
-                {
-                  "name": "Fiery Islet",
-                  "deck_qty": 0,
-                  "typical_qty": 3.1
-                },
-                {
-                  "name": "Claws of Gix",
-                  "deck_qty": 0,
-                  "typical_qty": 2.5
-                },
-                {
-                  "name": "Shivan Reef",
-                  "deck_qty": 0,
-                  "typical_qty": 1.4
-                },
-                {
-                  "name": "Sink into Stupor",
-                  "deck_qty": 0,
-                  "typical_qty": 0.7
-                },
-                {
-                  "name": "Salvage Titan",
+                  "name": "Ornithopter",
                   "deck_qty": 0,
                   "typical_qty": 0.4
                 },
                 {
-                  "name": "Galvanic Blast",
+                  "name": "Cranial Plating",
                   "deck_qty": 0,
                   "typical_qty": 0.3
-                }
-              ],
-              "more": [
-                {
-                  "name": "Polluted Delta",
-                  "deck_qty": 4,
-                  "typical_qty": 0.6
                 },
                 {
-                  "name": "Darkslick Shores",
-                  "deck_qty": 4,
-                  "typical_qty": 0.6
-                },
-                {
-                  "name": "Metallic Rebuke",
-                  "deck_qty": 4,
-                  "typical_qty": 2.3
-                },
-                {
-                  "name": "Mox Amber",
-                  "deck_qty": 2,
+                  "name": "Memnite",
+                  "deck_qty": 0,
                   "typical_qty": 0.3
                 },
                 {
-                  "name": "Emry, Lurker of the Loch",
-                  "deck_qty": 4,
-                  "typical_qty": 2.3
+                  "name": "Misty Rainforest",
+                  "deck_qty": 0,
+                  "typical_qty": 0.3
                 },
                 {
-                  "name": "Basim Ibn Ishaq",
-                  "deck_qty": 2,
-                  "typical_qty": 0.4
-                },
-                {
-                  "name": "Scalding Tarn",
-                  "deck_qty": 1,
-                  "typical_qty": 0.2
+                  "name": "Tamiyo, Inquisitive Student",
+                  "deck_qty": 0,
+                  "typical_qty": 0.3
                 },
                 {
                   "name": "Watery Grave",
                   "deck_qty": 1,
+                  "typical_qty": 1.3
+                },
+                {
+                  "name": "Aether Spellbomb",
+                  "deck_qty": 0,
                   "typical_qty": 0.2
+                },
+                {
+                  "name": "Claws of Gix",
+                  "deck_qty": 0,
+                  "typical_qty": 0.2
+                }
+              ],
+              "more": [
+                {
+                  "name": "Metallic Rebuke",
+                  "deck_qty": 4,
+                  "typical_qty": 3.2
+                },
+                {
+                  "name": "Emry, Lurker of the Loch",
+                  "deck_qty": 4,
+                  "typical_qty": 3.4
+                },
+                {
+                  "name": "Polluted Delta",
+                  "deck_qty": 4,
+                  "typical_qty": 3.5
+                },
+                {
+                  "name": "Welding Jar",
+                  "deck_qty": 2,
+                  "typical_qty": 1.6
+                },
+                {
+                  "name": "Mox Amber",
+                  "deck_qty": 2,
+                  "typical_qty": 1.7
+                },
+                {
+                  "name": "Engineered Explosives",
+                  "deck_qty": 4,
+                  "typical_qty": 3.8
+                },
+                {
+                  "name": "Preordain",
+                  "deck_qty": 2,
+                  "typical_qty": 1.8
+                },
+                {
+                  "name": "Darkslick Shores",
+                  "deck_qty": 4,
+                  "typical_qty": 3.9
                 }
               ]
             }
           },
           "comparison": {
-            "identity_id": "affinity",
+            "identity_id": "affinity/grixis",
             "base_period": "4w",
             "base_period_end": "2026-11-01",
             "base_status": "available",
-            "average_deck_ref": "2026-W44-bases.json#identity/affinity"
+            "average_deck_ref": "2026-W44-bases.json#identity/affinity/grixis"
           }
         },
         {
@@ -8623,7 +8623,7 @@
                 {
                   "name": "Yavimaya, Cradle of Growth",
                   "deck_qty": 0,
-                  "typical_qty": 0.2
+                  "typical_qty": 0.3
                 },
                 {
                   "name": "Delighted Halfling",
@@ -9142,7 +9142,7 @@
                 {
                   "name": "Yavimaya, Cradle of Growth",
                   "deck_qty": 1,
-                  "typical_qty": 0.2
+                  "typical_qty": 0.3
                 },
                 {
                   "name": "Glaring Fleshraker",
@@ -9617,11 +9617,11 @@
           "rank": 1,
           "deck_status": "available",
           "identity": {
-            "identity_id": "sam-combo",
+            "identity_id": "sam-combo/abzan",
             "parent_id": "sam-combo",
-            "subtype_id": null,
-            "display_name": "Sam Combo",
-            "detail_id": "sam-combo"
+            "subtype_id": "abzan",
+            "display_name": "Abzan Sam Combo",
+            "detail_id": "sam-combo/abzan"
           },
           "exact_deck": {
             "player": "Nekrohero",
@@ -9761,111 +9761,26 @@
                 "qty": 1
               }
             ],
-            "deviation": 33,
-            "deviation_diff": {
-              "fewer": [
-                {
-                  "name": "City of Brass",
-                  "deck_qty": 0,
-                  "typical_qty": 2.6
-                },
-                {
-                  "name": "Ajani, Nacatl Pariah",
-                  "deck_qty": 0,
-                  "typical_qty": 2.2
-                },
-                {
-                  "name": "Goblin Bombardment",
-                  "deck_qty": 0,
-                  "typical_qty": 1.8
-                },
-                {
-                  "name": "Delighted Halfling",
-                  "deck_qty": 0,
-                  "typical_qty": 1.4
-                },
-                {
-                  "name": "Yawgmoth, Thran Physician",
-                  "deck_qty": 0,
-                  "typical_qty": 0.8
-                },
-                {
-                  "name": "Explosive Prodigy",
-                  "deck_qty": 0,
-                  "typical_qty": 0.8
-                },
-                {
-                  "name": "Stomping Ground",
-                  "deck_qty": 0,
-                  "typical_qty": 0.8
-                },
-                {
-                  "name": "Boseiju, Who Endures",
-                  "deck_qty": 1,
-                  "typical_qty": 1.7
-                }
-              ],
-              "more": [
-                {
-                  "name": "Witherbloom Charm",
-                  "deck_qty": 4,
-                  "typical_qty": 0.2
-                },
-                {
-                  "name": "Orcish Bowmasters",
-                  "deck_qty": 4,
-                  "typical_qty": 1.6
-                },
-                {
-                  "name": "Deadly Dispute",
-                  "deck_qty": 2,
-                  "typical_qty": 0.0
-                },
-                {
-                  "name": "Forest",
-                  "deck_qty": 3,
-                  "typical_qty": 1.1
-                },
-                {
-                  "name": "Marsh Flats",
-                  "deck_qty": 1,
-                  "typical_qty": 0.0
-                },
-                {
-                  "name": "Young Wolf",
-                  "deck_qty": 4,
-                  "typical_qty": 3.0
-                },
-                {
-                  "name": "Temple Garden",
-                  "deck_qty": 2,
-                  "typical_qty": 1.1
-                },
-                {
-                  "name": "Underground Mortuary",
-                  "deck_qty": 1,
-                  "typical_qty": 0.4
-                }
-              ]
-            }
+            "deviation": null,
+            "deviation_diff": null
           },
           "comparison": {
-            "identity_id": "sam-combo",
+            "identity_id": "sam-combo/abzan",
             "base_period": "4w",
             "base_period_end": "2026-11-01",
-            "base_status": "available",
-            "average_deck_ref": "2026-W44-bases.json#identity/sam-combo"
+            "base_status": "unavailable",
+            "average_deck_ref": "2026-W44-bases.json#identity/sam-combo/abzan"
           }
         },
         {
           "rank": 2,
           "deck_status": "available",
           "identity": {
-            "identity_id": "broodscale-combo/mono-green",
+            "identity_id": "broodscale-combo/simic",
             "parent_id": "broodscale-combo",
-            "subtype_id": "mono-green",
-            "display_name": "Mono-Green Broodscale Combo",
-            "detail_id": "broodscale-combo/mono-green"
+            "subtype_id": "simic",
+            "display_name": "Simic Broodscale Combo",
+            "detail_id": "broodscale-combo/simic"
           },
           "exact_deck": {
             "player": "toutoune10",
@@ -9989,100 +9904,15 @@
                 "qty": 2
               }
             ],
-            "deviation": 17,
-            "deviation_diff": {
-              "fewer": [
-                {
-                  "name": "Devourer of Destiny",
-                  "deck_qty": 0,
-                  "typical_qty": 2.0
-                },
-                {
-                  "name": "Dismember",
-                  "deck_qty": 1,
-                  "typical_qty": 2.5
-                },
-                {
-                  "name": "Talisman of Resilience",
-                  "deck_qty": 0,
-                  "typical_qty": 1.1
-                },
-                {
-                  "name": "Vexing Bauble",
-                  "deck_qty": 0,
-                  "typical_qty": 1.0
-                },
-                {
-                  "name": "Soul-Guide Lantern",
-                  "deck_qty": 0,
-                  "typical_qty": 0.9
-                },
-                {
-                  "name": "Gemstone Caverns",
-                  "deck_qty": 0,
-                  "typical_qty": 0.8
-                },
-                {
-                  "name": "Shifting Woodland",
-                  "deck_qty": 0,
-                  "typical_qty": 0.7
-                },
-                {
-                  "name": "Cavern of Souls",
-                  "deck_qty": 0,
-                  "typical_qty": 0.5
-                }
-              ],
-              "more": [
-                {
-                  "name": "Glaring Fleshraker",
-                  "deck_qty": 4,
-                  "typical_qty": 0.4
-                },
-                {
-                  "name": "Drowner of Truth",
-                  "deck_qty": 3,
-                  "typical_qty": 0.0
-                },
-                {
-                  "name": "Skateboard",
-                  "deck_qty": 1,
-                  "typical_qty": 0.0
-                },
-                {
-                  "name": "Warping Wail",
-                  "deck_qty": 1,
-                  "typical_qty": 0.0
-                },
-                {
-                  "name": "Sire of Seven Deaths",
-                  "deck_qty": 2,
-                  "typical_qty": 1.3
-                },
-                {
-                  "name": "Forest",
-                  "deck_qty": 6,
-                  "typical_qty": 5.7
-                },
-                {
-                  "name": "Ugin's Labyrinth",
-                  "deck_qty": 4,
-                  "typical_qty": 3.8
-                },
-                {
-                  "name": "Ancient Stirrings",
-                  "deck_qty": 4,
-                  "typical_qty": 3.9
-                }
-              ]
-            }
+            "deviation": null,
+            "deviation_diff": null
           },
           "comparison": {
-            "identity_id": "broodscale-combo/mono-green",
+            "identity_id": "broodscale-combo/simic",
             "base_period": "4w",
             "base_period_end": "2026-11-01",
-            "base_status": "available",
-            "average_deck_ref": "2026-W44-bases.json#identity/broodscale-combo/mono-green"
+            "base_status": "unavailable",
+            "average_deck_ref": "2026-W44-bases.json#identity/broodscale-combo/simic"
           }
         },
         {
@@ -11154,7 +10984,7 @@
                 {
                   "name": "Yavimaya, Cradle of Growth",
                   "deck_qty": 0,
-                  "typical_qty": 0.2
+                  "typical_qty": 0.3
                 },
                 {
                   "name": "Delighted Halfling",
@@ -12108,11 +11938,11 @@
           "rank": 4,
           "deck_status": "available",
           "identity": {
-            "identity_id": "rakdos-delirium",
+            "identity_id": "rakdos-delirium/rakdos",
             "parent_id": "rakdos-delirium",
-            "subtype_id": null,
+            "subtype_id": "rakdos",
             "display_name": "Rakdos Delirium",
-            "detail_id": "rakdos-delirium"
+            "detail_id": "rakdos-delirium/rakdos"
           },
           "exact_deck": {
             "player": "komattaman",
@@ -12345,11 +12175,11 @@
             }
           },
           "comparison": {
-            "identity_id": "rakdos-delirium",
+            "identity_id": "rakdos-delirium/rakdos",
             "base_period": "4w",
             "base_period_end": "2026-11-01",
             "base_status": "available",
-            "average_deck_ref": "2026-W44-bases.json#identity/rakdos-delirium"
+            "average_deck_ref": "2026-W44-bases.json#identity/rakdos-delirium/rakdos"
           }
         },
         {
@@ -12844,11 +12674,11 @@
           "rank": 7,
           "deck_status": "available",
           "identity": {
-            "identity_id": "sam-combo",
+            "identity_id": "sam-combo/four-color-non-blue",
             "parent_id": "sam-combo",
-            "subtype_id": null,
-            "display_name": "Sam Combo",
-            "detail_id": "sam-combo"
+            "subtype_id": "four-color-non-blue",
+            "display_name": "4-Color Sam Combo (Non-Blue)",
+            "detail_id": "sam-combo/four-color-non-blue"
           },
           "exact_deck": {
             "player": "Rack",
@@ -13016,18 +12846,18 @@
                 "qty": 1
               }
             ],
-            "deviation": 26,
+            "deviation": 20,
             "deviation_diff": {
               "fewer": [
                 {
                   "name": "Windswept Heath",
                   "deck_qty": 0,
-                  "typical_qty": 3.8
+                  "typical_qty": 3.7
                 },
                 {
                   "name": "Orcish Bowmasters",
                   "deck_qty": 0,
-                  "typical_qty": 1.6
+                  "typical_qty": 1.7
                 },
                 {
                   "name": "Chord of Calling",
@@ -13037,7 +12867,12 @@
                 {
                   "name": "Overgrown Tomb",
                   "deck_qty": 1,
-                  "typical_qty": 1.7
+                  "typical_qty": 1.8
+                },
+                {
+                  "name": "Misty Rainforest",
+                  "deck_qty": 0,
+                  "typical_qty": 0.7
                 },
                 {
                   "name": "Carrion Feeder",
@@ -13045,19 +12880,14 @@
                   "typical_qty": 2.6
                 },
                 {
-                  "name": "Misty Rainforest",
+                  "name": "Sylvan Safekeeper",
                   "deck_qty": 0,
-                  "typical_qty": 0.6
+                  "typical_qty": 0.4
                 },
                 {
                   "name": "Viscera Seer",
                   "deck_qty": 0,
-                  "typical_qty": 0.5
-                },
-                {
-                  "name": "Aether Vial",
-                  "deck_qty": 0,
-                  "typical_qty": 0.5
+                  "typical_qty": 0.3
                 }
               ],
               "more": [
@@ -13069,12 +12899,7 @@
                 {
                   "name": "Ajani, Nacatl Pariah",
                   "deck_qty": 4,
-                  "typical_qty": 2.2
-                },
-                {
-                  "name": "Goblin Bombardment",
-                  "deck_qty": 3,
-                  "typical_qty": 1.8
+                  "typical_qty": 2.9
                 },
                 {
                   "name": "Pia, Aether Ascetic",
@@ -13094,22 +12919,27 @@
                 {
                   "name": "Underground Mortuary",
                   "deck_qty": 1,
-                  "typical_qty": 0.4
+                  "typical_qty": 0.2
+                },
+                {
+                  "name": "Goblin Bombardment",
+                  "deck_qty": 3,
+                  "typical_qty": 2.3
                 },
                 {
                   "name": "Delighted Halfling",
                   "deck_qty": 2,
-                  "typical_qty": 1.4
+                  "typical_qty": 1.8
                 }
               ]
             }
           },
           "comparison": {
-            "identity_id": "sam-combo",
+            "identity_id": "sam-combo/four-color-non-blue",
             "base_period": "4w",
             "base_period_end": "2026-11-01",
             "base_status": "available",
-            "average_deck_ref": "2026-W44-bases.json#identity/sam-combo"
+            "average_deck_ref": "2026-W44-bases.json#identity/sam-combo/four-color-non-blue"
           }
         },
         {
@@ -13760,7 +13590,7 @@
                 {
                   "name": "Yavimaya, Cradle of Growth",
                   "deck_qty": 0,
-                  "typical_qty": 0.2
+                  "typical_qty": 0.3
                 },
                 {
                   "name": "Delighted Halfling",
@@ -13829,11 +13659,11 @@
           "rank": 3,
           "deck_status": "available",
           "identity": {
-            "identity_id": "rakdos-delirium",
+            "identity_id": "rakdos-delirium/rakdos",
             "parent_id": "rakdos-delirium",
-            "subtype_id": null,
+            "subtype_id": "rakdos",
             "display_name": "Rakdos Delirium",
-            "detail_id": "rakdos-delirium"
+            "detail_id": "rakdos-delirium/rakdos"
           },
           "exact_deck": {
             "player": "MarcoIa",
@@ -14054,22 +13884,22 @@
             }
           },
           "comparison": {
-            "identity_id": "rakdos-delirium",
+            "identity_id": "rakdos-delirium/rakdos",
             "base_period": "4w",
             "base_period_end": "2026-11-01",
             "base_status": "available",
-            "average_deck_ref": "2026-W44-bases.json#identity/rakdos-delirium"
+            "average_deck_ref": "2026-W44-bases.json#identity/rakdos-delirium/rakdos"
           }
         },
         {
           "rank": 4,
           "deck_status": "available",
           "identity": {
-            "identity_id": "living-end/temur",
+            "identity_id": "living-end/four-color-non-black",
             "parent_id": "living-end",
-            "subtype_id": "temur",
-            "display_name": "Temur Living End",
-            "detail_id": "living-end/temur"
+            "subtype_id": "four-color-non-black",
+            "display_name": "4-Color Living End (Non-Black)",
+            "detail_id": "living-end/four-color-non-black"
           },
           "exact_deck": {
             "player": "MeninoNey",
@@ -14219,7 +14049,7 @@
                 {
                   "name": "Curator of Mysteries",
                   "deck_qty": 0,
-                  "typical_qty": 1.2
+                  "typical_qty": 1.3
                 },
                 {
                   "name": "Generous Ent",
@@ -14227,14 +14057,14 @@
                   "typical_qty": 3.6
                 },
                 {
-                  "name": "Brazen Borrower",
-                  "deck_qty": 0,
-                  "typical_qty": 0.3
-                },
-                {
                   "name": "Waker of Waves",
                   "deck_qty": 1,
                   "typical_qty": 1.3
+                },
+                {
+                  "name": "Brazen Borrower",
+                  "deck_qty": 0,
+                  "typical_qty": 0.2
                 },
                 {
                   "name": "Sink into Stupor",
@@ -14246,7 +14076,7 @@
                 {
                   "name": "Striped Riverwinder",
                   "deck_qty": 3,
-                  "typical_qty": 2.0
+                  "typical_qty": 2.1
                 },
                 {
                   "name": "Teferi, Time Raveler",
@@ -14261,12 +14091,12 @@
                 {
                   "name": "Street Wraith",
                   "deck_qty": 4,
-                  "typical_qty": 3.6
+                  "typical_qty": 3.5
                 },
                 {
                   "name": "Valakut Awakening",
                   "deck_qty": 1,
-                  "typical_qty": 0.8
+                  "typical_qty": 0.7
                 },
                 {
                   "name": "Sacred Foundry",
@@ -14279,30 +14109,30 @@
                   "typical_qty": 0.9
                 },
                 {
-                  "name": "Temple Garden",
-                  "deck_qty": 1,
-                  "typical_qty": 0.9
+                  "name": "Wistfulness",
+                  "deck_qty": 4,
+                  "typical_qty": 3.9
                 }
               ]
             }
           },
           "comparison": {
-            "identity_id": "living-end/temur",
+            "identity_id": "living-end/four-color-non-black",
             "base_period": "4w",
             "base_period_end": "2026-11-01",
             "base_status": "available",
-            "average_deck_ref": "2026-W44-bases.json#identity/living-end/temur"
+            "average_deck_ref": "2026-W44-bases.json#identity/living-end/four-color-non-black"
           }
         },
         {
           "rank": 5,
           "deck_status": "available",
           "identity": {
-            "identity_id": "affinity",
+            "identity_id": "affinity/izzet",
             "parent_id": "affinity",
-            "subtype_id": null,
-            "display_name": "Affinity",
-            "detail_id": "affinity"
+            "subtype_id": "izzet",
+            "display_name": "Izzet Affinity",
+            "detail_id": "affinity/izzet"
           },
           "exact_deck": {
             "player": "Azzay0",
@@ -14446,33 +14276,13 @@
                 "qty": 1
               }
             ],
-            "deviation": 10,
+            "deviation": 6,
             "deviation_diff": {
               "fewer": [
                 {
-                  "name": "Darkslick Shores",
-                  "deck_qty": 0,
-                  "typical_qty": 0.6
-                },
-                {
-                  "name": "Polluted Delta",
-                  "deck_qty": 0,
-                  "typical_qty": 0.6
-                },
-                {
                   "name": "Shivan Reef",
                   "deck_qty": 1,
-                  "typical_qty": 1.4
-                },
-                {
-                  "name": "Basim Ibn Ishaq",
-                  "deck_qty": 0,
-                  "typical_qty": 0.4
-                },
-                {
-                  "name": "Emry, Lurker of the Loch",
-                  "deck_qty": 2,
-                  "typical_qty": 2.3
+                  "typical_qty": 1.7
                 },
                 {
                   "name": "Galvanic Blast",
@@ -14480,46 +14290,46 @@
                   "typical_qty": 0.3
                 },
                 {
-                  "name": "Mox Amber",
-                  "deck_qty": 0,
-                  "typical_qty": 0.3
-                },
-                {
                   "name": "Arcbound Ravager",
                   "deck_qty": 0,
                   "typical_qty": 0.3
+                },
+                {
+                  "name": "Pyrite Spellbomb",
+                  "deck_qty": 0,
+                  "typical_qty": 0.2
+                },
+                {
+                  "name": "Ornithopter",
+                  "deck_qty": 0,
+                  "typical_qty": 0.2
+                },
+                {
+                  "name": "Ravenous Robots",
+                  "deck_qty": 0,
+                  "typical_qty": 0.2
+                },
+                {
+                  "name": "Emry, Lurker of the Loch",
+                  "deck_qty": 2,
+                  "typical_qty": 2.1
+                },
+                {
+                  "name": "Metallic Rebuke",
+                  "deck_qty": 2,
+                  "typical_qty": 2.1
                 }
               ],
               "more": [
-                {
-                  "name": "Fiery Islet",
-                  "deck_qty": 4,
-                  "typical_qty": 3.1
-                },
-                {
-                  "name": "Spirebluff Canal",
-                  "deck_qty": 4,
-                  "typical_qty": 3.2
-                },
-                {
-                  "name": "Weapons Manufacturing",
-                  "deck_qty": 4,
-                  "typical_qty": 3.2
-                },
-                {
-                  "name": "Salvage Titan",
-                  "deck_qty": 1,
-                  "typical_qty": 0.4
-                },
                 {
                   "name": "Welding Jar",
                   "deck_qty": 2,
                   "typical_qty": 1.5
                 },
                 {
-                  "name": "Claws of Gix",
-                  "deck_qty": 3,
-                  "typical_qty": 2.5
+                  "name": "Salvage Titan",
+                  "deck_qty": 1,
+                  "typical_qty": 0.5
                 },
                 {
                   "name": "Preordain",
@@ -14527,19 +14337,39 @@
                   "typical_qty": 1.6
                 },
                 {
+                  "name": "Fiery Islet",
+                  "deck_qty": 4,
+                  "typical_qty": 3.7
+                },
+                {
+                  "name": "Shadowspear",
+                  "deck_qty": 1,
+                  "typical_qty": 0.8
+                },
+                {
+                  "name": "Spirebluff Canal",
+                  "deck_qty": 4,
+                  "typical_qty": 3.8
+                },
+                {
+                  "name": "Weapons Manufacturing",
+                  "deck_qty": 4,
+                  "typical_qty": 3.8
+                },
+                {
                   "name": "Sink into Stupor",
                   "deck_qty": 1,
-                  "typical_qty": 0.7
+                  "typical_qty": 0.9
                 }
               ]
             }
           },
           "comparison": {
-            "identity_id": "affinity",
+            "identity_id": "affinity/izzet",
             "base_period": "4w",
             "base_period_end": "2026-11-01",
             "base_status": "available",
-            "average_deck_ref": "2026-W44-bases.json#identity/affinity"
+            "average_deck_ref": "2026-W44-bases.json#identity/affinity/izzet"
           }
         },
         {
@@ -15474,11 +15304,11 @@
           "rank": 2,
           "deck_status": "available",
           "identity": {
-            "identity_id": "living-end/temur",
+            "identity_id": "living-end/four-color-non-black",
             "parent_id": "living-end",
-            "subtype_id": "temur",
-            "display_name": "Temur Living End",
-            "detail_id": "living-end/temur"
+            "subtype_id": "four-color-non-black",
+            "display_name": "4-Color Living End (Non-Black)",
+            "detail_id": "living-end/four-color-non-black"
           },
           "exact_deck": {
             "player": "MeninoNey",
@@ -15628,7 +15458,7 @@
                 {
                   "name": "Curator of Mysteries",
                   "deck_qty": 0,
-                  "typical_qty": 1.2
+                  "typical_qty": 1.3
                 },
                 {
                   "name": "Generous Ent",
@@ -15636,14 +15466,14 @@
                   "typical_qty": 3.6
                 },
                 {
-                  "name": "Brazen Borrower",
-                  "deck_qty": 0,
-                  "typical_qty": 0.3
-                },
-                {
                   "name": "Waker of Waves",
                   "deck_qty": 1,
                   "typical_qty": 1.3
+                },
+                {
+                  "name": "Brazen Borrower",
+                  "deck_qty": 0,
+                  "typical_qty": 0.2
                 },
                 {
                   "name": "Sink into Stupor",
@@ -15655,7 +15485,7 @@
                 {
                   "name": "Striped Riverwinder",
                   "deck_qty": 3,
-                  "typical_qty": 2.0
+                  "typical_qty": 2.1
                 },
                 {
                   "name": "Teferi, Time Raveler",
@@ -15670,12 +15500,12 @@
                 {
                   "name": "Street Wraith",
                   "deck_qty": 4,
-                  "typical_qty": 3.6
+                  "typical_qty": 3.5
                 },
                 {
                   "name": "Valakut Awakening",
                   "deck_qty": 1,
-                  "typical_qty": 0.8
+                  "typical_qty": 0.7
                 },
                 {
                   "name": "Sacred Foundry",
@@ -15688,30 +15518,30 @@
                   "typical_qty": 0.9
                 },
                 {
-                  "name": "Temple Garden",
-                  "deck_qty": 1,
-                  "typical_qty": 0.9
+                  "name": "Wistfulness",
+                  "deck_qty": 4,
+                  "typical_qty": 3.9
                 }
               ]
             }
           },
           "comparison": {
-            "identity_id": "living-end/temur",
+            "identity_id": "living-end/four-color-non-black",
             "base_period": "4w",
             "base_period_end": "2026-11-01",
             "base_status": "available",
-            "average_deck_ref": "2026-W44-bases.json#identity/living-end/temur"
+            "average_deck_ref": "2026-W44-bases.json#identity/living-end/four-color-non-black"
           }
         },
         {
           "rank": 3,
           "deck_status": "available",
           "identity": {
-            "identity_id": "hardened-scales",
+            "identity_id": "hardened-scales/mono-green",
             "parent_id": "hardened-scales",
-            "subtype_id": null,
-            "display_name": "Hardened Scales",
-            "detail_id": "hardened-scales"
+            "subtype_id": "mono-green",
+            "display_name": "Mono-Green Hardened Scales",
+            "detail_id": "hardened-scales/mono-green"
           },
           "exact_deck": {
             "player": "kePs",
@@ -15847,11 +15677,11 @@
             "deviation_diff": null
           },
           "comparison": {
-            "identity_id": "hardened-scales",
+            "identity_id": "hardened-scales/mono-green",
             "base_period": "4w",
             "base_period_end": "2026-11-01",
             "base_status": "unavailable",
-            "average_deck_ref": "2026-W44-bases.json#identity/hardened-scales"
+            "average_deck_ref": "2026-W44-bases.json#identity/hardened-scales/mono-green"
           }
         },
         {
@@ -16019,7 +15849,7 @@
                 {
                   "name": "Yavimaya, Cradle of Growth",
                   "deck_qty": 0,
-                  "typical_qty": 0.2
+                  "typical_qty": 0.3
                 },
                 {
                   "name": "Delighted Halfling",
@@ -16035,6 +15865,11 @@
                   "name": "Grove of the Burnwillows",
                   "deck_qty": 0,
                   "typical_qty": 0.2
+                },
+                {
+                  "name": "Devourer of Destiny",
+                  "deck_qty": 2,
+                  "typical_qty": 2.0
                 }
               ],
               "more": [
@@ -16337,11 +16172,11 @@
           "rank": 6,
           "deck_status": "available",
           "identity": {
-            "identity_id": "affinity",
+            "identity_id": "affinity/izzet",
             "parent_id": "affinity",
-            "subtype_id": null,
-            "display_name": "Affinity",
-            "detail_id": "affinity"
+            "subtype_id": "izzet",
+            "display_name": "Izzet Affinity",
+            "detail_id": "affinity/izzet"
           },
           "exact_deck": {
             "player": "Azzay0",
@@ -16485,33 +16320,13 @@
                 "qty": 1
               }
             ],
-            "deviation": 10,
+            "deviation": 6,
             "deviation_diff": {
               "fewer": [
                 {
-                  "name": "Darkslick Shores",
-                  "deck_qty": 0,
-                  "typical_qty": 0.6
-                },
-                {
-                  "name": "Polluted Delta",
-                  "deck_qty": 0,
-                  "typical_qty": 0.6
-                },
-                {
                   "name": "Shivan Reef",
                   "deck_qty": 1,
-                  "typical_qty": 1.4
-                },
-                {
-                  "name": "Basim Ibn Ishaq",
-                  "deck_qty": 0,
-                  "typical_qty": 0.4
-                },
-                {
-                  "name": "Emry, Lurker of the Loch",
-                  "deck_qty": 2,
-                  "typical_qty": 2.3
+                  "typical_qty": 1.7
                 },
                 {
                   "name": "Galvanic Blast",
@@ -16519,46 +16334,46 @@
                   "typical_qty": 0.3
                 },
                 {
-                  "name": "Mox Amber",
-                  "deck_qty": 0,
-                  "typical_qty": 0.3
-                },
-                {
                   "name": "Arcbound Ravager",
                   "deck_qty": 0,
                   "typical_qty": 0.3
+                },
+                {
+                  "name": "Pyrite Spellbomb",
+                  "deck_qty": 0,
+                  "typical_qty": 0.2
+                },
+                {
+                  "name": "Ornithopter",
+                  "deck_qty": 0,
+                  "typical_qty": 0.2
+                },
+                {
+                  "name": "Ravenous Robots",
+                  "deck_qty": 0,
+                  "typical_qty": 0.2
+                },
+                {
+                  "name": "Emry, Lurker of the Loch",
+                  "deck_qty": 2,
+                  "typical_qty": 2.1
+                },
+                {
+                  "name": "Metallic Rebuke",
+                  "deck_qty": 2,
+                  "typical_qty": 2.1
                 }
               ],
               "more": [
-                {
-                  "name": "Fiery Islet",
-                  "deck_qty": 4,
-                  "typical_qty": 3.1
-                },
-                {
-                  "name": "Spirebluff Canal",
-                  "deck_qty": 4,
-                  "typical_qty": 3.2
-                },
-                {
-                  "name": "Weapons Manufacturing",
-                  "deck_qty": 4,
-                  "typical_qty": 3.2
-                },
-                {
-                  "name": "Salvage Titan",
-                  "deck_qty": 1,
-                  "typical_qty": 0.4
-                },
                 {
                   "name": "Welding Jar",
                   "deck_qty": 2,
                   "typical_qty": 1.5
                 },
                 {
-                  "name": "Claws of Gix",
-                  "deck_qty": 3,
-                  "typical_qty": 2.5
+                  "name": "Salvage Titan",
+                  "deck_qty": 1,
+                  "typical_qty": 0.5
                 },
                 {
                   "name": "Preordain",
@@ -16566,19 +16381,39 @@
                   "typical_qty": 1.6
                 },
                 {
+                  "name": "Fiery Islet",
+                  "deck_qty": 4,
+                  "typical_qty": 3.7
+                },
+                {
+                  "name": "Shadowspear",
+                  "deck_qty": 1,
+                  "typical_qty": 0.8
+                },
+                {
+                  "name": "Spirebluff Canal",
+                  "deck_qty": 4,
+                  "typical_qty": 3.8
+                },
+                {
+                  "name": "Weapons Manufacturing",
+                  "deck_qty": 4,
+                  "typical_qty": 3.8
+                },
+                {
                   "name": "Sink into Stupor",
                   "deck_qty": 1,
-                  "typical_qty": 0.7
+                  "typical_qty": 0.9
                 }
               ]
             }
           },
           "comparison": {
-            "identity_id": "affinity",
+            "identity_id": "affinity/izzet",
             "base_period": "4w",
             "base_period_end": "2026-11-01",
             "base_status": "available",
-            "average_deck_ref": "2026-W44-bases.json#identity/affinity"
+            "average_deck_ref": "2026-W44-bases.json#identity/affinity/izzet"
           }
         },
         {
@@ -16841,11 +16676,11 @@
           "rank": 8,
           "deck_status": "available",
           "identity": {
-            "identity_id": "boros-land-destruction",
+            "identity_id": "boros-land-destruction/boros",
             "parent_id": "boros-land-destruction",
-            "subtype_id": null,
+            "subtype_id": "boros",
             "display_name": "Boros Ponza",
-            "detail_id": "boros-land-destruction"
+            "detail_id": "boros-land-destruction/boros"
           },
           "exact_deck": {
             "player": "-=Alfa=-",
@@ -17050,11 +16885,11 @@
             }
           },
           "comparison": {
-            "identity_id": "boros-land-destruction",
+            "identity_id": "boros-land-destruction/boros",
             "base_period": "4w",
             "base_period_end": "2026-11-01",
             "base_status": "available",
-            "average_deck_ref": "2026-W44-bases.json#identity/boros-land-destruction"
+            "average_deck_ref": "2026-W44-bases.json#identity/boros-land-destruction/boros"
           }
         }
       ]
@@ -17260,19 +17095,19 @@
               ],
               "more": [
                 {
-                  "name": "Devourer of Destiny",
-                  "deck_qty": 3,
-                  "typical_qty": 2.0
-                },
-                {
                   "name": "Pithing Needle",
                   "deck_qty": 1,
                   "typical_qty": 0.0
                 },
                 {
+                  "name": "Devourer of Destiny",
+                  "deck_qty": 3,
+                  "typical_qty": 2.0
+                },
+                {
                   "name": "Yavimaya, Cradle of Growth",
                   "deck_qty": 1,
-                  "typical_qty": 0.2
+                  "typical_qty": 0.3
                 },
                 {
                   "name": "Cavern of Souls",
@@ -17314,11 +17149,11 @@
           "rank": 2,
           "deck_status": "available",
           "identity": {
-            "identity_id": "rakdos-delirium",
+            "identity_id": "rakdos-delirium/rakdos",
             "parent_id": "rakdos-delirium",
-            "subtype_id": null,
+            "subtype_id": "rakdos",
             "display_name": "Rakdos Delirium",
-            "detail_id": "rakdos-delirium"
+            "detail_id": "rakdos-delirium/rakdos"
           },
           "exact_deck": {
             "player": "komattaman",
@@ -17551,11 +17386,11 @@
             }
           },
           "comparison": {
-            "identity_id": "rakdos-delirium",
+            "identity_id": "rakdos-delirium/rakdos",
             "base_period": "4w",
             "base_period_end": "2026-11-01",
             "base_status": "available",
-            "average_deck_ref": "2026-W44-bases.json#identity/rakdos-delirium"
+            "average_deck_ref": "2026-W44-bases.json#identity/rakdos-delirium/rakdos"
           }
         },
         {
@@ -18639,7 +18474,7 @@
                 {
                   "name": "Yavimaya, Cradle of Growth",
                   "deck_qty": 0,
-                  "typical_qty": 0.2
+                  "typical_qty": 0.3
                 },
                 {
                   "name": "Delighted Halfling",
@@ -18870,7 +18705,7 @@
                 {
                   "name": "Yavimaya, Cradle of Growth",
                   "deck_qty": 0,
-                  "typical_qty": 0.2
+                  "typical_qty": 0.3
                 },
                 {
                   "name": "Delighted Halfling",
@@ -19194,11 +19029,11 @@
           "rank": 2,
           "deck_status": "available",
           "identity": {
-            "identity_id": "affinity",
+            "identity_id": "affinity/grixis",
             "parent_id": "affinity",
-            "subtype_id": null,
-            "display_name": "Affinity",
-            "detail_id": "affinity"
+            "subtype_id": "grixis",
+            "display_name": "Grixis Affinity",
+            "detail_id": "affinity/grixis"
           },
           "exact_deck": {
             "player": "sioutis_kk",
@@ -19322,100 +19157,100 @@
                 "qty": 1
               }
             ],
-            "deviation": 34,
+            "deviation": 7,
             "deviation_diff": {
               "fewer": [
                 {
-                  "name": "Weapons Manufacturing",
-                  "deck_qty": 0,
-                  "typical_qty": 3.2
-                },
-                {
-                  "name": "Spirebluff Canal",
-                  "deck_qty": 0,
-                  "typical_qty": 3.2
-                },
-                {
-                  "name": "Fiery Islet",
-                  "deck_qty": 0,
-                  "typical_qty": 3.1
-                },
-                {
-                  "name": "Claws of Gix",
-                  "deck_qty": 0,
-                  "typical_qty": 2.5
-                },
-                {
-                  "name": "Shivan Reef",
-                  "deck_qty": 0,
-                  "typical_qty": 1.4
-                },
-                {
-                  "name": "Sink into Stupor",
-                  "deck_qty": 0,
-                  "typical_qty": 0.7
-                },
-                {
-                  "name": "Salvage Titan",
+                  "name": "Ornithopter",
                   "deck_qty": 0,
                   "typical_qty": 0.4
                 },
                 {
-                  "name": "Galvanic Blast",
+                  "name": "Cranial Plating",
                   "deck_qty": 0,
                   "typical_qty": 0.3
-                }
-              ],
-              "more": [
-                {
-                  "name": "Polluted Delta",
-                  "deck_qty": 4,
-                  "typical_qty": 0.6
                 },
                 {
-                  "name": "Darkslick Shores",
-                  "deck_qty": 4,
-                  "typical_qty": 0.6
-                },
-                {
-                  "name": "Metallic Rebuke",
-                  "deck_qty": 4,
-                  "typical_qty": 2.3
-                },
-                {
-                  "name": "Mox Amber",
-                  "deck_qty": 2,
+                  "name": "Memnite",
+                  "deck_qty": 0,
                   "typical_qty": 0.3
                 },
                 {
-                  "name": "Emry, Lurker of the Loch",
-                  "deck_qty": 4,
-                  "typical_qty": 2.3
+                  "name": "Misty Rainforest",
+                  "deck_qty": 0,
+                  "typical_qty": 0.3
                 },
                 {
-                  "name": "Basim Ibn Ishaq",
-                  "deck_qty": 2,
-                  "typical_qty": 0.4
-                },
-                {
-                  "name": "Scalding Tarn",
-                  "deck_qty": 1,
-                  "typical_qty": 0.2
+                  "name": "Tamiyo, Inquisitive Student",
+                  "deck_qty": 0,
+                  "typical_qty": 0.3
                 },
                 {
                   "name": "Watery Grave",
                   "deck_qty": 1,
+                  "typical_qty": 1.3
+                },
+                {
+                  "name": "Aether Spellbomb",
+                  "deck_qty": 0,
                   "typical_qty": 0.2
+                },
+                {
+                  "name": "Claws of Gix",
+                  "deck_qty": 0,
+                  "typical_qty": 0.2
+                }
+              ],
+              "more": [
+                {
+                  "name": "Metallic Rebuke",
+                  "deck_qty": 4,
+                  "typical_qty": 3.2
+                },
+                {
+                  "name": "Emry, Lurker of the Loch",
+                  "deck_qty": 4,
+                  "typical_qty": 3.4
+                },
+                {
+                  "name": "Polluted Delta",
+                  "deck_qty": 4,
+                  "typical_qty": 3.5
+                },
+                {
+                  "name": "Welding Jar",
+                  "deck_qty": 2,
+                  "typical_qty": 1.6
+                },
+                {
+                  "name": "Mox Amber",
+                  "deck_qty": 2,
+                  "typical_qty": 1.7
+                },
+                {
+                  "name": "Engineered Explosives",
+                  "deck_qty": 4,
+                  "typical_qty": 3.8
+                },
+                {
+                  "name": "Preordain",
+                  "deck_qty": 2,
+                  "typical_qty": 1.8
+                },
+                {
+                  "name": "Darkslick Shores",
+                  "deck_qty": 4,
+                  "typical_qty": 3.9
                 }
               ]
             }
           },
           "comparison": {
-            "identity_id": "affinity",
+            "identity_id": "affinity/grixis",
             "base_period": "4w",
             "base_period_end": "2026-11-01",
             "base_status": "available",
-            "average_deck_ref": "2026-W44-bases.json#identity/affinity"
+            "average_deck_ref": "2026-W44-bases.json#identity/affinity/grixis"
           }
         },
         {
@@ -19670,11 +19505,11 @@
           "rank": 4,
           "deck_status": "available",
           "identity": {
-            "identity_id": "affinity",
+            "identity_id": "affinity/izzet",
             "parent_id": "affinity",
-            "subtype_id": null,
-            "display_name": "Affinity",
-            "detail_id": "affinity"
+            "subtype_id": "izzet",
+            "display_name": "Izzet Affinity",
+            "detail_id": "affinity/izzet"
           },
           "exact_deck": {
             "player": "musasabi",
@@ -19806,7 +19641,7 @@
                 "qty": 2
               }
             ],
-            "deviation": 11,
+            "deviation": 8,
             "deviation_diff": {
               "fewer": [
                 {
@@ -19815,14 +19650,14 @@
                   "typical_qty": 0.8
                 },
                 {
-                  "name": "Darkslick Shores",
-                  "deck_qty": 0,
-                  "typical_qty": 0.6
+                  "name": "Fiery Islet",
+                  "deck_qty": 3,
+                  "typical_qty": 3.7
                 },
                 {
-                  "name": "Polluted Delta",
+                  "name": "Salvage Titan",
                   "deck_qty": 0,
-                  "typical_qty": 0.6
+                  "typical_qty": 0.5
                 },
                 {
                   "name": "Welding Jar",
@@ -19830,46 +19665,36 @@
                   "typical_qty": 1.5
                 },
                 {
-                  "name": "Salvage Titan",
+                  "name": "Galvanic Blast",
                   "deck_qty": 0,
-                  "typical_qty": 0.4
+                  "typical_qty": 0.3
                 },
                 {
-                  "name": "Basim Ibn Ishaq",
+                  "name": "Ornithopter",
                   "deck_qty": 0,
-                  "typical_qty": 0.4
+                  "typical_qty": 0.2
+                },
+                {
+                  "name": "Ravenous Robots",
+                  "deck_qty": 0,
+                  "typical_qty": 0.2
                 },
                 {
                   "name": "Emry, Lurker of the Loch",
                   "deck_qty": 2,
-                  "typical_qty": 2.3
-                },
-                {
-                  "name": "Galvanic Blast",
-                  "deck_qty": 0,
-                  "typical_qty": 0.3
+                  "typical_qty": 2.1
                 }
               ],
               "more": [
                 {
+                  "name": "Metallic Rebuke",
+                  "deck_qty": 3,
+                  "typical_qty": 2.1
+                },
+                {
                   "name": "Pyrite Spellbomb",
                   "deck_qty": 1,
                   "typical_qty": 0.2
-                },
-                {
-                  "name": "Spirebluff Canal",
-                  "deck_qty": 4,
-                  "typical_qty": 3.2
-                },
-                {
-                  "name": "Weapons Manufacturing",
-                  "deck_qty": 4,
-                  "typical_qty": 3.2
-                },
-                {
-                  "name": "Metallic Rebuke",
-                  "deck_qty": 3,
-                  "typical_qty": 2.3
                 },
                 {
                   "name": "Arcbound Ravager",
@@ -19877,29 +19702,39 @@
                   "typical_qty": 0.3
                 },
                 {
-                  "name": "Shivan Reef",
-                  "deck_qty": 2,
-                  "typical_qty": 1.4
-                },
-                {
-                  "name": "Claws of Gix",
-                  "deck_qty": 3,
-                  "typical_qty": 2.5
-                },
-                {
                   "name": "Preordain",
                   "deck_qty": 2,
                   "typical_qty": 1.6
+                },
+                {
+                  "name": "Shivan Reef",
+                  "deck_qty": 2,
+                  "typical_qty": 1.7
+                },
+                {
+                  "name": "Spirebluff Canal",
+                  "deck_qty": 4,
+                  "typical_qty": 3.8
+                },
+                {
+                  "name": "Weapons Manufacturing",
+                  "deck_qty": 4,
+                  "typical_qty": 3.8
+                },
+                {
+                  "name": "Sink into Stupor",
+                  "deck_qty": 1,
+                  "typical_qty": 0.9
                 }
               ]
             }
           },
           "comparison": {
-            "identity_id": "affinity",
+            "identity_id": "affinity/izzet",
             "base_period": "4w",
             "base_period_end": "2026-11-01",
             "base_status": "available",
-            "average_deck_ref": "2026-W44-bases.json#identity/affinity"
+            "average_deck_ref": "2026-W44-bases.json#identity/affinity/izzet"
           }
         },
         {
@@ -20116,7 +19951,7 @@
                 {
                   "name": "Yavimaya, Cradle of Growth",
                   "deck_qty": 1,
-                  "typical_qty": 0.2
+                  "typical_qty": 0.3
                 },
                 {
                   "name": "Cavern of Souls",
@@ -20560,7 +20395,7 @@
                 "qty": 1
               }
             ],
-            "deviation": 13,
+            "deviation": 12,
             "deviation_diff": {
               "fewer": [
                 {
@@ -20596,7 +20431,7 @@
                 {
                   "name": "Yavimaya, Cradle of Growth",
                   "deck_qty": 0,
-                  "typical_qty": 0.2
+                  "typical_qty": 0.3
                 },
                 {
                   "name": "Delighted Halfling",
@@ -20606,9 +20441,9 @@
               ],
               "more": [
                 {
-                  "name": "Devourer of Destiny",
-                  "deck_qty": 3,
-                  "typical_qty": 2.0
+                  "name": "The Mycosynth Gardens",
+                  "deck_qty": 1,
+                  "typical_qty": 0.0
                 },
                 {
                   "name": "Vexing Bauble",
@@ -20616,9 +20451,9 @@
                   "typical_qty": 1.0
                 },
                 {
-                  "name": "The Mycosynth Gardens",
-                  "deck_qty": 1,
-                  "typical_qty": 0.0
+                  "name": "Devourer of Destiny",
+                  "deck_qty": 3,
+                  "typical_qty": 2.0
                 },
                 {
                   "name": "Blade of the Bloodchief",
@@ -20901,11 +20736,11 @@
           "rank": 2,
           "deck_status": "available",
           "identity": {
-            "identity_id": "rakdos-delirium",
+            "identity_id": "rakdos-delirium/rakdos",
             "parent_id": "rakdos-delirium",
-            "subtype_id": null,
+            "subtype_id": "rakdos",
             "display_name": "Rakdos Delirium",
-            "detail_id": "rakdos-delirium"
+            "detail_id": "rakdos-delirium/rakdos"
           },
           "exact_deck": {
             "player": "jessy_samek",
@@ -21138,22 +20973,22 @@
             }
           },
           "comparison": {
-            "identity_id": "rakdos-delirium",
+            "identity_id": "rakdos-delirium/rakdos",
             "base_period": "4w",
             "base_period_end": "2026-11-01",
             "base_status": "available",
-            "average_deck_ref": "2026-W44-bases.json#identity/rakdos-delirium"
+            "average_deck_ref": "2026-W44-bases.json#identity/rakdos-delirium/rakdos"
           }
         },
         {
           "rank": 3,
           "deck_status": "available",
           "identity": {
-            "identity_id": "sam-combo",
+            "identity_id": "sam-combo/four-color-non-blue",
             "parent_id": "sam-combo",
-            "subtype_id": null,
-            "display_name": "Sam Combo",
-            "detail_id": "sam-combo"
+            "subtype_id": "four-color-non-blue",
+            "display_name": "4-Color Sam Combo (Non-Blue)",
+            "detail_id": "sam-combo/four-color-non-blue"
           },
           "exact_deck": {
             "player": "AwesomPossum",
@@ -21313,46 +21148,31 @@
                 "qty": 1
               }
             ],
-            "deviation": 15,
+            "deviation": 9,
             "deviation_diff": {
               "fewer": [
                 {
                   "name": "Orcish Bowmasters",
                   "deck_qty": 0,
-                  "typical_qty": 1.6
+                  "typical_qty": 1.7
                 },
                 {
                   "name": "Overgrown Tomb",
                   "deck_qty": 1,
-                  "typical_qty": 1.7
-                },
-                {
-                  "name": "Viscera Seer",
-                  "deck_qty": 0,
-                  "typical_qty": 0.5
-                },
-                {
-                  "name": "Aether Vial",
-                  "deck_qty": 0,
-                  "typical_qty": 0.5
-                },
-                {
-                  "name": "Satoru, the Infiltrator",
-                  "deck_qty": 0,
-                  "typical_qty": 0.5
+                  "typical_qty": 1.8
                 },
                 {
                   "name": "Sylvan Safekeeper",
                   "deck_qty": 0,
-                  "typical_qty": 0.5
-                },
-                {
-                  "name": "Underground Mortuary",
-                  "deck_qty": 0,
                   "typical_qty": 0.4
                 },
                 {
-                  "name": "Witherbloom Charm",
+                  "name": "Viscera Seer",
+                  "deck_qty": 0,
+                  "typical_qty": 0.3
+                },
+                {
+                  "name": "Underground Mortuary",
                   "deck_qty": 0,
                   "typical_qty": 0.2
                 }
@@ -21361,30 +21181,15 @@
                 {
                   "name": "Ajani, Nacatl Pariah",
                   "deck_qty": 4,
-                  "typical_qty": 2.2
+                  "typical_qty": 2.9
                 },
                 {
                   "name": "Goblin Bombardment",
                   "deck_qty": 3,
-                  "typical_qty": 1.8
-                },
-                {
-                  "name": "Delighted Halfling",
-                  "deck_qty": 2,
-                  "typical_qty": 1.4
-                },
-                {
-                  "name": "Misty Rainforest",
-                  "deck_qty": 1,
-                  "typical_qty": 0.6
+                  "typical_qty": 2.3
                 },
                 {
                   "name": "Carrion Feeder",
-                  "deck_qty": 3,
-                  "typical_qty": 2.6
-                },
-                {
-                  "name": "City of Brass",
                   "deck_qty": 3,
                   "typical_qty": 2.6
                 },
@@ -21394,19 +21199,34 @@
                   "typical_qty": 0.6
                 },
                 {
-                  "name": "Boseiju, Who Endures",
+                  "name": "Misty Rainforest",
+                  "deck_qty": 1,
+                  "typical_qty": 0.7
+                },
+                {
+                  "name": "Windswept Heath",
+                  "deck_qty": 4,
+                  "typical_qty": 3.7
+                },
+                {
+                  "name": "Delighted Halfling",
                   "deck_qty": 2,
-                  "typical_qty": 1.7
+                  "typical_qty": 1.8
+                },
+                {
+                  "name": "Young Wolf",
+                  "deck_qty": 3,
+                  "typical_qty": 2.8
                 }
               ]
             }
           },
           "comparison": {
-            "identity_id": "sam-combo",
+            "identity_id": "sam-combo/four-color-non-blue",
             "base_period": "4w",
             "base_period_end": "2026-11-01",
             "base_status": "available",
-            "average_deck_ref": "2026-W44-bases.json#identity/sam-combo"
+            "average_deck_ref": "2026-W44-bases.json#identity/sam-combo/four-color-non-blue"
           }
         },
         {
@@ -21665,11 +21485,11 @@
           "rank": 5,
           "deck_status": "available",
           "identity": {
-            "identity_id": "sam-combo",
+            "identity_id": "sam-combo/four-color-non-red",
             "parent_id": "sam-combo",
-            "subtype_id": null,
-            "display_name": "Sam Combo",
-            "detail_id": "sam-combo"
+            "subtype_id": "four-color-non-red",
+            "display_name": "4-Color Sam Combo (Non-Red)",
+            "detail_id": "sam-combo/four-color-non-red"
           },
           "exact_deck": {
             "player": "_Logic_",
@@ -21801,100 +21621,15 @@
                 "qty": 2
               }
             ],
-            "deviation": 34,
-            "deviation_diff": {
-              "fewer": [
-                {
-                  "name": "Ajani, Nacatl Pariah",
-                  "deck_qty": 0,
-                  "typical_qty": 2.2
-                },
-                {
-                  "name": "Goblin Bombardment",
-                  "deck_qty": 0,
-                  "typical_qty": 1.8
-                },
-                {
-                  "name": "Boseiju, Who Endures",
-                  "deck_qty": 0,
-                  "typical_qty": 1.7
-                },
-                {
-                  "name": "Orcish Bowmasters",
-                  "deck_qty": 0,
-                  "typical_qty": 1.6
-                },
-                {
-                  "name": "Delighted Halfling",
-                  "deck_qty": 0,
-                  "typical_qty": 1.4
-                },
-                {
-                  "name": "Haywire Mite",
-                  "deck_qty": 0,
-                  "typical_qty": 0.9
-                },
-                {
-                  "name": "Lush Portico",
-                  "deck_qty": 0,
-                  "typical_qty": 0.9
-                },
-                {
-                  "name": "Yawgmoth, Thran Physician",
-                  "deck_qty": 0,
-                  "typical_qty": 0.8
-                }
-              ],
-              "more": [
-                {
-                  "name": "Aether Vial",
-                  "deck_qty": 4,
-                  "typical_qty": 0.5
-                },
-                {
-                  "name": "Satoru, the Infiltrator",
-                  "deck_qty": 4,
-                  "typical_qty": 0.5
-                },
-                {
-                  "name": "Phelia, Exuberant Shepherd",
-                  "deck_qty": 2,
-                  "typical_qty": 0.0
-                },
-                {
-                  "name": "Carrion Feeder",
-                  "deck_qty": 4,
-                  "typical_qty": 2.6
-                },
-                {
-                  "name": "Wooded Foothills",
-                  "deck_qty": 2,
-                  "typical_qty": 0.6
-                },
-                {
-                  "name": "Breeding Pool",
-                  "deck_qty": 1,
-                  "typical_qty": 0.0
-                },
-                {
-                  "name": "Young Wolf",
-                  "deck_qty": 4,
-                  "typical_qty": 3.0
-                },
-                {
-                  "name": "Dryad Arbor",
-                  "deck_qty": 2,
-                  "typical_qty": 1.1
-                }
-              ]
-            }
+            "deviation": null,
+            "deviation_diff": null
           },
           "comparison": {
-            "identity_id": "sam-combo",
+            "identity_id": "sam-combo/four-color-non-red",
             "base_period": "4w",
             "base_period_end": "2026-11-01",
-            "base_status": "available",
-            "average_deck_ref": "2026-W44-bases.json#identity/sam-combo"
+            "base_status": "unavailable",
+            "average_deck_ref": "2026-W44-bases.json#identity/sam-combo/four-color-non-red"
           }
         },
         {
@@ -22040,11 +21775,11 @@
           "rank": 7,
           "deck_status": "available",
           "identity": {
-            "identity_id": "rakdos-delirium",
+            "identity_id": "rakdos-delirium/rakdos",
             "parent_id": "rakdos-delirium",
-            "subtype_id": null,
+            "subtype_id": "rakdos",
             "display_name": "Rakdos Delirium",
-            "detail_id": "rakdos-delirium"
+            "detail_id": "rakdos-delirium/rakdos"
           },
           "exact_deck": {
             "player": "wraaith",
@@ -22277,11 +22012,11 @@
             }
           },
           "comparison": {
-            "identity_id": "rakdos-delirium",
+            "identity_id": "rakdos-delirium/rakdos",
             "base_period": "4w",
             "base_period_end": "2026-11-01",
             "base_status": "available",
-            "average_deck_ref": "2026-W44-bases.json#identity/rakdos-delirium"
+            "average_deck_ref": "2026-W44-bases.json#identity/rakdos-delirium/rakdos"
           }
         },
         {
@@ -23975,11 +23710,11 @@
           "rank": 7,
           "deck_status": "available",
           "identity": {
-            "identity_id": "broodscale-combo/mono-green",
+            "identity_id": "broodscale-combo/simic",
             "parent_id": "broodscale-combo",
-            "subtype_id": "mono-green",
-            "display_name": "Mono-Green Broodscale Combo",
-            "detail_id": "broodscale-combo/mono-green"
+            "subtype_id": "simic",
+            "display_name": "Simic Broodscale Combo",
+            "detail_id": "broodscale-combo/simic"
           },
           "exact_deck": {
             "player": "tabunghasisi",
@@ -24115,111 +23850,26 @@
                 "qty": 2
               }
             ],
-            "deviation": 13,
-            "deviation_diff": {
-              "fewer": [
-                {
-                  "name": "Devourer of Destiny",
-                  "deck_qty": 0,
-                  "typical_qty": 2.0
-                },
-                {
-                  "name": "Talisman of Resilience",
-                  "deck_qty": 0,
-                  "typical_qty": 1.1
-                },
-                {
-                  "name": "Vexing Bauble",
-                  "deck_qty": 0,
-                  "typical_qty": 1.0
-                },
-                {
-                  "name": "Soul-Guide Lantern",
-                  "deck_qty": 0,
-                  "typical_qty": 0.9
-                },
-                {
-                  "name": "Shifting Woodland",
-                  "deck_qty": 0,
-                  "typical_qty": 0.7
-                },
-                {
-                  "name": "Dismember",
-                  "deck_qty": 2,
-                  "typical_qty": 2.5
-                },
-                {
-                  "name": "Cavern of Souls",
-                  "deck_qty": 0,
-                  "typical_qty": 0.5
-                },
-                {
-                  "name": "Glaring Fleshraker",
-                  "deck_qty": 0,
-                  "typical_qty": 0.4
-                }
-              ],
-              "more": [
-                {
-                  "name": "Drowner of Truth",
-                  "deck_qty": 3,
-                  "typical_qty": 0.0
-                },
-                {
-                  "name": "Warping Wail",
-                  "deck_qty": 2,
-                  "typical_qty": 0.0
-                },
-                {
-                  "name": "All Is Dust",
-                  "deck_qty": 1,
-                  "typical_qty": 0.0
-                },
-                {
-                  "name": "Skateboard",
-                  "deck_qty": 1,
-                  "typical_qty": 0.0
-                },
-                {
-                  "name": "Sire of Seven Deaths",
-                  "deck_qty": 2,
-                  "typical_qty": 1.3
-                },
-                {
-                  "name": "Forest",
-                  "deck_qty": 6,
-                  "typical_qty": 5.7
-                },
-                {
-                  "name": "Ugin's Labyrinth",
-                  "deck_qty": 4,
-                  "typical_qty": 3.8
-                },
-                {
-                  "name": "Gemstone Caverns",
-                  "deck_qty": 1,
-                  "typical_qty": 0.8
-                }
-              ]
-            }
+            "deviation": null,
+            "deviation_diff": null
           },
           "comparison": {
-            "identity_id": "broodscale-combo/mono-green",
+            "identity_id": "broodscale-combo/simic",
             "base_period": "4w",
             "base_period_end": "2026-11-01",
-            "base_status": "available",
-            "average_deck_ref": "2026-W44-bases.json#identity/broodscale-combo/mono-green"
+            "base_status": "unavailable",
+            "average_deck_ref": "2026-W44-bases.json#identity/broodscale-combo/simic"
           }
         },
         {
           "rank": 8,
           "deck_status": "available",
           "identity": {
-            "identity_id": "affinity",
+            "identity_id": "affinity/izzet",
             "parent_id": "affinity",
-            "subtype_id": null,
-            "display_name": "Affinity",
-            "detail_id": "affinity"
+            "subtype_id": "izzet",
+            "display_name": "Izzet Affinity",
+            "detail_id": "affinity/izzet"
           },
           "exact_deck": {
             "player": "JV_7777",
@@ -24367,13 +24017,13 @@
                 "qty": 2
               }
             ],
-            "deviation": 17,
+            "deviation": 14,
             "deviation_diff": {
               "fewer": [
                 {
                   "name": "Pithing Needle",
                   "deck_qty": 0,
-                  "typical_qty": 1.0
+                  "typical_qty": 0.9
                 },
                 {
                   "name": "Tormod's Crypt",
@@ -24381,9 +24031,14 @@
                   "typical_qty": 3.9
                 },
                 {
-                  "name": "Darkslick Shores",
-                  "deck_qty": 0,
-                  "typical_qty": 0.6
+                  "name": "Shivan Reef",
+                  "deck_qty": 1,
+                  "typical_qty": 1.7
+                },
+                {
+                  "name": "Fiery Islet",
+                  "deck_qty": 3,
+                  "typical_qty": 3.7
                 },
                 {
                   "name": "Preordain",
@@ -24391,9 +24046,9 @@
                   "typical_qty": 1.6
                 },
                 {
-                  "name": "Polluted Delta",
+                  "name": "Salvage Titan",
                   "deck_qty": 0,
-                  "typical_qty": 0.6
+                  "typical_qty": 0.5
                 },
                 {
                   "name": "Welding Jar",
@@ -24401,21 +24056,16 @@
                   "typical_qty": 1.5
                 },
                 {
-                  "name": "Shivan Reef",
-                  "deck_qty": 1,
-                  "typical_qty": 1.4
-                },
-                {
-                  "name": "Salvage Titan",
+                  "name": "Arcbound Ravager",
                   "deck_qty": 0,
-                  "typical_qty": 0.4
+                  "typical_qty": 0.3
                 }
               ],
               "more": [
                 {
                   "name": "Sink into Stupor",
                   "deck_qty": 2,
-                  "typical_qty": 0.7
+                  "typical_qty": 0.9
                 },
                 {
                   "name": "Aether Spellbomb",
@@ -24433,14 +24083,9 @@
                   "typical_qty": 1.0
                 },
                 {
-                  "name": "Spirebluff Canal",
-                  "deck_qty": 4,
-                  "typical_qty": 3.2
-                },
-                {
-                  "name": "Weapons Manufacturing",
-                  "deck_qty": 4,
-                  "typical_qty": 3.2
+                  "name": "Emry, Lurker of the Loch",
+                  "deck_qty": 3,
+                  "typical_qty": 2.1
                 },
                 {
                   "name": "Galvanic Blast",
@@ -24448,19 +24093,24 @@
                   "typical_qty": 0.3
                 },
                 {
-                  "name": "Emry, Lurker of the Loch",
-                  "deck_qty": 3,
-                  "typical_qty": 2.3
+                  "name": "Shadowspear",
+                  "deck_qty": 1,
+                  "typical_qty": 0.8
+                },
+                {
+                  "name": "Spirebluff Canal",
+                  "deck_qty": 4,
+                  "typical_qty": 3.8
                 }
               ]
             }
           },
           "comparison": {
-            "identity_id": "affinity",
+            "identity_id": "affinity/izzet",
             "base_period": "4w",
             "base_period_end": "2026-11-01",
             "base_status": "available",
-            "average_deck_ref": "2026-W44-bases.json#identity/affinity"
+            "average_deck_ref": "2026-W44-bases.json#identity/affinity/izzet"
           }
         }
       ]
@@ -24476,11 +24126,11 @@
           "rank": 1,
           "deck_status": "available",
           "identity": {
-            "identity_id": "rakdos-delirium",
+            "identity_id": "rakdos-delirium/rakdos",
             "parent_id": "rakdos-delirium",
-            "subtype_id": null,
+            "subtype_id": "rakdos",
             "display_name": "Rakdos Delirium",
-            "detail_id": "rakdos-delirium"
+            "detail_id": "rakdos-delirium/rakdos"
           },
           "exact_deck": {
             "player": "mei0024",
@@ -24713,11 +24363,11 @@
             }
           },
           "comparison": {
-            "identity_id": "rakdos-delirium",
+            "identity_id": "rakdos-delirium/rakdos",
             "base_period": "4w",
             "base_period_end": "2026-11-01",
             "base_status": "available",
-            "average_deck_ref": "2026-W44-bases.json#identity/rakdos-delirium"
+            "average_deck_ref": "2026-W44-bases.json#identity/rakdos-delirium/rakdos"
           }
         },
         {
@@ -24884,23 +24534,23 @@
                 "qty": 4
               }
             ],
-            "deviation": 7,
+            "deviation": 8,
             "deviation_diff": {
               "fewer": [
                 {
                   "name": "Steamcore Scholar",
                   "deck_qty": 0,
-                  "typical_qty": 1.2
+                  "typical_qty": 1.3
                 },
                 {
                   "name": "Polluted Delta",
                   "deck_qty": 0,
-                  "typical_qty": 0.7
+                  "typical_qty": 0.8
                 },
                 {
                   "name": "Flare of Denial",
                   "deck_qty": 2,
-                  "typical_qty": 2.6
+                  "typical_qty": 2.7
                 },
                 {
                   "name": "Colossal Skyturtle",
@@ -24917,15 +24567,20 @@
                 {
                   "name": "Seasoned Cryomancer",
                   "deck_qty": 4,
-                  "typical_qty": 2.6
+                  "typical_qty": 2.7
                 },
                 {
-                  "name": "Sunken Ruins",
-                  "deck_qty": 1,
-                  "typical_qty": 0.6
+                  "name": "Living End",
+                  "deck_qty": 3,
+                  "typical_qty": 2.7
                 },
                 {
                   "name": "Flooded Grove",
+                  "deck_qty": 1,
+                  "typical_qty": 0.7
+                },
+                {
+                  "name": "Formidable Speaker",
                   "deck_qty": 1,
                   "typical_qty": 0.7
                 },
@@ -24940,14 +24595,9 @@
                   "typical_qty": 0.7
                 },
                 {
-                  "name": "Living End",
-                  "deck_qty": 3,
-                  "typical_qty": 2.7
-                },
-                {
-                  "name": "Formidable Speaker",
+                  "name": "Sunken Ruins",
                   "deck_qty": 1,
-                  "typical_qty": 0.8
+                  "typical_qty": 0.7
                 },
                 {
                   "name": "Misty Rainforest",
@@ -25193,7 +24843,7 @@
                 {
                   "name": "Yavimaya, Cradle of Growth",
                   "deck_qty": 1,
-                  "typical_qty": 0.2
+                  "typical_qty": 0.3
                 },
                 {
                   "name": "Forest",
@@ -25333,94 +24983,14 @@
                 "qty": 3
               }
             ],
-            "deviation": 26,
-            "deviation_diff": {
-              "fewer": [
-                {
-                  "name": "Scalding Tarn",
-                  "deck_qty": 0,
-                  "typical_qty": 1.9
-                },
-                {
-                  "name": "Searing Blaze",
-                  "deck_qty": 0,
-                  "typical_qty": 1.8
-                },
-                {
-                  "name": "Sunbaked Canyon",
-                  "deck_qty": 0,
-                  "typical_qty": 1.5
-                },
-                {
-                  "name": "Sacred Foundry",
-                  "deck_qty": 0,
-                  "typical_qty": 1.5
-                },
-                {
-                  "name": "Arid Mesa",
-                  "deck_qty": 0,
-                  "typical_qty": 0.5
-                },
-                {
-                  "name": "Bomat Courier",
-                  "deck_qty": 0,
-                  "typical_qty": 0.5
-                },
-                {
-                  "name": "Ragavan, Nimble Pilferer",
-                  "deck_qty": 0,
-                  "typical_qty": 0.5
-                },
-                {
-                  "name": "Seal of Fire",
-                  "deck_qty": 0,
-                  "typical_qty": 0.5
-                }
-              ],
-              "more": [
-                {
-                  "name": "Mountain",
-                  "deck_qty": 6,
-                  "typical_qty": 3.5
-                },
-                {
-                  "name": "Light Up the Stage",
-                  "deck_qty": 4,
-                  "typical_qty": 1.6
-                },
-                {
-                  "name": "Skewer the Critics",
-                  "deck_qty": 4,
-                  "typical_qty": 2.3
-                },
-                {
-                  "name": "Wooded Foothills",
-                  "deck_qty": 4,
-                  "typical_qty": 2.8
-                },
-                {
-                  "name": "Gut Shot",
-                  "deck_qty": 1,
-                  "typical_qty": 0.0
-                },
-                {
-                  "name": "Barbarian Ring",
-                  "deck_qty": 4,
-                  "typical_qty": 3.4
-                },
-                {
-                  "name": "Bloodstained Mire",
-                  "deck_qty": 4,
-                  "typical_qty": 3.5
-                }
-              ]
-            }
+            "deviation": null,
+            "deviation_diff": null
           },
           "comparison": {
             "identity_id": "burn/mono-red-cutter",
             "base_period": "4w",
             "base_period_end": "2026-11-01",
-            "base_status": "available",
+            "base_status": "unavailable",
             "average_deck_ref": "2026-W44-bases.json#identity/burn/mono-red-cutter"
           }
         },
@@ -25887,11 +25457,11 @@
           "rank": 7,
           "deck_status": "available",
           "identity": {
-            "identity_id": "affinity",
+            "identity_id": "affinity/izzet",
             "parent_id": "affinity",
-            "subtype_id": null,
-            "display_name": "Affinity",
-            "detail_id": "affinity"
+            "subtype_id": "izzet",
+            "display_name": "Izzet Affinity",
+            "detail_id": "affinity/izzet"
           },
           "exact_deck": {
             "player": "Daniele123",
@@ -26023,7 +25593,7 @@
                 "qty": 2
               }
             ],
-            "deviation": 11,
+            "deviation": 8,
             "deviation_diff": {
               "fewer": [
                 {
@@ -26032,14 +25602,14 @@
                   "typical_qty": 0.8
                 },
                 {
-                  "name": "Darkslick Shores",
-                  "deck_qty": 0,
-                  "typical_qty": 0.6
+                  "name": "Fiery Islet",
+                  "deck_qty": 3,
+                  "typical_qty": 3.7
                 },
                 {
-                  "name": "Polluted Delta",
+                  "name": "Salvage Titan",
                   "deck_qty": 0,
-                  "typical_qty": 0.6
+                  "typical_qty": 0.5
                 },
                 {
                   "name": "Welding Jar",
@@ -26047,46 +25617,36 @@
                   "typical_qty": 1.5
                 },
                 {
-                  "name": "Salvage Titan",
+                  "name": "Galvanic Blast",
                   "deck_qty": 0,
-                  "typical_qty": 0.4
+                  "typical_qty": 0.3
                 },
                 {
-                  "name": "Basim Ibn Ishaq",
+                  "name": "Ornithopter",
                   "deck_qty": 0,
-                  "typical_qty": 0.4
+                  "typical_qty": 0.2
+                },
+                {
+                  "name": "Ravenous Robots",
+                  "deck_qty": 0,
+                  "typical_qty": 0.2
                 },
                 {
                   "name": "Emry, Lurker of the Loch",
                   "deck_qty": 2,
-                  "typical_qty": 2.3
-                },
-                {
-                  "name": "Galvanic Blast",
-                  "deck_qty": 0,
-                  "typical_qty": 0.3
+                  "typical_qty": 2.1
                 }
               ],
               "more": [
                 {
+                  "name": "Metallic Rebuke",
+                  "deck_qty": 3,
+                  "typical_qty": 2.1
+                },
+                {
                   "name": "Pyrite Spellbomb",
                   "deck_qty": 1,
                   "typical_qty": 0.2
-                },
-                {
-                  "name": "Spirebluff Canal",
-                  "deck_qty": 4,
-                  "typical_qty": 3.2
-                },
-                {
-                  "name": "Weapons Manufacturing",
-                  "deck_qty": 4,
-                  "typical_qty": 3.2
-                },
-                {
-                  "name": "Metallic Rebuke",
-                  "deck_qty": 3,
-                  "typical_qty": 2.3
                 },
                 {
                   "name": "Arcbound Ravager",
@@ -26094,29 +25654,39 @@
                   "typical_qty": 0.3
                 },
                 {
-                  "name": "Shivan Reef",
-                  "deck_qty": 2,
-                  "typical_qty": 1.4
-                },
-                {
-                  "name": "Claws of Gix",
-                  "deck_qty": 3,
-                  "typical_qty": 2.5
-                },
-                {
                   "name": "Preordain",
                   "deck_qty": 2,
                   "typical_qty": 1.6
+                },
+                {
+                  "name": "Shivan Reef",
+                  "deck_qty": 2,
+                  "typical_qty": 1.7
+                },
+                {
+                  "name": "Spirebluff Canal",
+                  "deck_qty": 4,
+                  "typical_qty": 3.8
+                },
+                {
+                  "name": "Weapons Manufacturing",
+                  "deck_qty": 4,
+                  "typical_qty": 3.8
+                },
+                {
+                  "name": "Sink into Stupor",
+                  "deck_qty": 1,
+                  "typical_qty": 0.9
                 }
               ]
             }
           },
           "comparison": {
-            "identity_id": "affinity",
+            "identity_id": "affinity/izzet",
             "base_period": "4w",
             "base_period_end": "2026-11-01",
             "base_status": "available",
-            "average_deck_ref": "2026-W44-bases.json#identity/affinity"
+            "average_deck_ref": "2026-W44-bases.json#identity/affinity/izzet"
           }
         },
         {

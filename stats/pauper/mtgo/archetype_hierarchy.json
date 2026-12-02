@@ -2,14 +2,20 @@
   "schema_version": "1.1.0",
   "format": "pauper",
   "source": "mtgo",
-  "classifier_digest": "8aeaedf5cb6117b100be467ea6dddf5792a626011a9112bd18d5d691ac8e58b6",
-  "rules_updated": "2026-12-01T00:18:05Z",
+  "classifier_digest": "05969c43916f1e8597914c0463b15846892b71d0bc97c2a39398ca0942124e1c",
+  "rules_updated": "2026-12-02T04:57:35Z",
   "summary": {
-    "parents": 97,
-    "leaves": 110,
-    "expandable_parents": 6
+    "parents": 105,
+    "leaves": 141,
+    "expandable_parents": 11
   },
   "parents": [
+    {
+      "id": "abzan-gates",
+      "name": "Abzan Gates",
+      "expandable": false,
+      "subtype_ids": []
+    },
     {
       "id": "affinity-combo",
       "name": "Affinity Combo",
@@ -44,6 +50,12 @@
       ]
     },
     {
+      "id": "bant-gates",
+      "name": "Bant Gates",
+      "expandable": false,
+      "subtype_ids": []
+    },
+    {
       "id": "battle-screech",
       "name": "Battle Screech",
       "expandable": true,
@@ -51,7 +63,8 @@
         "battle-screech/boros",
         "battle-screech/mono-white",
         "battle-screech/naya",
-        "battle-screech/orzhov"
+        "battle-screech/orzhov",
+        "battle-screech/selesnya"
       ]
     },
     {
@@ -150,15 +163,25 @@
     {
       "id": "elves",
       "name": "Elves",
-      "expandable": false,
-      "subtype_ids": []
+      "expandable": true,
+      "subtype_ids": [
+        "elves/gruul",
+        "elves/mono-green",
+        "elves/selesnya",
+        "elves/simic",
+        "elves/sultai",
+        "elves/temur"
+      ]
     },
     {
       "id": "ephemerate",
       "name": "Jeskai Ephemerate",
       "expandable": true,
       "subtype_ids": [
+        "ephemerate/five-color",
         "ephemerate/four-color",
+        "ephemerate/four-color-non-black",
+        "ephemerate/four-color-non-green",
         "ephemerate/jeskai"
       ]
     },
@@ -187,6 +210,12 @@
       "subtype_ids": []
     },
     {
+      "id": "five-color-gates",
+      "name": "5-Color Gates",
+      "expandable": false,
+      "subtype_ids": []
+    },
+    {
       "id": "food-gardens",
       "name": "Food Gardens",
       "expandable": false,
@@ -194,13 +223,37 @@
     },
     {
       "id": "four-color-affinity",
-      "name": "Four-Color Affinity",
+      "name": "4-Color Affinity",
+      "expandable": false,
+      "subtype_ids": []
+    },
+    {
+      "id": "four-color-gates-non-black",
+      "name": "4-Color Gates (Non-Black)",
+      "expandable": false,
+      "subtype_ids": []
+    },
+    {
+      "id": "four-color-gates-non-blue",
+      "name": "4-Color Gates (Non-Blue)",
+      "expandable": false,
+      "subtype_ids": []
+    },
+    {
+      "id": "four-color-hawkeye-non-blue",
+      "name": "4-Color Hawkeye",
       "expandable": false,
       "subtype_ids": []
     },
     {
       "id": "four-color-pestilence-gates",
       "name": "4-Color Pestilence Gate",
+      "expandable": false,
+      "subtype_ids": []
+    },
+    {
+      "id": "four-color-snacker-non-white",
+      "name": "4-Color Snacker",
       "expandable": false,
       "subtype_ids": []
     },
@@ -301,8 +354,13 @@
     {
       "id": "inside-out",
       "name": "Inside Out",
-      "expandable": false,
-      "subtype_ids": []
+      "expandable": true,
+      "subtype_ids": [
+        "inside-out/azorius",
+        "inside-out/boros",
+        "inside-out/four-color-non-black",
+        "inside-out/jeskai"
+      ]
     },
     {
       "id": "izzet-control",
@@ -342,9 +400,17 @@
     },
     {
       "id": "jeskai-caw-gates",
-      "name": "Jeskai Caw Gates",
-      "expandable": false,
-      "subtype_ids": []
+      "name": "Caw Gates",
+      "expandable": true,
+      "subtype_ids": [
+        "jeskai-caw-gates/azorius",
+        "jeskai-caw-gates/bant",
+        "jeskai-caw-gates/esper",
+        "jeskai-caw-gates/five-color",
+        "jeskai-caw-gates/four-color-non-black",
+        "jeskai-caw-gates/four-color-non-green",
+        "jeskai-caw-gates/jeskai"
+      ]
     },
     {
       "id": "jund-affinity",
@@ -355,6 +421,12 @@
     {
       "id": "jund-gardens",
       "name": "Jund Gardens",
+      "expandable": false,
+      "subtype_ids": []
+    },
+    {
+      "id": "jund-hawkeye",
+      "name": "Jund Hawkeye",
       "expandable": false,
       "subtype_ids": []
     },
@@ -566,8 +638,14 @@
     {
       "id": "snacker-gates",
       "name": "Snacker Gates",
-      "expandable": false,
-      "subtype_ids": []
+      "expandable": true,
+      "subtype_ids": [
+        "snacker-gates/boros",
+        "snacker-gates/four-color-nonblack",
+        "snacker-gates/jeskai",
+        "snacker-gates/mardu",
+        "snacker-gates/naya"
+      ]
     },
     {
       "id": "spy-combo",
@@ -602,8 +680,11 @@
     {
       "id": "turbo-fog",
       "name": "Turbo Fog",
-      "expandable": false,
-      "subtype_ids": []
+      "expandable": true,
+      "subtype_ids": [
+        "turbo-fog/golgari",
+        "turbo-fog/simic"
+      ]
     },
     {
       "id": "walls-combo",
@@ -619,6 +700,14 @@
     }
   ],
   "leaves": [
+    {
+      "id": "abzan-gates",
+      "kind": "archetype",
+      "name": "Abzan Gates",
+      "display_name": "Abzan Gates",
+      "parent_id": "abzan-gates",
+      "subtype_id": null
+    },
     {
       "id": "affinity-combo",
       "kind": "archetype",
@@ -668,9 +757,17 @@
       "subtype_id": "jeskai"
     },
     {
+      "id": "bant-gates",
+      "kind": "archetype",
+      "name": "Bant Gates",
+      "display_name": "Bant Gates",
+      "parent_id": "bant-gates",
+      "subtype_id": null
+    },
+    {
       "id": "battle-screech/boros",
       "kind": "subtype",
-      "name": "Boros",
+      "name": "Boros Battle Screech",
       "display_name": "Boros Battle Screech",
       "parent_id": "battle-screech",
       "subtype_id": "boros"
@@ -678,7 +775,7 @@
     {
       "id": "battle-screech/mono-white",
       "kind": "subtype",
-      "name": "Mono-White",
+      "name": "Mono-White Battle Screech",
       "display_name": "Mono-White Battle Screech",
       "parent_id": "battle-screech",
       "subtype_id": "mono-white"
@@ -686,7 +783,7 @@
     {
       "id": "battle-screech/naya",
       "kind": "subtype",
-      "name": "Naya",
+      "name": "Naya Battle Screech",
       "display_name": "Naya Battle Screech",
       "parent_id": "battle-screech",
       "subtype_id": "naya"
@@ -694,10 +791,18 @@
     {
       "id": "battle-screech/orzhov",
       "kind": "subtype",
-      "name": "Orzhov",
+      "name": "Orzhov Battle Screech",
       "display_name": "Orzhov Battle Screech",
       "parent_id": "battle-screech",
       "subtype_id": "orzhov"
+    },
+    {
+      "id": "battle-screech/selesnya",
+      "kind": "subtype",
+      "name": "Selesnya Battle Screech",
+      "display_name": "Selesnya Battle Screech",
+      "parent_id": "battle-screech",
+      "subtype_id": "selesnya"
     },
     {
       "id": "bogles",
@@ -828,25 +933,89 @@
       "subtype_id": null
     },
     {
-      "id": "elves",
-      "kind": "archetype",
-      "name": "Elves",
-      "display_name": "Elves",
+      "id": "elves/gruul",
+      "kind": "subtype",
+      "name": "Gruul Elves",
+      "display_name": "Gruul Elves",
       "parent_id": "elves",
-      "subtype_id": null
+      "subtype_id": "gruul"
+    },
+    {
+      "id": "elves/mono-green",
+      "kind": "subtype",
+      "name": "Mono-Green Elves",
+      "display_name": "Mono-Green Elves",
+      "parent_id": "elves",
+      "subtype_id": "mono-green"
+    },
+    {
+      "id": "elves/selesnya",
+      "kind": "subtype",
+      "name": "Selesnya Elves",
+      "display_name": "Selesnya Elves",
+      "parent_id": "elves",
+      "subtype_id": "selesnya"
+    },
+    {
+      "id": "elves/simic",
+      "kind": "subtype",
+      "name": "Simic Elves",
+      "display_name": "Simic Elves",
+      "parent_id": "elves",
+      "subtype_id": "simic"
+    },
+    {
+      "id": "elves/sultai",
+      "kind": "subtype",
+      "name": "Sultai Elves",
+      "display_name": "Sultai Elves",
+      "parent_id": "elves",
+      "subtype_id": "sultai"
+    },
+    {
+      "id": "elves/temur",
+      "kind": "subtype",
+      "name": "Temur Elves",
+      "display_name": "Temur Elves",
+      "parent_id": "elves",
+      "subtype_id": "temur"
+    },
+    {
+      "id": "ephemerate/five-color",
+      "kind": "subtype",
+      "name": "5-Color Ephemerate",
+      "display_name": "5-Color Ephemerate",
+      "parent_id": "ephemerate",
+      "subtype_id": "five-color"
     },
     {
       "id": "ephemerate/four-color",
       "kind": "subtype",
-      "name": "Four-Color",
-      "display_name": "Four-Color Ephemerate",
+      "name": "4-Color Ephemerate",
+      "display_name": "4-Color Ephemerate",
       "parent_id": "ephemerate",
       "subtype_id": "four-color"
     },
     {
+      "id": "ephemerate/four-color-non-black",
+      "kind": "subtype",
+      "name": "4-Color Ephemerate (Non-Black)",
+      "display_name": "4-Color Ephemerate (Non-Black)",
+      "parent_id": "ephemerate",
+      "subtype_id": "four-color-non-black"
+    },
+    {
+      "id": "ephemerate/four-color-non-green",
+      "kind": "subtype",
+      "name": "4-Color Ephemerate (Non-Green)",
+      "display_name": "4-Color Ephemerate (Non-Green)",
+      "parent_id": "ephemerate",
+      "subtype_id": "four-color-non-green"
+    },
+    {
       "id": "ephemerate/jeskai",
       "kind": "subtype",
-      "name": "Jeskai",
+      "name": "Jeskai Ephemerate",
       "display_name": "Jeskai Ephemerate",
       "parent_id": "ephemerate",
       "subtype_id": "jeskai"
@@ -884,6 +1053,14 @@
       "subtype_id": null
     },
     {
+      "id": "five-color-gates",
+      "kind": "archetype",
+      "name": "5-Color Gates",
+      "display_name": "5-Color Gates",
+      "parent_id": "five-color-gates",
+      "subtype_id": null
+    },
+    {
       "id": "food-gardens",
       "kind": "archetype",
       "name": "Food Gardens",
@@ -894,9 +1071,33 @@
     {
       "id": "four-color-affinity",
       "kind": "archetype",
-      "name": "Four-Color Affinity",
-      "display_name": "Four-Color Affinity",
+      "name": "4-Color Affinity",
+      "display_name": "4-Color Affinity",
       "parent_id": "four-color-affinity",
+      "subtype_id": null
+    },
+    {
+      "id": "four-color-gates-non-black",
+      "kind": "archetype",
+      "name": "4-Color Gates (Non-Black)",
+      "display_name": "4-Color Gates (Non-Black)",
+      "parent_id": "four-color-gates-non-black",
+      "subtype_id": null
+    },
+    {
+      "id": "four-color-gates-non-blue",
+      "kind": "archetype",
+      "name": "4-Color Gates (Non-Blue)",
+      "display_name": "4-Color Gates (Non-Blue)",
+      "parent_id": "four-color-gates-non-blue",
+      "subtype_id": null
+    },
+    {
+      "id": "four-color-hawkeye-non-blue",
+      "kind": "archetype",
+      "name": "4-Color Hawkeye",
+      "display_name": "4-Color Hawkeye",
+      "parent_id": "four-color-hawkeye-non-blue",
       "subtype_id": null
     },
     {
@@ -905,6 +1106,14 @@
       "name": "4-Color Pestilence Gate",
       "display_name": "4-Color Pestilence Gate",
       "parent_id": "four-color-pestilence-gates",
+      "subtype_id": null
+    },
+    {
+      "id": "four-color-snacker-non-white",
+      "kind": "archetype",
+      "name": "4-Color Snacker",
+      "display_name": "4-Color Snacker",
+      "parent_id": "four-color-snacker-non-white",
       "subtype_id": null
     },
     {
@@ -1044,12 +1253,36 @@
       "subtype_id": null
     },
     {
-      "id": "inside-out",
-      "kind": "archetype",
-      "name": "Inside Out",
-      "display_name": "Inside Out",
+      "id": "inside-out/azorius",
+      "kind": "subtype",
+      "name": "Azorius Inside Out",
+      "display_name": "Azorius Inside Out",
       "parent_id": "inside-out",
-      "subtype_id": null
+      "subtype_id": "azorius"
+    },
+    {
+      "id": "inside-out/boros",
+      "kind": "subtype",
+      "name": "Boros Inside Out",
+      "display_name": "Boros Inside Out",
+      "parent_id": "inside-out",
+      "subtype_id": "boros"
+    },
+    {
+      "id": "inside-out/four-color-non-black",
+      "kind": "subtype",
+      "name": "4-Color Inside Out",
+      "display_name": "4-Color Inside Out",
+      "parent_id": "inside-out",
+      "subtype_id": "four-color-non-black"
+    },
+    {
+      "id": "inside-out/jeskai",
+      "kind": "subtype",
+      "name": "Jeskai Inside Out",
+      "display_name": "Jeskai Inside Out",
+      "parent_id": "inside-out",
+      "subtype_id": "jeskai"
     },
     {
       "id": "izzet-control",
@@ -1100,12 +1333,60 @@
       "subtype_id": null
     },
     {
-      "id": "jeskai-caw-gates",
-      "kind": "archetype",
+      "id": "jeskai-caw-gates/azorius",
+      "kind": "subtype",
+      "name": "Azorius Caw Gates",
+      "display_name": "Azorius Caw Gates",
+      "parent_id": "jeskai-caw-gates",
+      "subtype_id": "azorius"
+    },
+    {
+      "id": "jeskai-caw-gates/bant",
+      "kind": "subtype",
+      "name": "Bant Caw Gates",
+      "display_name": "Bant Caw Gates",
+      "parent_id": "jeskai-caw-gates",
+      "subtype_id": "bant"
+    },
+    {
+      "id": "jeskai-caw-gates/esper",
+      "kind": "subtype",
+      "name": "Esper Caw Gates",
+      "display_name": "Esper Caw Gates",
+      "parent_id": "jeskai-caw-gates",
+      "subtype_id": "esper"
+    },
+    {
+      "id": "jeskai-caw-gates/five-color",
+      "kind": "subtype",
+      "name": "5-Color Caw Gates",
+      "display_name": "5-Color Caw Gates",
+      "parent_id": "jeskai-caw-gates",
+      "subtype_id": "five-color"
+    },
+    {
+      "id": "jeskai-caw-gates/four-color-non-black",
+      "kind": "subtype",
+      "name": "4-Color Caw Gates (Non-Black)",
+      "display_name": "4-Color Caw Gates (Non-Black)",
+      "parent_id": "jeskai-caw-gates",
+      "subtype_id": "four-color-non-black"
+    },
+    {
+      "id": "jeskai-caw-gates/four-color-non-green",
+      "kind": "subtype",
+      "name": "4-Color Caw Gates (Non-Green)",
+      "display_name": "4-Color Caw Gates (Non-Green)",
+      "parent_id": "jeskai-caw-gates",
+      "subtype_id": "four-color-non-green"
+    },
+    {
+      "id": "jeskai-caw-gates/jeskai",
+      "kind": "subtype",
       "name": "Jeskai Caw Gates",
       "display_name": "Jeskai Caw Gates",
       "parent_id": "jeskai-caw-gates",
-      "subtype_id": null
+      "subtype_id": "jeskai"
     },
     {
       "id": "jund-affinity",
@@ -1121,6 +1402,14 @@
       "name": "Jund Gardens",
       "display_name": "Jund Gardens",
       "parent_id": "jund-gardens",
+      "subtype_id": null
+    },
+    {
+      "id": "jund-hawkeye",
+      "kind": "archetype",
+      "name": "Jund Hawkeye",
+      "display_name": "Jund Hawkeye",
+      "parent_id": "jund-hawkeye",
       "subtype_id": null
     },
     {
@@ -1428,12 +1717,44 @@
       "subtype_id": null
     },
     {
-      "id": "snacker-gates",
-      "kind": "archetype",
-      "name": "Snacker Gates",
-      "display_name": "Snacker Gates",
+      "id": "snacker-gates/boros",
+      "kind": "subtype",
+      "name": "Boros Snacker Gates",
+      "display_name": "Boros Snacker Gates",
       "parent_id": "snacker-gates",
-      "subtype_id": null
+      "subtype_id": "boros"
+    },
+    {
+      "id": "snacker-gates/four-color-nonblack",
+      "kind": "subtype",
+      "name": "4-Color Snacker Gates",
+      "display_name": "4-Color Snacker Gates",
+      "parent_id": "snacker-gates",
+      "subtype_id": "four-color-nonblack"
+    },
+    {
+      "id": "snacker-gates/jeskai",
+      "kind": "subtype",
+      "name": "Jeskai Snacker Gates",
+      "display_name": "Jeskai Snacker Gates",
+      "parent_id": "snacker-gates",
+      "subtype_id": "jeskai"
+    },
+    {
+      "id": "snacker-gates/mardu",
+      "kind": "subtype",
+      "name": "Mardu Snacker Gates",
+      "display_name": "Mardu Snacker Gates",
+      "parent_id": "snacker-gates",
+      "subtype_id": "mardu"
+    },
+    {
+      "id": "snacker-gates/naya",
+      "kind": "subtype",
+      "name": "Naya Snacker Gates",
+      "display_name": "Naya Snacker Gates",
+      "parent_id": "snacker-gates",
+      "subtype_id": "naya"
     },
     {
       "id": "spy-combo",
@@ -1476,12 +1797,20 @@
       "subtype_id": null
     },
     {
-      "id": "turbo-fog",
-      "kind": "archetype",
-      "name": "Turbo Fog",
-      "display_name": "Turbo Fog",
+      "id": "turbo-fog/golgari",
+      "kind": "subtype",
+      "name": "Golgari Turbo Fog",
+      "display_name": "Golgari Turbo Fog",
       "parent_id": "turbo-fog",
-      "subtype_id": null
+      "subtype_id": "golgari"
+    },
+    {
+      "id": "turbo-fog/simic",
+      "kind": "subtype",
+      "name": "Simic Turbo Fog",
+      "display_name": "Simic Turbo Fog",
+      "parent_id": "turbo-fog",
+      "subtype_id": "simic"
     },
     {
       "id": "walls-combo",

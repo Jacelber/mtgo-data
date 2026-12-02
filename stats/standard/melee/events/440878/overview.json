@@ -10,13 +10,13 @@
     "event_sha256": "460fbff0a6972d184df0b7e0e2aafd6115e23f9e338f7c648b7f50d2597ae934",
     "event_schema_version": "2.2.0",
     "classification_path": "data/standard/melee/classifications/440878.json",
-    "classification_sha256": "39fc69dcf88c5ef91ccbb3b28db5dca12f0f45738a564ae473e0af731b26c579",
+    "classification_sha256": "a3eb88a6458974c1fc99978b7eda370631dfdbc8defe7394a9e3cf384945965d",
     "classification_schema_version": "1.1.0",
     "opportunity_path": "data/standard/melee/opportunities/440878.json",
-    "opportunity_sha256": "65291d1fa64e1f6186dad2ddb0a334375b5193ab1ecc694410ca101f40741fc2",
+    "opportunity_sha256": "939348620f44672efed31cdf9cf0c852991ec9dca10a43eb4df27ccafdb5329a",
     "opportunity_schema_version": "1.1.0",
     "taxonomy_path": "my_archetypes/standard.yaml",
-    "taxonomy_sha256": "b9b19f4ad2125e9d8712b4857e768e0a32a721d5b6396e7e9ac37b4c81582f95",
+    "taxonomy_sha256": "bc9df2fd4d9141e2ec26508c0f134fe3dc9024c8c8d726455d4fd4cba7d30d6f",
     "taxonomy_schema_version": "1.2.0"
   },
   "event": {
@@ -1085,7 +1085,7 @@
             {
               "group_id": "subtype:azorius-control/traditional",
               "subtype_id": "traditional",
-              "subtype_name": "Azorius",
+              "subtype_name": "Azorius Control",
               "display_name": "Azorius Control",
               "deck_count": 47,
               "metagame_share": 0.060567,
@@ -1164,7 +1164,7 @@
             {
               "group_id": "subtype:azorius-control/prepare",
               "subtype_id": "prepare",
-              "subtype_name": "Azorius Prepare",
+              "subtype_name": "Azorius Prepare Control",
               "display_name": "Azorius Prepare Control",
               "deck_count": 0,
               "metagame_share": 0.0,
@@ -2159,7 +2159,7 @@
             {
               "group_id": "subtype:dwarves/izzet",
               "subtype_id": "izzet",
-              "subtype_name": "Izzet",
+              "subtype_name": "Izzet Dwarves",
               "display_name": "Izzet Dwarves",
               "deck_count": 0,
               "metagame_share": 0.0,
@@ -2221,7 +2221,7 @@
             {
               "group_id": "subtype:dwarves/boros",
               "subtype_id": "boros",
-              "subtype_name": "Boros",
+              "subtype_name": "Boros Dwarves",
               "display_name": "Boros Dwarves",
               "deck_count": 12,
               "metagame_share": 0.015464,
@@ -2299,7 +2299,7 @@
             {
               "group_id": "subtype:dwarves/mono-red",
               "subtype_id": "mono-red",
-              "subtype_name": "Mono-Red",
+              "subtype_name": "Mono-Red Dwarves",
               "display_name": "Mono-Red Dwarves",
               "deck_count": 0,
               "metagame_share": 0.0,
@@ -2764,87 +2764,6 @@
           "subtypes": []
         },
         {
-          "group_id": "archetype:sultai-reanimator",
-          "classification_status": "classified",
-          "archetype_id": "sultai-reanimator",
-          "archetype_name": "Sultai Reanimator",
-          "expandable": false,
-          "deck_count": 8,
-          "metagame_share": 0.010309,
-          "constructed_points": 74,
-          "theoretical_rounds": 72,
-          "effective_theoretical_rounds": 72,
-          "average_points_per_effective_round": 1.027778,
-          "completed_or_officially_exempt_rounds": 55,
-          "completion_rate": 0.763889,
-          "played_match_participations": 55,
-          "source_match_count": 54,
-          "result_counts": {
-            "drop_unplayed": 17,
-            "played_draw": 2,
-            "played_loss": 29,
-            "played_win": 24
-          },
-          "drop_player_count": 7,
-          "drop_unplayed_rounds": 17,
-          "intentional_draw_opportunities": 0,
-          "bye_count": 0,
-          "top8_lock_player_count": 0,
-          "top8_lock_exemptions": 0,
-          "disqualified_player_count": 0,
-          "high_score": null,
-          "match_record": {
-            "all_matches": {
-              "wins": 24,
-              "losses": 29,
-              "draws": 2,
-              "matches": 55,
-              "win_rate": 0.454545,
-              "confidence_interval_95": {
-                "lower": 0.330253,
-                "upper": 0.584773
-              },
-              "literal_record": {
-                "wins": 24,
-                "losses": 29,
-                "draws": 2,
-                "matches": 55,
-                "win_rate": 0.436364,
-                "win_rate_method": "wins_over_valid_matches",
-                "confidence_interval_95": {
-                  "lower": 0.313732,
-                  "upper": 0.567304
-                }
-              }
-            },
-            "non_mirror": {
-              "wins": 23,
-              "losses": 28,
-              "draws": 2,
-              "matches": 53,
-              "win_rate": 0.45283,
-              "confidence_interval_95": {
-                "lower": 0.326576,
-                "upper": 0.58546
-              },
-              "literal_record": {
-                "wins": 23,
-                "losses": 28,
-                "draws": 2,
-                "matches": 53,
-                "win_rate": 0.433962,
-                "win_rate_method": "wins_over_valid_matches",
-                "confidence_interval_95": {
-                  "lower": 0.309502,
-                  "upper": 0.567349
-                }
-              }
-            },
-            "mirror_match_count": 1
-          },
-          "subtypes": []
-        },
-        {
           "group_id": "archetype:azorius-prison",
           "classification_status": "classified",
           "archetype_id": "azorius-prison",
@@ -3087,7 +3006,7 @@
             {
               "group_id": "subtype:kona-omniscience/temur",
               "subtype_id": "temur",
-              "subtype_name": "Temur",
+              "subtype_name": "Temur Kona Omniscience",
               "display_name": "Temur Kona Omniscience",
               "deck_count": 5,
               "metagame_share": 0.006443,
@@ -3165,7 +3084,7 @@
             {
               "group_id": "subtype:kona-omniscience/bant",
               "subtype_id": "bant",
-              "subtype_name": "Bant",
+              "subtype_name": "Bant Kona Omniscience",
               "display_name": "Bant Kona Omniscience",
               "deck_count": 1,
               "metagame_share": 0.001289,
@@ -3243,7 +3162,7 @@
             {
               "group_id": "subtype:kona-omniscience/simic",
               "subtype_id": "simic",
-              "subtype_name": "Simic",
+              "subtype_name": "Simic Kona Omniscience",
               "display_name": "Simic Kona Omniscience",
               "deck_count": 1,
               "metagame_share": 0.001289,
@@ -3320,7 +3239,7 @@
             {
               "group_id": "subtype:kona-omniscience/sultai",
               "subtype_id": "sultai",
-              "subtype_name": "Sultai",
+              "subtype_name": "Sultai Kona Omniscience",
               "display_name": "Sultai Kona Omniscience",
               "deck_count": 0,
               "metagame_share": 0.0,
@@ -3382,8 +3301,8 @@
             {
               "group_id": "subtype:kona-omniscience/four-color",
               "subtype_id": "four-color",
-              "subtype_name": "Four-Color",
-              "display_name": "Four-Color Kona Omniscience",
+              "subtype_name": "4-Color Kona Omniscience",
+              "display_name": "4-Color Kona Omniscience",
               "deck_count": 0,
               "metagame_share": 0.0,
               "constructed_points": 0,
@@ -3442,6 +3361,87 @@
               }
             }
           ]
+        },
+        {
+          "group_id": "archetype:sultai-reanimator",
+          "classification_status": "classified",
+          "archetype_id": "sultai-reanimator",
+          "archetype_name": "Sultai Reanimator",
+          "expandable": false,
+          "deck_count": 7,
+          "metagame_share": 0.009021,
+          "constructed_points": 62,
+          "theoretical_rounds": 63,
+          "effective_theoretical_rounds": 63,
+          "average_points_per_effective_round": 0.984127,
+          "completed_or_officially_exempt_rounds": 47,
+          "completion_rate": 0.746032,
+          "played_match_participations": 47,
+          "source_match_count": 46,
+          "result_counts": {
+            "drop_unplayed": 16,
+            "played_draw": 2,
+            "played_loss": 25,
+            "played_win": 20
+          },
+          "drop_player_count": 6,
+          "drop_unplayed_rounds": 16,
+          "intentional_draw_opportunities": 0,
+          "bye_count": 0,
+          "top8_lock_player_count": 0,
+          "top8_lock_exemptions": 0,
+          "disqualified_player_count": 0,
+          "high_score": null,
+          "match_record": {
+            "all_matches": {
+              "wins": 20,
+              "losses": 25,
+              "draws": 2,
+              "matches": 47,
+              "win_rate": 0.446809,
+              "confidence_interval_95": {
+                "lower": 0.31411,
+                "upper": 0.587545
+              },
+              "literal_record": {
+                "wins": 20,
+                "losses": 25,
+                "draws": 2,
+                "matches": 47,
+                "win_rate": 0.425532,
+                "win_rate_method": "wins_over_valid_matches",
+                "confidence_interval_95": {
+                  "lower": 0.295134,
+                  "upper": 0.567183
+                }
+              }
+            },
+            "non_mirror": {
+              "wins": 19,
+              "losses": 24,
+              "draws": 2,
+              "matches": 45,
+              "win_rate": 0.444444,
+              "confidence_interval_95": {
+                "lower": 0.309389,
+                "upper": 0.588239
+              },
+              "literal_record": {
+                "wins": 19,
+                "losses": 24,
+                "draws": 2,
+                "matches": 45,
+                "win_rate": 0.422222,
+                "win_rate_method": "wins_over_valid_matches",
+                "confidence_interval_95": {
+                  "lower": 0.289685,
+                  "upper": 0.566995
+                }
+              }
+            },
+            "mirror_match_count": 1
+          },
+          "subtypes": []
         },
         {
           "group_id": "archetype:boros-token",
@@ -4568,86 +4568,6 @@
           "subtypes": []
         },
         {
-          "group_id": "archetype:golgari-demon",
-          "classification_status": "classified",
-          "archetype_id": "golgari-demon",
-          "archetype_name": "Golgari Demon",
-          "expandable": false,
-          "deck_count": 2,
-          "metagame_share": 0.002577,
-          "constructed_points": 1,
-          "theoretical_rounds": 18,
-          "effective_theoretical_rounds": 18,
-          "average_points_per_effective_round": 0.055556,
-          "completed_or_officially_exempt_rounds": 10,
-          "completion_rate": 0.555556,
-          "played_match_participations": 10,
-          "source_match_count": 10,
-          "result_counts": {
-            "drop_unplayed": 8,
-            "played_draw": 1,
-            "played_loss": 9
-          },
-          "drop_player_count": 2,
-          "drop_unplayed_rounds": 8,
-          "intentional_draw_opportunities": 0,
-          "bye_count": 0,
-          "top8_lock_player_count": 0,
-          "top8_lock_exemptions": 0,
-          "disqualified_player_count": 0,
-          "high_score": null,
-          "match_record": {
-            "all_matches": {
-              "wins": 0,
-              "losses": 9,
-              "draws": 1,
-              "matches": 10,
-              "win_rate": 0.05,
-              "confidence_interval_95": {
-                "lower": 0.005242,
-                "upper": 0.344537
-              },
-              "literal_record": {
-                "wins": 0,
-                "losses": 9,
-                "draws": 1,
-                "matches": 10,
-                "win_rate": 0.0,
-                "win_rate_method": "wins_over_valid_matches",
-                "confidence_interval_95": {
-                  "lower": 0.0,
-                  "upper": 0.27754
-                }
-              }
-            },
-            "non_mirror": {
-              "wins": 0,
-              "losses": 9,
-              "draws": 1,
-              "matches": 10,
-              "win_rate": 0.05,
-              "confidence_interval_95": {
-                "lower": 0.005242,
-                "upper": 0.344537
-              },
-              "literal_record": {
-                "wins": 0,
-                "losses": 9,
-                "draws": 1,
-                "matches": 10,
-                "win_rate": 0.0,
-                "win_rate_method": "wins_over_valid_matches",
-                "confidence_interval_95": {
-                  "lower": 0.0,
-                  "upper": 0.27754
-                }
-              }
-            },
-            "mirror_match_count": 0
-          },
-          "subtypes": []
-        },
-        {
           "group_id": "archetype:jeskai-superfriends",
           "classification_status": "classified",
           "archetype_id": "jeskai-superfriends",
@@ -4968,6 +4888,87 @@
           "subtypes": []
         },
         {
+          "group_id": "archetype:sultai-demon",
+          "classification_status": "classified",
+          "archetype_id": "sultai-demon",
+          "archetype_name": "Sultai Demon",
+          "expandable": false,
+          "deck_count": 2,
+          "metagame_share": 0.002577,
+          "constructed_points": 7,
+          "theoretical_rounds": 18,
+          "effective_theoretical_rounds": 18,
+          "average_points_per_effective_round": 0.388889,
+          "completed_or_officially_exempt_rounds": 12,
+          "completion_rate": 0.666667,
+          "played_match_participations": 12,
+          "source_match_count": 12,
+          "result_counts": {
+            "drop_unplayed": 6,
+            "played_draw": 1,
+            "played_loss": 9,
+            "played_win": 2
+          },
+          "drop_player_count": 2,
+          "drop_unplayed_rounds": 6,
+          "intentional_draw_opportunities": 0,
+          "bye_count": 0,
+          "top8_lock_player_count": 0,
+          "top8_lock_exemptions": 0,
+          "disqualified_player_count": 0,
+          "high_score": null,
+          "match_record": {
+            "all_matches": {
+              "wins": 2,
+              "losses": 9,
+              "draws": 1,
+              "matches": 12,
+              "win_rate": 0.208333,
+              "confidence_interval_95": {
+                "lower": 0.066936,
+                "upper": 0.491186
+              },
+              "literal_record": {
+                "wins": 2,
+                "losses": 9,
+                "draws": 1,
+                "matches": 12,
+                "win_rate": 0.166667,
+                "win_rate_method": "wins_over_valid_matches",
+                "confidence_interval_95": {
+                  "lower": 0.046964,
+                  "upper": 0.448036
+                }
+              }
+            },
+            "non_mirror": {
+              "wins": 2,
+              "losses": 9,
+              "draws": 1,
+              "matches": 12,
+              "win_rate": 0.208333,
+              "confidence_interval_95": {
+                "lower": 0.066936,
+                "upper": 0.491186
+              },
+              "literal_record": {
+                "wins": 2,
+                "losses": 9,
+                "draws": 1,
+                "matches": 12,
+                "win_rate": 0.166667,
+                "win_rate_method": "wins_over_valid_matches",
+                "confidence_interval_95": {
+                  "lower": 0.046964,
+                  "upper": 0.448036
+                }
+              }
+            },
+            "mirror_match_count": 0
+          },
+          "subtypes": []
+        },
+        {
           "group_id": "archetype:temur-battlecrier",
           "classification_status": "classified",
           "archetype_id": "temur-battlecrier",
@@ -5039,6 +5040,386 @@
                 "confidence_interval_95": {
                   "lower": 0.386187,
                   "upper": 0.79695
+                }
+              }
+            },
+            "mirror_match_count": 0
+          },
+          "subtypes": []
+        },
+        {
+          "group_id": "archetype:dark-jeskai-control",
+          "classification_status": "classified",
+          "archetype_id": "dark-jeskai-control",
+          "archetype_name": "4-Color Control",
+          "expandable": true,
+          "deck_count": 1,
+          "metagame_share": 0.001289,
+          "constructed_points": 6,
+          "theoretical_rounds": 9,
+          "effective_theoretical_rounds": 9,
+          "average_points_per_effective_round": 0.666667,
+          "completed_or_officially_exempt_rounds": 6,
+          "completion_rate": 0.666667,
+          "played_match_participations": 6,
+          "source_match_count": 6,
+          "result_counts": {
+            "drop_unplayed": 3,
+            "played_loss": 4,
+            "played_win": 2
+          },
+          "drop_player_count": 1,
+          "drop_unplayed_rounds": 3,
+          "intentional_draw_opportunities": 0,
+          "bye_count": 0,
+          "top8_lock_player_count": 0,
+          "top8_lock_exemptions": 0,
+          "disqualified_player_count": 0,
+          "high_score": null,
+          "match_record": {
+            "all_matches": {
+              "wins": 2,
+              "losses": 4,
+              "draws": 0,
+              "matches": 6,
+              "win_rate": 0.333333,
+              "confidence_interval_95": {
+                "lower": 0.096771,
+                "upper": 0.700007
+              },
+              "literal_record": {
+                "wins": 2,
+                "losses": 4,
+                "draws": 0,
+                "matches": 6,
+                "win_rate": 0.333333,
+                "win_rate_method": "wins_over_valid_matches",
+                "confidence_interval_95": {
+                  "lower": 0.096769,
+                  "upper": 0.700012
+                }
+              }
+            },
+            "non_mirror": {
+              "wins": 2,
+              "losses": 4,
+              "draws": 0,
+              "matches": 6,
+              "win_rate": 0.333333,
+              "confidence_interval_95": {
+                "lower": 0.096771,
+                "upper": 0.700007
+              },
+              "literal_record": {
+                "wins": 2,
+                "losses": 4,
+                "draws": 0,
+                "matches": 6,
+                "win_rate": 0.333333,
+                "win_rate_method": "wins_over_valid_matches",
+                "confidence_interval_95": {
+                  "lower": 0.096769,
+                  "upper": 0.700012
+                }
+              }
+            },
+            "mirror_match_count": 0
+          },
+          "subtypes": [
+            {
+              "group_id": "subtype:dark-jeskai-control/non-green",
+              "subtype_id": "non-green",
+              "subtype_name": "4-Color Control",
+              "display_name": "4-Color Control",
+              "deck_count": 1,
+              "metagame_share": 0.001289,
+              "constructed_points": 6,
+              "theoretical_rounds": 9,
+              "effective_theoretical_rounds": 9,
+              "average_points_per_effective_round": 0.666667,
+              "completed_or_officially_exempt_rounds": 6,
+              "completion_rate": 0.666667,
+              "played_match_participations": 6,
+              "source_match_count": 6,
+              "result_counts": {
+                "drop_unplayed": 3,
+                "played_loss": 4,
+                "played_win": 2
+              },
+              "drop_player_count": 1,
+              "drop_unplayed_rounds": 3,
+              "intentional_draw_opportunities": 0,
+              "bye_count": 0,
+              "top8_lock_player_count": 0,
+              "top8_lock_exemptions": 0,
+              "disqualified_player_count": 0,
+              "high_score": null,
+              "match_record": {
+                "all_matches": {
+                  "wins": 2,
+                  "losses": 4,
+                  "draws": 0,
+                  "matches": 6,
+                  "win_rate": 0.333333,
+                  "confidence_interval_95": {
+                    "lower": 0.096771,
+                    "upper": 0.700007
+                  },
+                  "literal_record": {
+                    "wins": 2,
+                    "losses": 4,
+                    "draws": 0,
+                    "matches": 6,
+                    "win_rate": 0.333333,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": {
+                      "lower": 0.096769,
+                      "upper": 0.700012
+                    }
+                  }
+                },
+                "non_mirror": {
+                  "wins": 2,
+                  "losses": 4,
+                  "draws": 0,
+                  "matches": 6,
+                  "win_rate": 0.333333,
+                  "confidence_interval_95": {
+                    "lower": 0.096771,
+                    "upper": 0.700007
+                  },
+                  "literal_record": {
+                    "wins": 2,
+                    "losses": 4,
+                    "draws": 0,
+                    "matches": 6,
+                    "win_rate": 0.333333,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": {
+                      "lower": 0.096769,
+                      "upper": 0.700012
+                    }
+                  }
+                },
+                "mirror_match_count": 0
+              }
+            },
+            {
+              "group_id": "subtype:dark-jeskai-control/non-white",
+              "subtype_id": "non-white",
+              "subtype_name": "4-Color Control",
+              "display_name": "4-Color Control",
+              "deck_count": 0,
+              "metagame_share": 0.0,
+              "constructed_points": 0,
+              "theoretical_rounds": 0,
+              "effective_theoretical_rounds": 0,
+              "average_points_per_effective_round": null,
+              "completed_or_officially_exempt_rounds": 0,
+              "completion_rate": null,
+              "played_match_participations": 0,
+              "source_match_count": 0,
+              "result_counts": {},
+              "drop_player_count": 0,
+              "drop_unplayed_rounds": 0,
+              "intentional_draw_opportunities": 0,
+              "bye_count": 0,
+              "top8_lock_player_count": 0,
+              "top8_lock_exemptions": 0,
+              "disqualified_player_count": 0,
+              "high_score": null,
+              "match_record": {
+                "all_matches": {
+                  "wins": 0,
+                  "losses": 0,
+                  "draws": 0,
+                  "matches": 0,
+                  "win_rate": null,
+                  "confidence_interval_95": null,
+                  "literal_record": {
+                    "wins": 0,
+                    "losses": 0,
+                    "draws": 0,
+                    "matches": 0,
+                    "win_rate": null,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": null
+                  }
+                },
+                "non_mirror": {
+                  "wins": 0,
+                  "losses": 0,
+                  "draws": 0,
+                  "matches": 0,
+                  "win_rate": null,
+                  "confidence_interval_95": null,
+                  "literal_record": {
+                    "wins": 0,
+                    "losses": 0,
+                    "draws": 0,
+                    "matches": 0,
+                    "win_rate": null,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": null
+                  }
+                },
+                "mirror_match_count": 0
+              }
+            }
+          ]
+        },
+        {
+          "group_id": "archetype:four-color-reanimator",
+          "classification_status": "classified",
+          "archetype_id": "four-color-reanimator",
+          "archetype_name": "4-Color Reanimator",
+          "expandable": false,
+          "deck_count": 1,
+          "metagame_share": 0.001289,
+          "constructed_points": 12,
+          "theoretical_rounds": 9,
+          "effective_theoretical_rounds": 9,
+          "average_points_per_effective_round": 1.333333,
+          "completed_or_officially_exempt_rounds": 8,
+          "completion_rate": 0.888889,
+          "played_match_participations": 8,
+          "source_match_count": 8,
+          "result_counts": {
+            "drop_unplayed": 1,
+            "played_loss": 4,
+            "played_win": 4
+          },
+          "drop_player_count": 1,
+          "drop_unplayed_rounds": 1,
+          "intentional_draw_opportunities": 0,
+          "bye_count": 0,
+          "top8_lock_player_count": 0,
+          "top8_lock_exemptions": 0,
+          "disqualified_player_count": 0,
+          "high_score": null,
+          "match_record": {
+            "all_matches": {
+              "wins": 4,
+              "losses": 4,
+              "draws": 0,
+              "matches": 8,
+              "win_rate": 0.5,
+              "confidence_interval_95": {
+                "lower": 0.215216,
+                "upper": 0.784784
+              },
+              "literal_record": {
+                "wins": 4,
+                "losses": 4,
+                "draws": 0,
+                "matches": 8,
+                "win_rate": 0.5,
+                "win_rate_method": "wins_over_valid_matches",
+                "confidence_interval_95": {
+                  "lower": 0.215213,
+                  "upper": 0.784787
+                }
+              }
+            },
+            "non_mirror": {
+              "wins": 4,
+              "losses": 4,
+              "draws": 0,
+              "matches": 8,
+              "win_rate": 0.5,
+              "confidence_interval_95": {
+                "lower": 0.215216,
+                "upper": 0.784784
+              },
+              "literal_record": {
+                "wins": 4,
+                "losses": 4,
+                "draws": 0,
+                "matches": 8,
+                "win_rate": 0.5,
+                "win_rate_method": "wins_over_valid_matches",
+                "confidence_interval_95": {
+                  "lower": 0.215213,
+                  "upper": 0.784787
+                }
+              }
+            },
+            "mirror_match_count": 0
+          },
+          "subtypes": []
+        },
+        {
+          "group_id": "archetype:five-color-ramp",
+          "classification_status": "classified",
+          "archetype_id": "five-color-ramp",
+          "archetype_name": "5-Color Ramp",
+          "expandable": false,
+          "deck_count": 1,
+          "metagame_share": 0.001289,
+          "constructed_points": 0,
+          "theoretical_rounds": 9,
+          "effective_theoretical_rounds": 9,
+          "average_points_per_effective_round": 0.0,
+          "completed_or_officially_exempt_rounds": 3,
+          "completion_rate": 0.333333,
+          "played_match_participations": 3,
+          "source_match_count": 3,
+          "result_counts": {
+            "drop_unplayed": 6,
+            "played_loss": 3
+          },
+          "drop_player_count": 1,
+          "drop_unplayed_rounds": 6,
+          "intentional_draw_opportunities": 0,
+          "bye_count": 0,
+          "top8_lock_player_count": 0,
+          "top8_lock_exemptions": 0,
+          "disqualified_player_count": 0,
+          "high_score": null,
+          "match_record": {
+            "all_matches": {
+              "wins": 0,
+              "losses": 3,
+              "draws": 0,
+              "matches": 3,
+              "win_rate": 0.0,
+              "confidence_interval_95": {
+                "lower": 0.0,
+                "upper": 0.561497
+              },
+              "literal_record": {
+                "wins": 0,
+                "losses": 3,
+                "draws": 0,
+                "matches": 3,
+                "win_rate": 0.0,
+                "win_rate_method": "wins_over_valid_matches",
+                "confidence_interval_95": {
+                  "lower": 0.0,
+                  "upper": 0.561506
+                }
+              }
+            },
+            "non_mirror": {
+              "wins": 0,
+              "losses": 3,
+              "draws": 0,
+              "matches": 3,
+              "win_rate": 0.0,
+              "confidence_interval_95": {
+                "lower": 0.0,
+                "upper": 0.561497
+              },
+              "literal_record": {
+                "wins": 0,
+                "losses": 3,
+                "draws": 0,
+                "matches": 3,
+                "win_rate": 0.0,
+                "win_rate_method": "wins_over_valid_matches",
+                "confidence_interval_95": {
+                  "lower": 0.0,
+                  "upper": 0.561506
                 }
               }
             },
@@ -5765,7 +6146,7 @@
             {
               "group_id": "subtype:boros-manufacturing/jeskai",
               "subtype_id": "jeskai",
-              "subtype_name": "Jeskai",
+              "subtype_name": "Jeskai Manufacturing",
               "display_name": "Jeskai Manufacturing",
               "deck_count": 0,
               "metagame_share": 0.0,
@@ -5827,7 +6208,7 @@
             {
               "group_id": "subtype:boros-manufacturing/mardu",
               "subtype_id": "mardu",
-              "subtype_name": "Mardu",
+              "subtype_name": "Mardu Manufacturing",
               "display_name": "Mardu Manufacturing",
               "deck_count": 0,
               "metagame_share": 0.0,
@@ -5889,7 +6270,7 @@
             {
               "group_id": "subtype:boros-manufacturing/boros",
               "subtype_id": "boros",
-              "subtype_name": "Boros",
+              "subtype_name": "Boros Manufacturing",
               "display_name": "Boros Manufacturing",
               "deck_count": 1,
               "metagame_share": 0.001289,
@@ -5967,7 +6348,7 @@
             {
               "group_id": "subtype:boros-manufacturing/wubr",
               "subtype_id": "wubr",
-              "subtype_name": "WUBR",
+              "subtype_name": "WUBR Manufacturing",
               "display_name": "WUBR Manufacturing",
               "deck_count": 0,
               "metagame_share": 0.0,
@@ -6271,7 +6652,7 @@
           "classification_status": "classified",
           "archetype_id": "changelings",
           "archetype_name": "Changelings",
-          "expandable": false,
+          "expandable": true,
           "deck_count": 1,
           "metagame_share": 0.001289,
           "constructed_points": 0,
@@ -6343,7 +6724,147 @@
             },
             "mirror_match_count": 0
           },
-          "subtypes": []
+          "subtypes": [
+            {
+              "group_id": "subtype:changelings/four-color-non-white",
+              "subtype_id": "four-color-non-white",
+              "subtype_name": "4-Color Changelings",
+              "display_name": "4-Color Changelings",
+              "deck_count": 0,
+              "metagame_share": 0.0,
+              "constructed_points": 0,
+              "theoretical_rounds": 0,
+              "effective_theoretical_rounds": 0,
+              "average_points_per_effective_round": null,
+              "completed_or_officially_exempt_rounds": 0,
+              "completion_rate": null,
+              "played_match_participations": 0,
+              "source_match_count": 0,
+              "result_counts": {},
+              "drop_player_count": 0,
+              "drop_unplayed_rounds": 0,
+              "intentional_draw_opportunities": 0,
+              "bye_count": 0,
+              "top8_lock_player_count": 0,
+              "top8_lock_exemptions": 0,
+              "disqualified_player_count": 0,
+              "high_score": null,
+              "match_record": {
+                "all_matches": {
+                  "wins": 0,
+                  "losses": 0,
+                  "draws": 0,
+                  "matches": 0,
+                  "win_rate": null,
+                  "confidence_interval_95": null,
+                  "literal_record": {
+                    "wins": 0,
+                    "losses": 0,
+                    "draws": 0,
+                    "matches": 0,
+                    "win_rate": null,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": null
+                  }
+                },
+                "non_mirror": {
+                  "wins": 0,
+                  "losses": 0,
+                  "draws": 0,
+                  "matches": 0,
+                  "win_rate": null,
+                  "confidence_interval_95": null,
+                  "literal_record": {
+                    "wins": 0,
+                    "losses": 0,
+                    "draws": 0,
+                    "matches": 0,
+                    "win_rate": null,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": null
+                  }
+                },
+                "mirror_match_count": 0
+              }
+            },
+            {
+              "group_id": "subtype:changelings/five-color",
+              "subtype_id": "five-color",
+              "subtype_name": "5-Color Changelings",
+              "display_name": "5-Color Changelings",
+              "deck_count": 1,
+              "metagame_share": 0.001289,
+              "constructed_points": 0,
+              "theoretical_rounds": 9,
+              "effective_theoretical_rounds": 9,
+              "average_points_per_effective_round": 0.0,
+              "completed_or_officially_exempt_rounds": 3,
+              "completion_rate": 0.333333,
+              "played_match_participations": 3,
+              "source_match_count": 3,
+              "result_counts": {
+                "drop_unplayed": 6,
+                "played_loss": 3
+              },
+              "drop_player_count": 1,
+              "drop_unplayed_rounds": 6,
+              "intentional_draw_opportunities": 0,
+              "bye_count": 0,
+              "top8_lock_player_count": 0,
+              "top8_lock_exemptions": 0,
+              "disqualified_player_count": 0,
+              "high_score": null,
+              "match_record": {
+                "all_matches": {
+                  "wins": 0,
+                  "losses": 3,
+                  "draws": 0,
+                  "matches": 3,
+                  "win_rate": 0.0,
+                  "confidence_interval_95": {
+                    "lower": 0.0,
+                    "upper": 0.561497
+                  },
+                  "literal_record": {
+                    "wins": 0,
+                    "losses": 3,
+                    "draws": 0,
+                    "matches": 3,
+                    "win_rate": 0.0,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": {
+                      "lower": 0.0,
+                      "upper": 0.561506
+                    }
+                  }
+                },
+                "non_mirror": {
+                  "wins": 0,
+                  "losses": 3,
+                  "draws": 0,
+                  "matches": 3,
+                  "win_rate": 0.0,
+                  "confidence_interval_95": {
+                    "lower": 0.0,
+                    "upper": 0.561497
+                  },
+                  "literal_record": {
+                    "wins": 0,
+                    "losses": 3,
+                    "draws": 0,
+                    "matches": 3,
+                    "win_rate": 0.0,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": {
+                      "lower": 0.0,
+                      "upper": 0.561506
+                    }
+                  }
+                },
+                "mirror_match_count": 0
+              }
+            }
+          ]
         },
         {
           "group_id": "archetype:dimir-crawler",
@@ -6584,306 +7105,6 @@
           "subtypes": []
         },
         {
-          "group_id": "archetype:five-color-ramp",
-          "classification_status": "classified",
-          "archetype_id": "five-color-ramp",
-          "archetype_name": "Five-Color Ramp",
-          "expandable": false,
-          "deck_count": 1,
-          "metagame_share": 0.001289,
-          "constructed_points": 0,
-          "theoretical_rounds": 9,
-          "effective_theoretical_rounds": 9,
-          "average_points_per_effective_round": 0.0,
-          "completed_or_officially_exempt_rounds": 3,
-          "completion_rate": 0.333333,
-          "played_match_participations": 3,
-          "source_match_count": 3,
-          "result_counts": {
-            "drop_unplayed": 6,
-            "played_loss": 3
-          },
-          "drop_player_count": 1,
-          "drop_unplayed_rounds": 6,
-          "intentional_draw_opportunities": 0,
-          "bye_count": 0,
-          "top8_lock_player_count": 0,
-          "top8_lock_exemptions": 0,
-          "disqualified_player_count": 0,
-          "high_score": null,
-          "match_record": {
-            "all_matches": {
-              "wins": 0,
-              "losses": 3,
-              "draws": 0,
-              "matches": 3,
-              "win_rate": 0.0,
-              "confidence_interval_95": {
-                "lower": 0.0,
-                "upper": 0.561497
-              },
-              "literal_record": {
-                "wins": 0,
-                "losses": 3,
-                "draws": 0,
-                "matches": 3,
-                "win_rate": 0.0,
-                "win_rate_method": "wins_over_valid_matches",
-                "confidence_interval_95": {
-                  "lower": 0.0,
-                  "upper": 0.561506
-                }
-              }
-            },
-            "non_mirror": {
-              "wins": 0,
-              "losses": 3,
-              "draws": 0,
-              "matches": 3,
-              "win_rate": 0.0,
-              "confidence_interval_95": {
-                "lower": 0.0,
-                "upper": 0.561497
-              },
-              "literal_record": {
-                "wins": 0,
-                "losses": 3,
-                "draws": 0,
-                "matches": 3,
-                "win_rate": 0.0,
-                "win_rate_method": "wins_over_valid_matches",
-                "confidence_interval_95": {
-                  "lower": 0.0,
-                  "upper": 0.561506
-                }
-              }
-            },
-            "mirror_match_count": 0
-          },
-          "subtypes": []
-        },
-        {
-          "group_id": "archetype:dark-jeskai-control",
-          "classification_status": "classified",
-          "archetype_id": "dark-jeskai-control",
-          "archetype_name": "Four-Color Control",
-          "expandable": true,
-          "deck_count": 1,
-          "metagame_share": 0.001289,
-          "constructed_points": 6,
-          "theoretical_rounds": 9,
-          "effective_theoretical_rounds": 9,
-          "average_points_per_effective_round": 0.666667,
-          "completed_or_officially_exempt_rounds": 6,
-          "completion_rate": 0.666667,
-          "played_match_participations": 6,
-          "source_match_count": 6,
-          "result_counts": {
-            "drop_unplayed": 3,
-            "played_loss": 4,
-            "played_win": 2
-          },
-          "drop_player_count": 1,
-          "drop_unplayed_rounds": 3,
-          "intentional_draw_opportunities": 0,
-          "bye_count": 0,
-          "top8_lock_player_count": 0,
-          "top8_lock_exemptions": 0,
-          "disqualified_player_count": 0,
-          "high_score": null,
-          "match_record": {
-            "all_matches": {
-              "wins": 2,
-              "losses": 4,
-              "draws": 0,
-              "matches": 6,
-              "win_rate": 0.333333,
-              "confidence_interval_95": {
-                "lower": 0.096771,
-                "upper": 0.700007
-              },
-              "literal_record": {
-                "wins": 2,
-                "losses": 4,
-                "draws": 0,
-                "matches": 6,
-                "win_rate": 0.333333,
-                "win_rate_method": "wins_over_valid_matches",
-                "confidence_interval_95": {
-                  "lower": 0.096769,
-                  "upper": 0.700012
-                }
-              }
-            },
-            "non_mirror": {
-              "wins": 2,
-              "losses": 4,
-              "draws": 0,
-              "matches": 6,
-              "win_rate": 0.333333,
-              "confidence_interval_95": {
-                "lower": 0.096771,
-                "upper": 0.700007
-              },
-              "literal_record": {
-                "wins": 2,
-                "losses": 4,
-                "draws": 0,
-                "matches": 6,
-                "win_rate": 0.333333,
-                "win_rate_method": "wins_over_valid_matches",
-                "confidence_interval_95": {
-                  "lower": 0.096769,
-                  "upper": 0.700012
-                }
-              }
-            },
-            "mirror_match_count": 0
-          },
-          "subtypes": [
-            {
-              "group_id": "subtype:dark-jeskai-control/non-green",
-              "subtype_id": "non-green",
-              "subtype_name": "Four-Color Control",
-              "display_name": "Four-Color Control",
-              "deck_count": 1,
-              "metagame_share": 0.001289,
-              "constructed_points": 6,
-              "theoretical_rounds": 9,
-              "effective_theoretical_rounds": 9,
-              "average_points_per_effective_round": 0.666667,
-              "completed_or_officially_exempt_rounds": 6,
-              "completion_rate": 0.666667,
-              "played_match_participations": 6,
-              "source_match_count": 6,
-              "result_counts": {
-                "drop_unplayed": 3,
-                "played_loss": 4,
-                "played_win": 2
-              },
-              "drop_player_count": 1,
-              "drop_unplayed_rounds": 3,
-              "intentional_draw_opportunities": 0,
-              "bye_count": 0,
-              "top8_lock_player_count": 0,
-              "top8_lock_exemptions": 0,
-              "disqualified_player_count": 0,
-              "high_score": null,
-              "match_record": {
-                "all_matches": {
-                  "wins": 2,
-                  "losses": 4,
-                  "draws": 0,
-                  "matches": 6,
-                  "win_rate": 0.333333,
-                  "confidence_interval_95": {
-                    "lower": 0.096771,
-                    "upper": 0.700007
-                  },
-                  "literal_record": {
-                    "wins": 2,
-                    "losses": 4,
-                    "draws": 0,
-                    "matches": 6,
-                    "win_rate": 0.333333,
-                    "win_rate_method": "wins_over_valid_matches",
-                    "confidence_interval_95": {
-                      "lower": 0.096769,
-                      "upper": 0.700012
-                    }
-                  }
-                },
-                "non_mirror": {
-                  "wins": 2,
-                  "losses": 4,
-                  "draws": 0,
-                  "matches": 6,
-                  "win_rate": 0.333333,
-                  "confidence_interval_95": {
-                    "lower": 0.096771,
-                    "upper": 0.700007
-                  },
-                  "literal_record": {
-                    "wins": 2,
-                    "losses": 4,
-                    "draws": 0,
-                    "matches": 6,
-                    "win_rate": 0.333333,
-                    "win_rate_method": "wins_over_valid_matches",
-                    "confidence_interval_95": {
-                      "lower": 0.096769,
-                      "upper": 0.700012
-                    }
-                  }
-                },
-                "mirror_match_count": 0
-              }
-            },
-            {
-              "group_id": "subtype:dark-jeskai-control/non-white",
-              "subtype_id": "non-white",
-              "subtype_name": "Four-Color Control",
-              "display_name": "Four-Color Control",
-              "deck_count": 0,
-              "metagame_share": 0.0,
-              "constructed_points": 0,
-              "theoretical_rounds": 0,
-              "effective_theoretical_rounds": 0,
-              "average_points_per_effective_round": null,
-              "completed_or_officially_exempt_rounds": 0,
-              "completion_rate": null,
-              "played_match_participations": 0,
-              "source_match_count": 0,
-              "result_counts": {},
-              "drop_player_count": 0,
-              "drop_unplayed_rounds": 0,
-              "intentional_draw_opportunities": 0,
-              "bye_count": 0,
-              "top8_lock_player_count": 0,
-              "top8_lock_exemptions": 0,
-              "disqualified_player_count": 0,
-              "high_score": null,
-              "match_record": {
-                "all_matches": {
-                  "wins": 0,
-                  "losses": 0,
-                  "draws": 0,
-                  "matches": 0,
-                  "win_rate": null,
-                  "confidence_interval_95": null,
-                  "literal_record": {
-                    "wins": 0,
-                    "losses": 0,
-                    "draws": 0,
-                    "matches": 0,
-                    "win_rate": null,
-                    "win_rate_method": "wins_over_valid_matches",
-                    "confidence_interval_95": null
-                  }
-                },
-                "non_mirror": {
-                  "wins": 0,
-                  "losses": 0,
-                  "draws": 0,
-                  "matches": 0,
-                  "win_rate": null,
-                  "confidence_interval_95": null,
-                  "literal_record": {
-                    "wins": 0,
-                    "losses": 0,
-                    "draws": 0,
-                    "matches": 0,
-                    "win_rate": null,
-                    "win_rate_method": "wins_over_valid_matches",
-                    "confidence_interval_95": null
-                  }
-                },
-                "mirror_match_count": 0
-              }
-            }
-          ]
-        },
-        {
           "group_id": "archetype:golgari-deathtouch",
           "classification_status": "classified",
           "archetype_id": "golgari-deathtouch",
@@ -6956,6 +7177,85 @@
                 "confidence_interval_95": {
                   "lower": 0.096769,
                   "upper": 0.700012
+                }
+              }
+            },
+            "mirror_match_count": 0
+          },
+          "subtypes": []
+        },
+        {
+          "group_id": "archetype:golgari-demon",
+          "classification_status": "classified",
+          "archetype_id": "golgari-demon",
+          "archetype_name": "Golgari Demon",
+          "expandable": false,
+          "deck_count": 1,
+          "metagame_share": 0.001289,
+          "constructed_points": 0,
+          "theoretical_rounds": 9,
+          "effective_theoretical_rounds": 9,
+          "average_points_per_effective_round": 0.0,
+          "completed_or_officially_exempt_rounds": 4,
+          "completion_rate": 0.444444,
+          "played_match_participations": 4,
+          "source_match_count": 4,
+          "result_counts": {
+            "drop_unplayed": 5,
+            "played_loss": 4
+          },
+          "drop_player_count": 1,
+          "drop_unplayed_rounds": 5,
+          "intentional_draw_opportunities": 0,
+          "bye_count": 0,
+          "top8_lock_player_count": 0,
+          "top8_lock_exemptions": 0,
+          "disqualified_player_count": 0,
+          "high_score": null,
+          "match_record": {
+            "all_matches": {
+              "wins": 0,
+              "losses": 4,
+              "draws": 0,
+              "matches": 4,
+              "win_rate": 0.0,
+              "confidence_interval_95": {
+                "lower": 0.0,
+                "upper": 0.489891
+              },
+              "literal_record": {
+                "wins": 0,
+                "losses": 4,
+                "draws": 0,
+                "matches": 4,
+                "win_rate": 0.0,
+                "win_rate_method": "wins_over_valid_matches",
+                "confidence_interval_95": {
+                  "lower": 0.0,
+                  "upper": 0.4899
+                }
+              }
+            },
+            "non_mirror": {
+              "wins": 0,
+              "losses": 4,
+              "draws": 0,
+              "matches": 4,
+              "win_rate": 0.0,
+              "confidence_interval_95": {
+                "lower": 0.0,
+                "upper": 0.489891
+              },
+              "literal_record": {
+                "wins": 0,
+                "losses": 4,
+                "draws": 0,
+                "matches": 4,
+                "win_rate": 0.0,
+                "win_rate_method": "wins_over_valid_matches",
+                "confidence_interval_95": {
+                  "lower": 0.0,
+                  "upper": 0.4899
                 }
               }
             },
@@ -7921,7 +8221,7 @@
             {
               "group_id": "subtype:leyline-aggro/izzet",
               "subtype_id": "izzet",
-              "subtype_name": "Izzet",
+              "subtype_name": "Izzet Leyline Aggro",
               "display_name": "Izzet Leyline Aggro",
               "deck_count": 1,
               "metagame_share": 0.001289,
@@ -7999,7 +8299,7 @@
             {
               "group_id": "subtype:leyline-aggro/gruul",
               "subtype_id": "gruul",
-              "subtype_name": "Gruul",
+              "subtype_name": "Gruul Leyline Aggro",
               "display_name": "Gruul Leyline Aggro",
               "deck_count": 0,
               "metagame_share": 0.0,
@@ -8061,7 +8361,7 @@
             {
               "group_id": "subtype:leyline-aggro/boros",
               "subtype_id": "boros",
-              "subtype_name": "Boros",
+              "subtype_name": "Boros Leyline Aggro",
               "display_name": "Boros Leyline Aggro",
               "deck_count": 0,
               "metagame_share": 0.0,
@@ -8123,7 +8423,7 @@
             {
               "group_id": "subtype:leyline-aggro/rakdos",
               "subtype_id": "rakdos",
-              "subtype_name": "Rakdos",
+              "subtype_name": "Rakdos Leyline Aggro",
               "display_name": "Rakdos Leyline Aggro",
               "deck_count": 0,
               "metagame_share": 0.0,
@@ -8185,7 +8485,7 @@
             {
               "group_id": "subtype:leyline-aggro/mono-red",
               "subtype_id": "mono-red",
-              "subtype_name": "Mono-Red",
+              "subtype_name": "Mono-Red Leyline Aggro",
               "display_name": "Mono-Red Leyline Aggro",
               "deck_count": 0,
               "metagame_share": 0.0,
@@ -9602,86 +9902,6 @@
           "subtypes": []
         },
         {
-          "group_id": "archetype:sultai-demon",
-          "classification_status": "classified",
-          "archetype_id": "sultai-demon",
-          "archetype_name": "Sultai Demon",
-          "expandable": false,
-          "deck_count": 1,
-          "metagame_share": 0.001289,
-          "constructed_points": 6,
-          "theoretical_rounds": 9,
-          "effective_theoretical_rounds": 9,
-          "average_points_per_effective_round": 0.666667,
-          "completed_or_officially_exempt_rounds": 6,
-          "completion_rate": 0.666667,
-          "played_match_participations": 6,
-          "source_match_count": 6,
-          "result_counts": {
-            "drop_unplayed": 3,
-            "played_loss": 4,
-            "played_win": 2
-          },
-          "drop_player_count": 1,
-          "drop_unplayed_rounds": 3,
-          "intentional_draw_opportunities": 0,
-          "bye_count": 0,
-          "top8_lock_player_count": 0,
-          "top8_lock_exemptions": 0,
-          "disqualified_player_count": 0,
-          "high_score": null,
-          "match_record": {
-            "all_matches": {
-              "wins": 2,
-              "losses": 4,
-              "draws": 0,
-              "matches": 6,
-              "win_rate": 0.333333,
-              "confidence_interval_95": {
-                "lower": 0.096771,
-                "upper": 0.700007
-              },
-              "literal_record": {
-                "wins": 2,
-                "losses": 4,
-                "draws": 0,
-                "matches": 6,
-                "win_rate": 0.333333,
-                "win_rate_method": "wins_over_valid_matches",
-                "confidence_interval_95": {
-                  "lower": 0.096769,
-                  "upper": 0.700012
-                }
-              }
-            },
-            "non_mirror": {
-              "wins": 2,
-              "losses": 4,
-              "draws": 0,
-              "matches": 6,
-              "win_rate": 0.333333,
-              "confidence_interval_95": {
-                "lower": 0.096771,
-                "upper": 0.700007
-              },
-              "literal_record": {
-                "wins": 2,
-                "losses": 4,
-                "draws": 0,
-                "matches": 6,
-                "win_rate": 0.333333,
-                "win_rate_method": "wins_over_valid_matches",
-                "confidence_interval_95": {
-                  "lower": 0.096769,
-                  "upper": 0.700012
-                }
-              }
-            },
-            "mirror_match_count": 0
-          },
-          "subtypes": []
-        },
-        {
           "group_id": "archetype:sultai-midrange",
           "classification_status": "classified",
           "archetype_id": "sultai-midrange",
@@ -10743,7 +10963,7 @@
             {
               "group_id": "subtype:azorius-control/traditional",
               "subtype_id": "traditional",
-              "subtype_name": "Azorius",
+              "subtype_name": "Azorius Control",
               "display_name": "Azorius Control",
               "deck_count": 12,
               "metagame_share": 0.067416,
@@ -10823,7 +11043,7 @@
             {
               "group_id": "subtype:azorius-control/prepare",
               "subtype_id": "prepare",
-              "subtype_name": "Azorius Prepare",
+              "subtype_name": "Azorius Prepare Control",
               "display_name": "Azorius Prepare Control",
               "deck_count": 0,
               "metagame_share": 0.0,
@@ -12597,7 +12817,7 @@
             {
               "group_id": "subtype:kona-omniscience/temur",
               "subtype_id": "temur",
-              "subtype_name": "Temur",
+              "subtype_name": "Temur Kona Omniscience",
               "display_name": "Temur Kona Omniscience",
               "deck_count": 2,
               "metagame_share": 0.011236,
@@ -12675,7 +12895,7 @@
             {
               "group_id": "subtype:kona-omniscience/bant",
               "subtype_id": "bant",
-              "subtype_name": "Bant",
+              "subtype_name": "Bant Kona Omniscience",
               "display_name": "Bant Kona Omniscience",
               "deck_count": 0,
               "metagame_share": 0.0,
@@ -12738,7 +12958,7 @@
             {
               "group_id": "subtype:kona-omniscience/simic",
               "subtype_id": "simic",
-              "subtype_name": "Simic",
+              "subtype_name": "Simic Kona Omniscience",
               "display_name": "Simic Kona Omniscience",
               "deck_count": 0,
               "metagame_share": 0.0,
@@ -12801,7 +13021,7 @@
             {
               "group_id": "subtype:kona-omniscience/sultai",
               "subtype_id": "sultai",
-              "subtype_name": "Sultai",
+              "subtype_name": "Sultai Kona Omniscience",
               "display_name": "Sultai Kona Omniscience",
               "deck_count": 0,
               "metagame_share": 0.0,
@@ -12864,8 +13084,8 @@
             {
               "group_id": "subtype:kona-omniscience/four-color",
               "subtype_id": "four-color",
-              "subtype_name": "Four-Color",
-              "display_name": "Four-Color Kona Omniscience",
+              "subtype_name": "4-Color Kona Omniscience",
+              "display_name": "4-Color Kona Omniscience",
               "deck_count": 0,
               "metagame_share": 0.0,
               "constructed_points": 0,
@@ -13411,7 +13631,7 @@
             {
               "group_id": "subtype:dwarves/izzet",
               "subtype_id": "izzet",
-              "subtype_name": "Izzet",
+              "subtype_name": "Izzet Dwarves",
               "display_name": "Izzet Dwarves",
               "deck_count": 0,
               "metagame_share": 0.0,
@@ -13474,7 +13694,7 @@
             {
               "group_id": "subtype:dwarves/boros",
               "subtype_id": "boros",
-              "subtype_name": "Boros",
+              "subtype_name": "Boros Dwarves",
               "display_name": "Boros Dwarves",
               "deck_count": 1,
               "metagame_share": 0.005618,
@@ -13552,7 +13772,7 @@
             {
               "group_id": "subtype:dwarves/mono-red",
               "subtype_id": "mono-red",
-              "subtype_name": "Mono-Red",
+              "subtype_name": "Mono-Red Dwarves",
               "display_name": "Mono-Red Dwarves",
               "deck_count": 0,
               "metagame_share": 0.0,
@@ -14578,6 +14798,328 @@
           "subtypes": []
         },
         {
+          "group_id": "archetype:dark-jeskai-control",
+          "classification_status": "classified",
+          "archetype_id": "dark-jeskai-control",
+          "archetype_name": "4-Color Control",
+          "expandable": true,
+          "deck_count": 0,
+          "metagame_share": 0.0,
+          "constructed_points": 0,
+          "theoretical_rounds": 0,
+          "effective_theoretical_rounds": 0,
+          "average_points_per_effective_round": null,
+          "completed_or_officially_exempt_rounds": 0,
+          "completion_rate": null,
+          "played_match_participations": 0,
+          "source_match_count": 0,
+          "result_counts": {},
+          "drop_player_count": 0,
+          "drop_unplayed_rounds": 0,
+          "intentional_draw_opportunities": 0,
+          "bye_count": 0,
+          "top8_lock_player_count": 0,
+          "top8_lock_exemptions": 0,
+          "disqualified_player_count": 0,
+          "high_score": null,
+          "match_record": {
+            "all_matches": {
+              "wins": 0,
+              "losses": 0,
+              "draws": 0,
+              "matches": 0,
+              "win_rate": null,
+              "confidence_interval_95": null,
+              "literal_record": {
+                "wins": 0,
+                "losses": 0,
+                "draws": 0,
+                "matches": 0,
+                "win_rate": null,
+                "win_rate_method": "wins_over_valid_matches",
+                "confidence_interval_95": null
+              }
+            },
+            "non_mirror": {
+              "wins": 0,
+              "losses": 0,
+              "draws": 0,
+              "matches": 0,
+              "win_rate": null,
+              "confidence_interval_95": null,
+              "literal_record": {
+                "wins": 0,
+                "losses": 0,
+                "draws": 0,
+                "matches": 0,
+                "win_rate": null,
+                "win_rate_method": "wins_over_valid_matches",
+                "confidence_interval_95": null
+              }
+            },
+            "mirror_match_count": 0
+          },
+          "day2_conversion": 0.0,
+          "subtypes": [
+            {
+              "group_id": "subtype:dark-jeskai-control/non-green",
+              "subtype_id": "non-green",
+              "subtype_name": "4-Color Control",
+              "display_name": "4-Color Control",
+              "deck_count": 0,
+              "metagame_share": 0.0,
+              "constructed_points": 0,
+              "theoretical_rounds": 0,
+              "effective_theoretical_rounds": 0,
+              "average_points_per_effective_round": null,
+              "completed_or_officially_exempt_rounds": 0,
+              "completion_rate": null,
+              "played_match_participations": 0,
+              "source_match_count": 0,
+              "result_counts": {},
+              "drop_player_count": 0,
+              "drop_unplayed_rounds": 0,
+              "intentional_draw_opportunities": 0,
+              "bye_count": 0,
+              "top8_lock_player_count": 0,
+              "top8_lock_exemptions": 0,
+              "disqualified_player_count": 0,
+              "high_score": null,
+              "match_record": {
+                "all_matches": {
+                  "wins": 0,
+                  "losses": 0,
+                  "draws": 0,
+                  "matches": 0,
+                  "win_rate": null,
+                  "confidence_interval_95": null,
+                  "literal_record": {
+                    "wins": 0,
+                    "losses": 0,
+                    "draws": 0,
+                    "matches": 0,
+                    "win_rate": null,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": null
+                  }
+                },
+                "non_mirror": {
+                  "wins": 0,
+                  "losses": 0,
+                  "draws": 0,
+                  "matches": 0,
+                  "win_rate": null,
+                  "confidence_interval_95": null,
+                  "literal_record": {
+                    "wins": 0,
+                    "losses": 0,
+                    "draws": 0,
+                    "matches": 0,
+                    "win_rate": null,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": null
+                  }
+                },
+                "mirror_match_count": 0
+              },
+              "day2_conversion": 0.0
+            },
+            {
+              "group_id": "subtype:dark-jeskai-control/non-white",
+              "subtype_id": "non-white",
+              "subtype_name": "4-Color Control",
+              "display_name": "4-Color Control",
+              "deck_count": 0,
+              "metagame_share": 0.0,
+              "constructed_points": 0,
+              "theoretical_rounds": 0,
+              "effective_theoretical_rounds": 0,
+              "average_points_per_effective_round": null,
+              "completed_or_officially_exempt_rounds": 0,
+              "completion_rate": null,
+              "played_match_participations": 0,
+              "source_match_count": 0,
+              "result_counts": {},
+              "drop_player_count": 0,
+              "drop_unplayed_rounds": 0,
+              "intentional_draw_opportunities": 0,
+              "bye_count": 0,
+              "top8_lock_player_count": 0,
+              "top8_lock_exemptions": 0,
+              "disqualified_player_count": 0,
+              "high_score": null,
+              "match_record": {
+                "all_matches": {
+                  "wins": 0,
+                  "losses": 0,
+                  "draws": 0,
+                  "matches": 0,
+                  "win_rate": null,
+                  "confidence_interval_95": null,
+                  "literal_record": {
+                    "wins": 0,
+                    "losses": 0,
+                    "draws": 0,
+                    "matches": 0,
+                    "win_rate": null,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": null
+                  }
+                },
+                "non_mirror": {
+                  "wins": 0,
+                  "losses": 0,
+                  "draws": 0,
+                  "matches": 0,
+                  "win_rate": null,
+                  "confidence_interval_95": null,
+                  "literal_record": {
+                    "wins": 0,
+                    "losses": 0,
+                    "draws": 0,
+                    "matches": 0,
+                    "win_rate": null,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": null
+                  }
+                },
+                "mirror_match_count": 0
+              },
+              "day2_conversion": null
+            }
+          ]
+        },
+        {
+          "group_id": "archetype:four-color-reanimator",
+          "classification_status": "classified",
+          "archetype_id": "four-color-reanimator",
+          "archetype_name": "4-Color Reanimator",
+          "expandable": false,
+          "deck_count": 0,
+          "metagame_share": 0.0,
+          "constructed_points": 0,
+          "theoretical_rounds": 0,
+          "effective_theoretical_rounds": 0,
+          "average_points_per_effective_round": null,
+          "completed_or_officially_exempt_rounds": 0,
+          "completion_rate": null,
+          "played_match_participations": 0,
+          "source_match_count": 0,
+          "result_counts": {},
+          "drop_player_count": 0,
+          "drop_unplayed_rounds": 0,
+          "intentional_draw_opportunities": 0,
+          "bye_count": 0,
+          "top8_lock_player_count": 0,
+          "top8_lock_exemptions": 0,
+          "disqualified_player_count": 0,
+          "high_score": null,
+          "match_record": {
+            "all_matches": {
+              "wins": 0,
+              "losses": 0,
+              "draws": 0,
+              "matches": 0,
+              "win_rate": null,
+              "confidence_interval_95": null,
+              "literal_record": {
+                "wins": 0,
+                "losses": 0,
+                "draws": 0,
+                "matches": 0,
+                "win_rate": null,
+                "win_rate_method": "wins_over_valid_matches",
+                "confidence_interval_95": null
+              }
+            },
+            "non_mirror": {
+              "wins": 0,
+              "losses": 0,
+              "draws": 0,
+              "matches": 0,
+              "win_rate": null,
+              "confidence_interval_95": null,
+              "literal_record": {
+                "wins": 0,
+                "losses": 0,
+                "draws": 0,
+                "matches": 0,
+                "win_rate": null,
+                "win_rate_method": "wins_over_valid_matches",
+                "confidence_interval_95": null
+              }
+            },
+            "mirror_match_count": 0
+          },
+          "day2_conversion": 0.0,
+          "subtypes": []
+        },
+        {
+          "group_id": "archetype:five-color-ramp",
+          "classification_status": "classified",
+          "archetype_id": "five-color-ramp",
+          "archetype_name": "5-Color Ramp",
+          "expandable": false,
+          "deck_count": 0,
+          "metagame_share": 0.0,
+          "constructed_points": 0,
+          "theoretical_rounds": 0,
+          "effective_theoretical_rounds": 0,
+          "average_points_per_effective_round": null,
+          "completed_or_officially_exempt_rounds": 0,
+          "completion_rate": null,
+          "played_match_participations": 0,
+          "source_match_count": 0,
+          "result_counts": {},
+          "drop_player_count": 0,
+          "drop_unplayed_rounds": 0,
+          "intentional_draw_opportunities": 0,
+          "bye_count": 0,
+          "top8_lock_player_count": 0,
+          "top8_lock_exemptions": 0,
+          "disqualified_player_count": 0,
+          "high_score": null,
+          "match_record": {
+            "all_matches": {
+              "wins": 0,
+              "losses": 0,
+              "draws": 0,
+              "matches": 0,
+              "win_rate": null,
+              "confidence_interval_95": null,
+              "literal_record": {
+                "wins": 0,
+                "losses": 0,
+                "draws": 0,
+                "matches": 0,
+                "win_rate": null,
+                "win_rate_method": "wins_over_valid_matches",
+                "confidence_interval_95": null
+              }
+            },
+            "non_mirror": {
+              "wins": 0,
+              "losses": 0,
+              "draws": 0,
+              "matches": 0,
+              "win_rate": null,
+              "confidence_interval_95": null,
+              "literal_record": {
+                "wins": 0,
+                "losses": 0,
+                "draws": 0,
+                "matches": 0,
+                "win_rate": null,
+                "win_rate_method": "wins_over_valid_matches",
+                "confidence_interval_95": null
+              }
+            },
+            "mirror_match_count": 0
+          },
+          "day2_conversion": 0.0,
+          "subtypes": []
+        },
+        {
           "group_id": "archetype:abzan-bounce",
           "classification_status": "classified",
           "archetype_id": "abzan-bounce",
@@ -15294,7 +15836,7 @@
             {
               "group_id": "subtype:boros-manufacturing/jeskai",
               "subtype_id": "jeskai",
-              "subtype_name": "Jeskai",
+              "subtype_name": "Jeskai Manufacturing",
               "display_name": "Jeskai Manufacturing",
               "deck_count": 0,
               "metagame_share": 0.0,
@@ -15357,7 +15899,7 @@
             {
               "group_id": "subtype:boros-manufacturing/mardu",
               "subtype_id": "mardu",
-              "subtype_name": "Mardu",
+              "subtype_name": "Mardu Manufacturing",
               "display_name": "Mardu Manufacturing",
               "deck_count": 0,
               "metagame_share": 0.0,
@@ -15420,7 +15962,7 @@
             {
               "group_id": "subtype:boros-manufacturing/boros",
               "subtype_id": "boros",
-              "subtype_name": "Boros",
+              "subtype_name": "Boros Manufacturing",
               "display_name": "Boros Manufacturing",
               "deck_count": 0,
               "metagame_share": 0.0,
@@ -15483,7 +16025,7 @@
             {
               "group_id": "subtype:boros-manufacturing/wubr",
               "subtype_id": "wubr",
-              "subtype_name": "WUBR",
+              "subtype_name": "WUBR Manufacturing",
               "display_name": "WUBR Manufacturing",
               "deck_count": 0,
               "metagame_share": 0.0,
@@ -15680,7 +16222,7 @@
           "classification_status": "classified",
           "archetype_id": "changelings",
           "archetype_name": "Changelings",
-          "expandable": false,
+          "expandable": true,
           "deck_count": 0,
           "metagame_share": 0.0,
           "constructed_points": 0,
@@ -15738,7 +16280,134 @@
             "mirror_match_count": 0
           },
           "day2_conversion": 0.0,
-          "subtypes": []
+          "subtypes": [
+            {
+              "group_id": "subtype:changelings/four-color-non-white",
+              "subtype_id": "four-color-non-white",
+              "subtype_name": "4-Color Changelings",
+              "display_name": "4-Color Changelings",
+              "deck_count": 0,
+              "metagame_share": 0.0,
+              "constructed_points": 0,
+              "theoretical_rounds": 0,
+              "effective_theoretical_rounds": 0,
+              "average_points_per_effective_round": null,
+              "completed_or_officially_exempt_rounds": 0,
+              "completion_rate": null,
+              "played_match_participations": 0,
+              "source_match_count": 0,
+              "result_counts": {},
+              "drop_player_count": 0,
+              "drop_unplayed_rounds": 0,
+              "intentional_draw_opportunities": 0,
+              "bye_count": 0,
+              "top8_lock_player_count": 0,
+              "top8_lock_exemptions": 0,
+              "disqualified_player_count": 0,
+              "high_score": null,
+              "match_record": {
+                "all_matches": {
+                  "wins": 0,
+                  "losses": 0,
+                  "draws": 0,
+                  "matches": 0,
+                  "win_rate": null,
+                  "confidence_interval_95": null,
+                  "literal_record": {
+                    "wins": 0,
+                    "losses": 0,
+                    "draws": 0,
+                    "matches": 0,
+                    "win_rate": null,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": null
+                  }
+                },
+                "non_mirror": {
+                  "wins": 0,
+                  "losses": 0,
+                  "draws": 0,
+                  "matches": 0,
+                  "win_rate": null,
+                  "confidence_interval_95": null,
+                  "literal_record": {
+                    "wins": 0,
+                    "losses": 0,
+                    "draws": 0,
+                    "matches": 0,
+                    "win_rate": null,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": null
+                  }
+                },
+                "mirror_match_count": 0
+              },
+              "day2_conversion": null
+            },
+            {
+              "group_id": "subtype:changelings/five-color",
+              "subtype_id": "five-color",
+              "subtype_name": "5-Color Changelings",
+              "display_name": "5-Color Changelings",
+              "deck_count": 0,
+              "metagame_share": 0.0,
+              "constructed_points": 0,
+              "theoretical_rounds": 0,
+              "effective_theoretical_rounds": 0,
+              "average_points_per_effective_round": null,
+              "completed_or_officially_exempt_rounds": 0,
+              "completion_rate": null,
+              "played_match_participations": 0,
+              "source_match_count": 0,
+              "result_counts": {},
+              "drop_player_count": 0,
+              "drop_unplayed_rounds": 0,
+              "intentional_draw_opportunities": 0,
+              "bye_count": 0,
+              "top8_lock_player_count": 0,
+              "top8_lock_exemptions": 0,
+              "disqualified_player_count": 0,
+              "high_score": null,
+              "match_record": {
+                "all_matches": {
+                  "wins": 0,
+                  "losses": 0,
+                  "draws": 0,
+                  "matches": 0,
+                  "win_rate": null,
+                  "confidence_interval_95": null,
+                  "literal_record": {
+                    "wins": 0,
+                    "losses": 0,
+                    "draws": 0,
+                    "matches": 0,
+                    "win_rate": null,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": null
+                  }
+                },
+                "non_mirror": {
+                  "wins": 0,
+                  "losses": 0,
+                  "draws": 0,
+                  "matches": 0,
+                  "win_rate": null,
+                  "confidence_interval_95": null,
+                  "literal_record": {
+                    "wins": 0,
+                    "losses": 0,
+                    "draws": 0,
+                    "matches": 0,
+                    "win_rate": null,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": null
+                  }
+                },
+                "mirror_match_count": 0
+              },
+              "day2_conversion": 0.0
+            }
+          ]
         },
         {
           "group_id": "archetype:dimir-crawler",
@@ -15869,263 +16538,6 @@
           },
           "day2_conversion": 0.0,
           "subtypes": []
-        },
-        {
-          "group_id": "archetype:five-color-ramp",
-          "classification_status": "classified",
-          "archetype_id": "five-color-ramp",
-          "archetype_name": "Five-Color Ramp",
-          "expandable": false,
-          "deck_count": 0,
-          "metagame_share": 0.0,
-          "constructed_points": 0,
-          "theoretical_rounds": 0,
-          "effective_theoretical_rounds": 0,
-          "average_points_per_effective_round": null,
-          "completed_or_officially_exempt_rounds": 0,
-          "completion_rate": null,
-          "played_match_participations": 0,
-          "source_match_count": 0,
-          "result_counts": {},
-          "drop_player_count": 0,
-          "drop_unplayed_rounds": 0,
-          "intentional_draw_opportunities": 0,
-          "bye_count": 0,
-          "top8_lock_player_count": 0,
-          "top8_lock_exemptions": 0,
-          "disqualified_player_count": 0,
-          "high_score": null,
-          "match_record": {
-            "all_matches": {
-              "wins": 0,
-              "losses": 0,
-              "draws": 0,
-              "matches": 0,
-              "win_rate": null,
-              "confidence_interval_95": null,
-              "literal_record": {
-                "wins": 0,
-                "losses": 0,
-                "draws": 0,
-                "matches": 0,
-                "win_rate": null,
-                "win_rate_method": "wins_over_valid_matches",
-                "confidence_interval_95": null
-              }
-            },
-            "non_mirror": {
-              "wins": 0,
-              "losses": 0,
-              "draws": 0,
-              "matches": 0,
-              "win_rate": null,
-              "confidence_interval_95": null,
-              "literal_record": {
-                "wins": 0,
-                "losses": 0,
-                "draws": 0,
-                "matches": 0,
-                "win_rate": null,
-                "win_rate_method": "wins_over_valid_matches",
-                "confidence_interval_95": null
-              }
-            },
-            "mirror_match_count": 0
-          },
-          "day2_conversion": 0.0,
-          "subtypes": []
-        },
-        {
-          "group_id": "archetype:dark-jeskai-control",
-          "classification_status": "classified",
-          "archetype_id": "dark-jeskai-control",
-          "archetype_name": "Four-Color Control",
-          "expandable": true,
-          "deck_count": 0,
-          "metagame_share": 0.0,
-          "constructed_points": 0,
-          "theoretical_rounds": 0,
-          "effective_theoretical_rounds": 0,
-          "average_points_per_effective_round": null,
-          "completed_or_officially_exempt_rounds": 0,
-          "completion_rate": null,
-          "played_match_participations": 0,
-          "source_match_count": 0,
-          "result_counts": {},
-          "drop_player_count": 0,
-          "drop_unplayed_rounds": 0,
-          "intentional_draw_opportunities": 0,
-          "bye_count": 0,
-          "top8_lock_player_count": 0,
-          "top8_lock_exemptions": 0,
-          "disqualified_player_count": 0,
-          "high_score": null,
-          "match_record": {
-            "all_matches": {
-              "wins": 0,
-              "losses": 0,
-              "draws": 0,
-              "matches": 0,
-              "win_rate": null,
-              "confidence_interval_95": null,
-              "literal_record": {
-                "wins": 0,
-                "losses": 0,
-                "draws": 0,
-                "matches": 0,
-                "win_rate": null,
-                "win_rate_method": "wins_over_valid_matches",
-                "confidence_interval_95": null
-              }
-            },
-            "non_mirror": {
-              "wins": 0,
-              "losses": 0,
-              "draws": 0,
-              "matches": 0,
-              "win_rate": null,
-              "confidence_interval_95": null,
-              "literal_record": {
-                "wins": 0,
-                "losses": 0,
-                "draws": 0,
-                "matches": 0,
-                "win_rate": null,
-                "win_rate_method": "wins_over_valid_matches",
-                "confidence_interval_95": null
-              }
-            },
-            "mirror_match_count": 0
-          },
-          "day2_conversion": 0.0,
-          "subtypes": [
-            {
-              "group_id": "subtype:dark-jeskai-control/non-green",
-              "subtype_id": "non-green",
-              "subtype_name": "Four-Color Control",
-              "display_name": "Four-Color Control",
-              "deck_count": 0,
-              "metagame_share": 0.0,
-              "constructed_points": 0,
-              "theoretical_rounds": 0,
-              "effective_theoretical_rounds": 0,
-              "average_points_per_effective_round": null,
-              "completed_or_officially_exempt_rounds": 0,
-              "completion_rate": null,
-              "played_match_participations": 0,
-              "source_match_count": 0,
-              "result_counts": {},
-              "drop_player_count": 0,
-              "drop_unplayed_rounds": 0,
-              "intentional_draw_opportunities": 0,
-              "bye_count": 0,
-              "top8_lock_player_count": 0,
-              "top8_lock_exemptions": 0,
-              "disqualified_player_count": 0,
-              "high_score": null,
-              "match_record": {
-                "all_matches": {
-                  "wins": 0,
-                  "losses": 0,
-                  "draws": 0,
-                  "matches": 0,
-                  "win_rate": null,
-                  "confidence_interval_95": null,
-                  "literal_record": {
-                    "wins": 0,
-                    "losses": 0,
-                    "draws": 0,
-                    "matches": 0,
-                    "win_rate": null,
-                    "win_rate_method": "wins_over_valid_matches",
-                    "confidence_interval_95": null
-                  }
-                },
-                "non_mirror": {
-                  "wins": 0,
-                  "losses": 0,
-                  "draws": 0,
-                  "matches": 0,
-                  "win_rate": null,
-                  "confidence_interval_95": null,
-                  "literal_record": {
-                    "wins": 0,
-                    "losses": 0,
-                    "draws": 0,
-                    "matches": 0,
-                    "win_rate": null,
-                    "win_rate_method": "wins_over_valid_matches",
-                    "confidence_interval_95": null
-                  }
-                },
-                "mirror_match_count": 0
-              },
-              "day2_conversion": 0.0
-            },
-            {
-              "group_id": "subtype:dark-jeskai-control/non-white",
-              "subtype_id": "non-white",
-              "subtype_name": "Four-Color Control",
-              "display_name": "Four-Color Control",
-              "deck_count": 0,
-              "metagame_share": 0.0,
-              "constructed_points": 0,
-              "theoretical_rounds": 0,
-              "effective_theoretical_rounds": 0,
-              "average_points_per_effective_round": null,
-              "completed_or_officially_exempt_rounds": 0,
-              "completion_rate": null,
-              "played_match_participations": 0,
-              "source_match_count": 0,
-              "result_counts": {},
-              "drop_player_count": 0,
-              "drop_unplayed_rounds": 0,
-              "intentional_draw_opportunities": 0,
-              "bye_count": 0,
-              "top8_lock_player_count": 0,
-              "top8_lock_exemptions": 0,
-              "disqualified_player_count": 0,
-              "high_score": null,
-              "match_record": {
-                "all_matches": {
-                  "wins": 0,
-                  "losses": 0,
-                  "draws": 0,
-                  "matches": 0,
-                  "win_rate": null,
-                  "confidence_interval_95": null,
-                  "literal_record": {
-                    "wins": 0,
-                    "losses": 0,
-                    "draws": 0,
-                    "matches": 0,
-                    "win_rate": null,
-                    "win_rate_method": "wins_over_valid_matches",
-                    "confidence_interval_95": null
-                  }
-                },
-                "non_mirror": {
-                  "wins": 0,
-                  "losses": 0,
-                  "draws": 0,
-                  "matches": 0,
-                  "win_rate": null,
-                  "confidence_interval_95": null,
-                  "literal_record": {
-                    "wins": 0,
-                    "losses": 0,
-                    "draws": 0,
-                    "matches": 0,
-                    "win_rate": null,
-                    "win_rate_method": "wins_over_valid_matches",
-                    "confidence_interval_95": null
-                  }
-                },
-                "mirror_match_count": 0
-              },
-              "day2_conversion": null
-            }
-          ]
         },
         {
           "group_id": "archetype:golgari-deathtouch",
@@ -17104,7 +17516,7 @@
             {
               "group_id": "subtype:leyline-aggro/izzet",
               "subtype_id": "izzet",
-              "subtype_name": "Izzet",
+              "subtype_name": "Izzet Leyline Aggro",
               "display_name": "Izzet Leyline Aggro",
               "deck_count": 0,
               "metagame_share": 0.0,
@@ -17167,7 +17579,7 @@
             {
               "group_id": "subtype:leyline-aggro/gruul",
               "subtype_id": "gruul",
-              "subtype_name": "Gruul",
+              "subtype_name": "Gruul Leyline Aggro",
               "display_name": "Gruul Leyline Aggro",
               "deck_count": 0,
               "metagame_share": 0.0,
@@ -17230,7 +17642,7 @@
             {
               "group_id": "subtype:leyline-aggro/boros",
               "subtype_id": "boros",
-              "subtype_name": "Boros",
+              "subtype_name": "Boros Leyline Aggro",
               "display_name": "Boros Leyline Aggro",
               "deck_count": 0,
               "metagame_share": 0.0,
@@ -17293,7 +17705,7 @@
             {
               "group_id": "subtype:leyline-aggro/rakdos",
               "subtype_id": "rakdos",
-              "subtype_name": "Rakdos",
+              "subtype_name": "Rakdos Leyline Aggro",
               "display_name": "Rakdos Leyline Aggro",
               "deck_count": 0,
               "metagame_share": 0.0,
@@ -17356,7 +17768,7 @@
             {
               "group_id": "subtype:leyline-aggro/mono-red",
               "subtype_id": "mono-red",
-              "subtype_name": "Mono-Red",
+              "subtype_name": "Mono-Red Leyline Aggro",
               "display_name": "Mono-Red Leyline Aggro",
               "deck_count": 0,
               "metagame_share": 0.0,
@@ -20236,7 +20648,7 @@
             {
               "group_id": "subtype:azorius-control/traditional",
               "subtype_id": "traditional",
-              "subtype_name": "Azorius",
+              "subtype_name": "Azorius Control",
               "display_name": "Azorius Control",
               "deck_count": 47,
               "metagame_share": 0.060567,
@@ -20316,7 +20728,7 @@
             {
               "group_id": "subtype:azorius-control/prepare",
               "subtype_id": "prepare",
-              "subtype_name": "Azorius Prepare",
+              "subtype_name": "Azorius Prepare Control",
               "display_name": "Azorius Prepare Control",
               "deck_count": 0,
               "metagame_share": 0.0,
@@ -21317,7 +21729,7 @@
             {
               "group_id": "subtype:dwarves/izzet",
               "subtype_id": "izzet",
-              "subtype_name": "Izzet",
+              "subtype_name": "Izzet Dwarves",
               "display_name": "Izzet Dwarves",
               "deck_count": 0,
               "metagame_share": 0.0,
@@ -21379,7 +21791,7 @@
             {
               "group_id": "subtype:dwarves/boros",
               "subtype_id": "boros",
-              "subtype_name": "Boros",
+              "subtype_name": "Boros Dwarves",
               "display_name": "Boros Dwarves",
               "deck_count": 12,
               "metagame_share": 0.015464,
@@ -21457,7 +21869,7 @@
             {
               "group_id": "subtype:dwarves/mono-red",
               "subtype_id": "mono-red",
-              "subtype_name": "Mono-Red",
+              "subtype_name": "Mono-Red Dwarves",
               "display_name": "Mono-Red Dwarves",
               "deck_count": 0,
               "metagame_share": 0.0,
@@ -21926,87 +22338,6 @@
           "subtypes": []
         },
         {
-          "group_id": "archetype:sultai-reanimator",
-          "classification_status": "classified",
-          "archetype_id": "sultai-reanimator",
-          "archetype_name": "Sultai Reanimator",
-          "expandable": false,
-          "deck_count": 8,
-          "metagame_share": 0.010309,
-          "constructed_points": 74,
-          "theoretical_rounds": 72,
-          "effective_theoretical_rounds": 72,
-          "average_points_per_effective_round": 1.027778,
-          "completed_or_officially_exempt_rounds": 55,
-          "completion_rate": 0.763889,
-          "played_match_participations": 55,
-          "source_match_count": 54,
-          "result_counts": {
-            "drop_unplayed": 17,
-            "played_draw": 2,
-            "played_loss": 29,
-            "played_win": 24
-          },
-          "drop_player_count": 7,
-          "drop_unplayed_rounds": 17,
-          "intentional_draw_opportunities": 0,
-          "bye_count": 0,
-          "top8_lock_player_count": 0,
-          "top8_lock_exemptions": 0,
-          "disqualified_player_count": 0,
-          "high_score": null,
-          "match_record": {
-            "all_matches": {
-              "wins": 24,
-              "losses": 29,
-              "draws": 2,
-              "matches": 55,
-              "win_rate": 0.454545,
-              "confidence_interval_95": {
-                "lower": 0.330253,
-                "upper": 0.584773
-              },
-              "literal_record": {
-                "wins": 24,
-                "losses": 29,
-                "draws": 2,
-                "matches": 55,
-                "win_rate": 0.436364,
-                "win_rate_method": "wins_over_valid_matches",
-                "confidence_interval_95": {
-                  "lower": 0.313732,
-                  "upper": 0.567304
-                }
-              }
-            },
-            "non_mirror": {
-              "wins": 23,
-              "losses": 28,
-              "draws": 2,
-              "matches": 53,
-              "win_rate": 0.45283,
-              "confidence_interval_95": {
-                "lower": 0.326576,
-                "upper": 0.58546
-              },
-              "literal_record": {
-                "wins": 23,
-                "losses": 28,
-                "draws": 2,
-                "matches": 53,
-                "win_rate": 0.433962,
-                "win_rate_method": "wins_over_valid_matches",
-                "confidence_interval_95": {
-                  "lower": 0.309502,
-                  "upper": 0.567349
-                }
-              }
-            },
-            "mirror_match_count": 1
-          },
-          "subtypes": []
-        },
-        {
           "group_id": "archetype:azorius-prison",
           "classification_status": "classified",
           "archetype_id": "azorius-prison",
@@ -22249,7 +22580,7 @@
             {
               "group_id": "subtype:kona-omniscience/temur",
               "subtype_id": "temur",
-              "subtype_name": "Temur",
+              "subtype_name": "Temur Kona Omniscience",
               "display_name": "Temur Kona Omniscience",
               "deck_count": 5,
               "metagame_share": 0.006443,
@@ -22327,7 +22658,7 @@
             {
               "group_id": "subtype:kona-omniscience/bant",
               "subtype_id": "bant",
-              "subtype_name": "Bant",
+              "subtype_name": "Bant Kona Omniscience",
               "display_name": "Bant Kona Omniscience",
               "deck_count": 1,
               "metagame_share": 0.001289,
@@ -22405,7 +22736,7 @@
             {
               "group_id": "subtype:kona-omniscience/simic",
               "subtype_id": "simic",
-              "subtype_name": "Simic",
+              "subtype_name": "Simic Kona Omniscience",
               "display_name": "Simic Kona Omniscience",
               "deck_count": 1,
               "metagame_share": 0.001289,
@@ -22482,7 +22813,7 @@
             {
               "group_id": "subtype:kona-omniscience/sultai",
               "subtype_id": "sultai",
-              "subtype_name": "Sultai",
+              "subtype_name": "Sultai Kona Omniscience",
               "display_name": "Sultai Kona Omniscience",
               "deck_count": 0,
               "metagame_share": 0.0,
@@ -22544,8 +22875,8 @@
             {
               "group_id": "subtype:kona-omniscience/four-color",
               "subtype_id": "four-color",
-              "subtype_name": "Four-Color",
-              "display_name": "Four-Color Kona Omniscience",
+              "subtype_name": "4-Color Kona Omniscience",
+              "display_name": "4-Color Kona Omniscience",
               "deck_count": 0,
               "metagame_share": 0.0,
               "constructed_points": 0,
@@ -22604,6 +22935,87 @@
               }
             }
           ]
+        },
+        {
+          "group_id": "archetype:sultai-reanimator",
+          "classification_status": "classified",
+          "archetype_id": "sultai-reanimator",
+          "archetype_name": "Sultai Reanimator",
+          "expandable": false,
+          "deck_count": 7,
+          "metagame_share": 0.009021,
+          "constructed_points": 62,
+          "theoretical_rounds": 63,
+          "effective_theoretical_rounds": 63,
+          "average_points_per_effective_round": 0.984127,
+          "completed_or_officially_exempt_rounds": 47,
+          "completion_rate": 0.746032,
+          "played_match_participations": 47,
+          "source_match_count": 46,
+          "result_counts": {
+            "drop_unplayed": 16,
+            "played_draw": 2,
+            "played_loss": 25,
+            "played_win": 20
+          },
+          "drop_player_count": 6,
+          "drop_unplayed_rounds": 16,
+          "intentional_draw_opportunities": 0,
+          "bye_count": 0,
+          "top8_lock_player_count": 0,
+          "top8_lock_exemptions": 0,
+          "disqualified_player_count": 0,
+          "high_score": null,
+          "match_record": {
+            "all_matches": {
+              "wins": 20,
+              "losses": 25,
+              "draws": 2,
+              "matches": 47,
+              "win_rate": 0.446809,
+              "confidence_interval_95": {
+                "lower": 0.31411,
+                "upper": 0.587545
+              },
+              "literal_record": {
+                "wins": 20,
+                "losses": 25,
+                "draws": 2,
+                "matches": 47,
+                "win_rate": 0.425532,
+                "win_rate_method": "wins_over_valid_matches",
+                "confidence_interval_95": {
+                  "lower": 0.295134,
+                  "upper": 0.567183
+                }
+              }
+            },
+            "non_mirror": {
+              "wins": 19,
+              "losses": 24,
+              "draws": 2,
+              "matches": 45,
+              "win_rate": 0.444444,
+              "confidence_interval_95": {
+                "lower": 0.309389,
+                "upper": 0.588239
+              },
+              "literal_record": {
+                "wins": 19,
+                "losses": 24,
+                "draws": 2,
+                "matches": 45,
+                "win_rate": 0.422222,
+                "win_rate_method": "wins_over_valid_matches",
+                "confidence_interval_95": {
+                  "lower": 0.289685,
+                  "upper": 0.566995
+                }
+              }
+            },
+            "mirror_match_count": 1
+          },
+          "subtypes": []
         },
         {
           "group_id": "archetype:boros-token",
@@ -23736,86 +24148,6 @@
           "subtypes": []
         },
         {
-          "group_id": "archetype:golgari-demon",
-          "classification_status": "classified",
-          "archetype_id": "golgari-demon",
-          "archetype_name": "Golgari Demon",
-          "expandable": false,
-          "deck_count": 2,
-          "metagame_share": 0.002577,
-          "constructed_points": 1,
-          "theoretical_rounds": 18,
-          "effective_theoretical_rounds": 18,
-          "average_points_per_effective_round": 0.055556,
-          "completed_or_officially_exempt_rounds": 10,
-          "completion_rate": 0.555556,
-          "played_match_participations": 10,
-          "source_match_count": 10,
-          "result_counts": {
-            "drop_unplayed": 8,
-            "played_draw": 1,
-            "played_loss": 9
-          },
-          "drop_player_count": 2,
-          "drop_unplayed_rounds": 8,
-          "intentional_draw_opportunities": 0,
-          "bye_count": 0,
-          "top8_lock_player_count": 0,
-          "top8_lock_exemptions": 0,
-          "disqualified_player_count": 0,
-          "high_score": null,
-          "match_record": {
-            "all_matches": {
-              "wins": 0,
-              "losses": 9,
-              "draws": 1,
-              "matches": 10,
-              "win_rate": 0.05,
-              "confidence_interval_95": {
-                "lower": 0.005242,
-                "upper": 0.344537
-              },
-              "literal_record": {
-                "wins": 0,
-                "losses": 9,
-                "draws": 1,
-                "matches": 10,
-                "win_rate": 0.0,
-                "win_rate_method": "wins_over_valid_matches",
-                "confidence_interval_95": {
-                  "lower": 0.0,
-                  "upper": 0.27754
-                }
-              }
-            },
-            "non_mirror": {
-              "wins": 0,
-              "losses": 9,
-              "draws": 1,
-              "matches": 10,
-              "win_rate": 0.05,
-              "confidence_interval_95": {
-                "lower": 0.005242,
-                "upper": 0.344537
-              },
-              "literal_record": {
-                "wins": 0,
-                "losses": 9,
-                "draws": 1,
-                "matches": 10,
-                "win_rate": 0.0,
-                "win_rate_method": "wins_over_valid_matches",
-                "confidence_interval_95": {
-                  "lower": 0.0,
-                  "upper": 0.27754
-                }
-              }
-            },
-            "mirror_match_count": 0
-          },
-          "subtypes": []
-        },
-        {
           "group_id": "archetype:jeskai-superfriends",
           "classification_status": "classified",
           "archetype_id": "jeskai-superfriends",
@@ -24137,6 +24469,87 @@
           "subtypes": []
         },
         {
+          "group_id": "archetype:sultai-demon",
+          "classification_status": "classified",
+          "archetype_id": "sultai-demon",
+          "archetype_name": "Sultai Demon",
+          "expandable": false,
+          "deck_count": 2,
+          "metagame_share": 0.002577,
+          "constructed_points": 7,
+          "theoretical_rounds": 18,
+          "effective_theoretical_rounds": 18,
+          "average_points_per_effective_round": 0.388889,
+          "completed_or_officially_exempt_rounds": 12,
+          "completion_rate": 0.666667,
+          "played_match_participations": 12,
+          "source_match_count": 12,
+          "result_counts": {
+            "drop_unplayed": 6,
+            "played_draw": 1,
+            "played_loss": 9,
+            "played_win": 2
+          },
+          "drop_player_count": 2,
+          "drop_unplayed_rounds": 6,
+          "intentional_draw_opportunities": 0,
+          "bye_count": 0,
+          "top8_lock_player_count": 0,
+          "top8_lock_exemptions": 0,
+          "disqualified_player_count": 0,
+          "high_score": null,
+          "match_record": {
+            "all_matches": {
+              "wins": 2,
+              "losses": 9,
+              "draws": 1,
+              "matches": 12,
+              "win_rate": 0.208333,
+              "confidence_interval_95": {
+                "lower": 0.066936,
+                "upper": 0.491186
+              },
+              "literal_record": {
+                "wins": 2,
+                "losses": 9,
+                "draws": 1,
+                "matches": 12,
+                "win_rate": 0.166667,
+                "win_rate_method": "wins_over_valid_matches",
+                "confidence_interval_95": {
+                  "lower": 0.046964,
+                  "upper": 0.448036
+                }
+              }
+            },
+            "non_mirror": {
+              "wins": 2,
+              "losses": 9,
+              "draws": 1,
+              "matches": 12,
+              "win_rate": 0.208333,
+              "confidence_interval_95": {
+                "lower": 0.066936,
+                "upper": 0.491186
+              },
+              "literal_record": {
+                "wins": 2,
+                "losses": 9,
+                "draws": 1,
+                "matches": 12,
+                "win_rate": 0.166667,
+                "win_rate_method": "wins_over_valid_matches",
+                "confidence_interval_95": {
+                  "lower": 0.046964,
+                  "upper": 0.448036
+                }
+              }
+            },
+            "mirror_match_count": 0
+          },
+          "subtypes": []
+        },
+        {
           "group_id": "archetype:temur-battlecrier",
           "classification_status": "classified",
           "archetype_id": "temur-battlecrier",
@@ -24208,6 +24621,386 @@
                 "confidence_interval_95": {
                   "lower": 0.508319,
                   "upper": 0.850855
+                }
+              }
+            },
+            "mirror_match_count": 0
+          },
+          "subtypes": []
+        },
+        {
+          "group_id": "archetype:dark-jeskai-control",
+          "classification_status": "classified",
+          "archetype_id": "dark-jeskai-control",
+          "archetype_name": "4-Color Control",
+          "expandable": true,
+          "deck_count": 1,
+          "metagame_share": 0.001289,
+          "constructed_points": 6,
+          "theoretical_rounds": 9,
+          "effective_theoretical_rounds": 9,
+          "average_points_per_effective_round": 0.666667,
+          "completed_or_officially_exempt_rounds": 6,
+          "completion_rate": 0.666667,
+          "played_match_participations": 6,
+          "source_match_count": 6,
+          "result_counts": {
+            "drop_unplayed": 3,
+            "played_loss": 4,
+            "played_win": 2
+          },
+          "drop_player_count": 1,
+          "drop_unplayed_rounds": 3,
+          "intentional_draw_opportunities": 0,
+          "bye_count": 0,
+          "top8_lock_player_count": 0,
+          "top8_lock_exemptions": 0,
+          "disqualified_player_count": 0,
+          "high_score": null,
+          "match_record": {
+            "all_matches": {
+              "wins": 2,
+              "losses": 4,
+              "draws": 0,
+              "matches": 6,
+              "win_rate": 0.333333,
+              "confidence_interval_95": {
+                "lower": 0.096771,
+                "upper": 0.700007
+              },
+              "literal_record": {
+                "wins": 2,
+                "losses": 4,
+                "draws": 0,
+                "matches": 6,
+                "win_rate": 0.333333,
+                "win_rate_method": "wins_over_valid_matches",
+                "confidence_interval_95": {
+                  "lower": 0.096769,
+                  "upper": 0.700012
+                }
+              }
+            },
+            "non_mirror": {
+              "wins": 2,
+              "losses": 4,
+              "draws": 0,
+              "matches": 6,
+              "win_rate": 0.333333,
+              "confidence_interval_95": {
+                "lower": 0.096771,
+                "upper": 0.700007
+              },
+              "literal_record": {
+                "wins": 2,
+                "losses": 4,
+                "draws": 0,
+                "matches": 6,
+                "win_rate": 0.333333,
+                "win_rate_method": "wins_over_valid_matches",
+                "confidence_interval_95": {
+                  "lower": 0.096769,
+                  "upper": 0.700012
+                }
+              }
+            },
+            "mirror_match_count": 0
+          },
+          "subtypes": [
+            {
+              "group_id": "subtype:dark-jeskai-control/non-green",
+              "subtype_id": "non-green",
+              "subtype_name": "4-Color Control",
+              "display_name": "4-Color Control",
+              "deck_count": 1,
+              "metagame_share": 0.001289,
+              "constructed_points": 6,
+              "theoretical_rounds": 9,
+              "effective_theoretical_rounds": 9,
+              "average_points_per_effective_round": 0.666667,
+              "completed_or_officially_exempt_rounds": 6,
+              "completion_rate": 0.666667,
+              "played_match_participations": 6,
+              "source_match_count": 6,
+              "result_counts": {
+                "drop_unplayed": 3,
+                "played_loss": 4,
+                "played_win": 2
+              },
+              "drop_player_count": 1,
+              "drop_unplayed_rounds": 3,
+              "intentional_draw_opportunities": 0,
+              "bye_count": 0,
+              "top8_lock_player_count": 0,
+              "top8_lock_exemptions": 0,
+              "disqualified_player_count": 0,
+              "high_score": null,
+              "match_record": {
+                "all_matches": {
+                  "wins": 2,
+                  "losses": 4,
+                  "draws": 0,
+                  "matches": 6,
+                  "win_rate": 0.333333,
+                  "confidence_interval_95": {
+                    "lower": 0.096771,
+                    "upper": 0.700007
+                  },
+                  "literal_record": {
+                    "wins": 2,
+                    "losses": 4,
+                    "draws": 0,
+                    "matches": 6,
+                    "win_rate": 0.333333,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": {
+                      "lower": 0.096769,
+                      "upper": 0.700012
+                    }
+                  }
+                },
+                "non_mirror": {
+                  "wins": 2,
+                  "losses": 4,
+                  "draws": 0,
+                  "matches": 6,
+                  "win_rate": 0.333333,
+                  "confidence_interval_95": {
+                    "lower": 0.096771,
+                    "upper": 0.700007
+                  },
+                  "literal_record": {
+                    "wins": 2,
+                    "losses": 4,
+                    "draws": 0,
+                    "matches": 6,
+                    "win_rate": 0.333333,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": {
+                      "lower": 0.096769,
+                      "upper": 0.700012
+                    }
+                  }
+                },
+                "mirror_match_count": 0
+              }
+            },
+            {
+              "group_id": "subtype:dark-jeskai-control/non-white",
+              "subtype_id": "non-white",
+              "subtype_name": "4-Color Control",
+              "display_name": "4-Color Control",
+              "deck_count": 0,
+              "metagame_share": 0.0,
+              "constructed_points": 0,
+              "theoretical_rounds": 0,
+              "effective_theoretical_rounds": 0,
+              "average_points_per_effective_round": null,
+              "completed_or_officially_exempt_rounds": 0,
+              "completion_rate": null,
+              "played_match_participations": 0,
+              "source_match_count": 0,
+              "result_counts": {},
+              "drop_player_count": 0,
+              "drop_unplayed_rounds": 0,
+              "intentional_draw_opportunities": 0,
+              "bye_count": 0,
+              "top8_lock_player_count": 0,
+              "top8_lock_exemptions": 0,
+              "disqualified_player_count": 0,
+              "high_score": null,
+              "match_record": {
+                "all_matches": {
+                  "wins": 0,
+                  "losses": 0,
+                  "draws": 0,
+                  "matches": 0,
+                  "win_rate": null,
+                  "confidence_interval_95": null,
+                  "literal_record": {
+                    "wins": 0,
+                    "losses": 0,
+                    "draws": 0,
+                    "matches": 0,
+                    "win_rate": null,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": null
+                  }
+                },
+                "non_mirror": {
+                  "wins": 0,
+                  "losses": 0,
+                  "draws": 0,
+                  "matches": 0,
+                  "win_rate": null,
+                  "confidence_interval_95": null,
+                  "literal_record": {
+                    "wins": 0,
+                    "losses": 0,
+                    "draws": 0,
+                    "matches": 0,
+                    "win_rate": null,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": null
+                  }
+                },
+                "mirror_match_count": 0
+              }
+            }
+          ]
+        },
+        {
+          "group_id": "archetype:four-color-reanimator",
+          "classification_status": "classified",
+          "archetype_id": "four-color-reanimator",
+          "archetype_name": "4-Color Reanimator",
+          "expandable": false,
+          "deck_count": 1,
+          "metagame_share": 0.001289,
+          "constructed_points": 12,
+          "theoretical_rounds": 9,
+          "effective_theoretical_rounds": 9,
+          "average_points_per_effective_round": 1.333333,
+          "completed_or_officially_exempt_rounds": 8,
+          "completion_rate": 0.888889,
+          "played_match_participations": 8,
+          "source_match_count": 8,
+          "result_counts": {
+            "drop_unplayed": 1,
+            "played_loss": 4,
+            "played_win": 4
+          },
+          "drop_player_count": 1,
+          "drop_unplayed_rounds": 1,
+          "intentional_draw_opportunities": 0,
+          "bye_count": 0,
+          "top8_lock_player_count": 0,
+          "top8_lock_exemptions": 0,
+          "disqualified_player_count": 0,
+          "high_score": null,
+          "match_record": {
+            "all_matches": {
+              "wins": 4,
+              "losses": 4,
+              "draws": 0,
+              "matches": 8,
+              "win_rate": 0.5,
+              "confidence_interval_95": {
+                "lower": 0.215216,
+                "upper": 0.784784
+              },
+              "literal_record": {
+                "wins": 4,
+                "losses": 4,
+                "draws": 0,
+                "matches": 8,
+                "win_rate": 0.5,
+                "win_rate_method": "wins_over_valid_matches",
+                "confidence_interval_95": {
+                  "lower": 0.215213,
+                  "upper": 0.784787
+                }
+              }
+            },
+            "non_mirror": {
+              "wins": 4,
+              "losses": 4,
+              "draws": 0,
+              "matches": 8,
+              "win_rate": 0.5,
+              "confidence_interval_95": {
+                "lower": 0.215216,
+                "upper": 0.784784
+              },
+              "literal_record": {
+                "wins": 4,
+                "losses": 4,
+                "draws": 0,
+                "matches": 8,
+                "win_rate": 0.5,
+                "win_rate_method": "wins_over_valid_matches",
+                "confidence_interval_95": {
+                  "lower": 0.215213,
+                  "upper": 0.784787
+                }
+              }
+            },
+            "mirror_match_count": 0
+          },
+          "subtypes": []
+        },
+        {
+          "group_id": "archetype:five-color-ramp",
+          "classification_status": "classified",
+          "archetype_id": "five-color-ramp",
+          "archetype_name": "5-Color Ramp",
+          "expandable": false,
+          "deck_count": 1,
+          "metagame_share": 0.001289,
+          "constructed_points": 0,
+          "theoretical_rounds": 9,
+          "effective_theoretical_rounds": 9,
+          "average_points_per_effective_round": 0.0,
+          "completed_or_officially_exempt_rounds": 3,
+          "completion_rate": 0.333333,
+          "played_match_participations": 3,
+          "source_match_count": 3,
+          "result_counts": {
+            "drop_unplayed": 6,
+            "played_loss": 3
+          },
+          "drop_player_count": 1,
+          "drop_unplayed_rounds": 6,
+          "intentional_draw_opportunities": 0,
+          "bye_count": 0,
+          "top8_lock_player_count": 0,
+          "top8_lock_exemptions": 0,
+          "disqualified_player_count": 0,
+          "high_score": null,
+          "match_record": {
+            "all_matches": {
+              "wins": 0,
+              "losses": 3,
+              "draws": 0,
+              "matches": 3,
+              "win_rate": 0.0,
+              "confidence_interval_95": {
+                "lower": 0.0,
+                "upper": 0.561497
+              },
+              "literal_record": {
+                "wins": 0,
+                "losses": 3,
+                "draws": 0,
+                "matches": 3,
+                "win_rate": 0.0,
+                "win_rate_method": "wins_over_valid_matches",
+                "confidence_interval_95": {
+                  "lower": 0.0,
+                  "upper": 0.561506
+                }
+              }
+            },
+            "non_mirror": {
+              "wins": 0,
+              "losses": 3,
+              "draws": 0,
+              "matches": 3,
+              "win_rate": 0.0,
+              "confidence_interval_95": {
+                "lower": 0.0,
+                "upper": 0.561497
+              },
+              "literal_record": {
+                "wins": 0,
+                "losses": 3,
+                "draws": 0,
+                "matches": 3,
+                "win_rate": 0.0,
+                "win_rate_method": "wins_over_valid_matches",
+                "confidence_interval_95": {
+                  "lower": 0.0,
+                  "upper": 0.561506
                 }
               }
             },
@@ -24934,7 +25727,7 @@
             {
               "group_id": "subtype:boros-manufacturing/jeskai",
               "subtype_id": "jeskai",
-              "subtype_name": "Jeskai",
+              "subtype_name": "Jeskai Manufacturing",
               "display_name": "Jeskai Manufacturing",
               "deck_count": 0,
               "metagame_share": 0.0,
@@ -24996,7 +25789,7 @@
             {
               "group_id": "subtype:boros-manufacturing/mardu",
               "subtype_id": "mardu",
-              "subtype_name": "Mardu",
+              "subtype_name": "Mardu Manufacturing",
               "display_name": "Mardu Manufacturing",
               "deck_count": 0,
               "metagame_share": 0.0,
@@ -25058,7 +25851,7 @@
             {
               "group_id": "subtype:boros-manufacturing/boros",
               "subtype_id": "boros",
-              "subtype_name": "Boros",
+              "subtype_name": "Boros Manufacturing",
               "display_name": "Boros Manufacturing",
               "deck_count": 1,
               "metagame_share": 0.001289,
@@ -25136,7 +25929,7 @@
             {
               "group_id": "subtype:boros-manufacturing/wubr",
               "subtype_id": "wubr",
-              "subtype_name": "WUBR",
+              "subtype_name": "WUBR Manufacturing",
               "display_name": "WUBR Manufacturing",
               "deck_count": 0,
               "metagame_share": 0.0,
@@ -25440,7 +26233,7 @@
           "classification_status": "classified",
           "archetype_id": "changelings",
           "archetype_name": "Changelings",
-          "expandable": false,
+          "expandable": true,
           "deck_count": 1,
           "metagame_share": 0.001289,
           "constructed_points": 0,
@@ -25512,7 +26305,147 @@
             },
             "mirror_match_count": 0
           },
-          "subtypes": []
+          "subtypes": [
+            {
+              "group_id": "subtype:changelings/four-color-non-white",
+              "subtype_id": "four-color-non-white",
+              "subtype_name": "4-Color Changelings",
+              "display_name": "4-Color Changelings",
+              "deck_count": 0,
+              "metagame_share": 0.0,
+              "constructed_points": 0,
+              "theoretical_rounds": 0,
+              "effective_theoretical_rounds": 0,
+              "average_points_per_effective_round": null,
+              "completed_or_officially_exempt_rounds": 0,
+              "completion_rate": null,
+              "played_match_participations": 0,
+              "source_match_count": 0,
+              "result_counts": {},
+              "drop_player_count": 0,
+              "drop_unplayed_rounds": 0,
+              "intentional_draw_opportunities": 0,
+              "bye_count": 0,
+              "top8_lock_player_count": 0,
+              "top8_lock_exemptions": 0,
+              "disqualified_player_count": 0,
+              "high_score": null,
+              "match_record": {
+                "all_matches": {
+                  "wins": 0,
+                  "losses": 0,
+                  "draws": 0,
+                  "matches": 0,
+                  "win_rate": null,
+                  "confidence_interval_95": null,
+                  "literal_record": {
+                    "wins": 0,
+                    "losses": 0,
+                    "draws": 0,
+                    "matches": 0,
+                    "win_rate": null,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": null
+                  }
+                },
+                "non_mirror": {
+                  "wins": 0,
+                  "losses": 0,
+                  "draws": 0,
+                  "matches": 0,
+                  "win_rate": null,
+                  "confidence_interval_95": null,
+                  "literal_record": {
+                    "wins": 0,
+                    "losses": 0,
+                    "draws": 0,
+                    "matches": 0,
+                    "win_rate": null,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": null
+                  }
+                },
+                "mirror_match_count": 0
+              }
+            },
+            {
+              "group_id": "subtype:changelings/five-color",
+              "subtype_id": "five-color",
+              "subtype_name": "5-Color Changelings",
+              "display_name": "5-Color Changelings",
+              "deck_count": 1,
+              "metagame_share": 0.001289,
+              "constructed_points": 0,
+              "theoretical_rounds": 9,
+              "effective_theoretical_rounds": 9,
+              "average_points_per_effective_round": 0.0,
+              "completed_or_officially_exempt_rounds": 3,
+              "completion_rate": 0.333333,
+              "played_match_participations": 3,
+              "source_match_count": 3,
+              "result_counts": {
+                "drop_unplayed": 6,
+                "played_loss": 3
+              },
+              "drop_player_count": 1,
+              "drop_unplayed_rounds": 6,
+              "intentional_draw_opportunities": 0,
+              "bye_count": 0,
+              "top8_lock_player_count": 0,
+              "top8_lock_exemptions": 0,
+              "disqualified_player_count": 0,
+              "high_score": null,
+              "match_record": {
+                "all_matches": {
+                  "wins": 0,
+                  "losses": 3,
+                  "draws": 0,
+                  "matches": 3,
+                  "win_rate": 0.0,
+                  "confidence_interval_95": {
+                    "lower": 0.0,
+                    "upper": 0.561497
+                  },
+                  "literal_record": {
+                    "wins": 0,
+                    "losses": 3,
+                    "draws": 0,
+                    "matches": 3,
+                    "win_rate": 0.0,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": {
+                      "lower": 0.0,
+                      "upper": 0.561506
+                    }
+                  }
+                },
+                "non_mirror": {
+                  "wins": 0,
+                  "losses": 3,
+                  "draws": 0,
+                  "matches": 3,
+                  "win_rate": 0.0,
+                  "confidence_interval_95": {
+                    "lower": 0.0,
+                    "upper": 0.561497
+                  },
+                  "literal_record": {
+                    "wins": 0,
+                    "losses": 3,
+                    "draws": 0,
+                    "matches": 3,
+                    "win_rate": 0.0,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": {
+                      "lower": 0.0,
+                      "upper": 0.561506
+                    }
+                  }
+                },
+                "mirror_match_count": 0
+              }
+            }
+          ]
         },
         {
           "group_id": "archetype:dimir-crawler",
@@ -25754,306 +26687,6 @@
           "subtypes": []
         },
         {
-          "group_id": "archetype:five-color-ramp",
-          "classification_status": "classified",
-          "archetype_id": "five-color-ramp",
-          "archetype_name": "Five-Color Ramp",
-          "expandable": false,
-          "deck_count": 1,
-          "metagame_share": 0.001289,
-          "constructed_points": 0,
-          "theoretical_rounds": 9,
-          "effective_theoretical_rounds": 9,
-          "average_points_per_effective_round": 0.0,
-          "completed_or_officially_exempt_rounds": 3,
-          "completion_rate": 0.333333,
-          "played_match_participations": 3,
-          "source_match_count": 3,
-          "result_counts": {
-            "drop_unplayed": 6,
-            "played_loss": 3
-          },
-          "drop_player_count": 1,
-          "drop_unplayed_rounds": 6,
-          "intentional_draw_opportunities": 0,
-          "bye_count": 0,
-          "top8_lock_player_count": 0,
-          "top8_lock_exemptions": 0,
-          "disqualified_player_count": 0,
-          "high_score": null,
-          "match_record": {
-            "all_matches": {
-              "wins": 0,
-              "losses": 3,
-              "draws": 0,
-              "matches": 3,
-              "win_rate": 0.0,
-              "confidence_interval_95": {
-                "lower": 0.0,
-                "upper": 0.561497
-              },
-              "literal_record": {
-                "wins": 0,
-                "losses": 3,
-                "draws": 0,
-                "matches": 3,
-                "win_rate": 0.0,
-                "win_rate_method": "wins_over_valid_matches",
-                "confidence_interval_95": {
-                  "lower": 0.0,
-                  "upper": 0.561506
-                }
-              }
-            },
-            "non_mirror": {
-              "wins": 0,
-              "losses": 3,
-              "draws": 0,
-              "matches": 3,
-              "win_rate": 0.0,
-              "confidence_interval_95": {
-                "lower": 0.0,
-                "upper": 0.561497
-              },
-              "literal_record": {
-                "wins": 0,
-                "losses": 3,
-                "draws": 0,
-                "matches": 3,
-                "win_rate": 0.0,
-                "win_rate_method": "wins_over_valid_matches",
-                "confidence_interval_95": {
-                  "lower": 0.0,
-                  "upper": 0.561506
-                }
-              }
-            },
-            "mirror_match_count": 0
-          },
-          "subtypes": []
-        },
-        {
-          "group_id": "archetype:dark-jeskai-control",
-          "classification_status": "classified",
-          "archetype_id": "dark-jeskai-control",
-          "archetype_name": "Four-Color Control",
-          "expandable": true,
-          "deck_count": 1,
-          "metagame_share": 0.001289,
-          "constructed_points": 6,
-          "theoretical_rounds": 9,
-          "effective_theoretical_rounds": 9,
-          "average_points_per_effective_round": 0.666667,
-          "completed_or_officially_exempt_rounds": 6,
-          "completion_rate": 0.666667,
-          "played_match_participations": 6,
-          "source_match_count": 6,
-          "result_counts": {
-            "drop_unplayed": 3,
-            "played_loss": 4,
-            "played_win": 2
-          },
-          "drop_player_count": 1,
-          "drop_unplayed_rounds": 3,
-          "intentional_draw_opportunities": 0,
-          "bye_count": 0,
-          "top8_lock_player_count": 0,
-          "top8_lock_exemptions": 0,
-          "disqualified_player_count": 0,
-          "high_score": null,
-          "match_record": {
-            "all_matches": {
-              "wins": 2,
-              "losses": 4,
-              "draws": 0,
-              "matches": 6,
-              "win_rate": 0.333333,
-              "confidence_interval_95": {
-                "lower": 0.096771,
-                "upper": 0.700007
-              },
-              "literal_record": {
-                "wins": 2,
-                "losses": 4,
-                "draws": 0,
-                "matches": 6,
-                "win_rate": 0.333333,
-                "win_rate_method": "wins_over_valid_matches",
-                "confidence_interval_95": {
-                  "lower": 0.096769,
-                  "upper": 0.700012
-                }
-              }
-            },
-            "non_mirror": {
-              "wins": 2,
-              "losses": 4,
-              "draws": 0,
-              "matches": 6,
-              "win_rate": 0.333333,
-              "confidence_interval_95": {
-                "lower": 0.096771,
-                "upper": 0.700007
-              },
-              "literal_record": {
-                "wins": 2,
-                "losses": 4,
-                "draws": 0,
-                "matches": 6,
-                "win_rate": 0.333333,
-                "win_rate_method": "wins_over_valid_matches",
-                "confidence_interval_95": {
-                  "lower": 0.096769,
-                  "upper": 0.700012
-                }
-              }
-            },
-            "mirror_match_count": 0
-          },
-          "subtypes": [
-            {
-              "group_id": "subtype:dark-jeskai-control/non-green",
-              "subtype_id": "non-green",
-              "subtype_name": "Four-Color Control",
-              "display_name": "Four-Color Control",
-              "deck_count": 1,
-              "metagame_share": 0.001289,
-              "constructed_points": 6,
-              "theoretical_rounds": 9,
-              "effective_theoretical_rounds": 9,
-              "average_points_per_effective_round": 0.666667,
-              "completed_or_officially_exempt_rounds": 6,
-              "completion_rate": 0.666667,
-              "played_match_participations": 6,
-              "source_match_count": 6,
-              "result_counts": {
-                "drop_unplayed": 3,
-                "played_loss": 4,
-                "played_win": 2
-              },
-              "drop_player_count": 1,
-              "drop_unplayed_rounds": 3,
-              "intentional_draw_opportunities": 0,
-              "bye_count": 0,
-              "top8_lock_player_count": 0,
-              "top8_lock_exemptions": 0,
-              "disqualified_player_count": 0,
-              "high_score": null,
-              "match_record": {
-                "all_matches": {
-                  "wins": 2,
-                  "losses": 4,
-                  "draws": 0,
-                  "matches": 6,
-                  "win_rate": 0.333333,
-                  "confidence_interval_95": {
-                    "lower": 0.096771,
-                    "upper": 0.700007
-                  },
-                  "literal_record": {
-                    "wins": 2,
-                    "losses": 4,
-                    "draws": 0,
-                    "matches": 6,
-                    "win_rate": 0.333333,
-                    "win_rate_method": "wins_over_valid_matches",
-                    "confidence_interval_95": {
-                      "lower": 0.096769,
-                      "upper": 0.700012
-                    }
-                  }
-                },
-                "non_mirror": {
-                  "wins": 2,
-                  "losses": 4,
-                  "draws": 0,
-                  "matches": 6,
-                  "win_rate": 0.333333,
-                  "confidence_interval_95": {
-                    "lower": 0.096771,
-                    "upper": 0.700007
-                  },
-                  "literal_record": {
-                    "wins": 2,
-                    "losses": 4,
-                    "draws": 0,
-                    "matches": 6,
-                    "win_rate": 0.333333,
-                    "win_rate_method": "wins_over_valid_matches",
-                    "confidence_interval_95": {
-                      "lower": 0.096769,
-                      "upper": 0.700012
-                    }
-                  }
-                },
-                "mirror_match_count": 0
-              }
-            },
-            {
-              "group_id": "subtype:dark-jeskai-control/non-white",
-              "subtype_id": "non-white",
-              "subtype_name": "Four-Color Control",
-              "display_name": "Four-Color Control",
-              "deck_count": 0,
-              "metagame_share": 0.0,
-              "constructed_points": 0,
-              "theoretical_rounds": 0,
-              "effective_theoretical_rounds": 0,
-              "average_points_per_effective_round": null,
-              "completed_or_officially_exempt_rounds": 0,
-              "completion_rate": null,
-              "played_match_participations": 0,
-              "source_match_count": 0,
-              "result_counts": {},
-              "drop_player_count": 0,
-              "drop_unplayed_rounds": 0,
-              "intentional_draw_opportunities": 0,
-              "bye_count": 0,
-              "top8_lock_player_count": 0,
-              "top8_lock_exemptions": 0,
-              "disqualified_player_count": 0,
-              "high_score": null,
-              "match_record": {
-                "all_matches": {
-                  "wins": 0,
-                  "losses": 0,
-                  "draws": 0,
-                  "matches": 0,
-                  "win_rate": null,
-                  "confidence_interval_95": null,
-                  "literal_record": {
-                    "wins": 0,
-                    "losses": 0,
-                    "draws": 0,
-                    "matches": 0,
-                    "win_rate": null,
-                    "win_rate_method": "wins_over_valid_matches",
-                    "confidence_interval_95": null
-                  }
-                },
-                "non_mirror": {
-                  "wins": 0,
-                  "losses": 0,
-                  "draws": 0,
-                  "matches": 0,
-                  "win_rate": null,
-                  "confidence_interval_95": null,
-                  "literal_record": {
-                    "wins": 0,
-                    "losses": 0,
-                    "draws": 0,
-                    "matches": 0,
-                    "win_rate": null,
-                    "win_rate_method": "wins_over_valid_matches",
-                    "confidence_interval_95": null
-                  }
-                },
-                "mirror_match_count": 0
-              }
-            }
-          ]
-        },
-        {
           "group_id": "archetype:golgari-deathtouch",
           "classification_status": "classified",
           "archetype_id": "golgari-deathtouch",
@@ -26126,6 +26759,85 @@
                 "confidence_interval_95": {
                   "lower": 0.096769,
                   "upper": 0.700012
+                }
+              }
+            },
+            "mirror_match_count": 0
+          },
+          "subtypes": []
+        },
+        {
+          "group_id": "archetype:golgari-demon",
+          "classification_status": "classified",
+          "archetype_id": "golgari-demon",
+          "archetype_name": "Golgari Demon",
+          "expandable": false,
+          "deck_count": 1,
+          "metagame_share": 0.001289,
+          "constructed_points": 0,
+          "theoretical_rounds": 9,
+          "effective_theoretical_rounds": 9,
+          "average_points_per_effective_round": 0.0,
+          "completed_or_officially_exempt_rounds": 4,
+          "completion_rate": 0.444444,
+          "played_match_participations": 4,
+          "source_match_count": 4,
+          "result_counts": {
+            "drop_unplayed": 5,
+            "played_loss": 4
+          },
+          "drop_player_count": 1,
+          "drop_unplayed_rounds": 5,
+          "intentional_draw_opportunities": 0,
+          "bye_count": 0,
+          "top8_lock_player_count": 0,
+          "top8_lock_exemptions": 0,
+          "disqualified_player_count": 0,
+          "high_score": null,
+          "match_record": {
+            "all_matches": {
+              "wins": 0,
+              "losses": 4,
+              "draws": 0,
+              "matches": 4,
+              "win_rate": 0.0,
+              "confidence_interval_95": {
+                "lower": 0.0,
+                "upper": 0.489891
+              },
+              "literal_record": {
+                "wins": 0,
+                "losses": 4,
+                "draws": 0,
+                "matches": 4,
+                "win_rate": 0.0,
+                "win_rate_method": "wins_over_valid_matches",
+                "confidence_interval_95": {
+                  "lower": 0.0,
+                  "upper": 0.4899
+                }
+              }
+            },
+            "non_mirror": {
+              "wins": 0,
+              "losses": 4,
+              "draws": 0,
+              "matches": 4,
+              "win_rate": 0.0,
+              "confidence_interval_95": {
+                "lower": 0.0,
+                "upper": 0.489891
+              },
+              "literal_record": {
+                "wins": 0,
+                "losses": 4,
+                "draws": 0,
+                "matches": 4,
+                "win_rate": 0.0,
+                "win_rate_method": "wins_over_valid_matches",
+                "confidence_interval_95": {
+                  "lower": 0.0,
+                  "upper": 0.4899
                 }
               }
             },
@@ -27091,7 +27803,7 @@
             {
               "group_id": "subtype:leyline-aggro/izzet",
               "subtype_id": "izzet",
-              "subtype_name": "Izzet",
+              "subtype_name": "Izzet Leyline Aggro",
               "display_name": "Izzet Leyline Aggro",
               "deck_count": 1,
               "metagame_share": 0.001289,
@@ -27169,7 +27881,7 @@
             {
               "group_id": "subtype:leyline-aggro/gruul",
               "subtype_id": "gruul",
-              "subtype_name": "Gruul",
+              "subtype_name": "Gruul Leyline Aggro",
               "display_name": "Gruul Leyline Aggro",
               "deck_count": 0,
               "metagame_share": 0.0,
@@ -27231,7 +27943,7 @@
             {
               "group_id": "subtype:leyline-aggro/boros",
               "subtype_id": "boros",
-              "subtype_name": "Boros",
+              "subtype_name": "Boros Leyline Aggro",
               "display_name": "Boros Leyline Aggro",
               "deck_count": 0,
               "metagame_share": 0.0,
@@ -27293,7 +28005,7 @@
             {
               "group_id": "subtype:leyline-aggro/rakdos",
               "subtype_id": "rakdos",
-              "subtype_name": "Rakdos",
+              "subtype_name": "Rakdos Leyline Aggro",
               "display_name": "Rakdos Leyline Aggro",
               "deck_count": 0,
               "metagame_share": 0.0,
@@ -27355,7 +28067,7 @@
             {
               "group_id": "subtype:leyline-aggro/mono-red",
               "subtype_id": "mono-red",
-              "subtype_name": "Mono-Red",
+              "subtype_name": "Mono-Red Leyline Aggro",
               "display_name": "Mono-Red Leyline Aggro",
               "deck_count": 0,
               "metagame_share": 0.0,
@@ -28764,86 +29476,6 @@
                 "confidence_interval_95": {
                   "lower": 0.082217,
                   "upper": 0.641071
-                }
-              }
-            },
-            "mirror_match_count": 0
-          },
-          "subtypes": []
-        },
-        {
-          "group_id": "archetype:sultai-demon",
-          "classification_status": "classified",
-          "archetype_id": "sultai-demon",
-          "archetype_name": "Sultai Demon",
-          "expandable": false,
-          "deck_count": 1,
-          "metagame_share": 0.001289,
-          "constructed_points": 6,
-          "theoretical_rounds": 9,
-          "effective_theoretical_rounds": 9,
-          "average_points_per_effective_round": 0.666667,
-          "completed_or_officially_exempt_rounds": 6,
-          "completion_rate": 0.666667,
-          "played_match_participations": 6,
-          "source_match_count": 6,
-          "result_counts": {
-            "drop_unplayed": 3,
-            "played_loss": 4,
-            "played_win": 2
-          },
-          "drop_player_count": 1,
-          "drop_unplayed_rounds": 3,
-          "intentional_draw_opportunities": 0,
-          "bye_count": 0,
-          "top8_lock_player_count": 0,
-          "top8_lock_exemptions": 0,
-          "disqualified_player_count": 0,
-          "high_score": null,
-          "match_record": {
-            "all_matches": {
-              "wins": 2,
-              "losses": 4,
-              "draws": 0,
-              "matches": 6,
-              "win_rate": 0.333333,
-              "confidence_interval_95": {
-                "lower": 0.096771,
-                "upper": 0.700007
-              },
-              "literal_record": {
-                "wins": 2,
-                "losses": 4,
-                "draws": 0,
-                "matches": 6,
-                "win_rate": 0.333333,
-                "win_rate_method": "wins_over_valid_matches",
-                "confidence_interval_95": {
-                  "lower": 0.096769,
-                  "upper": 0.700012
-                }
-              }
-            },
-            "non_mirror": {
-              "wins": 2,
-              "losses": 4,
-              "draws": 0,
-              "matches": 6,
-              "win_rate": 0.333333,
-              "confidence_interval_95": {
-                "lower": 0.096771,
-                "upper": 0.700007
-              },
-              "literal_record": {
-                "wins": 2,
-                "losses": 4,
-                "draws": 0,
-                "matches": 6,
-                "win_rate": 0.333333,
-                "win_rate_method": "wins_over_valid_matches",
-                "confidence_interval_95": {
-                  "lower": 0.096769,
-                  "upper": 0.700012
                 }
               }
             },

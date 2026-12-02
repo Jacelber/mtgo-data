@@ -690,6 +690,15 @@ def _scope_documents(
                 ),
                 "subtypes": children,
             }
+            partitions = list(children)
+            if parent.allow_parent_members:
+                row['direct_members'] = _group_metrics(
+                    participant_ids=participant_ids_by_leaf.get(parent_key, set()),
+                    scope_population=submitted_population, scope_opportunities=scope_opportunities,
+                    scope=scope, event_structure=event_structure, total_high_score=total_high_score,
+                    group_key=parent_key, identity_by_participant=leaves,
+                )
+                partitions.append(row['direct_members'])
             if children:
                 for field in (
                     "deck_count",
@@ -699,14 +708,14 @@ def _scope_documents(
                     "completed_or_officially_exempt_rounds",
                     "played_match_participations",
                 ):
-                    if row[field] != sum(child[field] for child in children):
+                    if row[field] != sum(child[field] for child in partitions):
                         raise MeleeStatisticsError(
                             f"{scope} {parent_id} subtype {field} does not conserve"
                         )
                 for field in ("wins", "losses", "draws", "matches"):
                     if row["match_record"]["all_matches"][field] != sum(
                         child["match_record"]["all_matches"][field]
-                        for child in children
+                        for child in partitions
                     ):
                         raise MeleeStatisticsError(
                             f"{scope} {parent_id} subtype all-match {field} "
@@ -714,7 +723,7 @@ def _scope_documents(
                         )
                 if row["high_score"] is not None and row["high_score"][
                     "count"
-                ] != sum(child["high_score"]["count"] for child in children):
+                ] != sum(child["high_score"]["count"] for child in partitions):
                     raise MeleeStatisticsError(
                         f"{scope} {parent_id} subtype high-score count "
                         "does not conserve"
