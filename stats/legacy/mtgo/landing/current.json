@@ -1,696 +1,55 @@
 {
+  "schema_version": "1.2.0",
+  "product": "mtgo-landing",
+  "format": "legacy",
+  "source": "mtgo",
+  "week": {
+    "id": "2026-W48",
+    "start": "2026-11-23",
+    "end": "2026-11-29"
+  },
+  "state": "ready",
+  "source_event_ids": [
+    "12858966",
+    "12859847",
+    "12859865",
+    "12859869",
+    "12859877",
+    "12859882"
+  ],
   "classifier": {
-    "digest": "a7e00b5f373b6d7e510845a585bd9cddd40cef424360024c8d4f335d86cee94f"
+    "digest": "327a4424c48e679e29c148f7107a34670c5dd40acc2369170a6d220ba4163d20"
   },
   "comparison": {
     "available": true,
     "unavailable_reason": null
   },
-  "data_files": {
-    "completeness": "weeks/2026-W47/completeness.json",
-    "environment_decks": "weeks/2026-W47/environment_decks.json",
-    "feature_decks": "weeks/2026-W47/feature_decks.json",
-    "range": "weeks/2026-W47/range.json"
+  "thresholds": {
+    "environment_share": 0.03,
+    "share_move_pp": 5.0,
+    "exit_reference_share": 0.05,
+    "build_shift": 20,
+    "build_reference_minimum": 8
   },
-  "environment": {
-    "other_classified": {
-      "current": {
-        "count": 50,
-        "denominator": 115,
-        "share": 0.4348
-      },
-      "current_top8": {
-        "count": 19,
-        "denominator": 48,
-        "share": 0.3958
-      },
-      "previous_four_weeks": {
-        "count": 252,
-        "denominator": 448,
-        "share": 0.5625
-      },
-      "previous_week": {
-        "count": 76,
-        "denominator": 112,
-        "share": 0.6786
-      }
-    },
-    "rows": [
-      {
-        "archetype_id": "dimir-tempo",
-        "current": {
-          "count": 20,
-          "denominator": 115,
-          "share": 0.1739
-        },
-        "current_top8": {
-          "count": 10,
-          "denominator": 48,
-          "share": 0.2083
-        },
-        "display_name": "Dimir Tempo",
-        "key_cards": [
-          {
-            "name": "Force of Will"
-          },
-          {
-            "name": "Orcish Bowmasters"
-          }
-        ],
-        "previous_four_weeks": {
-          "count": 62,
-          "denominator": 448,
-          "share": 0.1384
-        },
-        "previous_week": {
-          "count": 8,
-          "denominator": 112,
-          "share": 0.0714
-        }
-      },
-      {
-        "archetype_id": "sultai-doomsday",
-        "current": {
-          "count": 9,
-          "denominator": 115,
-          "share": 0.0783
-        },
-        "current_top8": {
-          "count": 3,
-          "denominator": 48,
-          "share": 0.0625
-        },
-        "display_name": "Doomsday",
-        "key_cards": [
-          {
-            "name": "Doomsday"
-          },
-          {
-            "name": "Thassa's Oracle"
-          }
-        ],
-        "previous_four_weeks": {
-          "count": 23,
-          "denominator": 448,
-          "share": 0.0513
-        },
-        "previous_week": {
-          "count": 7,
-          "denominator": 112,
-          "share": 0.0625
-        }
-      },
-      {
-        "archetype_id": "grixis-reanimator",
-        "current": {
-          "count": 8,
-          "denominator": 115,
-          "share": 0.0696
-        },
-        "current_top8": {
-          "count": 5,
-          "denominator": 48,
-          "share": 0.1042
-        },
-        "display_name": "Grixis Reanimator",
-        "key_cards": [
-          {
-            "name": "Reanimate"
-          },
-          {
-            "name": "Faithless Looting"
-          }
-        ],
-        "previous_four_weeks": {
-          "count": 17,
-          "denominator": 448,
-          "share": 0.0379
-        },
-        "previous_week": {
-          "count": 4,
-          "denominator": 112,
-          "share": 0.0357
-        }
-      },
-      {
-        "archetype_id": "sneak-and-show",
-        "current": {
-          "count": 7,
-          "denominator": 115,
-          "share": 0.0609
-        },
-        "current_top8": {
-          "count": 3,
-          "denominator": 48,
-          "share": 0.0625
-        },
-        "display_name": "Sneak and Show",
-        "key_cards": [
-          {
-            "name": "Sneak Attack"
-          },
-          {
-            "name": "Show and Tell"
-          }
-        ],
-        "previous_four_weeks": {
-          "count": 28,
-          "denominator": 448,
-          "share": 0.0625
-        },
-        "previous_week": {
-          "count": 2,
-          "denominator": 112,
-          "share": 0.0179
-        }
-      },
-      {
-        "archetype_id": "lands",
-        "current": {
-          "count": 6,
-          "denominator": 115,
-          "share": 0.0522
-        },
-        "current_top8": {
-          "count": 1,
-          "denominator": 48,
-          "share": 0.0208
-        },
-        "display_name": "Lands",
-        "key_cards": [
-          {
-            "name": "Mox Diamond"
-          },
-          {
-            "name": "Life from the Loam"
-          }
-        ],
-        "previous_four_weeks": {
-          "count": 22,
-          "denominator": 448,
-          "share": 0.0491
-        },
-        "previous_week": {
-          "count": 7,
-          "denominator": 112,
-          "share": 0.0625
-        }
-      },
-      {
-        "archetype_id": "mystic-forge-combo",
-        "current": {
-          "count": 6,
-          "denominator": 115,
-          "share": 0.0522
-        },
-        "current_top8": {
-          "count": 3,
-          "denominator": 48,
-          "share": 0.0625
-        },
-        "display_name": "Mystic Forge Combo",
-        "key_cards": [
-          {
-            "name": "Mystic Forge"
-          },
-          {
-            "name": "Karn, the Great Creator"
-          }
-        ],
-        "previous_four_weeks": {
-          "count": 14,
-          "denominator": 448,
-          "share": 0.0312
-        },
-        "previous_week": {
-          "count": 1,
-          "denominator": 112,
-          "share": 0.0089
-        }
-      },
-      {
-        "archetype_id": "elves",
-        "current": {
-          "count": 5,
-          "denominator": 115,
-          "share": 0.0435
-        },
-        "current_top8": {
-          "count": 2,
-          "denominator": 48,
-          "share": 0.0417
-        },
-        "display_name": "Elves",
-        "key_cards": [
-          {
-            "name": "Gaea's Cradle"
-          },
-          {
-            "name": "Allosaurus Shepherd"
-          }
-        ],
-        "previous_four_weeks": {
-          "count": 9,
-          "denominator": 448,
-          "share": 0.0201
-        },
-        "previous_week": {
-          "count": 2,
-          "denominator": 112,
-          "share": 0.0179
-        }
-      },
-      {
-        "archetype_id": "multicolor-beanstalk-control",
-        "current": {
-          "count": 4,
-          "denominator": 115,
-          "share": 0.0348
-        },
-        "current_top8": {
-          "count": 2,
-          "denominator": 48,
-          "share": 0.0417
-        },
-        "display_name": "Multi-Color Beanstalk Control",
-        "key_cards": [
-          {
-            "name": "Up the Beanstalk"
-          },
-          {
-            "name": "Leyline Binding"
-          }
-        ],
-        "previous_four_weeks": {
-          "count": 21,
-          "denominator": 448,
-          "share": 0.0469
-        },
-        "previous_week": {
-          "count": 5,
-          "denominator": 112,
-          "share": 0.0446
-        }
-      }
-    ],
-    "threshold": 0.03,
-    "unknown": {
-      "current": {
-        "count": 0,
-        "denominator": 115,
-        "share": 0.0
-      },
-      "current_top8": {
-        "count": 0,
-        "denominator": 48,
-        "share": 0.0
-      },
-      "previous_four_weeks": {
-        "count": 0,
-        "denominator": 448,
-        "share": 0.0
-      },
-      "previous_week": {
-        "count": 0,
-        "denominator": 112,
-        "share": 0.0
-      }
-    }
-  },
-  "features": {
-    "items": [
-      {
-        "archetype_id": "teg",
-        "category": "new_technology",
-        "deck": {
-          "deck_fingerprint_sha256": "e1b980c3cdbeeea92367e919766b1e5769c3cdac8e36e4bbcd161466ba2c57b2",
-          "deck_id": "5563ff007c4114d5946a",
-          "event_id": "12858913",
-          "final_rank": 5,
-          "main_deck": [
-            {
-              "name": "Ancient Tomb",
-              "qty": 3
-            },
-            {
-              "name": "Anthropological Mission",
-              "qty": 4
-            },
-            {
-              "name": "Artist's Talent",
-              "qty": 3
-            },
-            {
-              "name": "Burning Wish",
-              "qty": 4
-            },
-            {
-              "name": "Chrome Mox",
-              "qty": 3
-            },
-            {
-              "name": "Echo of Eons",
-              "qty": 3
-            },
-            {
-              "name": "Gamble",
-              "qty": 4
-            },
-            {
-              "name": "Hexing Squelcher",
-              "qty": 4
-            },
-            {
-              "name": "Lion's Eye Diamond",
-              "qty": 4
-            },
-            {
-              "name": "Lotus Petal",
-              "qty": 4
-            },
-            {
-              "name": "Mishra's Bauble",
-              "qty": 4
-            },
-            {
-              "name": "Mox Opal",
-              "qty": 4
-            },
-            {
-              "name": "Rite of Flame",
-              "qty": 3
-            },
-            {
-              "name": "Scalding Tarn",
-              "qty": 2
-            },
-            {
-              "name": "Taiga",
-              "qty": 1
-            },
-            {
-              "name": "Tropical Island",
-              "qty": 1
-            },
-            {
-              "name": "Urza's Bauble",
-              "qty": 2
-            },
-            {
-              "name": "Veil of Summer",
-              "qty": 2
-            },
-            {
-              "name": "Volcanic Island",
-              "qty": 3
-            },
-            {
-              "name": "Wooded Foothills",
-              "qty": 2
-            }
-          ],
-          "player": "ZeeSeeKay",
-          "player_count": 302,
-          "side_deck": [
-            {
-              "name": "Aetherflux Reservoir",
-              "qty": 1
-            },
-            {
-              "name": "Boomerang Basics",
-              "qty": 4
-            },
-            {
-              "name": "Boseiju, Who Endures",
-              "qty": 2
-            },
-            {
-              "name": "Echo of Eons",
-              "qty": 1
-            },
-            {
-              "name": "Echoing Truth",
-              "qty": 1
-            },
-            {
-              "name": "Empty the Warrens",
-              "qty": 1
-            },
-            {
-              "name": "Peer into the Abyss",
-              "qty": 1
-            },
-            {
-              "name": "Reverent Silence",
-              "qty": 1
-            },
-            {
-              "name": "Tendrils of Agony",
-              "qty": 1
-            },
-            {
-              "name": "Veil of Summer",
-              "qty": 1
-            },
-            {
-              "name": "Wish",
-              "qty": 1
-            }
-          ],
-          "starttime": "2026-11-22 16:00:00.0"
-        },
-        "destination_id": "deck:5563ff007c4114d5946a",
-        "display_name": "The Epic Gamble (TEG)",
-        "featured_cards": [
-          {
-            "name": "Anthropological Mission"
-          },
-          {
-            "name": "Lion's Eye Diamond"
-          },
-          {
-            "name": "Burning Wish"
-          },
-          {
-            "name": "Gamble"
-          }
-        ],
-        "headline": {
-          "en": "The Epic Gamble (TEG)",
-          "zh": "TEG"
-        },
-        "order": 1,
-        "positioning": {
-          "en": "A full playset of Anthropological Mission gives TEG another engine.",
-          "zh": "满编人类学任务，为TEG补充引擎。"
-        },
-        "subtype_id": null,
-        "supporting_facts": [
-          {
-            "type": "new_card",
-            "values": {
-              "cards": [
-                "Anthropological Mission"
-              ],
-              "set_code": "TRK"
-            }
-          }
-        ]
-      },
-      {
-        "archetype_id": "mystic-forge-combo",
-        "category": "new_technology",
-        "deck": {
-          "deck_fingerprint_sha256": "ac81937cbe8bd99fdd91cf015257ffc8f082c0e6bb89338ad0da5bb733dd8cf5",
-          "deck_id": "6b430439664f765b3430",
-          "event_id": "12858913",
-          "final_rank": 6,
-          "main_deck": [
-            {
-              "name": "Ancient Tomb",
-              "qty": 4
-            },
-            {
-              "name": "Glaring Fleshraker",
-              "qty": 4
-            },
-            {
-              "name": "Grim Monolith",
-              "qty": 4
-            },
-            {
-              "name": "Karn, the Great Creator",
-              "qty": 4
-            },
-            {
-              "name": "Kozilek's Command",
-              "qty": 4
-            },
-            {
-              "name": "Lotus Petal",
-              "qty": 4
-            },
-            {
-              "name": "Manifold Key",
-              "qty": 4
-            },
-            {
-              "name": "Mishra's Research Desk",
-              "qty": 1
-            },
-            {
-              "name": "Mox Opal",
-              "qty": 1
-            },
-            {
-              "name": "Mystic Forge",
-              "qty": 1
-            },
-            {
-              "name": "Pithing Needle",
-              "qty": 1
-            },
-            {
-              "name": "Planar Nexus",
-              "qty": 4
-            },
-            {
-              "name": "Portable Hole",
-              "qty": 1
-            },
-            {
-              "name": "Tezzeret, Cruel Captain",
-              "qty": 3
-            },
-            {
-              "name": "The One Ring",
-              "qty": 4
-            },
-            {
-              "name": "Ugin, Eye of the Storms",
-              "qty": 2
-            },
-            {
-              "name": "Urza's Saga",
-              "qty": 4
-            },
-            {
-              "name": "Urza's Tower",
-              "qty": 4
-            },
-            {
-              "name": "Urza's Workshop",
-              "qty": 4
-            },
-            {
-              "name": "Voltaic Key",
-              "qty": 1
-            },
-            {
-              "name": "Walking Ballista",
-              "qty": 1
-            }
-          ],
-          "player": "cthulhudude23",
-          "player_count": 302,
-          "side_deck": [
-            {
-              "name": "Crystalline Entity",
-              "qty": 1
-            },
-            {
-              "name": "Disruptor Flute",
-              "qty": 2
-            },
-            {
-              "name": "Ensnaring Bridge",
-              "qty": 1
-            },
-            {
-              "name": "Leyline of the Void",
-              "qty": 3
-            },
-            {
-              "name": "Liquimetal Coating",
-              "qty": 1
-            },
-            {
-              "name": "Mycosynth Lattice",
-              "qty": 1
-            },
-            {
-              "name": "Mystic Forge",
-              "qty": 1
-            },
-            {
-              "name": "Paradox Engine",
-              "qty": 1
-            },
-            {
-              "name": "Perilous Snare",
-              "qty": 1
-            },
-            {
-              "name": "Portable Hole",
-              "qty": 1
-            },
-            {
-              "name": "Tormod's Crypt",
-              "qty": 1
-            },
-            {
-              "name": "Trinisphere",
-              "qty": 1
-            }
-          ],
-          "starttime": "2026-11-22 16:00:00.0"
-        },
-        "destination_id": "deck:6b430439664f765b3430",
-        "display_name": "Colorless Mystic Forge Combo",
-        "featured_cards": [
-          {
-            "name": "Crystalline Entity"
-          },
-          {
-            "name": "Karn, the Great Creator"
-          },
-          {
-            "name": "Grim Monolith"
-          },
-          {
-            "name": "The One Ring"
-          }
-        ],
-        "headline": {
-          "en": "Colorless Mystic Forge Combo",
-          "zh": "无色熔炉组合技"
-        },
-        "order": 2,
-        "positioning": {
-          "en": "Crystalline Entity joins the sideboard as a Karn toolbox target.",
-          "zh": "备牌晶体实体作为卡恩工具箱组件。"
-        },
-        "subtype_id": "colorless",
-        "supporting_facts": [
-          {
-            "type": "new_card",
-            "values": {
-              "cards": [
-                "Crystalline Entity"
-              ],
-              "set_code": "TRK"
-            }
-          }
-        ]
-      }
-    ],
-    "week": "2026-W47"
-  },
-  "format": "legacy",
   "populations": {
     "current": {
-      "end": "2026-11-22",
+      "start": "2026-11-23",
+      "end": "2026-11-29",
+      "event_ids": [
+        "12858966",
+        "12859847",
+        "12859865",
+        "12859869",
+        "12859877",
+        "12859882"
+      ],
       "event_count": 6,
+      "high_score_count": 101,
+      "top8_count": 48
+    },
+    "previous_week": {
+      "start": "2026-11-16",
+      "end": "2026-11-22",
       "event_ids": [
         "12858136",
         "12858913",
@@ -699,21 +58,14 @@
         "12858944",
         "12858949"
       ],
+      "event_count": 6,
       "high_score_count": 115,
-      "start": "2026-11-16",
       "top8_count": 48
     },
     "previous_four_weeks": {
-      "end": "2026-11-15",
-      "event_count": 25,
+      "start": "2026-10-26",
+      "end": "2026-11-22",
       "event_ids": [
-        "12856624",
-        "12856952",
-        "12856954",
-        "12856972",
-        "12856976",
-        "12856986",
-        "12856991",
         "12857009",
         "12857370",
         "12857388",
@@ -731,132 +83,608 @@
         "12858102",
         "12858106",
         "12858114",
-        "12858119"
+        "12858119",
+        "12858136",
+        "12858913",
+        "12858932",
+        "12858936",
+        "12858944",
+        "12858949"
       ],
-      "high_score_count": 448,
-      "start": "2026-10-19",
-      "top8_count": 200
-    },
-    "previous_week": {
-      "end": "2026-11-15",
-      "event_count": 6,
-      "event_ids": [
-        "12857715",
-        "12858084",
-        "12858102",
-        "12858106",
-        "12858114",
-        "12858119"
-      ],
-      "high_score_count": 112,
-      "start": "2026-11-09",
-      "top8_count": 48
+      "event_count": 24,
+      "high_score_count": 432,
+      "top8_count": 192
     }
   },
-  "product": "mtgo-landing",
-  "review_binding": {
-    "classifier_digest": "a7e00b5f373b6d7e510845a585bd9cddd40cef424360024c8d4f335d86cee94f",
-    "machine_fact_digest": "33a9948d6fff7beb0fe8e911befba39d3d500e1b3654af76d622bef47d1e2761",
-    "pickup_document_digest": "d6c69b7f44ed33f2ffa6874099dcd0c6c719829ce0b27cb471a516cf992b3923",
-    "source_event_ids": [
-      "12858136",
-      "12858913",
-      "12858932",
-      "12858936",
-      "12858944",
-      "12858949"
-    ],
-    "summary_fact_digest": "3f128d7426eb45b499573fa6758f97d1ffc3e4e5644a03ba88d94ddd521d666c",
-    "visual_metadata_digest": "1877a4dff8110792067d1bb73ef25e408d3aac8779bd89d7f06763bf3fdf65da"
-  },
-  "schema_version": "1.2.0",
-  "source": "mtgo",
-  "source_event_ids": [
-    "12858136",
-    "12858913",
-    "12858932",
-    "12858936",
-    "12858944",
-    "12858949"
-  ],
-  "state": "ready",
-  "thresholds": {
-    "build_reference_minimum": 8,
-    "build_shift": 20,
-    "environment_share": 0.03,
-    "exit_reference_share": 0.05,
-    "share_move_pp": 5.0
-  },
-  "week": {
-    "end": "2026-11-22",
-    "id": "2026-W47",
-    "start": "2026-11-16"
-  },
-  "weekly_summary": {
-    "items": [
+  "environment": {
+    "threshold": 0.03,
+    "rows": [
       {
-        "deck_links": [],
-        "order": 1,
-        "text": {
-          "en": "Dimir Hogaak returned to the top this week as the only archetype to account for more than 10% of high-scoring decklists. Meanwhile, traditional Azorius Tempo took down the 302-player Showcase Challenge.",
-          "zh": "本周蓝黑霍佳葛重回榜首，也是唯一一套高分占比超过10%的套牌。一场302人的Showcase挑战赛最终由传统蓝白节奏席卷。"
+        "archetype_id": "dimir-tempo",
+        "display_name": "Dimir Tempo",
+        "key_cards": [
+          {
+            "name": "Force of Will"
+          },
+          {
+            "name": "Orcish Bowmasters"
+          }
+        ],
+        "current": {
+          "count": 20,
+          "denominator": 101,
+          "share": 0.198
+        },
+        "previous_week": {
+          "count": 20,
+          "denominator": 115,
+          "share": 0.1739
+        },
+        "previous_four_weeks": {
+          "count": 58,
+          "denominator": 432,
+          "share": 0.1343
+        },
+        "current_top8": {
+          "count": 10,
+          "denominator": 48,
+          "share": 0.2083
         }
       },
       {
-        "deck_links": [
+        "archetype_id": "eldrazi",
+        "display_name": "Eldrazi",
+        "key_cards": [
           {
-            "deck": {
-              "archetype_id": "teg",
-              "deck_fingerprint_sha256": "e1b980c3cdbeeea92367e919766b1e5769c3cdac8e36e4bbcd161466ba2c57b2",
-              "deck_id": "5563ff007c4114d5946a",
-              "display_name": "The Epic Gamble (TEG)",
-              "event_id": "12858913",
-              "final_rank": 5,
-              "player": "ZeeSeeKay",
-              "starttime": "2026-11-22 16:00:00.0"
-            },
-            "label": {
-              "en": "The Epic Gamble (TEG) · ZeeSeeKay · Rank 5",
-              "zh": "TEG · ZeeSeeKay · 第5名"
-            },
-            "order": 1,
-            "token": "deck:5563ff007c4114d5946a"
+            "name": "Eye of Ugin"
+          },
+          {
+            "name": "Eldrazi Linebreaker"
           }
         ],
-        "order": 2,
-        "text": {
-          "en": "[[card:Anthropological Mission|Anthropological Mission]] has found its way into Legacy too. A TEG list with a full playset reached the Top 8 at that 300-player Showcase (deck:5563ff007c4114d5946a), effectively giving the deck another engine.",
-          "zh": "人类学任务也来到了薪传，满编任务的TEG在这场300人SC中拿下八强（deck:5563ff007c4114d5946a）。算是直接给这牌补了一个引擎。"
+        "current": {
+          "count": 6,
+          "denominator": 101,
+          "share": 0.0594
+        },
+        "previous_week": {
+          "count": 3,
+          "denominator": 115,
+          "share": 0.0261
+        },
+        "previous_four_weeks": {
+          "count": 23,
+          "denominator": 432,
+          "share": 0.0532
+        },
+        "current_top8": {
+          "count": 1,
+          "denominator": 48,
+          "share": 0.0208
         }
       },
       {
-        "deck_links": [
+        "archetype_id": "grixis-reanimator",
+        "display_name": "Grixis Reanimator",
+        "key_cards": [
           {
-            "deck": {
-              "archetype_id": "mystic-forge-combo",
-              "deck_fingerprint_sha256": "ac81937cbe8bd99fdd91cf015257ffc8f082c0e6bb89338ad0da5bb733dd8cf5",
-              "deck_id": "6b430439664f765b3430",
-              "display_name": "Colorless Mystic Forge Combo",
-              "event_id": "12858913",
-              "final_rank": 6,
-              "player": "cthulhudude23",
-              "starttime": "2026-11-22 16:00:00.0"
-            },
-            "label": {
-              "en": "Colorless Mystic Forge Combo · cthulhudude23 · Rank 6",
-              "zh": "无色熔炉组合技 · cthulhudude23 · 第6名"
-            },
-            "order": 1,
-            "token": "deck:6b430439664f765b3430"
+            "name": "Reanimate"
+          },
+          {
+            "name": "Faithless Looting"
           }
         ],
-        "order": 3,
-        "text": {
-          "en": "Mystic Forge Combo also made the Top 8 at the Showcase with [[card:Crystalline Entity|Crystalline Entity]] in the sideboard as a Karn toolbox target (deck:6b430439664f765b3430).",
-          "zh": "还有一套熔炉组合技放了[[card:Crystalline Entity|晶体实体]]进备牌作为卡恩工具箱，也在SC拿下八强（deck:6b430439664f765b3430）。"
+        "current": {
+          "count": 6,
+          "denominator": 101,
+          "share": 0.0594
+        },
+        "previous_week": {
+          "count": 8,
+          "denominator": 115,
+          "share": 0.0696
+        },
+        "previous_four_weeks": {
+          "count": 23,
+          "denominator": 432,
+          "share": 0.0532
+        },
+        "current_top8": {
+          "count": 2,
+          "denominator": 48,
+          "share": 0.0417
+        }
+      },
+      {
+        "archetype_id": "azorius-tempo",
+        "display_name": "Azorius Tempo",
+        "key_cards": [
+          {
+            "name": "Phelia, Exuberant Shepherd"
+          },
+          {
+            "name": "Quantum Riddler"
+          }
+        ],
+        "current": {
+          "count": 5,
+          "denominator": 101,
+          "share": 0.0495
+        },
+        "previous_week": {
+          "count": 1,
+          "denominator": 115,
+          "share": 0.0087
+        },
+        "previous_four_weeks": {
+          "count": 5,
+          "denominator": 432,
+          "share": 0.0116
+        },
+        "current_top8": {
+          "count": 1,
+          "denominator": 48,
+          "share": 0.0208
+        }
+      },
+      {
+        "archetype_id": "mystic-forge-combo",
+        "display_name": "Mystic Forge Combo",
+        "key_cards": [
+          {
+            "name": "Mystic Forge"
+          },
+          {
+            "name": "Karn, the Great Creator"
+          }
+        ],
+        "current": {
+          "count": 5,
+          "denominator": 101,
+          "share": 0.0495
+        },
+        "previous_week": {
+          "count": 6,
+          "denominator": 115,
+          "share": 0.0522
+        },
+        "previous_four_weeks": {
+          "count": 11,
+          "denominator": 432,
+          "share": 0.0255
+        },
+        "current_top8": {
+          "count": 2,
+          "denominator": 48,
+          "share": 0.0417
+        }
+      },
+      {
+        "archetype_id": "sneak-and-show",
+        "display_name": "Sneak and Show",
+        "key_cards": [
+          {
+            "name": "Sneak Attack"
+          },
+          {
+            "name": "Show and Tell"
+          }
+        ],
+        "current": {
+          "count": 5,
+          "denominator": 101,
+          "share": 0.0495
+        },
+        "previous_week": {
+          "count": 7,
+          "denominator": 115,
+          "share": 0.0609
+        },
+        "previous_four_weeks": {
+          "count": 29,
+          "denominator": 432,
+          "share": 0.0671
+        },
+        "current_top8": {
+          "count": 3,
+          "denominator": 48,
+          "share": 0.0625
+        }
+      },
+      {
+        "archetype_id": "death-and-taxes-yorion-black-white",
+        "display_name": "Orzhov Death and Taxes",
+        "key_cards": [
+          {
+            "name": "Aether Vial"
+          },
+          {
+            "name": "Stoneforge Mystic"
+          }
+        ],
+        "current": {
+          "count": 4,
+          "denominator": 101,
+          "share": 0.0396
+        },
+        "previous_week": {
+          "count": 2,
+          "denominator": 115,
+          "share": 0.0174
+        },
+        "previous_four_weeks": {
+          "count": 10,
+          "denominator": 432,
+          "share": 0.0231
+        },
+        "current_top8": {
+          "count": 4,
+          "denominator": 48,
+          "share": 0.0833
+        }
+      },
+      {
+        "archetype_id": "izzet-tempo",
+        "display_name": "Izzet Tempo",
+        "key_cards": [
+          {
+            "name": "Dragon's Rage Channeler"
+          },
+          {
+            "name": "Force of Will"
+          }
+        ],
+        "current": {
+          "count": 4,
+          "denominator": 101,
+          "share": 0.0396
+        },
+        "previous_week": {
+          "count": 1,
+          "denominator": 115,
+          "share": 0.0087
+        },
+        "previous_four_weeks": {
+          "count": 10,
+          "denominator": 432,
+          "share": 0.0231
+        },
+        "current_top8": {
+          "count": 3,
+          "denominator": 48,
+          "share": 0.0625
+        }
+      },
+      {
+        "archetype_id": "multicolor-beanstalk-control",
+        "display_name": "Multi-Color Beanstalk Control",
+        "key_cards": [
+          {
+            "name": "Up the Beanstalk"
+          },
+          {
+            "name": "Leyline Binding"
+          }
+        ],
+        "current": {
+          "count": 4,
+          "denominator": 101,
+          "share": 0.0396
+        },
+        "previous_week": {
+          "count": 4,
+          "denominator": 115,
+          "share": 0.0348
+        },
+        "previous_four_weeks": {
+          "count": 21,
+          "denominator": 432,
+          "share": 0.0486
+        },
+        "current_top8": {
+          "count": 3,
+          "denominator": 48,
+          "share": 0.0625
         }
       }
     ],
-    "week": "2026-W47"
+    "other_classified": {
+      "current": {
+        "count": 42,
+        "denominator": 101,
+        "share": 0.4158
+      },
+      "previous_week": {
+        "count": 63,
+        "denominator": 115,
+        "share": 0.5478
+      },
+      "previous_four_weeks": {
+        "count": 242,
+        "denominator": 432,
+        "share": 0.5602
+      },
+      "current_top8": {
+        "count": 19,
+        "denominator": 48,
+        "share": 0.3958
+      }
+    },
+    "unknown": {
+      "current": {
+        "count": 0,
+        "denominator": 101,
+        "share": 0.0
+      },
+      "previous_week": {
+        "count": 0,
+        "denominator": 115,
+        "share": 0.0
+      },
+      "previous_four_weeks": {
+        "count": 0,
+        "denominator": 432,
+        "share": 0.0
+      },
+      "current_top8": {
+        "count": 0,
+        "denominator": 48,
+        "share": 0.0
+      }
+    }
+  },
+  "weekly_summary": {
+    "week": "2026-W48",
+    "items": [
+      {
+        "order": 1,
+        "text": {
+          "zh": "本周禁牌公告中薪传没有有调整，但提到一定程度上在关注霍佳葛套牌。这次亚洲EW中的霍佳葛表现非常突出，原始八强有四套霍佳葛，并最终席卷，胜率高达56.9%（其他EW详细数据可以在实体大赛tab中查看）。MO上也依旧是表现最好的套牌。之前一段时间MO薪传环境一度呈现出了前无古人的开放程度，不过霍佳葛确实在近几周极其强势。如果这个状态一直持续，估计官方会开始考虑动刀。",
+          "en": "Legacy had no changes this week, though the announcement mentioned that Wizards is keeping an eye on Hogaak. Hogaak had a standout showing at Eternal Weekend Asia: it took four spots in the original Top 8, won the event, and posted a 56.9% win rate. See the tabletop events tab for more EW data. Hogaak remains the best-performing deck on MTGO as well. The online format had been remarkably open for a while, but Hogaak has been especially strong over the last few weeks. If that continues, Wizards may consider taking action."
+        },
+        "deck_links": []
+      },
+      {
+        "order": 2,
+        "text": {
+          "zh": "上面我使用了“原始八强”这个措辞，是因为这场EW出了不少瓜，连续出现戏剧性的DQ。首先日本职业牌手细川侑也在首日被DQ，因为被发现用[[card:Stock Up|囤积物资]]从非法从备牌拿了[[card:Wrath of the Skies|天空之怒]]，而且据说不止一次使用这种伎俩。他本人宣布无限期停止参加实体赛事，注销了自己的X账号。而日本最大牌店晴屋（同时也是EW主办）也直接ban掉他，禁止其出入牌店，并[[card:Cancel|取消]]他现有的限制神名号。",
+          "en": "I said “original Top 8” because the event had a series of disqualifications. Japanese pro Yuya Hosokawa was disqualified on Day 1 after being found to have illegally taken [[card:Wrath of the Skies|Wrath of the Skies]] from his sideboard with [[card:Stock Up|Stock Up]]. He reportedly used the same trick more than once. He announced an indefinite break from in-person events and deleted his X account. Hareruya, Japan's largest card shop and the EW organizer, banned him from its stores and revoked his God of Limited title."
+        },
+        "deck_links": []
+      },
+      {
+        "order": 3,
+        "text": {
+          "zh": "而决赛进行中，裁判确认Brian Pallas在半决赛有作弊行为，直接DQ。看直播应该是洗牌出千做了对手的牌。决赛因此没有正常打完，另一方直接获得冠军，而其他牌手牌名自动上移。现有的Melee上最终排名反映的是DQ后的结果，其中只有前七名参加过八强淘汰赛，递补至第八名的牌手并未参加，不能将前八名直接当作实际八强。（当然DQ牌手打出来的成绩也并不能算是“实际八强”）",
+          "en": "While the final was in progress, the judges disqualified Brian Pallas after determining that he had cheated in the semifinal. The broadcast appeared to show him manipulating his opponent's deck while shuffling. The final ended early, the other finalist was awarded the title, and the other players moved up. The current Melee standings reflect the disqualifications. Only the top seven in those standings played in the elimination rounds. The player promoted to eighth did not, and the disqualified players' finishes do not count as official Top 8 results."
+        },
+        "deck_links": []
+      },
+      {
+        "order": 4,
+        "text": {
+          "zh": "新科技方面，MO上一套蓝白控满编人类学任务进入八强。查看牌表deck:ddf54404c4fe87570fd7。[[card:Brainstorm|脑力激荡]]、[[card:Ponder|沉思]]和廉价互动帮助任务启动，后续咒语持续补牌；[[card:Tamiyo, Inquisitive Student|好问学徒多美代]]、[[card:Murktide Regent|黯潮龙侯]]负责常规展开与进攻，主牌的一张[[card:Jace, Wielder of Mysteries|博奥杰斯]]还给大量过牌留了另一种[[card:Terminate|终结]]方式。",
+          "en": "For new tech on MTGO, Azorius Control made a Top 8 with four copies of [[card:Anthropological Mission|Anthropological Mission]]. See the decklistdeck:ddf54404c4fe87570fd7. Brainstorm, Ponder, and cheap interaction get the Mission going, and subsequent spells keep the cards flowing. [[card:Tamiyo, Inquisitive Student|Tamiyo, Inquisitive Student]] and [[card:Murktide Regent|Murktide Regent]] handle the deck's usual development and pressure, while a single [[card:Jace, Wielder of Mysteries|Jace, Wielder of Mysteries]] in the main deck gives all that card draw another way to win."
+        },
+        "deck_links": [
+          {
+            "order": 1,
+            "token": "deck:ddf54404c4fe87570fd7",
+            "label": {
+              "zh": "蓝白控 · albertosd87 · 第8名",
+              "en": "Azorius Control · albertosd87 · Rank 8"
+            },
+            "deck": {
+              "archetype_id": "azorius-control",
+              "display_name": "Azorius Control",
+              "event_id": "12859847",
+              "deck_id": "ddf54404c4fe87570fd7",
+              "deck_fingerprint_sha256": "6203dd33dd704263b638da192fefc9719ab8052a6ef12b72c576f06e2863cc98",
+              "player": "albertosd87",
+              "final_rank": 8,
+              "starttime": "2026-11-25 22:00:00.0"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "features": {
+    "week": "2026-W48",
+    "items": [
+      {
+        "category": "new_technology",
+        "order": 1,
+        "destination_id": "deck:ddf54404c4fe87570fd7",
+        "archetype_id": "azorius-control",
+        "subtype_id": "azorius",
+        "display_name": "Azorius Control",
+        "deck": {
+          "event_id": "12859847",
+          "deck_id": "ddf54404c4fe87570fd7",
+          "deck_fingerprint_sha256": "6203dd33dd704263b638da192fefc9719ab8052a6ef12b72c576f06e2863cc98",
+          "player": "albertosd87",
+          "final_rank": 8,
+          "player_count": 51,
+          "starttime": "2026-11-25 22:00:00.0",
+          "main_deck": [
+            {
+              "name": "Anthropological Mission",
+              "qty": 4
+            },
+            {
+              "name": "Brainstorm",
+              "qty": 4
+            },
+            {
+              "name": "Brazen Borrower",
+              "qty": 1
+            },
+            {
+              "name": "Erode",
+              "qty": 1
+            },
+            {
+              "name": "Flooded Strand",
+              "qty": 4
+            },
+            {
+              "name": "Flow State",
+              "qty": 2
+            },
+            {
+              "name": "Force of Negation",
+              "qty": 3
+            },
+            {
+              "name": "Force of Will",
+              "qty": 4
+            },
+            {
+              "name": "Island",
+              "qty": 2
+            },
+            {
+              "name": "Jace, Wielder of Mysteries",
+              "qty": 1
+            },
+            {
+              "name": "Karakas",
+              "qty": 1
+            },
+            {
+              "name": "Meticulous Archive",
+              "qty": 1
+            },
+            {
+              "name": "Murktide Regent",
+              "qty": 3
+            },
+            {
+              "name": "Plains",
+              "qty": 2
+            },
+            {
+              "name": "Ponder",
+              "qty": 4
+            },
+            {
+              "name": "Prismatic Ending",
+              "qty": 1
+            },
+            {
+              "name": "Scalding Tarn",
+              "qty": 3
+            },
+            {
+              "name": "Surgical Extraction",
+              "qty": 1
+            },
+            {
+              "name": "Swords to Plowshares",
+              "qty": 4
+            },
+            {
+              "name": "Tamiyo, Inquisitive Student",
+              "qty": 4
+            },
+            {
+              "name": "Tundra",
+              "qty": 4
+            },
+            {
+              "name": "Tune the Narrative",
+              "qty": 2
+            },
+            {
+              "name": "Wasteland",
+              "qty": 2
+            },
+            {
+              "name": "Wrath of the Skies",
+              "qty": 2
+            }
+          ],
+          "side_deck": [
+            {
+              "name": "Clarion Conqueror",
+              "qty": 2
+            },
+            {
+              "name": "Consign to Memory",
+              "qty": 2
+            },
+            {
+              "name": "Containment Priest",
+              "qty": 2
+            },
+            {
+              "name": "Hydroblast",
+              "qty": 2
+            },
+            {
+              "name": "Null Rod",
+              "qty": 1
+            },
+            {
+              "name": "Quantum Riddler",
+              "qty": 3
+            },
+            {
+              "name": "Rest in Peace",
+              "qty": 2
+            },
+            {
+              "name": "Surgical Extraction",
+              "qty": 1
+            }
+          ]
+        },
+        "headline": {
+          "en": "Azorius Control",
+          "zh": "蓝白控"
+        },
+        "positioning": {
+          "zh": "蓝白控满编人类学任务，并保留博奥杰斯的制胜路线。",
+          "en": "Azorius Control plays four Anthropological Mission and keeps Jace, Wielder of Mysteries as another way to win."
+        },
+        "featured_cards": [
+          {
+            "name": "Anthropological Mission"
+          },
+          {
+            "name": "Tamiyo, Inquisitive Student"
+          },
+          {
+            "name": "Murktide Regent"
+          },
+          {
+            "name": "Jace, Wielder of Mysteries"
+          }
+        ],
+        "supporting_facts": []
+      }
+    ]
+  },
+  "review_binding": {
+    "source_event_ids": [
+      "12858966",
+      "12859847",
+      "12859865",
+      "12859869",
+      "12859877",
+      "12859882"
+    ],
+    "classifier_digest": "327a4424c48e679e29c148f7107a34670c5dd40acc2369170a6d220ba4163d20",
+    "visual_metadata_digest": "61f0b5a0179b4fa0ea1b449e0f733ae95c3d2b32b551dc682d86f8733d012265",
+    "machine_fact_digest": "675ca59ca68052672c50d518b3947d9a818a2e9babb223a167238dbe9e6b6489",
+    "pickup_document_digest": "f8716a17028b4fad4ce6e67064657bb84997ff84581ec0d4288d5dba8746c4c4",
+    "summary_fact_digest": "bb54e4c9e0c42362276e56dd5ad4a35827da9968db9354eea612f0f55ade70b7"
+  },
+  "data_files": {
+    "range": "weeks/2026-W48/range.json",
+    "completeness": "weeks/2026-W48/completeness.json",
+    "environment_decks": "weeks/2026-W48/environment_decks.json",
+    "feature_decks": "weeks/2026-W48/feature_decks.json"
   }
 }

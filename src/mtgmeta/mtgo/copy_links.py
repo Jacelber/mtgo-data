@@ -7,15 +7,15 @@ TOKEN = re.compile(CARD_TOKEN.pattern + r"|deck:[0-9a-f]{20}")
 ASCII_WORD = re.compile(r"[A-Za-z0-9_]")
 
 
-def validate_card_tokens(value, catalog):
+def validate_card_tokens(value, catalog, card_aliases=None):
     """Reject manually authored card tokens that disagree with the canonical lookup."""
     if isinstance(value, dict):
         for item in value.values():
-            validate_card_tokens(item, catalog)
+            validate_card_tokens(item, catalog, card_aliases)
         return
     if isinstance(value, list):
         for item in value:
-            validate_card_tokens(item, catalog)
+            validate_card_tokens(item, catalog, card_aliases)
         return
     if not isinstance(value, str):
         return
@@ -24,21 +24,21 @@ def validate_card_tokens(value, catalog):
         entry = catalog.get(english)
         if not isinstance(entry, dict) or not entry.get('zh_name'):
             raise ValueError(f'Card token is absent from the canonical localization: {english}')
-        if displayed not in {english, entry['zh_name']}:
+        if displayed not in {english, entry['zh_name']} and (card_aliases or {}).get(displayed) != english:
             raise ValueError(
                 f'Card token name mismatch: {english} cannot be displayed as {displayed}; '
                 f"expected {entry['zh_name']}"
             )
 
 
-def link_card_names(text, catalog, confirmed_names=(), non_card_phrases=()):
+def link_card_names(text, catalog, confirmed_names=(), non_card_phrases=(), *, card_aliases=None):
     """Return internal tokens and ambiguous names; preserve existing tokens.
 
     Catalog is the shared bilingual card lookup, not a format whitelist.
     Single-word English names require explicit context to avoid words such as
     Consider or Island becoming links accidentally.
     """
-    validate_card_tokens(text, catalog)
+    validate_card_tokens(text, catalog, card_aliases)
     identities = defaultdict(set)
     for english, entry in catalog.items():
         identities[english].add(english)
@@ -82,7 +82,7 @@ def link_card_names(text, catalog, confirmed_names=(), non_card_phrases=()):
     return ''.join(output), sorted(ambiguous)
 
 
-def prepare_copy(items, catalog, feature_aliases, confirmed_names=(), non_card_phrases=()):
+def prepare_copy(items, catalog, feature_aliases, confirmed_names=(), non_card_phrases=(), *, card_aliases=None):
     """Prepare numbered bilingual items; aliases belong to one caller scope."""
     output, questions = [], []
     for item in items:
@@ -97,7 +97,9 @@ def prepare_copy(items, catalog, feature_aliases, confirmed_names=(), non_card_p
             text = re.sub(r'【(F[1-9][0-9]*)】', feature, text)
             # Repair the old skill's wrapper, not arbitrary prose punctuation.
             text = re.sub(r'\[(deck:[0-9a-f]{20})\]', r'\1', text)
-            texts[language], ambiguous = link_card_names(text, catalog, confirmed_names, non_card_phrases)
+            texts[language], ambiguous = link_card_names(
+                text, catalog, confirmed_names, non_card_phrases, card_aliases=card_aliases
+            )
             questions.extend({'order': item['order'], 'language': language, 'name': name} for name in ambiguous)
         output.append({**item, 'text': texts})
     return output, questions

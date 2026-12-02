@@ -102,7 +102,9 @@ def prepare_body_links(source, lookup, names):
             protected.extend([entry['chinese'], entry['english']])
     confirmed = {name for item in source['review']['features'].get('items', [])
                  for name in item.get('featured_cards', [])}
-    copy['items'], ambiguous = prepare_copy(copy['items'], lookup, {}, confirmed, protected)
+    copy['items'], ambiguous = prepare_copy(
+        copy['items'], lookup, {}, confirmed, protected, card_aliases=copy.get('card_aliases')
+    )
     unresolved = [item for item in ambiguous if re.search(r'[\u3400-\u9fff]', item['name'])]
     if unresolved:
         raise ValueError('Ambiguous body card names: ' + json.dumps(unresolved, ensure_ascii=False))
@@ -302,8 +304,21 @@ def prepare(root, source, base, output, facts=None, *, visuals=None, fetch_missi
     if page["week"]["id"] != week or page["classifier"]["digest"] != source["bindings"]["classifier_digest"]:
         raise ValueError("Base page must be the fixed week/classifier data result")
     original_page = read(base / page_path)
-    if facts and original_page["week"] == page["week"] and original_page.get("data_files"):
+    week_dependencies = []
+    if original_page["week"] == page["week"] and original_page.get("data_files"):
         page["data_files"] = deepcopy(original_page["data_files"])
+    else:
+        rolling = {
+            "range": "range_1w.json",
+            "completeness": "completeness/1w.json",
+            "environment_decks": "decks_1w.json",
+            "feature_decks": "decks_4w.json",
+        }
+        page["data_files"] = {key: f"weeks/{week}/{key}.json" for key in rolling}
+        week_dependencies = [
+            (page_path.parent.parent / path, page_path.parent / page["data_files"][key])
+            for key, path in rolling.items()
+        ]
     from mtgmeta.mtgo.landing_tabletop import deck_catalog
     decks = {item["token"]: item for item in deck_catalog(source)}
     material = editorial.materialize_review(source, editorial.load_name_catalog(root / editorial.DEFAULT_NAME_CATALOG),
@@ -351,6 +366,15 @@ def prepare(root, source, base, output, facts=None, *, visuals=None, fetch_missi
         index["weeks"].insert(0, {"week": week, "file": f"{week}.json", "start": source["week"]["start"],
                                 "end": source["week"]["end"], "feature_count": len(public_features)})
     changed = []
+    for rolling_path, pinned_path in week_dependencies:
+        dest = site / pinned_path
+        dest.parent.mkdir(parents=True, exist_ok=True)
+        if dest.is_file():
+            if dest.read_bytes() != (base / rolling_path).read_bytes():
+                raise ValueError(f"Fixed Landing dependency already differs: {pinned_path}")
+        else:
+            link_or_copy(base / rolling_path, dest)
+            changed.append(pinned_path.as_posix())
     if any(item["deck"].get("source") == "melee" for item in public_features):
         # A previously accepted base may predate tabletop Feature rendering.
         # Copy on write so its original renderer/preview remain unchanged.
