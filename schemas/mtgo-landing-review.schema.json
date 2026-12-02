@@ -210,6 +210,12 @@
               "type": "array",
               "items": {"type": "string", "minLength": 1}
             },
+            "card_aliases": {
+              "description": "Confirmed prose labels mapped to canonical card names for explicit card links.",
+              "type": "object",
+              "propertyNames": {"minLength": 1},
+              "additionalProperties": {"type": "string", "minLength": 1}
+            },
             "items": {"type": "array", "items": {"$ref": "#/$defs/copyItem"}}
           }
         },

@@ -144,8 +144,9 @@ def build_catalog(root, format_id, week, event_ids, *, classification_cache=None
         if selection_policy == POINTS_POLICY:
             record.update(points_boundary(event, public, format_id))
         for item in public["decks"]:
+            final_rank = item.get("final_rank")
             score = swiss_record(item.get("scopes", {}).get("all_constructed", {}).get("result_counts"))
-            if score is None:
+            if score is None or type(final_rank) is not int or final_rank < 1:
                 record["unresolved_record_count"] += 1
                 continue
             cls = item["classification"]
@@ -166,7 +167,7 @@ def build_catalog(root, format_id, week, event_ids, *, classification_cache=None
                 if points is None:
                     record["unresolved_record_count"] += 1
                     continue
-                top8 = type(item.get("final_rank")) is int and 1 <= item["final_rank"] <= 8
+                top8 = final_rank <= 8
                 if not top8 and (record["minimum_swiss_points"] is None
                         or points < record["minimum_swiss_points"]
                         or sum(score.values()) != record["swiss_rounds"]):
@@ -178,10 +179,10 @@ def build_catalog(root, format_id, week, event_ids, *, classification_cache=None
                      for zone, section in (("main_deck", "main"), ("side_deck", "sideboard"))}
             deck_id = digest(["melee", str(event_id), item["participant_id"]])[:20]
             result["decks"].append({"token": "deck:" + deck_id, "source": "melee",
-                "reference": f"melee:{event_id}:{item['final_rank']}",
+                "reference": f"melee:{event_id}:{final_rank}",
                 "event_id": str(event_id), "event_name": meta["name"], "deck_id": deck_id,
                 "deck_fingerprint_sha256": digest(zones), "date": meta["date"]["start"],
-                "starttime": meta["date"]["start"], "final_rank": item["final_rank"],
+                "starttime": meta["date"]["start"], "final_rank": final_rank,
                 "player_count": len(public["decks"]), "player": item["player_name"],
                 "parent_id": cls["archetype_id"], "subtype_id": cls["subtype_id"],
                 "display_name": cls["subtype_name"] or cls["archetype_name"],

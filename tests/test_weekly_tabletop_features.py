@@ -219,6 +219,7 @@ def test_points_cutoff_uses_lowest_qualifier_and_keeps_all_ties(tmp_path):
     add("below", {"played_win": 8, "played_loss": 2, "intentional_draw": 2})
     add("early", {"played_win": 9})
     add("zero-two", {"played_loss": 2})
+    add("unranked", {"played_win": 9, "played_loss": 3}, None)
     add("inconsistent", {"played_win": 9, "played_loss": 3})
     public["decks"][-1]["scopes"]["all_constructed"]["constructed_points"] = 50
     weekly_maintenance.write(path, public)
@@ -226,6 +227,7 @@ def test_points_cutoff_uses_lowest_qualifier_and_keeps_all_ties(tmp_path):
     event = result["events"][0]
     assert event["top8_min_swiss_points"] == 30
     assert event["minimum_swiss_points"] == 27
+    assert event["unresolved_record_count"] == 3
     expected = {"p1", "three-loss", "tie", "bye", "exempt", "performance-exempt"}
     assert {d["token"] for d in result["decks"]} == {
         "deck:" + landing_tabletop.digest(["melee", "123", pid])[:20] for pid in expected}

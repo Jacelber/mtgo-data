@@ -20,6 +20,16 @@ def test_manually_authored_card_tokens_must_match_canonical_localization():
         validate_card_tokens('[[card:Missing Card|不存在]]', CATALOG)
 
 
+def test_confirmed_alias_requires_the_correct_card_and_an_explicit_token():
+    items = [{'order': 1, 'text': {'zh': '再现，[[card:Dread Return|再现]]'}}]
+    aliases = {'再现': 'Dread Return'}
+    assert prepare_copy(items, CATALOG, {}, card_aliases=aliases) == (items, [])
+    with pytest.raises(ValueError, match='name mismatch'):
+        prepare_copy(items, CATALOG, {})
+    with pytest.raises(ValueError, match='name mismatch'):
+        validate_card_tokens('[[card:Consider|再现]]', CATALOG, aliases)
+
+
 def test_ambiguous_and_embedded_english_not_guessed():
     linked, questions = link_card_names('Consider; Dread Returns; 重名', {**CATALOG, 'A': {'zh_name':'重名'}, 'B': {'zh_name':'重名'}})
     assert linked == 'Consider; Dread Returns; 重名'
