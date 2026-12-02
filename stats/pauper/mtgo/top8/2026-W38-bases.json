@@ -1,10 +1,10 @@
 {
   "schema_version": "1.1.0",
-  "construction_digest": "97d738291458d1a38c0b99440a1fd4a8abada1678b8f8a2ef04013df66cbe69c",
+  "construction_digest": "96c0977ebcc3845e8db402545ec489203546b55ccfc9532c07f40da3acebf686",
   "document_type": "top8_comparison_bases",
   "source": "mtgo",
   "format": "pauper",
-  "classifier_digest": "8aeaedf5cb6117b100be467ea6dddf5792a626011a9112bd18d5d691ac8e58b6",
+  "classifier_digest": "05969c43916f1e8597914c0463b15846892b71d0bc97c2a39398ca0942124e1c",
   "week": {
     "start": "2026-09-14",
     "end": "2026-09-20"
@@ -748,12 +748,12 @@
         "recent_change_reason": null
       }
     },
-    "elves": {
-      "identity_id": "elves",
-      "display_name": "Elves",
+    "elves/mono-green": {
+      "identity_id": "elves/mono-green",
+      "display_name": "Mono-Green Elves",
       "base_status": "available",
       "average_deck": {
-        "sample_size": 31,
+        "sample_size": 30,
         "medoid": {
           "player": "PLads_Echanez",
           "event_id": "12853188",
@@ -854,7 +854,12 @@
         "core": [
           {
             "name": "Forest",
-            "mean_qty": 11.2,
+            "mean_qty": 11.4,
+            "rate": 1.0
+          },
+          {
+            "name": "Nyxborn Hydra",
+            "mean_qty": 4.0,
             "rate": 1.0
           },
           {
@@ -873,14 +878,14 @@
             "rate": 1.0
           },
           {
-            "name": "Nyxborn Hydra",
-            "mean_qty": 3.8,
-            "rate": 0.968
+            "name": "Avenging Hunter",
+            "mean_qty": 3.7,
+            "rate": 0.933
           },
           {
             "name": "Lead the Stampede",
             "mean_qty": 3.7,
-            "rate": 0.935
+            "rate": 0.933
           },
           {
             "name": "Timberwatch Elf",
@@ -890,77 +895,72 @@
           {
             "name": "Generous Ent",
             "mean_qty": 3.6,
-            "rate": 0.903
-          },
-          {
-            "name": "Avenging Hunter",
-            "mean_qty": 3.5,
-            "rate": 0.903
+            "rate": 0.9
           },
           {
             "name": "Masked Vandal",
-            "mean_qty": 3.5,
-            "rate": 0.871
+            "mean_qty": 3.6,
+            "rate": 0.9
           },
           {
             "name": "Llanowar Elves",
-            "mean_qty": 3.0,
-            "rate": 0.935
+            "mean_qty": 3.1,
+            "rate": 0.967
           },
           {
             "name": "Elvish Mystic",
-            "mean_qty": 2.5,
-            "rate": 0.871
+            "mean_qty": 2.6,
+            "rate": 0.9
           },
           {
             "name": "Fyndhorn Elves",
             "mean_qty": 2.5,
-            "rate": 0.903
+            "rate": 0.933
           },
           {
             "name": "Sagu Wildling",
             "mean_qty": 1.9,
-            "rate": 0.871
+            "rate": 0.9
           },
           {
             "name": "Gingerbread Cabin",
             "mean_qty": 0.9,
-            "rate": 0.903
+            "rate": 0.9
           }
         ],
         "flex": [
           {
             "name": "Land Grant",
-            "mean_qty": 1.3,
-            "rate": 0.613
+            "mean_qty": 1.2,
+            "rate": 0.6
           },
           {
             "name": "Birchlore Rangers",
-            "mean_qty": 0.5,
-            "rate": 0.129
-          },
-          {
-            "name": "Jaspera Sentinel",
-            "mean_qty": 0.5,
-            "rate": 0.129
+            "mean_qty": 0.4,
+            "rate": 0.1
           },
           {
             "name": "Elvish Vanguard",
             "mean_qty": 0.4,
-            "rate": 0.097
+            "rate": 0.1
+          },
+          {
+            "name": "Jaspera Sentinel",
+            "mean_qty": 0.4,
+            "rate": 0.1
           },
           {
             "name": "Wellwisher",
             "mean_qty": 0.4,
-            "rate": 0.226
+            "rate": 0.233
           },
           {
             "name": "Vines of Vastwood",
             "mean_qty": 0.3,
-            "rate": 0.065
+            "rate": 0.067
           }
         ],
-        "recent_change": 7,
+        "recent_change": 8,
         "recent_change_reason": null
       }
     },
@@ -1256,7 +1256,7 @@
     },
     "four-color-affinity": {
       "identity_id": "four-color-affinity",
-      "display_name": "Four-Color Affinity",
+      "display_name": "4-Color Affinity",
       "base_status": "unavailable",
       "average_deck": {
         "sample_size": 0,
@@ -4121,9 +4121,9 @@
         "recent_change_reason": null
       }
     },
-    "turbo-fog": {
-      "identity_id": "turbo-fog",
-      "display_name": "Turbo Fog",
+    "turbo-fog/simic": {
+      "identity_id": "turbo-fog/simic",
+      "display_name": "Simic Turbo Fog",
       "base_status": "unavailable",
       "average_deck": {
         "sample_size": 0,

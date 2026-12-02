@@ -1,10 +1,10 @@
 {
   "schema_version": "1.1.0",
-  "construction_digest": "97d738291458d1a38c0b99440a1fd4a8abada1678b8f8a2ef04013df66cbe69c",
+  "construction_digest": "96c0977ebcc3845e8db402545ec489203546b55ccfc9532c07f40da3acebf686",
   "document_type": "top8_week",
   "source": "mtgo",
   "format": "modern",
-  "classifier_digest": "67b04a908f822b6ec70f19d7c7428670536fa7801b45fffffa6404b6ccfd5c1b",
+  "classifier_digest": "a254e9139cb338d005be57d3c374b27b5b872d4ecd13c16485e365301f3fb29a",
   "week": {
     "start": "2026-07-27",
     "end": "2026-08-02"
@@ -2142,11 +2142,11 @@
           "rank": 2,
           "deck_status": "available",
           "identity": {
-            "identity_id": "boros-land-destruction",
+            "identity_id": "boros-land-destruction/boros",
             "parent_id": "boros-land-destruction",
-            "subtype_id": null,
+            "subtype_id": "boros",
             "display_name": "Boros Ponza",
-            "detail_id": "boros-land-destruction"
+            "detail_id": "boros-land-destruction/boros"
           },
           "exact_deck": {
             "player": "Kritik",
@@ -2270,18 +2270,18 @@
                 "qty": 1
               }
             ],
-            "deviation": 8,
+            "deviation": 7,
             "deviation_diff": {
               "fewer": [
                 {
                   "name": "Rest in Peace",
                   "deck_qty": 0,
-                  "typical_qty": 0.7
+                  "typical_qty": 0.8
                 },
                 {
                   "name": "Wrath of God",
                   "deck_qty": 0,
-                  "typical_qty": 0.5
+                  "typical_qty": 0.6
                 },
                 {
                   "name": "Valakut Awakening",
@@ -2304,41 +2304,41 @@
                   "typical_qty": 0.2
                 },
                 {
-                  "name": "Mountain",
-                  "deck_qty": 2,
-                  "typical_qty": 2.1
-                },
-                {
                   "name": "Plains",
                   "deck_qty": 4,
                   "typical_qty": 4.1
+                },
+                {
+                  "name": "Sacred Foundry",
+                  "deck_qty": 3,
+                  "typical_qty": 3.1
                 }
               ],
               "more": [
                 {
-                  "name": "Galvanic Discharge",
-                  "deck_qty": 4,
-                  "typical_qty": 3.3
-                },
-                {
                   "name": "Avengers Disassembled",
                   "deck_qty": 3,
-                  "typical_qty": 2.3
+                  "typical_qty": 2.4
                 },
                 {
-                  "name": "Path to Exile",
+                  "name": "Galvanic Discharge",
                   "deck_qty": 4,
                   "typical_qty": 3.4
                 },
                 {
-                  "name": "Cori Mountain Monastery",
+                  "name": "Path to Exile",
                   "deck_qty": 4,
-                  "typical_qty": 3.6
+                  "typical_qty": 3.5
                 },
                 {
                   "name": "Cleansing Wildfire",
                   "deck_qty": 4,
                   "typical_qty": 3.6
+                },
+                {
+                  "name": "Cori Mountain Monastery",
+                  "deck_qty": 4,
+                  "typical_qty": 3.7
                 },
                 {
                   "name": "Castle Ardenvale",
@@ -2351,7 +2351,7 @@
                   "typical_qty": 2.8
                 },
                 {
-                  "name": "Solitude",
+                  "name": "Demolition Field",
                   "deck_qty": 4,
                   "typical_qty": 3.9
                 }
@@ -2359,11 +2359,11 @@
             }
           },
           "comparison": {
-            "identity_id": "boros-land-destruction",
+            "identity_id": "boros-land-destruction/boros",
             "base_period": "4w",
             "base_period_end": "2026-08-02",
             "base_status": "available",
-            "average_deck_ref": "2026-W31-bases.json#identity/boros-land-destruction"
+            "average_deck_ref": "2026-W31-bases.json#identity/boros-land-destruction/boros"
           }
         },
         {
@@ -3956,7 +3956,7 @@
                 "qty": 2
               }
             ],
-            "deviation": 10,
+            "deviation": 11,
             "deviation_diff": {
               "fewer": [
                 {
@@ -3967,7 +3967,7 @@
                 {
                   "name": "Malevolent Rumble",
                   "deck_qty": 0,
-                  "typical_qty": 0.7
+                  "typical_qty": 0.8
                 },
                 {
                   "name": "Vizier of Remedies",
@@ -4014,7 +4014,12 @@
                 {
                   "name": "Misty Rainforest",
                   "deck_qty": 2,
-                  "typical_qty": 1.6
+                  "typical_qty": 1.5
+                },
+                {
+                  "name": "Fiend Artisan",
+                  "deck_qty": 1,
+                  "typical_qty": 0.7
                 },
                 {
                   "name": "Nurturing Peatland",
@@ -4025,11 +4030,6 @@
                   "name": "Dryad Arbor",
                   "deck_qty": 2,
                   "typical_qty": 1.7
-                },
-                {
-                  "name": "Fiend Artisan",
-                  "deck_qty": 1,
-                  "typical_qty": 0.7
                 },
                 {
                   "name": "Eternal Witness",
@@ -4684,23 +4684,18 @@
                 "qty": 3
               }
             ],
-            "deviation": 13,
+            "deviation": 15,
             "deviation_diff": {
               "fewer": [
                 {
                   "name": "Psychic Frog",
                   "deck_qty": 0,
-                  "typical_qty": 1.1
+                  "typical_qty": 1.2
                 },
                 {
                   "name": "Polluted Delta",
                   "deck_qty": 1,
-                  "typical_qty": 1.7
-                },
-                {
-                  "name": "March of Otherworldly Light",
-                  "deck_qty": 0,
-                  "typical_qty": 0.6
+                  "typical_qty": 1.8
                 },
                 {
                   "name": "Island",
@@ -4708,9 +4703,14 @@
                   "typical_qty": 0.5
                 },
                 {
-                  "name": "Orcish Bowmasters",
+                  "name": "March of Otherworldly Light",
                   "deck_qty": 0,
                   "typical_qty": 0.5
+                },
+                {
+                  "name": "Orcish Bowmasters",
+                  "deck_qty": 0,
+                  "typical_qty": 0.4
                 },
                 {
                   "name": "Consign to Memory",
@@ -4718,41 +4718,41 @@
                   "typical_qty": 0.4
                 },
                 {
-                  "name": "No More Lies",
+                  "name": "Wrath of the Skies",
                   "deck_qty": 0,
                   "typical_qty": 0.3
                 },
                 {
                   "name": "Prismatic Ending",
                   "deck_qty": 1,
-                  "typical_qty": 1.2
+                  "typical_qty": 1.3
                 }
               ],
               "more": [
                 {
                   "name": "Emperor of Bones",
                   "deck_qty": 3,
-                  "typical_qty": 2.1
+                  "typical_qty": 2.0
                 },
                 {
                   "name": "Witch Enchanter",
                   "deck_qty": 4,
-                  "typical_qty": 3.1
+                  "typical_qty": 3.0
                 },
                 {
                   "name": "Fatal Push",
                   "deck_qty": 4,
-                  "typical_qty": 3.1
+                  "typical_qty": 3.0
                 },
                 {
                   "name": "Flickerwisp",
                   "deck_qty": 3,
-                  "typical_qty": 2.2
+                  "typical_qty": 2.1
                 },
                 {
                   "name": "Overlord of the Balemurk",
                   "deck_qty": 4,
-                  "typical_qty": 3.5
+                  "typical_qty": 3.4
                 },
                 {
                   "name": "Teferi, Time Raveler",
@@ -4762,12 +4762,12 @@
                 {
                   "name": "Godless Shrine",
                   "deck_qty": 2,
-                  "typical_qty": 1.8
+                  "typical_qty": 1.7
                 },
                 {
-                  "name": "Plains",
-                  "deck_qty": 2,
-                  "typical_qty": 1.8
+                  "name": "Phelia, Exuberant Shepherd",
+                  "deck_qty": 4,
+                  "typical_qty": 3.8
                 }
               ]
             }
@@ -4896,13 +4896,13 @@
                 "qty": 2
               }
             ],
-            "deviation": 8,
+            "deviation": 7,
             "deviation_diff": {
               "fewer": [
                 {
                   "name": "Sacred Foundry",
                   "deck_qty": 2,
-                  "typical_qty": 2.9
+                  "typical_qty": 3.0
                 },
                 {
                   "name": "Mountain",
@@ -4912,17 +4912,12 @@
                 {
                   "name": "Wooded Foothills",
                   "deck_qty": 0,
-                  "typical_qty": 0.5
+                  "typical_qty": 0.4
                 },
                 {
                   "name": "Bloodstained Mire",
                   "deck_qty": 3,
-                  "typical_qty": 3.2
-                },
-                {
-                  "name": "Stomping Ground",
-                  "deck_qty": 0,
-                  "typical_qty": 0.2
+                  "typical_qty": 3.1
                 }
               ],
               "more": [
@@ -4939,17 +4934,12 @@
                 {
                   "name": "Scalding Tarn",
                   "deck_qty": 4,
-                  "typical_qty": 3.3
+                  "typical_qty": 3.6
                 },
                 {
-                  "name": "Lightning Bolt",
+                  "name": "Arid Mesa",
                   "deck_qty": 3,
-                  "typical_qty": 2.8
-                },
-                {
-                  "name": "Detective's Phoenix",
-                  "deck_qty": 4,
-                  "typical_qty": 4.0
+                  "typical_qty": 2.9
                 }
               ]
             }
@@ -5145,14 +5135,14 @@
                   "typical_qty": 0.9
                 },
                 {
-                  "name": "Flooded Strand",
-                  "deck_qty": 4,
-                  "typical_qty": 3.2
-                },
-                {
                   "name": "Boromir, Warden of the Tower",
                   "deck_qty": 1,
                   "typical_qty": 0.2
+                },
+                {
+                  "name": "Flooded Strand",
+                  "deck_qty": 4,
+                  "typical_qty": 3.2
                 },
                 {
                   "name": "Voice of Victory",
@@ -5177,7 +5167,7 @@
                 {
                   "name": "Blood Moon",
                   "deck_qty": 1,
-                  "typical_qty": 0.8
+                  "typical_qty": 0.7
                 }
               ]
             }
@@ -5665,7 +5655,7 @@
                 {
                   "name": "Blood Moon",
                   "deck_qty": 1,
-                  "typical_qty": 0.8
+                  "typical_qty": 0.7
                 },
                 {
                   "name": "Ragavan, Nimble Pilferer",
@@ -6045,7 +6035,7 @@
                 {
                   "name": "Blood Moon",
                   "deck_qty": 0,
-                  "typical_qty": 0.8
+                  "typical_qty": 0.7
                 },
                 {
                   "name": "The Legend of Roku",
@@ -7054,46 +7044,46 @@
                 "qty": 1
               }
             ],
-            "deviation": 38,
+            "deviation": 37,
             "deviation_diff": {
               "fewer": [
                 {
                   "name": "Brainsurge",
                   "deck_qty": 0,
-                  "typical_qty": 2.3
+                  "typical_qty": 2.5
                 },
                 {
                   "name": "Polluted Delta",
                   "deck_qty": 0,
-                  "typical_qty": 1.7
+                  "typical_qty": 1.5
                 },
                 {
                   "name": "Scalding Tarn",
                   "deck_qty": 0,
-                  "typical_qty": 1.4
-                },
-                {
-                  "name": "Tune the Narrative",
-                  "deck_qty": 0,
-                  "typical_qty": 1.2
+                  "typical_qty": 1.5
                 },
                 {
                   "name": "Logic Knot",
                   "deck_qty": 0,
-                  "typical_qty": 1.1
+                  "typical_qty": 1.2
                 },
                 {
                   "name": "Consign to Memory",
                   "deck_qty": 0,
-                  "typical_qty": 0.9
+                  "typical_qty": 1.0
+                },
+                {
+                  "name": "Tune the Narrative",
+                  "deck_qty": 0,
+                  "typical_qty": 1.0
                 },
                 {
                   "name": "Wan Shi Tong, Librarian",
                   "deck_qty": 0,
-                  "typical_qty": 0.9
+                  "typical_qty": 1.0
                 },
                 {
-                  "name": "Undercity Sewers",
+                  "name": "Snapcaster Mage",
                   "deck_qty": 0,
                   "typical_qty": 0.8
                 }
@@ -7102,12 +7092,12 @@
                 {
                   "name": "Narset, Parter of Veils",
                   "deck_qty": 4,
-                  "typical_qty": 0.7
+                  "typical_qty": 0.8
                 },
                 {
                   "name": "Field of Ruin",
                   "deck_qty": 4,
-                  "typical_qty": 1.9
+                  "typical_qty": 2.1
                 },
                 {
                   "name": "Day's Undoing",
@@ -7127,7 +7117,7 @@
                 {
                   "name": "Teferi, Time Raveler",
                   "deck_qty": 3,
-                  "typical_qty": 1.7
+                  "typical_qty": 1.9
                 },
                 {
                   "name": "Geier Reach Sanitarium",
@@ -8174,7 +8164,7 @@
                 "qty": 2
               }
             ],
-            "deviation": 10,
+            "deviation": 11,
             "deviation_diff": {
               "fewer": [
                 {
@@ -8185,7 +8175,7 @@
                 {
                   "name": "Malevolent Rumble",
                   "deck_qty": 0,
-                  "typical_qty": 0.7
+                  "typical_qty": 0.8
                 },
                 {
                   "name": "Vizier of Remedies",
@@ -8232,7 +8222,12 @@
                 {
                   "name": "Misty Rainforest",
                   "deck_qty": 2,
-                  "typical_qty": 1.6
+                  "typical_qty": 1.5
+                },
+                {
+                  "name": "Fiend Artisan",
+                  "deck_qty": 1,
+                  "typical_qty": 0.7
                 },
                 {
                   "name": "Nurturing Peatland",
@@ -8243,11 +8238,6 @@
                   "name": "Dryad Arbor",
                   "deck_qty": 2,
                   "typical_qty": 1.7
-                },
-                {
-                  "name": "Fiend Artisan",
-                  "deck_qty": 1,
-                  "typical_qty": 0.7
                 },
                 {
                   "name": "Eternal Witness",
@@ -8274,11 +8264,11 @@
           "rank": 5,
           "deck_status": "available",
           "identity": {
-            "identity_id": "azorius-miracles",
+            "identity_id": "azorius-miracles/azorius",
             "parent_id": "azorius-miracles",
-            "subtype_id": null,
+            "subtype_id": "azorius",
             "display_name": "Azorius Miracles",
-            "detail_id": "azorius-miracles"
+            "detail_id": "azorius-miracles/azorius"
           },
           "exact_deck": {
             "player": "Evariel",
@@ -8438,11 +8428,11 @@
             "deviation_diff": null
           },
           "comparison": {
-            "identity_id": "azorius-miracles",
+            "identity_id": "azorius-miracles/azorius",
             "base_period": "4w",
             "base_period_end": "2026-08-02",
             "base_status": "unavailable",
-            "average_deck_ref": "2026-W31-bases.json#identity/azorius-miracles"
+            "average_deck_ref": "2026-W31-bases.json#identity/azorius-miracles/azorius"
           }
         },
         {
@@ -9182,11 +9172,11 @@
           "rank": 1,
           "deck_status": "available",
           "identity": {
-            "identity_id": "living-end/temur",
+            "identity_id": "living-end/four-color-non-black",
             "parent_id": "living-end",
-            "subtype_id": "temur",
-            "display_name": "Temur Living End",
-            "detail_id": "living-end/temur"
+            "subtype_id": "four-color-non-black",
+            "display_name": "4-Color Living End (Non-Black)",
+            "detail_id": "living-end/four-color-non-black"
           },
           "exact_deck": {
             "player": "MeninooNey",
@@ -9322,48 +9312,33 @@
                 "qty": 2
               }
             ],
-            "deviation": 9,
+            "deviation": 5,
             "deviation_diff": {
               "fewer": [
                 {
                   "name": "Curator of Mysteries",
                   "deck_qty": 0,
-                  "typical_qty": 2.3
+                  "typical_qty": 1.7
                 },
                 {
-                  "name": "Boseiju, Who Endures",
-                  "deck_qty": 0,
-                  "typical_qty": 0.4
+                  "name": "Waker of Waves",
+                  "deck_qty": 2,
+                  "typical_qty": 2.6
                 },
                 {
-                  "name": "Otawara, Soaring City",
-                  "deck_qty": 0,
-                  "typical_qty": 0.3
+                  "name": "Breeding Pool",
+                  "deck_qty": 1,
+                  "typical_qty": 1.0
                 },
                 {
-                  "name": "Mistrise Village",
-                  "deck_qty": 0,
-                  "typical_qty": 0.3
+                  "name": "Colossal Skyturtle",
+                  "deck_qty": 1,
+                  "typical_qty": 1.0
                 },
                 {
                   "name": "Sink into Stupor",
                   "deck_qty": 1,
-                  "typical_qty": 1.2
-                },
-                {
-                  "name": "Vibrance",
-                  "deck_qty": 0,
-                  "typical_qty": 0.2
-                },
-                {
-                  "name": "Brazen Borrower",
-                  "deck_qty": 0,
-                  "typical_qty": 0.2
-                },
-                {
-                  "name": "Mountain",
-                  "deck_qty": 0,
-                  "typical_qty": 0.2
+                  "typical_qty": 1.0
                 }
               ],
               "more": [
@@ -9375,47 +9350,47 @@
                 {
                   "name": "Sacred Foundry",
                   "deck_qty": 1,
-                  "typical_qty": 0.5
-                },
-                {
-                  "name": "Temple Garden",
-                  "deck_qty": 1,
-                  "typical_qty": 0.6
-                },
-                {
-                  "name": "Street Wraith",
-                  "deck_qty": 4,
-                  "typical_qty": 3.7
-                },
-                {
-                  "name": "Valakut Awakening",
-                  "deck_qty": 1,
-                  "typical_qty": 0.7
-                },
-                {
-                  "name": "Misty Rainforest",
-                  "deck_qty": 4,
-                  "typical_qty": 3.8
-                },
-                {
-                  "name": "Wistfulness",
-                  "deck_qty": 4,
-                  "typical_qty": 3.8
+                  "typical_qty": 0.8
                 },
                 {
                   "name": "Generous Ent",
                   "deck_qty": 4,
                   "typical_qty": 3.9
+                },
+                {
+                  "name": "Endurance",
+                  "deck_qty": 4,
+                  "typical_qty": 4.0
+                },
+                {
+                  "name": "Oliphaunt",
+                  "deck_qty": 3,
+                  "typical_qty": 3.0
+                },
+                {
+                  "name": "Wistfulness",
+                  "deck_qty": 4,
+                  "typical_qty": 4.0
+                },
+                {
+                  "name": "Commercial District",
+                  "deck_qty": 1,
+                  "typical_qty": 1.0
+                },
+                {
+                  "name": "Forest",
+                  "deck_qty": 1,
+                  "typical_qty": 1.0
                 }
               ]
             }
           },
           "comparison": {
-            "identity_id": "living-end/temur",
+            "identity_id": "living-end/four-color-non-black",
             "base_period": "4w",
             "base_period_end": "2026-08-02",
             "base_status": "available",
-            "average_deck_ref": "2026-W31-bases.json#identity/living-end/temur"
+            "average_deck_ref": "2026-W31-bases.json#identity/living-end/four-color-non-black"
           }
         },
         {
@@ -9586,7 +9561,7 @@
                 "qty": 2
               }
             ],
-            "deviation": 10,
+            "deviation": 11,
             "deviation_diff": {
               "fewer": [
                 {
@@ -9597,7 +9572,7 @@
                 {
                   "name": "Malevolent Rumble",
                   "deck_qty": 0,
-                  "typical_qty": 0.7
+                  "typical_qty": 0.8
                 },
                 {
                   "name": "Vizier of Remedies",
@@ -9644,7 +9619,12 @@
                 {
                   "name": "Misty Rainforest",
                   "deck_qty": 2,
-                  "typical_qty": 1.6
+                  "typical_qty": 1.5
+                },
+                {
+                  "name": "Fiend Artisan",
+                  "deck_qty": 1,
+                  "typical_qty": 0.7
                 },
                 {
                   "name": "Nurturing Peatland",
@@ -9655,11 +9635,6 @@
                   "name": "Dryad Arbor",
                   "deck_qty": 2,
                   "typical_qty": 1.7
-                },
-                {
-                  "name": "Fiend Artisan",
-                  "deck_qty": 1,
-                  "typical_qty": 0.7
                 },
                 {
                   "name": "Eternal Witness",
@@ -10750,11 +10725,11 @@
           "rank": 8,
           "deck_status": "available",
           "identity": {
-            "identity_id": "boros-land-destruction",
+            "identity_id": "boros-land-destruction/boros",
             "parent_id": "boros-land-destruction",
-            "subtype_id": null,
+            "subtype_id": "boros",
             "display_name": "Boros Ponza",
-            "detail_id": "boros-land-destruction"
+            "detail_id": "boros-land-destruction/boros"
           },
           "exact_deck": {
             "player": "FutureExPro",
@@ -10870,18 +10845,18 @@
                 "qty": 1
               }
             ],
-            "deviation": 8,
+            "deviation": 7,
             "deviation_diff": {
               "fewer": [
                 {
                   "name": "Rest in Peace",
                   "deck_qty": 0,
-                  "typical_qty": 0.7
+                  "typical_qty": 0.8
                 },
                 {
                   "name": "Wrath of God",
                   "deck_qty": 0,
-                  "typical_qty": 0.5
+                  "typical_qty": 0.6
                 },
                 {
                   "name": "Valakut Awakening",
@@ -10904,41 +10879,41 @@
                   "typical_qty": 0.2
                 },
                 {
-                  "name": "Mountain",
-                  "deck_qty": 2,
-                  "typical_qty": 2.1
-                },
-                {
                   "name": "Plains",
                   "deck_qty": 4,
                   "typical_qty": 4.1
+                },
+                {
+                  "name": "Sacred Foundry",
+                  "deck_qty": 3,
+                  "typical_qty": 3.1
                 }
               ],
               "more": [
                 {
-                  "name": "Galvanic Discharge",
-                  "deck_qty": 4,
-                  "typical_qty": 3.3
-                },
-                {
                   "name": "Avengers Disassembled",
                   "deck_qty": 3,
-                  "typical_qty": 2.3
+                  "typical_qty": 2.4
                 },
                 {
-                  "name": "Path to Exile",
+                  "name": "Galvanic Discharge",
                   "deck_qty": 4,
                   "typical_qty": 3.4
                 },
                 {
-                  "name": "Cori Mountain Monastery",
+                  "name": "Path to Exile",
                   "deck_qty": 4,
-                  "typical_qty": 3.6
+                  "typical_qty": 3.5
                 },
                 {
                   "name": "Cleansing Wildfire",
                   "deck_qty": 4,
                   "typical_qty": 3.6
+                },
+                {
+                  "name": "Cori Mountain Monastery",
+                  "deck_qty": 4,
+                  "typical_qty": 3.7
                 },
                 {
                   "name": "Castle Ardenvale",
@@ -10951,7 +10926,7 @@
                   "typical_qty": 2.8
                 },
                 {
-                  "name": "Solitude",
+                  "name": "Demolition Field",
                   "deck_qty": 4,
                   "typical_qty": 3.9
                 }
@@ -10959,11 +10934,11 @@
             }
           },
           "comparison": {
-            "identity_id": "boros-land-destruction",
+            "identity_id": "boros-land-destruction/boros",
             "base_period": "4w",
             "base_period_end": "2026-08-02",
             "base_status": "available",
-            "average_deck_ref": "2026-W31-bases.json#identity/boros-land-destruction"
+            "average_deck_ref": "2026-W31-bases.json#identity/boros-land-destruction/boros"
           }
         }
       ]
@@ -12095,43 +12070,43 @@
                 "qty": 2
               }
             ],
-            "deviation": 46,
+            "deviation": 45,
             "deviation_diff": {
               "fewer": [
                 {
                   "name": "Overlord of the Balemurk",
                   "deck_qty": 0,
-                  "typical_qty": 3.5
+                  "typical_qty": 3.4
                 },
                 {
                   "name": "Fatal Push",
                   "deck_qty": 0,
-                  "typical_qty": 3.1
+                  "typical_qty": 3.0
                 },
                 {
                   "name": "Witch Enchanter",
                   "deck_qty": 0,
-                  "typical_qty": 3.1
+                  "typical_qty": 3.0
                 },
                 {
                   "name": "Flickerwisp",
                   "deck_qty": 0,
-                  "typical_qty": 2.2
+                  "typical_qty": 2.1
                 },
                 {
                   "name": "Emperor of Bones",
                   "deck_qty": 0,
-                  "typical_qty": 2.1
-                },
-                {
-                  "name": "Boggart Trawler",
-                  "deck_qty": 0,
-                  "typical_qty": 0.9
+                  "typical_qty": 2.0
                 },
                 {
                   "name": "Ephemerate",
                   "deck_qty": 2,
                   "typical_qty": 2.9
+                },
+                {
+                  "name": "Boggart Trawler",
+                  "deck_qty": 0,
+                  "typical_qty": 0.9
                 },
                 {
                   "name": "Plains",
@@ -12143,11 +12118,6 @@
                 {
                   "name": "Psychic Frog",
                   "deck_qty": 4,
-                  "typical_qty": 1.1
-                },
-                {
-                  "name": "Prismatic Ending",
-                  "deck_qty": 4,
                   "typical_qty": 1.2
                 },
                 {
@@ -12156,9 +12126,14 @@
                   "typical_qty": 0.3
                 },
                 {
+                  "name": "Prismatic Ending",
+                  "deck_qty": 4,
+                  "typical_qty": 1.3
+                },
+                {
                   "name": "Polluted Delta",
                   "deck_qty": 4,
-                  "typical_qty": 1.7
+                  "typical_qty": 1.8
                 },
                 {
                   "name": "Ketramose, the New Dawn",
@@ -12806,7 +12781,7 @@
                 {
                   "name": "Blood Moon",
                   "deck_qty": 0,
-                  "typical_qty": 0.8
+                  "typical_qty": 0.7
                 },
                 {
                   "name": "The Legend of Roku",
@@ -13292,13 +13267,13 @@
                 "qty": 3
               }
             ],
-            "deviation": 12,
+            "deviation": 14,
             "deviation_diff": {
               "fewer": [
                 {
                   "name": "Polluted Delta",
                   "deck_qty": 1,
-                  "typical_qty": 1.7
+                  "typical_qty": 1.8
                 },
                 {
                   "name": "Teferi, Time Raveler",
@@ -13306,19 +13281,19 @@
                   "typical_qty": 1.6
                 },
                 {
-                  "name": "March of Otherworldly Light",
+                  "name": "Island",
                   "deck_qty": 0,
-                  "typical_qty": 0.6
+                  "typical_qty": 0.5
                 },
                 {
-                  "name": "Island",
+                  "name": "March of Otherworldly Light",
                   "deck_qty": 0,
                   "typical_qty": 0.5
                 },
                 {
                   "name": "Orcish Bowmasters",
                   "deck_qty": 0,
-                  "typical_qty": 0.5
+                  "typical_qty": 0.4
                 },
                 {
                   "name": "Consign to Memory",
@@ -13326,56 +13301,56 @@
                   "typical_qty": 0.4
                 },
                 {
-                  "name": "No More Lies",
+                  "name": "Wrath of the Skies",
                   "deck_qty": 0,
                   "typical_qty": 0.3
                 },
                 {
                   "name": "Prismatic Ending",
                   "deck_qty": 1,
-                  "typical_qty": 1.2
+                  "typical_qty": 1.3
                 }
               ],
               "more": [
                 {
-                  "name": "Psychic Frog",
-                  "deck_qty": 2,
-                  "typical_qty": 1.1
-                },
-                {
                   "name": "Witch Enchanter",
                   "deck_qty": 4,
-                  "typical_qty": 3.1
+                  "typical_qty": 3.0
                 },
                 {
                   "name": "Fatal Push",
                   "deck_qty": 4,
-                  "typical_qty": 3.1
+                  "typical_qty": 3.0
                 },
                 {
                   "name": "Flickerwisp",
                   "deck_qty": 3,
-                  "typical_qty": 2.2
+                  "typical_qty": 2.1
+                },
+                {
+                  "name": "Psychic Frog",
+                  "deck_qty": 2,
+                  "typical_qty": 1.2
                 },
                 {
                   "name": "Overlord of the Balemurk",
                   "deck_qty": 4,
-                  "typical_qty": 3.5
+                  "typical_qty": 3.4
                 },
                 {
                   "name": "Godless Shrine",
                   "deck_qty": 2,
-                  "typical_qty": 1.8
+                  "typical_qty": 1.7
+                },
+                {
+                  "name": "Phelia, Exuberant Shepherd",
+                  "deck_qty": 4,
+                  "typical_qty": 3.8
                 },
                 {
                   "name": "Plains",
                   "deck_qty": 2,
                   "typical_qty": 1.8
-                },
-                {
-                  "name": "Flooded Strand",
-                  "deck_qty": 4,
-                  "typical_qty": 3.9
                 }
               ]
             }
@@ -14041,7 +14016,7 @@
                 {
                   "name": "Blood Moon",
                   "deck_qty": 2,
-                  "typical_qty": 0.8
+                  "typical_qty": 0.7
                 },
                 {
                   "name": "Ranger-Captain of Eos",
@@ -14049,14 +14024,14 @@
                   "typical_qty": 2.1
                 },
                 {
-                  "name": "Flooded Strand",
-                  "deck_qty": 4,
-                  "typical_qty": 3.2
-                },
-                {
                   "name": "Boromir, Warden of the Tower",
                   "deck_qty": 1,
                   "typical_qty": 0.2
+                },
+                {
+                  "name": "Flooded Strand",
+                  "deck_qty": 4,
+                  "typical_qty": 3.2
                 },
                 {
                   "name": "Static Prison",
@@ -14257,7 +14232,7 @@
                 "qty": 2
               }
             ],
-            "deviation": 10,
+            "deviation": 11,
             "deviation_diff": {
               "fewer": [
                 {
@@ -14268,7 +14243,7 @@
                 {
                   "name": "Malevolent Rumble",
                   "deck_qty": 0,
-                  "typical_qty": 0.7
+                  "typical_qty": 0.8
                 },
                 {
                   "name": "Vizier of Remedies",
@@ -14315,7 +14290,12 @@
                 {
                   "name": "Misty Rainforest",
                   "deck_qty": 2,
-                  "typical_qty": 1.6
+                  "typical_qty": 1.5
+                },
+                {
+                  "name": "Fiend Artisan",
+                  "deck_qty": 1,
+                  "typical_qty": 0.7
                 },
                 {
                   "name": "Nurturing Peatland",
@@ -14326,11 +14306,6 @@
                   "name": "Dryad Arbor",
                   "deck_qty": 2,
                   "typical_qty": 1.7
-                },
-                {
-                  "name": "Fiend Artisan",
-                  "deck_qty": 1,
-                  "typical_qty": 0.7
                 },
                 {
                   "name": "Eternal Witness",
@@ -15262,7 +15237,7 @@
                 "qty": 2
               }
             ],
-            "deviation": 10,
+            "deviation": 11,
             "deviation_diff": {
               "fewer": [
                 {
@@ -15273,7 +15248,7 @@
                 {
                   "name": "Malevolent Rumble",
                   "deck_qty": 0,
-                  "typical_qty": 0.7
+                  "typical_qty": 0.8
                 },
                 {
                   "name": "Vizier of Remedies",
@@ -15320,7 +15295,12 @@
                 {
                   "name": "Misty Rainforest",
                   "deck_qty": 2,
-                  "typical_qty": 1.6
+                  "typical_qty": 1.5
+                },
+                {
+                  "name": "Fiend Artisan",
+                  "deck_qty": 1,
+                  "typical_qty": 0.7
                 },
                 {
                   "name": "Nurturing Peatland",
@@ -15331,11 +15311,6 @@
                   "name": "Dryad Arbor",
                   "deck_qty": 2,
                   "typical_qty": 1.7
-                },
-                {
-                  "name": "Fiend Artisan",
-                  "deck_qty": 1,
-                  "typical_qty": 0.7
                 },
                 {
                   "name": "Eternal Witness",
@@ -15837,11 +15812,11 @@
           "rank": 5,
           "deck_status": "available",
           "identity": {
-            "identity_id": "living-end/temur",
+            "identity_id": "living-end/four-color-non-black",
             "parent_id": "living-end",
-            "subtype_id": "temur",
-            "display_name": "Temur Living End",
-            "detail_id": "living-end/temur"
+            "subtype_id": "four-color-non-black",
+            "display_name": "4-Color Living End (Non-Black)",
+            "detail_id": "living-end/four-color-non-black"
           },
           "exact_deck": {
             "player": "Rashek",
@@ -15977,48 +15952,33 @@
                 "qty": 2
               }
             ],
-            "deviation": 9,
+            "deviation": 5,
             "deviation_diff": {
               "fewer": [
                 {
                   "name": "Curator of Mysteries",
                   "deck_qty": 0,
-                  "typical_qty": 2.3
+                  "typical_qty": 1.7
                 },
                 {
-                  "name": "Boseiju, Who Endures",
-                  "deck_qty": 0,
-                  "typical_qty": 0.4
+                  "name": "Waker of Waves",
+                  "deck_qty": 2,
+                  "typical_qty": 2.6
                 },
                 {
-                  "name": "Otawara, Soaring City",
-                  "deck_qty": 0,
-                  "typical_qty": 0.3
+                  "name": "Breeding Pool",
+                  "deck_qty": 1,
+                  "typical_qty": 1.0
                 },
                 {
-                  "name": "Mistrise Village",
-                  "deck_qty": 0,
-                  "typical_qty": 0.3
+                  "name": "Colossal Skyturtle",
+                  "deck_qty": 1,
+                  "typical_qty": 1.0
                 },
                 {
                   "name": "Sink into Stupor",
                   "deck_qty": 1,
-                  "typical_qty": 1.2
-                },
-                {
-                  "name": "Vibrance",
-                  "deck_qty": 0,
-                  "typical_qty": 0.2
-                },
-                {
-                  "name": "Brazen Borrower",
-                  "deck_qty": 0,
-                  "typical_qty": 0.2
-                },
-                {
-                  "name": "Mountain",
-                  "deck_qty": 0,
-                  "typical_qty": 0.2
+                  "typical_qty": 1.0
                 }
               ],
               "more": [
@@ -16030,58 +15990,58 @@
                 {
                   "name": "Sacred Foundry",
                   "deck_qty": 1,
-                  "typical_qty": 0.5
-                },
-                {
-                  "name": "Temple Garden",
-                  "deck_qty": 1,
-                  "typical_qty": 0.6
-                },
-                {
-                  "name": "Street Wraith",
-                  "deck_qty": 4,
-                  "typical_qty": 3.7
-                },
-                {
-                  "name": "Valakut Awakening",
-                  "deck_qty": 1,
-                  "typical_qty": 0.7
-                },
-                {
-                  "name": "Misty Rainforest",
-                  "deck_qty": 4,
-                  "typical_qty": 3.8
-                },
-                {
-                  "name": "Wistfulness",
-                  "deck_qty": 4,
-                  "typical_qty": 3.8
+                  "typical_qty": 0.8
                 },
                 {
                   "name": "Generous Ent",
                   "deck_qty": 4,
                   "typical_qty": 3.9
+                },
+                {
+                  "name": "Endurance",
+                  "deck_qty": 4,
+                  "typical_qty": 4.0
+                },
+                {
+                  "name": "Oliphaunt",
+                  "deck_qty": 3,
+                  "typical_qty": 3.0
+                },
+                {
+                  "name": "Wistfulness",
+                  "deck_qty": 4,
+                  "typical_qty": 4.0
+                },
+                {
+                  "name": "Commercial District",
+                  "deck_qty": 1,
+                  "typical_qty": 1.0
+                },
+                {
+                  "name": "Forest",
+                  "deck_qty": 1,
+                  "typical_qty": 1.0
                 }
               ]
             }
           },
           "comparison": {
-            "identity_id": "living-end/temur",
+            "identity_id": "living-end/four-color-non-black",
             "base_period": "4w",
             "base_period_end": "2026-08-02",
             "base_status": "available",
-            "average_deck_ref": "2026-W31-bases.json#identity/living-end/temur"
+            "average_deck_ref": "2026-W31-bases.json#identity/living-end/four-color-non-black"
           }
         },
         {
           "rank": 6,
           "deck_status": "available",
           "identity": {
-            "identity_id": "hollowvine/boros",
+            "identity_id": "hollowvine/naya",
             "parent_id": "hollowvine",
-            "subtype_id": "boros",
-            "display_name": "Boros Hollowvine",
-            "detail_id": "hollowvine/boros"
+            "subtype_id": "naya",
+            "display_name": "Naya Hollowvine",
+            "detail_id": "hollowvine/naya"
           },
           "exact_deck": {
             "player": "kyporioth",
@@ -16185,85 +16145,15 @@
                 "qty": 2
               }
             ],
-            "deviation": 20,
-            "deviation_diff": {
-              "fewer": [
-                {
-                  "name": "Scalding Tarn",
-                  "deck_qty": 0,
-                  "typical_qty": 3.3
-                },
-                {
-                  "name": "Lightning Bolt",
-                  "deck_qty": 0,
-                  "typical_qty": 2.8
-                },
-                {
-                  "name": "Detective's Phoenix",
-                  "deck_qty": 3,
-                  "typical_qty": 4.0
-                },
-                {
-                  "name": "Sacred Foundry",
-                  "deck_qty": 2,
-                  "typical_qty": 2.9
-                },
-                {
-                  "name": "Elegant Parlor",
-                  "deck_qty": 1,
-                  "typical_qty": 1.2
-                }
-              ],
-              "more": [
-                {
-                  "name": "Smiting Helix",
-                  "deck_qty": 2,
-                  "typical_qty": 0.0
-                },
-                {
-                  "name": "Stomping Ground",
-                  "deck_qty": 2,
-                  "typical_qty": 0.2
-                },
-                {
-                  "name": "Arid Mesa",
-                  "deck_qty": 4,
-                  "typical_qty": 3.0
-                },
-                {
-                  "name": "Practiced Offense",
-                  "deck_qty": 3,
-                  "typical_qty": 2.0
-                },
-                {
-                  "name": "Ox of Agonas",
-                  "deck_qty": 2,
-                  "typical_qty": 1.1
-                },
-                {
-                  "name": "Bloodstained Mire",
-                  "deck_qty": 4,
-                  "typical_qty": 3.2
-                },
-                {
-                  "name": "Wooded Foothills",
-                  "deck_qty": 1,
-                  "typical_qty": 0.5
-                },
-                {
-                  "name": "Mountain",
-                  "deck_qty": 4,
-                  "typical_qty": 3.6
-                }
-              ]
-            }
+            "deviation": null,
+            "deviation_diff": null
           },
           "comparison": {
-            "identity_id": "hollowvine/boros",
+            "identity_id": "hollowvine/naya",
             "base_period": "4w",
             "base_period_end": "2026-08-02",
-            "base_status": "available",
-            "average_deck_ref": "2026-W31-bases.json#identity/hollowvine/boros"
+            "base_status": "unavailable",
+            "average_deck_ref": "2026-W31-bases.json#identity/hollowvine/naya"
           }
         },
         {
@@ -17656,7 +17546,7 @@
                 {
                   "name": "Blood Moon",
                   "deck_qty": 1,
-                  "typical_qty": 0.8
+                  "typical_qty": 0.7
                 }
               ]
             }
@@ -18021,7 +17911,7 @@
                 {
                   "name": "Blood Moon",
                   "deck_qty": 0,
-                  "typical_qty": 0.8
+                  "typical_qty": 0.7
                 },
                 {
                   "name": "The Legend of Roku",
@@ -18716,7 +18606,7 @@
                 {
                   "name": "Blood Moon",
                   "deck_qty": 0,
-                  "typical_qty": 0.8
+                  "typical_qty": 0.7
                 },
                 {
                   "name": "Plains",
@@ -18761,14 +18651,14 @@
                   "typical_qty": 0.9
                 },
                 {
-                  "name": "Flooded Strand",
-                  "deck_qty": 4,
-                  "typical_qty": 3.2
-                },
-                {
                   "name": "Boromir, Warden of the Tower",
                   "deck_qty": 1,
                   "typical_qty": 0.2
+                },
+                {
+                  "name": "Flooded Strand",
+                  "deck_qty": 4,
+                  "typical_qty": 3.2
                 },
                 {
                   "name": "Voice of Victory",
@@ -19526,7 +19416,7 @@
                 {
                   "name": "Blood Moon",
                   "deck_qty": 1,
-                  "typical_qty": 0.8
+                  "typical_qty": 0.7
                 },
                 {
                   "name": "Ragavan, Nimble Pilferer",
@@ -20290,7 +20180,7 @@
                 {
                   "name": "Malevolent Rumble",
                   "deck_qty": 0,
-                  "typical_qty": 0.7
+                  "typical_qty": 0.8
                 },
                 {
                   "name": "Vizier of Remedies",
@@ -20337,7 +20227,12 @@
                 {
                   "name": "Misty Rainforest",
                   "deck_qty": 2,
-                  "typical_qty": 1.6
+                  "typical_qty": 1.5
+                },
+                {
+                  "name": "Fiend Artisan",
+                  "deck_qty": 1,
+                  "typical_qty": 0.7
                 },
                 {
                   "name": "Nurturing Peatland",
@@ -20348,11 +20243,6 @@
                   "name": "Dryad Arbor",
                   "deck_qty": 2,
                   "typical_qty": 1.7
-                },
-                {
-                  "name": "Fiend Artisan",
-                  "deck_qty": 1,
-                  "typical_qty": 0.7
                 },
                 {
                   "name": "Eternal Witness",
@@ -20836,7 +20726,7 @@
                 {
                   "name": "Blood Moon",
                   "deck_qty": 1,
-                  "typical_qty": 0.8
+                  "typical_qty": 0.7
                 }
               ]
             }
@@ -21364,13 +21254,13 @@
                 "qty": 3
               }
             ],
-            "deviation": 11,
+            "deviation": 12,
             "deviation_diff": {
               "fewer": [
                 {
                   "name": "Prismatic Ending",
                   "deck_qty": 0,
-                  "typical_qty": 1.2
+                  "typical_qty": 1.3
                 },
                 {
                   "name": "Undercity Sewers",
@@ -21380,7 +21270,7 @@
                 {
                   "name": "Orcish Bowmasters",
                   "deck_qty": 0,
-                  "typical_qty": 0.5
+                  "typical_qty": 0.4
                 },
                 {
                   "name": "Consign to Memory",
@@ -21388,36 +21278,41 @@
                   "typical_qty": 0.4
                 },
                 {
+                  "name": "Wrath of the Skies",
+                  "deck_qty": 0,
+                  "typical_qty": 0.3
+                },
+                {
                   "name": "No More Lies",
                   "deck_qty": 0,
                   "typical_qty": 0.3
                 },
                 {
-                  "name": "Bleachbone Verge",
-                  "deck_qty": 0,
-                  "typical_qty": 0.2
-                },
-                {
-                  "name": "Ketramose, the New Dawn",
-                  "deck_qty": 0,
-                  "typical_qty": 0.2
-                },
-                {
                   "name": "Spell Snare",
+                  "deck_qty": 0,
+                  "typical_qty": 0.2
+                },
+                {
+                  "name": "Bleachbone Verge",
                   "deck_qty": 0,
                   "typical_qty": 0.2
                 }
               ],
               "more": [
                 {
-                  "name": "Psychic Frog",
-                  "deck_qty": 2,
-                  "typical_qty": 1.1
-                },
-                {
                   "name": "Flickerwisp",
                   "deck_qty": 3,
-                  "typical_qty": 2.2
+                  "typical_qty": 2.1
+                },
+                {
+                  "name": "Psychic Frog",
+                  "deck_qty": 2,
+                  "typical_qty": 1.2
+                },
+                {
+                  "name": "Overlord of the Balemurk",
+                  "deck_qty": 4,
+                  "typical_qty": 3.4
                 },
                 {
                   "name": "Island",
@@ -21425,14 +21320,9 @@
                   "typical_qty": 0.5
                 },
                 {
-                  "name": "Overlord of the Balemurk",
-                  "deck_qty": 4,
-                  "typical_qty": 3.5
-                },
-                {
                   "name": "March of Otherworldly Light",
                   "deck_qty": 1,
-                  "typical_qty": 0.6
+                  "typical_qty": 0.5
                 },
                 {
                   "name": "Teferi, Time Raveler",
@@ -21440,14 +21330,14 @@
                   "typical_qty": 1.6
                 },
                 {
-                  "name": "Polluted Delta",
+                  "name": "Godless Shrine",
                   "deck_qty": 2,
                   "typical_qty": 1.7
                 },
                 {
-                  "name": "Godless Shrine",
-                  "deck_qty": 2,
-                  "typical_qty": 1.8
+                  "name": "Phelia, Exuberant Shepherd",
+                  "deck_qty": 4,
+                  "typical_qty": 3.8
                 }
               ]
             }
@@ -21606,7 +21496,7 @@
                 {
                   "name": "Blood Moon",
                   "deck_qty": 0,
-                  "typical_qty": 0.8
+                  "typical_qty": 0.7
                 },
                 {
                   "name": "Seasoned Pyromancer",

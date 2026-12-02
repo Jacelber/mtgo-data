@@ -10,13 +10,13 @@
     "event_sha256": "b1bae2f580e95e713d704af9a179a388f04f98ee0e803be75d0f68e93e684833",
     "event_schema_version": "2.3.0",
     "classification_path": "data/legacy/melee/classifications/491103.json",
-    "classification_sha256": "8565723ba9883175272c5030d1682cbaa936ee976c31a60924c6c03351732a64",
+    "classification_sha256": "bf298d3dc0e727bbb2138c14413089b7f908410bc602b7c69e9863459c01a46b",
     "classification_schema_version": "1.1.0",
     "opportunity_path": "data/legacy/melee/opportunities/491103.json",
-    "opportunity_sha256": "94a9e94e834337c01480a6645c3d2040a06b572b6ed6154ae87c060565ed6095",
+    "opportunity_sha256": "7d82300cbd01a380424219328a4761db2eac0960a2140f36f76124d4e8e27377",
     "opportunity_schema_version": "1.2.0",
     "taxonomy_path": "my_archetypes/legacy.yaml",
-    "taxonomy_sha256": "a3c2914cf7ac8fc01633c555f08ce22bd619b025b95a209e8b36505d939a355e",
+    "taxonomy_sha256": "e9133dc7fde40a225509f3d6334cf0994c2a289756bdeee6322012fa74994703",
     "taxonomy_schema_version": "1.2.0"
   },
   "event": {
@@ -722,8 +722,8 @@
             {
               "group_id": "subtype:multicolor-beanstalk-control/wubrg",
               "subtype_id": "wubrg",
-              "subtype_name": "Five-Color Beanstalk Control",
-              "display_name": "Five-Color Beanstalk Control",
+              "subtype_name": "5-Color Beanstalk Control",
+              "display_name": "5-Color Beanstalk Control Multi-Color Beanstalk Control",
               "deck_count": 0,
               "metagame_share": 0.0,
               "constructed_points": 0,
@@ -4243,7 +4243,7 @@
           "classification_status": "classified",
           "archetype_id": "elves",
           "archetype_name": "Elves",
-          "expandable": false,
+          "expandable": true,
           "deck_count": 20,
           "metagame_share": 0.019048,
           "constructed_points": 220,
@@ -4319,28 +4319,292 @@
             },
             "mirror_match_count": 1
           },
-          "subtypes": []
+          "subtypes": [
+            {
+              "group_id": "subtype:elves/golgari",
+              "subtype_id": "golgari",
+              "subtype_name": "Golgari Elves",
+              "display_name": "Golgari Elves",
+              "deck_count": 20,
+              "metagame_share": 0.019048,
+              "constructed_points": 220,
+              "theoretical_rounds": 160,
+              "effective_theoretical_rounds": 160,
+              "average_points_per_effective_round": 1.375,
+              "completed_or_officially_exempt_rounds": 133,
+              "completion_rate": 0.83125,
+              "played_match_participations": 132,
+              "source_match_count": 133,
+              "result_counts": {
+                "administrative_result": 1,
+                "bye": 1,
+                "drop_unplayed": 26,
+                "played_draw": 1,
+                "played_loss": 59,
+                "played_win": 72
+              },
+              "drop_player_count": 10,
+              "drop_unplayed_rounds": 26,
+              "intentional_draw_opportunities": 0,
+              "bye_count": 1,
+              "top8_lock_player_count": 0,
+              "top8_lock_exemptions": 0,
+              "disqualified_player_count": 0,
+              "high_score": null,
+              "match_record": {
+                "all_matches": {
+                  "wins": 72,
+                  "losses": 59,
+                  "draws": 1,
+                  "matches": 132,
+                  "win_rate": 0.549242,
+                  "confidence_interval_95": {
+                    "lower": 0.464165,
+                    "upper": 0.631535
+                  },
+                  "literal_record": {
+                    "wins": 72,
+                    "losses": 59,
+                    "draws": 1,
+                    "matches": 132,
+                    "win_rate": 0.545455,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": {
+                      "lower": 0.460424,
+                      "upper": 0.627914
+                    }
+                  }
+                },
+                "non_mirror": {
+                  "wins": 71,
+                  "losses": 58,
+                  "draws": 1,
+                  "matches": 130,
+                  "win_rate": 0.55,
+                  "confidence_interval_95": {
+                    "lower": 0.46427,
+                    "upper": 0.63286
+                  },
+                  "literal_record": {
+                    "wins": 71,
+                    "losses": 58,
+                    "draws": 1,
+                    "matches": 130,
+                    "win_rate": 0.546154,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": {
+                      "lower": 0.460471,
+                      "upper": 0.629187
+                    }
+                  }
+                },
+                "mirror_match_count": 1
+              }
+            },
+            {
+              "group_id": "subtype:elves/selesnya",
+              "subtype_id": "selesnya",
+              "subtype_name": "Selesnya Elves",
+              "display_name": "Selesnya Elves",
+              "deck_count": 0,
+              "metagame_share": 0.0,
+              "constructed_points": 0,
+              "theoretical_rounds": 0,
+              "effective_theoretical_rounds": 0,
+              "average_points_per_effective_round": null,
+              "completed_or_officially_exempt_rounds": 0,
+              "completion_rate": null,
+              "played_match_participations": 0,
+              "source_match_count": 0,
+              "result_counts": {},
+              "drop_player_count": 0,
+              "drop_unplayed_rounds": 0,
+              "intentional_draw_opportunities": 0,
+              "bye_count": 0,
+              "top8_lock_player_count": 0,
+              "top8_lock_exemptions": 0,
+              "disqualified_player_count": 0,
+              "high_score": null,
+              "match_record": {
+                "all_matches": {
+                  "wins": 0,
+                  "losses": 0,
+                  "draws": 0,
+                  "matches": 0,
+                  "win_rate": null,
+                  "confidence_interval_95": null,
+                  "literal_record": {
+                    "wins": 0,
+                    "losses": 0,
+                    "draws": 0,
+                    "matches": 0,
+                    "win_rate": null,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": null
+                  }
+                },
+                "non_mirror": {
+                  "wins": 0,
+                  "losses": 0,
+                  "draws": 0,
+                  "matches": 0,
+                  "win_rate": null,
+                  "confidence_interval_95": null,
+                  "literal_record": {
+                    "wins": 0,
+                    "losses": 0,
+                    "draws": 0,
+                    "matches": 0,
+                    "win_rate": null,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": null
+                  }
+                },
+                "mirror_match_count": 0
+              }
+            },
+            {
+              "group_id": "subtype:elves/gruul",
+              "subtype_id": "gruul",
+              "subtype_name": "Gruul Elves",
+              "display_name": "Gruul Elves",
+              "deck_count": 0,
+              "metagame_share": 0.0,
+              "constructed_points": 0,
+              "theoretical_rounds": 0,
+              "effective_theoretical_rounds": 0,
+              "average_points_per_effective_round": null,
+              "completed_or_officially_exempt_rounds": 0,
+              "completion_rate": null,
+              "played_match_participations": 0,
+              "source_match_count": 0,
+              "result_counts": {},
+              "drop_player_count": 0,
+              "drop_unplayed_rounds": 0,
+              "intentional_draw_opportunities": 0,
+              "bye_count": 0,
+              "top8_lock_player_count": 0,
+              "top8_lock_exemptions": 0,
+              "disqualified_player_count": 0,
+              "high_score": null,
+              "match_record": {
+                "all_matches": {
+                  "wins": 0,
+                  "losses": 0,
+                  "draws": 0,
+                  "matches": 0,
+                  "win_rate": null,
+                  "confidence_interval_95": null,
+                  "literal_record": {
+                    "wins": 0,
+                    "losses": 0,
+                    "draws": 0,
+                    "matches": 0,
+                    "win_rate": null,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": null
+                  }
+                },
+                "non_mirror": {
+                  "wins": 0,
+                  "losses": 0,
+                  "draws": 0,
+                  "matches": 0,
+                  "win_rate": null,
+                  "confidence_interval_95": null,
+                  "literal_record": {
+                    "wins": 0,
+                    "losses": 0,
+                    "draws": 0,
+                    "matches": 0,
+                    "win_rate": null,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": null
+                  }
+                },
+                "mirror_match_count": 0
+              }
+            }
+          ],
+          "direct_members": {
+            "deck_count": 0,
+            "metagame_share": 0.0,
+            "constructed_points": 0,
+            "theoretical_rounds": 0,
+            "effective_theoretical_rounds": 0,
+            "average_points_per_effective_round": null,
+            "completed_or_officially_exempt_rounds": 0,
+            "completion_rate": null,
+            "played_match_participations": 0,
+            "source_match_count": 0,
+            "result_counts": {},
+            "drop_player_count": 0,
+            "drop_unplayed_rounds": 0,
+            "intentional_draw_opportunities": 0,
+            "bye_count": 0,
+            "top8_lock_player_count": 0,
+            "top8_lock_exemptions": 0,
+            "disqualified_player_count": 0,
+            "high_score": null,
+            "match_record": {
+              "all_matches": {
+                "wins": 0,
+                "losses": 0,
+                "draws": 0,
+                "matches": 0,
+                "win_rate": null,
+                "confidence_interval_95": null,
+                "literal_record": {
+                  "wins": 0,
+                  "losses": 0,
+                  "draws": 0,
+                  "matches": 0,
+                  "win_rate": null,
+                  "win_rate_method": "wins_over_valid_matches",
+                  "confidence_interval_95": null
+                }
+              },
+              "non_mirror": {
+                "wins": 0,
+                "losses": 0,
+                "draws": 0,
+                "matches": 0,
+                "win_rate": null,
+                "confidence_interval_95": null,
+                "literal_record": {
+                  "wins": 0,
+                  "losses": 0,
+                  "draws": 0,
+                  "matches": 0,
+                  "win_rate": null,
+                  "win_rate_method": "wins_over_valid_matches",
+                  "confidence_interval_95": null
+                }
+              },
+              "mirror_match_count": 0
+            }
+          }
         },
         {
           "group_id": "archetype:mono-red-prison",
           "classification_status": "classified",
           "archetype_id": "mono-red-prison",
-          "archetype_name": "Mono-Red Prison",
+          "archetype_name": "Red Prison",
           "expandable": false,
-          "deck_count": 15,
-          "metagame_share": 0.014286,
-          "constructed_points": 126,
-          "theoretical_rounds": 120,
-          "effective_theoretical_rounds": 120,
-          "average_points_per_effective_round": 1.05,
-          "completed_or_officially_exempt_rounds": 89,
-          "completion_rate": 0.741667,
-          "played_match_participations": 89,
-          "source_match_count": 89,
+          "deck_count": 14,
+          "metagame_share": 0.013333,
+          "constructed_points": 114,
+          "theoretical_rounds": 112,
+          "effective_theoretical_rounds": 112,
+          "average_points_per_effective_round": 1.017857,
+          "completed_or_officially_exempt_rounds": 81,
+          "completion_rate": 0.723214,
+          "played_match_participations": 81,
+          "source_match_count": 81,
           "result_counts": {
             "drop_unplayed": 31,
-            "played_loss": 47,
-            "played_win": 42
+            "played_loss": 43,
+            "played_win": 38
           },
           "drop_player_count": 9,
           "drop_unplayed_rounds": 31,
@@ -4352,54 +4616,133 @@
           "high_score": null,
           "match_record": {
             "all_matches": {
-              "wins": 42,
-              "losses": 47,
+              "wins": 38,
+              "losses": 43,
               "draws": 0,
-              "matches": 89,
-              "win_rate": 0.47191,
+              "matches": 81,
+              "win_rate": 0.469136,
               "confidence_interval_95": {
-                "lower": 0.37152,
-                "upper": 0.574625
+                "lower": 0.364334,
+                "upper": 0.576733
               },
               "literal_record": {
-                "wins": 42,
-                "losses": 47,
+                "wins": 38,
+                "losses": 43,
                 "draws": 0,
-                "matches": 89,
-                "win_rate": 0.47191,
+                "matches": 81,
+                "win_rate": 0.469136,
                 "win_rate_method": "wins_over_valid_matches",
                 "confidence_interval_95": {
-                  "lower": 0.371518,
-                  "upper": 0.574626
+                  "lower": 0.364332,
+                  "upper": 0.576735
                 }
               }
             },
             "non_mirror": {
-              "wins": 42,
-              "losses": 47,
+              "wins": 38,
+              "losses": 43,
               "draws": 0,
-              "matches": 89,
-              "win_rate": 0.47191,
+              "matches": 81,
+              "win_rate": 0.469136,
               "confidence_interval_95": {
-                "lower": 0.37152,
-                "upper": 0.574625
+                "lower": 0.364334,
+                "upper": 0.576733
               },
               "literal_record": {
-                "wins": 42,
-                "losses": 47,
+                "wins": 38,
+                "losses": 43,
                 "draws": 0,
-                "matches": 89,
-                "win_rate": 0.47191,
+                "matches": 81,
+                "win_rate": 0.469136,
                 "win_rate_method": "wins_over_valid_matches",
                 "confidence_interval_95": {
-                  "lower": 0.371518,
-                  "upper": 0.574626
+                  "lower": 0.364332,
+                  "upper": 0.576735
                 }
               }
             },
             "mirror_match_count": 0
           },
-          "subtypes": []
+          "subtypes": [
+            {
+              "group_id": "subtype:mono-red-prison/mono-red",
+              "subtype_id": "mono-red",
+              "subtype_name": "Mono-Red Prison",
+              "display_name": "Mono-Red Prison",
+              "deck_count": 14,
+              "metagame_share": 0.013333,
+              "constructed_points": 114,
+              "theoretical_rounds": 112,
+              "effective_theoretical_rounds": 112,
+              "average_points_per_effective_round": 1.017857,
+              "completed_or_officially_exempt_rounds": 81,
+              "completion_rate": 0.723214,
+              "played_match_participations": 81,
+              "source_match_count": 81,
+              "result_counts": {
+                "drop_unplayed": 31,
+                "played_loss": 43,
+                "played_win": 38
+              },
+              "drop_player_count": 9,
+              "drop_unplayed_rounds": 31,
+              "intentional_draw_opportunities": 0,
+              "bye_count": 0,
+              "top8_lock_player_count": 0,
+              "top8_lock_exemptions": 0,
+              "disqualified_player_count": 0,
+              "high_score": null,
+              "match_record": {
+                "all_matches": {
+                  "wins": 38,
+                  "losses": 43,
+                  "draws": 0,
+                  "matches": 81,
+                  "win_rate": 0.469136,
+                  "confidence_interval_95": {
+                    "lower": 0.364334,
+                    "upper": 0.576733
+                  },
+                  "literal_record": {
+                    "wins": 38,
+                    "losses": 43,
+                    "draws": 0,
+                    "matches": 81,
+                    "win_rate": 0.469136,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": {
+                      "lower": 0.364332,
+                      "upper": 0.576735
+                    }
+                  }
+                },
+                "non_mirror": {
+                  "wins": 38,
+                  "losses": 43,
+                  "draws": 0,
+                  "matches": 81,
+                  "win_rate": 0.469136,
+                  "confidence_interval_95": {
+                    "lower": 0.364334,
+                    "upper": 0.576733
+                  },
+                  "literal_record": {
+                    "wins": 38,
+                    "losses": 43,
+                    "draws": 0,
+                    "matches": 81,
+                    "win_rate": 0.469136,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": {
+                      "lower": 0.364332,
+                      "upper": 0.576735
+                    }
+                  }
+                },
+                "mirror_match_count": 0
+              }
+            }
+          ]
         },
         {
           "group_id": "archetype:jeskai-control",
@@ -4570,7 +4913,7 @@
           "classification_status": "classified",
           "archetype_id": "affinity-stompy",
           "archetype_name": "Affinity",
-          "expandable": false,
+          "expandable": true,
           "deck_count": 11,
           "metagame_share": 0.010476,
           "constructed_points": 91,
@@ -4645,7 +4988,413 @@
             },
             "mirror_match_count": 2
           },
-          "subtypes": []
+          "subtypes": [
+            {
+              "group_id": "subtype:affinity-stompy/mono-blue",
+              "subtype_id": "mono-blue",
+              "subtype_name": "Mono-Blue Affinity",
+              "display_name": "Mono-Blue Affinity",
+              "deck_count": 10,
+              "metagame_share": 0.009524,
+              "constructed_points": 73,
+              "theoretical_rounds": 80,
+              "effective_theoretical_rounds": 80,
+              "average_points_per_effective_round": 0.9125,
+              "completed_or_officially_exempt_rounds": 55,
+              "completion_rate": 0.6875,
+              "played_match_participations": 53,
+              "source_match_count": 53,
+              "result_counts": {
+                "bye": 2,
+                "drop_unplayed": 25,
+                "played_draw": 1,
+                "played_loss": 30,
+                "played_win": 22
+              },
+              "drop_player_count": 7,
+              "drop_unplayed_rounds": 25,
+              "intentional_draw_opportunities": 0,
+              "bye_count": 2,
+              "top8_lock_player_count": 0,
+              "top8_lock_exemptions": 0,
+              "disqualified_player_count": 0,
+              "high_score": null,
+              "match_record": {
+                "all_matches": {
+                  "wins": 22,
+                  "losses": 30,
+                  "draws": 1,
+                  "matches": 53,
+                  "win_rate": 0.424528,
+                  "confidence_interval_95": {
+                    "lower": 0.301034,
+                    "upper": 0.558223
+                  },
+                  "literal_record": {
+                    "wins": 22,
+                    "losses": 30,
+                    "draws": 1,
+                    "matches": 53,
+                    "win_rate": 0.415094,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": {
+                      "lower": 0.292607,
+                      "upper": 0.549058
+                    }
+                  }
+                },
+                "non_mirror": {
+                  "wins": 20,
+                  "losses": 28,
+                  "draws": 1,
+                  "matches": 49,
+                  "win_rate": 0.418367,
+                  "confidence_interval_95": {
+                    "lower": 0.291166,
+                    "upper": 0.557438
+                  },
+                  "literal_record": {
+                    "wins": 20,
+                    "losses": 28,
+                    "draws": 1,
+                    "matches": 49,
+                    "win_rate": 0.408163,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": {
+                      "lower": 0.28215,
+                      "upper": 0.547529
+                    }
+                  }
+                },
+                "mirror_match_count": 2
+              }
+            },
+            {
+              "group_id": "subtype:affinity-stompy/izzet",
+              "subtype_id": "izzet",
+              "subtype_name": "Izzet Affinity",
+              "display_name": "Izzet Affinity",
+              "deck_count": 1,
+              "metagame_share": 0.000952,
+              "constructed_points": 18,
+              "theoretical_rounds": 8,
+              "effective_theoretical_rounds": 8,
+              "average_points_per_effective_round": 2.25,
+              "completed_or_officially_exempt_rounds": 8,
+              "completion_rate": 1.0,
+              "played_match_participations": 8,
+              "source_match_count": 8,
+              "result_counts": {
+                "played_loss": 2,
+                "played_win": 6
+              },
+              "drop_player_count": 0,
+              "drop_unplayed_rounds": 0,
+              "intentional_draw_opportunities": 0,
+              "bye_count": 0,
+              "top8_lock_player_count": 0,
+              "top8_lock_exemptions": 0,
+              "disqualified_player_count": 0,
+              "high_score": null,
+              "match_record": {
+                "all_matches": {
+                  "wins": 6,
+                  "losses": 2,
+                  "draws": 0,
+                  "matches": 8,
+                  "win_rate": 0.75,
+                  "confidence_interval_95": {
+                    "lower": 0.409275,
+                    "upper": 0.928521
+                  },
+                  "literal_record": {
+                    "wins": 6,
+                    "losses": 2,
+                    "draws": 0,
+                    "matches": 8,
+                    "win_rate": 0.75,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": {
+                      "lower": 0.40927,
+                      "upper": 0.928522
+                    }
+                  }
+                },
+                "non_mirror": {
+                  "wins": 6,
+                  "losses": 2,
+                  "draws": 0,
+                  "matches": 8,
+                  "win_rate": 0.75,
+                  "confidence_interval_95": {
+                    "lower": 0.409275,
+                    "upper": 0.928521
+                  },
+                  "literal_record": {
+                    "wins": 6,
+                    "losses": 2,
+                    "draws": 0,
+                    "matches": 8,
+                    "win_rate": 0.75,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": {
+                      "lower": 0.40927,
+                      "upper": 0.928522
+                    }
+                  }
+                },
+                "mirror_match_count": 0
+              }
+            },
+            {
+              "group_id": "subtype:affinity-stompy/azorius",
+              "subtype_id": "azorius",
+              "subtype_name": "Azorius Affinity",
+              "display_name": "Azorius Affinity",
+              "deck_count": 0,
+              "metagame_share": 0.0,
+              "constructed_points": 0,
+              "theoretical_rounds": 0,
+              "effective_theoretical_rounds": 0,
+              "average_points_per_effective_round": null,
+              "completed_or_officially_exempt_rounds": 0,
+              "completion_rate": null,
+              "played_match_participations": 0,
+              "source_match_count": 0,
+              "result_counts": {},
+              "drop_player_count": 0,
+              "drop_unplayed_rounds": 0,
+              "intentional_draw_opportunities": 0,
+              "bye_count": 0,
+              "top8_lock_player_count": 0,
+              "top8_lock_exemptions": 0,
+              "disqualified_player_count": 0,
+              "high_score": null,
+              "match_record": {
+                "all_matches": {
+                  "wins": 0,
+                  "losses": 0,
+                  "draws": 0,
+                  "matches": 0,
+                  "win_rate": null,
+                  "confidence_interval_95": null,
+                  "literal_record": {
+                    "wins": 0,
+                    "losses": 0,
+                    "draws": 0,
+                    "matches": 0,
+                    "win_rate": null,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": null
+                  }
+                },
+                "non_mirror": {
+                  "wins": 0,
+                  "losses": 0,
+                  "draws": 0,
+                  "matches": 0,
+                  "win_rate": null,
+                  "confidence_interval_95": null,
+                  "literal_record": {
+                    "wins": 0,
+                    "losses": 0,
+                    "draws": 0,
+                    "matches": 0,
+                    "win_rate": null,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": null
+                  }
+                },
+                "mirror_match_count": 0
+              }
+            },
+            {
+              "group_id": "subtype:affinity-stompy/esper",
+              "subtype_id": "esper",
+              "subtype_name": "Esper Affinity",
+              "display_name": "Esper Affinity",
+              "deck_count": 0,
+              "metagame_share": 0.0,
+              "constructed_points": 0,
+              "theoretical_rounds": 0,
+              "effective_theoretical_rounds": 0,
+              "average_points_per_effective_round": null,
+              "completed_or_officially_exempt_rounds": 0,
+              "completion_rate": null,
+              "played_match_participations": 0,
+              "source_match_count": 0,
+              "result_counts": {},
+              "drop_player_count": 0,
+              "drop_unplayed_rounds": 0,
+              "intentional_draw_opportunities": 0,
+              "bye_count": 0,
+              "top8_lock_player_count": 0,
+              "top8_lock_exemptions": 0,
+              "disqualified_player_count": 0,
+              "high_score": null,
+              "match_record": {
+                "all_matches": {
+                  "wins": 0,
+                  "losses": 0,
+                  "draws": 0,
+                  "matches": 0,
+                  "win_rate": null,
+                  "confidence_interval_95": null,
+                  "literal_record": {
+                    "wins": 0,
+                    "losses": 0,
+                    "draws": 0,
+                    "matches": 0,
+                    "win_rate": null,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": null
+                  }
+                },
+                "non_mirror": {
+                  "wins": 0,
+                  "losses": 0,
+                  "draws": 0,
+                  "matches": 0,
+                  "win_rate": null,
+                  "confidence_interval_95": null,
+                  "literal_record": {
+                    "wins": 0,
+                    "losses": 0,
+                    "draws": 0,
+                    "matches": 0,
+                    "win_rate": null,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": null
+                  }
+                },
+                "mirror_match_count": 0
+              }
+            },
+            {
+              "group_id": "subtype:affinity-stompy/jeskai",
+              "subtype_id": "jeskai",
+              "subtype_name": "Jeskai Affinity",
+              "display_name": "Jeskai Affinity",
+              "deck_count": 0,
+              "metagame_share": 0.0,
+              "constructed_points": 0,
+              "theoretical_rounds": 0,
+              "effective_theoretical_rounds": 0,
+              "average_points_per_effective_round": null,
+              "completed_or_officially_exempt_rounds": 0,
+              "completion_rate": null,
+              "played_match_participations": 0,
+              "source_match_count": 0,
+              "result_counts": {},
+              "drop_player_count": 0,
+              "drop_unplayed_rounds": 0,
+              "intentional_draw_opportunities": 0,
+              "bye_count": 0,
+              "top8_lock_player_count": 0,
+              "top8_lock_exemptions": 0,
+              "disqualified_player_count": 0,
+              "high_score": null,
+              "match_record": {
+                "all_matches": {
+                  "wins": 0,
+                  "losses": 0,
+                  "draws": 0,
+                  "matches": 0,
+                  "win_rate": null,
+                  "confidence_interval_95": null,
+                  "literal_record": {
+                    "wins": 0,
+                    "losses": 0,
+                    "draws": 0,
+                    "matches": 0,
+                    "win_rate": null,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": null
+                  }
+                },
+                "non_mirror": {
+                  "wins": 0,
+                  "losses": 0,
+                  "draws": 0,
+                  "matches": 0,
+                  "win_rate": null,
+                  "confidence_interval_95": null,
+                  "literal_record": {
+                    "wins": 0,
+                    "losses": 0,
+                    "draws": 0,
+                    "matches": 0,
+                    "win_rate": null,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": null
+                  }
+                },
+                "mirror_match_count": 0
+              }
+            },
+            {
+              "group_id": "subtype:affinity-stompy/temur",
+              "subtype_id": "temur",
+              "subtype_name": "Temur Affinity",
+              "display_name": "Temur Affinity",
+              "deck_count": 0,
+              "metagame_share": 0.0,
+              "constructed_points": 0,
+              "theoretical_rounds": 0,
+              "effective_theoretical_rounds": 0,
+              "average_points_per_effective_round": null,
+              "completed_or_officially_exempt_rounds": 0,
+              "completion_rate": null,
+              "played_match_participations": 0,
+              "source_match_count": 0,
+              "result_counts": {},
+              "drop_player_count": 0,
+              "drop_unplayed_rounds": 0,
+              "intentional_draw_opportunities": 0,
+              "bye_count": 0,
+              "top8_lock_player_count": 0,
+              "top8_lock_exemptions": 0,
+              "disqualified_player_count": 0,
+              "high_score": null,
+              "match_record": {
+                "all_matches": {
+                  "wins": 0,
+                  "losses": 0,
+                  "draws": 0,
+                  "matches": 0,
+                  "win_rate": null,
+                  "confidence_interval_95": null,
+                  "literal_record": {
+                    "wins": 0,
+                    "losses": 0,
+                    "draws": 0,
+                    "matches": 0,
+                    "win_rate": null,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": null
+                  }
+                },
+                "non_mirror": {
+                  "wins": 0,
+                  "losses": 0,
+                  "draws": 0,
+                  "matches": 0,
+                  "win_rate": null,
+                  "confidence_interval_95": null,
+                  "literal_record": {
+                    "wins": 0,
+                    "losses": 0,
+                    "draws": 0,
+                    "matches": 0,
+                    "win_rate": null,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": null
+                  }
+                },
+                "mirror_match_count": 0
+              }
+            }
+          ]
         },
         {
           "group_id": "archetype:cephalid-breakfast",
@@ -5136,7 +5885,7 @@
           "classification_status": "classified",
           "archetype_id": "stiflenought",
           "archetype_name": "Stiflenought",
-          "expandable": false,
+          "expandable": true,
           "deck_count": 7,
           "metagame_share": 0.006667,
           "constructed_points": 48,
@@ -5209,7 +5958,568 @@
             },
             "mirror_match_count": 0
           },
-          "subtypes": []
+          "subtypes": [
+            {
+              "group_id": "subtype:stiflenought/esper",
+              "subtype_id": "esper",
+              "subtype_name": "Esper Stiflenought",
+              "display_name": "Esper Stiflenought",
+              "deck_count": 1,
+              "metagame_share": 0.000952,
+              "constructed_points": 6,
+              "theoretical_rounds": 8,
+              "effective_theoretical_rounds": 8,
+              "average_points_per_effective_round": 0.75,
+              "completed_or_officially_exempt_rounds": 4,
+              "completion_rate": 0.5,
+              "played_match_participations": 4,
+              "source_match_count": 4,
+              "result_counts": {
+                "drop_unplayed": 4,
+                "played_loss": 2,
+                "played_win": 2
+              },
+              "drop_player_count": 1,
+              "drop_unplayed_rounds": 4,
+              "intentional_draw_opportunities": 0,
+              "bye_count": 0,
+              "top8_lock_player_count": 0,
+              "top8_lock_exemptions": 0,
+              "disqualified_player_count": 0,
+              "high_score": null,
+              "match_record": {
+                "all_matches": {
+                  "wins": 2,
+                  "losses": 2,
+                  "draws": 0,
+                  "matches": 4,
+                  "win_rate": 0.5,
+                  "confidence_interval_95": {
+                    "lower": 0.150039,
+                    "upper": 0.849961
+                  },
+                  "literal_record": {
+                    "wins": 2,
+                    "losses": 2,
+                    "draws": 0,
+                    "matches": 4,
+                    "win_rate": 0.5,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": {
+                      "lower": 0.150036,
+                      "upper": 0.849964
+                    }
+                  }
+                },
+                "non_mirror": {
+                  "wins": 2,
+                  "losses": 2,
+                  "draws": 0,
+                  "matches": 4,
+                  "win_rate": 0.5,
+                  "confidence_interval_95": {
+                    "lower": 0.150039,
+                    "upper": 0.849961
+                  },
+                  "literal_record": {
+                    "wins": 2,
+                    "losses": 2,
+                    "draws": 0,
+                    "matches": 4,
+                    "win_rate": 0.5,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": {
+                      "lower": 0.150036,
+                      "upper": 0.849964
+                    }
+                  }
+                },
+                "mirror_match_count": 0
+              }
+            },
+            {
+              "group_id": "subtype:stiflenought/azorius",
+              "subtype_id": "azorius",
+              "subtype_name": "Azorius Stiflenought",
+              "display_name": "Azorius Stiflenought",
+              "deck_count": 4,
+              "metagame_share": 0.00381,
+              "constructed_points": 30,
+              "theoretical_rounds": 32,
+              "effective_theoretical_rounds": 32,
+              "average_points_per_effective_round": 0.9375,
+              "completed_or_officially_exempt_rounds": 23,
+              "completion_rate": 0.71875,
+              "played_match_participations": 23,
+              "source_match_count": 23,
+              "result_counts": {
+                "drop_unplayed": 9,
+                "played_loss": 13,
+                "played_win": 10
+              },
+              "drop_player_count": 3,
+              "drop_unplayed_rounds": 9,
+              "intentional_draw_opportunities": 0,
+              "bye_count": 0,
+              "top8_lock_player_count": 0,
+              "top8_lock_exemptions": 0,
+              "disqualified_player_count": 0,
+              "high_score": null,
+              "match_record": {
+                "all_matches": {
+                  "wins": 10,
+                  "losses": 13,
+                  "draws": 0,
+                  "matches": 23,
+                  "win_rate": 0.434783,
+                  "confidence_interval_95": {
+                    "lower": 0.256346,
+                    "upper": 0.631886
+                  },
+                  "literal_record": {
+                    "wins": 10,
+                    "losses": 13,
+                    "draws": 0,
+                    "matches": 23,
+                    "win_rate": 0.434783,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": {
+                      "lower": 0.256344,
+                      "upper": 0.63189
+                    }
+                  }
+                },
+                "non_mirror": {
+                  "wins": 10,
+                  "losses": 13,
+                  "draws": 0,
+                  "matches": 23,
+                  "win_rate": 0.434783,
+                  "confidence_interval_95": {
+                    "lower": 0.256346,
+                    "upper": 0.631886
+                  },
+                  "literal_record": {
+                    "wins": 10,
+                    "losses": 13,
+                    "draws": 0,
+                    "matches": 23,
+                    "win_rate": 0.434783,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": {
+                      "lower": 0.256344,
+                      "upper": 0.63189
+                    }
+                  }
+                },
+                "mirror_match_count": 0
+              }
+            },
+            {
+              "group_id": "subtype:stiflenought/dimir",
+              "subtype_id": "dimir",
+              "subtype_name": "Dimir Stiflenought",
+              "display_name": "Dimir Stiflenought",
+              "deck_count": 1,
+              "metagame_share": 0.000952,
+              "constructed_points": 9,
+              "theoretical_rounds": 8,
+              "effective_theoretical_rounds": 8,
+              "average_points_per_effective_round": 1.125,
+              "completed_or_officially_exempt_rounds": 7,
+              "completion_rate": 0.875,
+              "played_match_participations": 7,
+              "source_match_count": 7,
+              "result_counts": {
+                "drop_unplayed": 1,
+                "played_loss": 4,
+                "played_win": 3
+              },
+              "drop_player_count": 1,
+              "drop_unplayed_rounds": 1,
+              "intentional_draw_opportunities": 0,
+              "bye_count": 0,
+              "top8_lock_player_count": 0,
+              "top8_lock_exemptions": 0,
+              "disqualified_player_count": 0,
+              "high_score": null,
+              "match_record": {
+                "all_matches": {
+                  "wins": 3,
+                  "losses": 4,
+                  "draws": 0,
+                  "matches": 7,
+                  "win_rate": 0.428571,
+                  "confidence_interval_95": {
+                    "lower": 0.15822,
+                    "upper": 0.749542
+                  },
+                  "literal_record": {
+                    "wins": 3,
+                    "losses": 4,
+                    "draws": 0,
+                    "matches": 7,
+                    "win_rate": 0.428571,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": {
+                      "lower": 0.158217,
+                      "upper": 0.749546
+                    }
+                  }
+                },
+                "non_mirror": {
+                  "wins": 3,
+                  "losses": 4,
+                  "draws": 0,
+                  "matches": 7,
+                  "win_rate": 0.428571,
+                  "confidence_interval_95": {
+                    "lower": 0.15822,
+                    "upper": 0.749542
+                  },
+                  "literal_record": {
+                    "wins": 3,
+                    "losses": 4,
+                    "draws": 0,
+                    "matches": 7,
+                    "win_rate": 0.428571,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": {
+                      "lower": 0.158217,
+                      "upper": 0.749546
+                    }
+                  }
+                },
+                "mirror_match_count": 0
+              }
+            },
+            {
+              "group_id": "subtype:stiflenought/jeskai",
+              "subtype_id": "jeskai",
+              "subtype_name": "Jeskai Stiflenought",
+              "display_name": "Jeskai Stiflenought",
+              "deck_count": 1,
+              "metagame_share": 0.000952,
+              "constructed_points": 3,
+              "theoretical_rounds": 8,
+              "effective_theoretical_rounds": 8,
+              "average_points_per_effective_round": 0.375,
+              "completed_or_officially_exempt_rounds": 6,
+              "completion_rate": 0.75,
+              "played_match_participations": 6,
+              "source_match_count": 6,
+              "result_counts": {
+                "drop_unplayed": 2,
+                "played_loss": 5,
+                "played_win": 1
+              },
+              "drop_player_count": 1,
+              "drop_unplayed_rounds": 2,
+              "intentional_draw_opportunities": 0,
+              "bye_count": 0,
+              "top8_lock_player_count": 0,
+              "top8_lock_exemptions": 0,
+              "disqualified_player_count": 0,
+              "high_score": null,
+              "match_record": {
+                "all_matches": {
+                  "wins": 1,
+                  "losses": 5,
+                  "draws": 0,
+                  "matches": 6,
+                  "win_rate": 0.166667,
+                  "confidence_interval_95": {
+                    "lower": 0.030053,
+                    "upper": 0.563503
+                  },
+                  "literal_record": {
+                    "wins": 1,
+                    "losses": 5,
+                    "draws": 0,
+                    "matches": 6,
+                    "win_rate": 0.166667,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": {
+                      "lower": 0.030053,
+                      "upper": 0.563509
+                    }
+                  }
+                },
+                "non_mirror": {
+                  "wins": 1,
+                  "losses": 5,
+                  "draws": 0,
+                  "matches": 6,
+                  "win_rate": 0.166667,
+                  "confidence_interval_95": {
+                    "lower": 0.030053,
+                    "upper": 0.563503
+                  },
+                  "literal_record": {
+                    "wins": 1,
+                    "losses": 5,
+                    "draws": 0,
+                    "matches": 6,
+                    "win_rate": 0.166667,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": {
+                      "lower": 0.030053,
+                      "upper": 0.563509
+                    }
+                  }
+                },
+                "mirror_match_count": 0
+              }
+            },
+            {
+              "group_id": "subtype:stiflenought/four-color-non-green",
+              "subtype_id": "four-color-non-green",
+              "subtype_name": "4-Color Stiflenought (Non-Green)",
+              "display_name": "4-Color Stiflenought (Non-Green)",
+              "deck_count": 0,
+              "metagame_share": 0.0,
+              "constructed_points": 0,
+              "theoretical_rounds": 0,
+              "effective_theoretical_rounds": 0,
+              "average_points_per_effective_round": null,
+              "completed_or_officially_exempt_rounds": 0,
+              "completion_rate": null,
+              "played_match_participations": 0,
+              "source_match_count": 0,
+              "result_counts": {},
+              "drop_player_count": 0,
+              "drop_unplayed_rounds": 0,
+              "intentional_draw_opportunities": 0,
+              "bye_count": 0,
+              "top8_lock_player_count": 0,
+              "top8_lock_exemptions": 0,
+              "disqualified_player_count": 0,
+              "high_score": null,
+              "match_record": {
+                "all_matches": {
+                  "wins": 0,
+                  "losses": 0,
+                  "draws": 0,
+                  "matches": 0,
+                  "win_rate": null,
+                  "confidence_interval_95": null,
+                  "literal_record": {
+                    "wins": 0,
+                    "losses": 0,
+                    "draws": 0,
+                    "matches": 0,
+                    "win_rate": null,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": null
+                  }
+                },
+                "non_mirror": {
+                  "wins": 0,
+                  "losses": 0,
+                  "draws": 0,
+                  "matches": 0,
+                  "win_rate": null,
+                  "confidence_interval_95": null,
+                  "literal_record": {
+                    "wins": 0,
+                    "losses": 0,
+                    "draws": 0,
+                    "matches": 0,
+                    "win_rate": null,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": null
+                  }
+                },
+                "mirror_match_count": 0
+              }
+            },
+            {
+              "group_id": "subtype:stiflenought/four-color-non-black",
+              "subtype_id": "four-color-non-black",
+              "subtype_name": "4-Color Stiflenought (Non-Black)",
+              "display_name": "4-Color Stiflenought (Non-Black)",
+              "deck_count": 0,
+              "metagame_share": 0.0,
+              "constructed_points": 0,
+              "theoretical_rounds": 0,
+              "effective_theoretical_rounds": 0,
+              "average_points_per_effective_round": null,
+              "completed_or_officially_exempt_rounds": 0,
+              "completion_rate": null,
+              "played_match_participations": 0,
+              "source_match_count": 0,
+              "result_counts": {},
+              "drop_player_count": 0,
+              "drop_unplayed_rounds": 0,
+              "intentional_draw_opportunities": 0,
+              "bye_count": 0,
+              "top8_lock_player_count": 0,
+              "top8_lock_exemptions": 0,
+              "disqualified_player_count": 0,
+              "high_score": null,
+              "match_record": {
+                "all_matches": {
+                  "wins": 0,
+                  "losses": 0,
+                  "draws": 0,
+                  "matches": 0,
+                  "win_rate": null,
+                  "confidence_interval_95": null,
+                  "literal_record": {
+                    "wins": 0,
+                    "losses": 0,
+                    "draws": 0,
+                    "matches": 0,
+                    "win_rate": null,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": null
+                  }
+                },
+                "non_mirror": {
+                  "wins": 0,
+                  "losses": 0,
+                  "draws": 0,
+                  "matches": 0,
+                  "win_rate": null,
+                  "confidence_interval_95": null,
+                  "literal_record": {
+                    "wins": 0,
+                    "losses": 0,
+                    "draws": 0,
+                    "matches": 0,
+                    "win_rate": null,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": null
+                  }
+                },
+                "mirror_match_count": 0
+              }
+            },
+            {
+              "group_id": "subtype:stiflenought/four-color-non-red",
+              "subtype_id": "four-color-non-red",
+              "subtype_name": "4-Color Stiflenought (Non-Red)",
+              "display_name": "4-Color Stiflenought (Non-Red)",
+              "deck_count": 0,
+              "metagame_share": 0.0,
+              "constructed_points": 0,
+              "theoretical_rounds": 0,
+              "effective_theoretical_rounds": 0,
+              "average_points_per_effective_round": null,
+              "completed_or_officially_exempt_rounds": 0,
+              "completion_rate": null,
+              "played_match_participations": 0,
+              "source_match_count": 0,
+              "result_counts": {},
+              "drop_player_count": 0,
+              "drop_unplayed_rounds": 0,
+              "intentional_draw_opportunities": 0,
+              "bye_count": 0,
+              "top8_lock_player_count": 0,
+              "top8_lock_exemptions": 0,
+              "disqualified_player_count": 0,
+              "high_score": null,
+              "match_record": {
+                "all_matches": {
+                  "wins": 0,
+                  "losses": 0,
+                  "draws": 0,
+                  "matches": 0,
+                  "win_rate": null,
+                  "confidence_interval_95": null,
+                  "literal_record": {
+                    "wins": 0,
+                    "losses": 0,
+                    "draws": 0,
+                    "matches": 0,
+                    "win_rate": null,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": null
+                  }
+                },
+                "non_mirror": {
+                  "wins": 0,
+                  "losses": 0,
+                  "draws": 0,
+                  "matches": 0,
+                  "win_rate": null,
+                  "confidence_interval_95": null,
+                  "literal_record": {
+                    "wins": 0,
+                    "losses": 0,
+                    "draws": 0,
+                    "matches": 0,
+                    "win_rate": null,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": null
+                  }
+                },
+                "mirror_match_count": 0
+              }
+            },
+            {
+              "group_id": "subtype:stiflenought/mono-blue",
+              "subtype_id": "mono-blue",
+              "subtype_name": "Mono-Blue Stiflenought",
+              "display_name": "Mono-Blue Stiflenought",
+              "deck_count": 0,
+              "metagame_share": 0.0,
+              "constructed_points": 0,
+              "theoretical_rounds": 0,
+              "effective_theoretical_rounds": 0,
+              "average_points_per_effective_round": null,
+              "completed_or_officially_exempt_rounds": 0,
+              "completion_rate": null,
+              "played_match_participations": 0,
+              "source_match_count": 0,
+              "result_counts": {},
+              "drop_player_count": 0,
+              "drop_unplayed_rounds": 0,
+              "intentional_draw_opportunities": 0,
+              "bye_count": 0,
+              "top8_lock_player_count": 0,
+              "top8_lock_exemptions": 0,
+              "disqualified_player_count": 0,
+              "high_score": null,
+              "match_record": {
+                "all_matches": {
+                  "wins": 0,
+                  "losses": 0,
+                  "draws": 0,
+                  "matches": 0,
+                  "win_rate": null,
+                  "confidence_interval_95": null,
+                  "literal_record": {
+                    "wins": 0,
+                    "losses": 0,
+                    "draws": 0,
+                    "matches": 0,
+                    "win_rate": null,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": null
+                  }
+                },
+                "non_mirror": {
+                  "wins": 0,
+                  "losses": 0,
+                  "draws": 0,
+                  "matches": 0,
+                  "win_rate": null,
+                  "confidence_interval_95": null,
+                  "literal_record": {
+                    "wins": 0,
+                    "losses": 0,
+                    "draws": 0,
+                    "matches": 0,
+                    "win_rate": null,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": null
+                  }
+                },
+                "mirror_match_count": 0
+              }
+            }
+          ]
         },
         {
           "group_id": "archetype:hogaak",
@@ -8681,10 +9991,89 @@
           "subtypes": []
         },
         {
+          "group_id": "archetype:boros-stoneblade",
+          "classification_status": "classified",
+          "archetype_id": "boros-stoneblade",
+          "archetype_name": "Boros Stoneblade",
+          "expandable": false,
+          "deck_count": 1,
+          "metagame_share": 0.000952,
+          "constructed_points": 12,
+          "theoretical_rounds": 8,
+          "effective_theoretical_rounds": 8,
+          "average_points_per_effective_round": 1.5,
+          "completed_or_officially_exempt_rounds": 8,
+          "completion_rate": 1.0,
+          "played_match_participations": 8,
+          "source_match_count": 8,
+          "result_counts": {
+            "played_loss": 4,
+            "played_win": 4
+          },
+          "drop_player_count": 0,
+          "drop_unplayed_rounds": 0,
+          "intentional_draw_opportunities": 0,
+          "bye_count": 0,
+          "top8_lock_player_count": 0,
+          "top8_lock_exemptions": 0,
+          "disqualified_player_count": 0,
+          "high_score": null,
+          "match_record": {
+            "all_matches": {
+              "wins": 4,
+              "losses": 4,
+              "draws": 0,
+              "matches": 8,
+              "win_rate": 0.5,
+              "confidence_interval_95": {
+                "lower": 0.215216,
+                "upper": 0.784784
+              },
+              "literal_record": {
+                "wins": 4,
+                "losses": 4,
+                "draws": 0,
+                "matches": 8,
+                "win_rate": 0.5,
+                "win_rate_method": "wins_over_valid_matches",
+                "confidence_interval_95": {
+                  "lower": 0.215213,
+                  "upper": 0.784787
+                }
+              }
+            },
+            "non_mirror": {
+              "wins": 4,
+              "losses": 4,
+              "draws": 0,
+              "matches": 8,
+              "win_rate": 0.5,
+              "confidence_interval_95": {
+                "lower": 0.215216,
+                "upper": 0.784784
+              },
+              "literal_record": {
+                "wins": 4,
+                "losses": 4,
+                "draws": 0,
+                "matches": 8,
+                "win_rate": 0.5,
+                "win_rate_method": "wins_over_valid_matches",
+                "confidence_interval_95": {
+                  "lower": 0.215213,
+                  "upper": 0.784787
+                }
+              }
+            },
+            "mirror_match_count": 0
+          },
+          "subtypes": []
+        },
+        {
           "group_id": "archetype:non-green-control",
           "classification_status": "classified",
           "archetype_id": "non-green-control",
-          "archetype_name": "Control (Non-Green)",
+          "archetype_name": "Control",
           "expandable": false,
           "deck_count": 1,
           "metagame_share": 0.000952,
@@ -12828,8 +14217,8 @@
             {
               "group_id": "subtype:multicolor-beanstalk-control/wubrg",
               "subtype_id": "wubrg",
-              "subtype_name": "Five-Color Beanstalk Control",
-              "display_name": "Five-Color Beanstalk Control",
+              "subtype_name": "5-Color Beanstalk Control",
+              "display_name": "5-Color Beanstalk Control Multi-Color Beanstalk Control",
               "deck_count": 0,
               "metagame_share": 0.0,
               "constructed_points": 0,
@@ -15326,7 +16715,7 @@
           "classification_status": "classified",
           "archetype_id": "elves",
           "archetype_name": "Elves",
-          "expandable": false,
+          "expandable": true,
           "deck_count": 3,
           "metagame_share": 0.020979,
           "constructed_points": 27,
@@ -15399,7 +16788,271 @@
             "mirror_match_count": 0
           },
           "day2_conversion": 0.15,
-          "subtypes": []
+          "subtypes": [
+            {
+              "group_id": "subtype:elves/golgari",
+              "subtype_id": "golgari",
+              "subtype_name": "Golgari Elves",
+              "display_name": "Golgari Elves",
+              "deck_count": 3,
+              "metagame_share": 0.020979,
+              "constructed_points": 27,
+              "theoretical_rounds": 18,
+              "effective_theoretical_rounds": 18,
+              "average_points_per_effective_round": 1.5,
+              "completed_or_officially_exempt_rounds": 18,
+              "completion_rate": 1.0,
+              "played_match_participations": 18,
+              "source_match_count": 18,
+              "result_counts": {
+                "played_loss": 9,
+                "played_win": 9
+              },
+              "drop_player_count": 0,
+              "drop_unplayed_rounds": 0,
+              "intentional_draw_opportunities": 0,
+              "bye_count": 0,
+              "top8_lock_player_count": 0,
+              "top8_lock_exemptions": 0,
+              "disqualified_player_count": 0,
+              "high_score": null,
+              "match_record": {
+                "all_matches": {
+                  "wins": 9,
+                  "losses": 9,
+                  "draws": 0,
+                  "matches": 18,
+                  "win_rate": 0.5,
+                  "confidence_interval_95": {
+                    "lower": 0.29031,
+                    "upper": 0.70969
+                  },
+                  "literal_record": {
+                    "wins": 9,
+                    "losses": 9,
+                    "draws": 0,
+                    "matches": 18,
+                    "win_rate": 0.5,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": {
+                      "lower": 0.290307,
+                      "upper": 0.709693
+                    }
+                  }
+                },
+                "non_mirror": {
+                  "wins": 9,
+                  "losses": 9,
+                  "draws": 0,
+                  "matches": 18,
+                  "win_rate": 0.5,
+                  "confidence_interval_95": {
+                    "lower": 0.29031,
+                    "upper": 0.70969
+                  },
+                  "literal_record": {
+                    "wins": 9,
+                    "losses": 9,
+                    "draws": 0,
+                    "matches": 18,
+                    "win_rate": 0.5,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": {
+                      "lower": 0.290307,
+                      "upper": 0.709693
+                    }
+                  }
+                },
+                "mirror_match_count": 0
+              },
+              "day2_conversion": 0.15
+            },
+            {
+              "group_id": "subtype:elves/selesnya",
+              "subtype_id": "selesnya",
+              "subtype_name": "Selesnya Elves",
+              "display_name": "Selesnya Elves",
+              "deck_count": 0,
+              "metagame_share": 0.0,
+              "constructed_points": 0,
+              "theoretical_rounds": 0,
+              "effective_theoretical_rounds": 0,
+              "average_points_per_effective_round": null,
+              "completed_or_officially_exempt_rounds": 0,
+              "completion_rate": null,
+              "played_match_participations": 0,
+              "source_match_count": 0,
+              "result_counts": {},
+              "drop_player_count": 0,
+              "drop_unplayed_rounds": 0,
+              "intentional_draw_opportunities": 0,
+              "bye_count": 0,
+              "top8_lock_player_count": 0,
+              "top8_lock_exemptions": 0,
+              "disqualified_player_count": 0,
+              "high_score": null,
+              "match_record": {
+                "all_matches": {
+                  "wins": 0,
+                  "losses": 0,
+                  "draws": 0,
+                  "matches": 0,
+                  "win_rate": null,
+                  "confidence_interval_95": null,
+                  "literal_record": {
+                    "wins": 0,
+                    "losses": 0,
+                    "draws": 0,
+                    "matches": 0,
+                    "win_rate": null,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": null
+                  }
+                },
+                "non_mirror": {
+                  "wins": 0,
+                  "losses": 0,
+                  "draws": 0,
+                  "matches": 0,
+                  "win_rate": null,
+                  "confidence_interval_95": null,
+                  "literal_record": {
+                    "wins": 0,
+                    "losses": 0,
+                    "draws": 0,
+                    "matches": 0,
+                    "win_rate": null,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": null
+                  }
+                },
+                "mirror_match_count": 0
+              },
+              "day2_conversion": null
+            },
+            {
+              "group_id": "subtype:elves/gruul",
+              "subtype_id": "gruul",
+              "subtype_name": "Gruul Elves",
+              "display_name": "Gruul Elves",
+              "deck_count": 0,
+              "metagame_share": 0.0,
+              "constructed_points": 0,
+              "theoretical_rounds": 0,
+              "effective_theoretical_rounds": 0,
+              "average_points_per_effective_round": null,
+              "completed_or_officially_exempt_rounds": 0,
+              "completion_rate": null,
+              "played_match_participations": 0,
+              "source_match_count": 0,
+              "result_counts": {},
+              "drop_player_count": 0,
+              "drop_unplayed_rounds": 0,
+              "intentional_draw_opportunities": 0,
+              "bye_count": 0,
+              "top8_lock_player_count": 0,
+              "top8_lock_exemptions": 0,
+              "disqualified_player_count": 0,
+              "high_score": null,
+              "match_record": {
+                "all_matches": {
+                  "wins": 0,
+                  "losses": 0,
+                  "draws": 0,
+                  "matches": 0,
+                  "win_rate": null,
+                  "confidence_interval_95": null,
+                  "literal_record": {
+                    "wins": 0,
+                    "losses": 0,
+                    "draws": 0,
+                    "matches": 0,
+                    "win_rate": null,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": null
+                  }
+                },
+                "non_mirror": {
+                  "wins": 0,
+                  "losses": 0,
+                  "draws": 0,
+                  "matches": 0,
+                  "win_rate": null,
+                  "confidence_interval_95": null,
+                  "literal_record": {
+                    "wins": 0,
+                    "losses": 0,
+                    "draws": 0,
+                    "matches": 0,
+                    "win_rate": null,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": null
+                  }
+                },
+                "mirror_match_count": 0
+              },
+              "day2_conversion": null
+            }
+          ],
+          "direct_members": {
+            "deck_count": 0,
+            "metagame_share": 0.0,
+            "constructed_points": 0,
+            "theoretical_rounds": 0,
+            "effective_theoretical_rounds": 0,
+            "average_points_per_effective_round": null,
+            "completed_or_officially_exempt_rounds": 0,
+            "completion_rate": null,
+            "played_match_participations": 0,
+            "source_match_count": 0,
+            "result_counts": {},
+            "drop_player_count": 0,
+            "drop_unplayed_rounds": 0,
+            "intentional_draw_opportunities": 0,
+            "bye_count": 0,
+            "top8_lock_player_count": 0,
+            "top8_lock_exemptions": 0,
+            "disqualified_player_count": 0,
+            "high_score": null,
+            "match_record": {
+              "all_matches": {
+                "wins": 0,
+                "losses": 0,
+                "draws": 0,
+                "matches": 0,
+                "win_rate": null,
+                "confidence_interval_95": null,
+                "literal_record": {
+                  "wins": 0,
+                  "losses": 0,
+                  "draws": 0,
+                  "matches": 0,
+                  "win_rate": null,
+                  "win_rate_method": "wins_over_valid_matches",
+                  "confidence_interval_95": null
+                }
+              },
+              "non_mirror": {
+                "wins": 0,
+                "losses": 0,
+                "draws": 0,
+                "matches": 0,
+                "win_rate": null,
+                "confidence_interval_95": null,
+                "literal_record": {
+                  "wins": 0,
+                  "losses": 0,
+                  "draws": 0,
+                  "matches": 0,
+                  "win_rate": null,
+                  "win_rate_method": "wins_over_valid_matches",
+                  "confidence_interval_95": null
+                }
+              },
+              "mirror_match_count": 0
+            },
+            "day2_conversion": null
+          }
         },
         {
           "group_id": "archetype:hogaak",
@@ -15568,7 +17221,7 @@
           "group_id": "archetype:mono-red-prison",
           "classification_status": "classified",
           "archetype_id": "mono-red-prison",
-          "archetype_name": "Mono-Red Prison",
+          "archetype_name": "Red Prison",
           "expandable": false,
           "deck_count": 3,
           "metagame_share": 0.020979,
@@ -15642,8 +17295,88 @@
             },
             "mirror_match_count": 0
           },
-          "day2_conversion": 0.2,
-          "subtypes": []
+          "day2_conversion": 0.214286,
+          "subtypes": [
+            {
+              "group_id": "subtype:mono-red-prison/mono-red",
+              "subtype_id": "mono-red",
+              "subtype_name": "Mono-Red Prison",
+              "display_name": "Mono-Red Prison",
+              "deck_count": 3,
+              "metagame_share": 0.020979,
+              "constructed_points": 34,
+              "theoretical_rounds": 18,
+              "effective_theoretical_rounds": 18,
+              "average_points_per_effective_round": 1.888889,
+              "completed_or_officially_exempt_rounds": 18,
+              "completion_rate": 1.0,
+              "played_match_participations": 17,
+              "source_match_count": 18,
+              "result_counts": {
+                "intentional_draw": 1,
+                "played_loss": 6,
+                "played_win": 11
+              },
+              "drop_player_count": 0,
+              "drop_unplayed_rounds": 0,
+              "intentional_draw_opportunities": 1,
+              "bye_count": 0,
+              "top8_lock_player_count": 0,
+              "top8_lock_exemptions": 0,
+              "disqualified_player_count": 0,
+              "high_score": null,
+              "match_record": {
+                "all_matches": {
+                  "wins": 11,
+                  "losses": 6,
+                  "draws": 0,
+                  "matches": 17,
+                  "win_rate": 0.647059,
+                  "confidence_interval_95": {
+                    "lower": 0.413004,
+                    "upper": 0.826903
+                  },
+                  "literal_record": {
+                    "wins": 11,
+                    "losses": 6,
+                    "draws": 0,
+                    "matches": 17,
+                    "win_rate": 0.647059,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": {
+                      "lower": 0.413,
+                      "upper": 0.826905
+                    }
+                  }
+                },
+                "non_mirror": {
+                  "wins": 11,
+                  "losses": 6,
+                  "draws": 0,
+                  "matches": 17,
+                  "win_rate": 0.647059,
+                  "confidence_interval_95": {
+                    "lower": 0.413004,
+                    "upper": 0.826903
+                  },
+                  "literal_record": {
+                    "wins": 11,
+                    "losses": 6,
+                    "draws": 0,
+                    "matches": 17,
+                    "win_rate": 0.647059,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": {
+                      "lower": 0.413,
+                      "upper": 0.826905
+                    }
+                  }
+                },
+                "mirror_match_count": 0
+              },
+              "day2_conversion": 0.214286
+            }
+          ]
         },
         {
           "group_id": "archetype:sneak-and-show",
@@ -15731,7 +17464,7 @@
           "classification_status": "classified",
           "archetype_id": "affinity-stompy",
           "archetype_name": "Affinity",
-          "expandable": false,
+          "expandable": true,
           "deck_count": 2,
           "metagame_share": 0.013986,
           "constructed_points": 12,
@@ -15805,7 +17538,417 @@
             "mirror_match_count": 0
           },
           "day2_conversion": 0.181818,
-          "subtypes": []
+          "subtypes": [
+            {
+              "group_id": "subtype:affinity-stompy/mono-blue",
+              "subtype_id": "mono-blue",
+              "subtype_name": "Mono-Blue Affinity",
+              "display_name": "Mono-Blue Affinity",
+              "deck_count": 1,
+              "metagame_share": 0.006993,
+              "constructed_points": 6,
+              "theoretical_rounds": 6,
+              "effective_theoretical_rounds": 6,
+              "average_points_per_effective_round": 1.0,
+              "completed_or_officially_exempt_rounds": 6,
+              "completion_rate": 1.0,
+              "played_match_participations": 5,
+              "source_match_count": 6,
+              "result_counts": {
+                "bye": 1,
+                "played_loss": 4,
+                "played_win": 1
+              },
+              "drop_player_count": 0,
+              "drop_unplayed_rounds": 0,
+              "intentional_draw_opportunities": 0,
+              "bye_count": 1,
+              "top8_lock_player_count": 0,
+              "top8_lock_exemptions": 0,
+              "disqualified_player_count": 0,
+              "high_score": null,
+              "match_record": {
+                "all_matches": {
+                  "wins": 1,
+                  "losses": 4,
+                  "draws": 0,
+                  "matches": 5,
+                  "win_rate": 0.2,
+                  "confidence_interval_95": {
+                    "lower": 0.036224,
+                    "upper": 0.624465
+                  },
+                  "literal_record": {
+                    "wins": 1,
+                    "losses": 4,
+                    "draws": 0,
+                    "matches": 5,
+                    "win_rate": 0.2,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": {
+                      "lower": 0.036223,
+                      "upper": 0.624472
+                    }
+                  }
+                },
+                "non_mirror": {
+                  "wins": 1,
+                  "losses": 4,
+                  "draws": 0,
+                  "matches": 5,
+                  "win_rate": 0.2,
+                  "confidence_interval_95": {
+                    "lower": 0.036224,
+                    "upper": 0.624465
+                  },
+                  "literal_record": {
+                    "wins": 1,
+                    "losses": 4,
+                    "draws": 0,
+                    "matches": 5,
+                    "win_rate": 0.2,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": {
+                      "lower": 0.036223,
+                      "upper": 0.624472
+                    }
+                  }
+                },
+                "mirror_match_count": 0
+              },
+              "day2_conversion": 0.1
+            },
+            {
+              "group_id": "subtype:affinity-stompy/izzet",
+              "subtype_id": "izzet",
+              "subtype_name": "Izzet Affinity",
+              "display_name": "Izzet Affinity",
+              "deck_count": 1,
+              "metagame_share": 0.006993,
+              "constructed_points": 6,
+              "theoretical_rounds": 6,
+              "effective_theoretical_rounds": 6,
+              "average_points_per_effective_round": 1.0,
+              "completed_or_officially_exempt_rounds": 6,
+              "completion_rate": 1.0,
+              "played_match_participations": 6,
+              "source_match_count": 6,
+              "result_counts": {
+                "played_loss": 4,
+                "played_win": 2
+              },
+              "drop_player_count": 0,
+              "drop_unplayed_rounds": 0,
+              "intentional_draw_opportunities": 0,
+              "bye_count": 0,
+              "top8_lock_player_count": 0,
+              "top8_lock_exemptions": 0,
+              "disqualified_player_count": 0,
+              "high_score": null,
+              "match_record": {
+                "all_matches": {
+                  "wins": 2,
+                  "losses": 4,
+                  "draws": 0,
+                  "matches": 6,
+                  "win_rate": 0.333333,
+                  "confidence_interval_95": {
+                    "lower": 0.096771,
+                    "upper": 0.700007
+                  },
+                  "literal_record": {
+                    "wins": 2,
+                    "losses": 4,
+                    "draws": 0,
+                    "matches": 6,
+                    "win_rate": 0.333333,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": {
+                      "lower": 0.096769,
+                      "upper": 0.700012
+                    }
+                  }
+                },
+                "non_mirror": {
+                  "wins": 2,
+                  "losses": 4,
+                  "draws": 0,
+                  "matches": 6,
+                  "win_rate": 0.333333,
+                  "confidence_interval_95": {
+                    "lower": 0.096771,
+                    "upper": 0.700007
+                  },
+                  "literal_record": {
+                    "wins": 2,
+                    "losses": 4,
+                    "draws": 0,
+                    "matches": 6,
+                    "win_rate": 0.333333,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": {
+                      "lower": 0.096769,
+                      "upper": 0.700012
+                    }
+                  }
+                },
+                "mirror_match_count": 0
+              },
+              "day2_conversion": 1.0
+            },
+            {
+              "group_id": "subtype:affinity-stompy/azorius",
+              "subtype_id": "azorius",
+              "subtype_name": "Azorius Affinity",
+              "display_name": "Azorius Affinity",
+              "deck_count": 0,
+              "metagame_share": 0.0,
+              "constructed_points": 0,
+              "theoretical_rounds": 0,
+              "effective_theoretical_rounds": 0,
+              "average_points_per_effective_round": null,
+              "completed_or_officially_exempt_rounds": 0,
+              "completion_rate": null,
+              "played_match_participations": 0,
+              "source_match_count": 0,
+              "result_counts": {},
+              "drop_player_count": 0,
+              "drop_unplayed_rounds": 0,
+              "intentional_draw_opportunities": 0,
+              "bye_count": 0,
+              "top8_lock_player_count": 0,
+              "top8_lock_exemptions": 0,
+              "disqualified_player_count": 0,
+              "high_score": null,
+              "match_record": {
+                "all_matches": {
+                  "wins": 0,
+                  "losses": 0,
+                  "draws": 0,
+                  "matches": 0,
+                  "win_rate": null,
+                  "confidence_interval_95": null,
+                  "literal_record": {
+                    "wins": 0,
+                    "losses": 0,
+                    "draws": 0,
+                    "matches": 0,
+                    "win_rate": null,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": null
+                  }
+                },
+                "non_mirror": {
+                  "wins": 0,
+                  "losses": 0,
+                  "draws": 0,
+                  "matches": 0,
+                  "win_rate": null,
+                  "confidence_interval_95": null,
+                  "literal_record": {
+                    "wins": 0,
+                    "losses": 0,
+                    "draws": 0,
+                    "matches": 0,
+                    "win_rate": null,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": null
+                  }
+                },
+                "mirror_match_count": 0
+              },
+              "day2_conversion": null
+            },
+            {
+              "group_id": "subtype:affinity-stompy/esper",
+              "subtype_id": "esper",
+              "subtype_name": "Esper Affinity",
+              "display_name": "Esper Affinity",
+              "deck_count": 0,
+              "metagame_share": 0.0,
+              "constructed_points": 0,
+              "theoretical_rounds": 0,
+              "effective_theoretical_rounds": 0,
+              "average_points_per_effective_round": null,
+              "completed_or_officially_exempt_rounds": 0,
+              "completion_rate": null,
+              "played_match_participations": 0,
+              "source_match_count": 0,
+              "result_counts": {},
+              "drop_player_count": 0,
+              "drop_unplayed_rounds": 0,
+              "intentional_draw_opportunities": 0,
+              "bye_count": 0,
+              "top8_lock_player_count": 0,
+              "top8_lock_exemptions": 0,
+              "disqualified_player_count": 0,
+              "high_score": null,
+              "match_record": {
+                "all_matches": {
+                  "wins": 0,
+                  "losses": 0,
+                  "draws": 0,
+                  "matches": 0,
+                  "win_rate": null,
+                  "confidence_interval_95": null,
+                  "literal_record": {
+                    "wins": 0,
+                    "losses": 0,
+                    "draws": 0,
+                    "matches": 0,
+                    "win_rate": null,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": null
+                  }
+                },
+                "non_mirror": {
+                  "wins": 0,
+                  "losses": 0,
+                  "draws": 0,
+                  "matches": 0,
+                  "win_rate": null,
+                  "confidence_interval_95": null,
+                  "literal_record": {
+                    "wins": 0,
+                    "losses": 0,
+                    "draws": 0,
+                    "matches": 0,
+                    "win_rate": null,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": null
+                  }
+                },
+                "mirror_match_count": 0
+              },
+              "day2_conversion": null
+            },
+            {
+              "group_id": "subtype:affinity-stompy/jeskai",
+              "subtype_id": "jeskai",
+              "subtype_name": "Jeskai Affinity",
+              "display_name": "Jeskai Affinity",
+              "deck_count": 0,
+              "metagame_share": 0.0,
+              "constructed_points": 0,
+              "theoretical_rounds": 0,
+              "effective_theoretical_rounds": 0,
+              "average_points_per_effective_round": null,
+              "completed_or_officially_exempt_rounds": 0,
+              "completion_rate": null,
+              "played_match_participations": 0,
+              "source_match_count": 0,
+              "result_counts": {},
+              "drop_player_count": 0,
+              "drop_unplayed_rounds": 0,
+              "intentional_draw_opportunities": 0,
+              "bye_count": 0,
+              "top8_lock_player_count": 0,
+              "top8_lock_exemptions": 0,
+              "disqualified_player_count": 0,
+              "high_score": null,
+              "match_record": {
+                "all_matches": {
+                  "wins": 0,
+                  "losses": 0,
+                  "draws": 0,
+                  "matches": 0,
+                  "win_rate": null,
+                  "confidence_interval_95": null,
+                  "literal_record": {
+                    "wins": 0,
+                    "losses": 0,
+                    "draws": 0,
+                    "matches": 0,
+                    "win_rate": null,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": null
+                  }
+                },
+                "non_mirror": {
+                  "wins": 0,
+                  "losses": 0,
+                  "draws": 0,
+                  "matches": 0,
+                  "win_rate": null,
+                  "confidence_interval_95": null,
+                  "literal_record": {
+                    "wins": 0,
+                    "losses": 0,
+                    "draws": 0,
+                    "matches": 0,
+                    "win_rate": null,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": null
+                  }
+                },
+                "mirror_match_count": 0
+              },
+              "day2_conversion": null
+            },
+            {
+              "group_id": "subtype:affinity-stompy/temur",
+              "subtype_id": "temur",
+              "subtype_name": "Temur Affinity",
+              "display_name": "Temur Affinity",
+              "deck_count": 0,
+              "metagame_share": 0.0,
+              "constructed_points": 0,
+              "theoretical_rounds": 0,
+              "effective_theoretical_rounds": 0,
+              "average_points_per_effective_round": null,
+              "completed_or_officially_exempt_rounds": 0,
+              "completion_rate": null,
+              "played_match_participations": 0,
+              "source_match_count": 0,
+              "result_counts": {},
+              "drop_player_count": 0,
+              "drop_unplayed_rounds": 0,
+              "intentional_draw_opportunities": 0,
+              "bye_count": 0,
+              "top8_lock_player_count": 0,
+              "top8_lock_exemptions": 0,
+              "disqualified_player_count": 0,
+              "high_score": null,
+              "match_record": {
+                "all_matches": {
+                  "wins": 0,
+                  "losses": 0,
+                  "draws": 0,
+                  "matches": 0,
+                  "win_rate": null,
+                  "confidence_interval_95": null,
+                  "literal_record": {
+                    "wins": 0,
+                    "losses": 0,
+                    "draws": 0,
+                    "matches": 0,
+                    "win_rate": null,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": null
+                  }
+                },
+                "non_mirror": {
+                  "wins": 0,
+                  "losses": 0,
+                  "draws": 0,
+                  "matches": 0,
+                  "win_rate": null,
+                  "confidence_interval_95": null,
+                  "literal_record": {
+                    "wins": 0,
+                    "losses": 0,
+                    "draws": 0,
+                    "matches": 0,
+                    "win_rate": null,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": null
+                  }
+                },
+                "mirror_match_count": 0
+              },
+              "day2_conversion": null
+            }
+          ]
         },
         {
           "group_id": "archetype:cradle-control",
@@ -18000,6 +20143,71 @@
           "subtypes": []
         },
         {
+          "group_id": "archetype:boros-stoneblade",
+          "classification_status": "classified",
+          "archetype_id": "boros-stoneblade",
+          "archetype_name": "Boros Stoneblade",
+          "expandable": false,
+          "deck_count": 0,
+          "metagame_share": 0.0,
+          "constructed_points": 0,
+          "theoretical_rounds": 0,
+          "effective_theoretical_rounds": 0,
+          "average_points_per_effective_round": null,
+          "completed_or_officially_exempt_rounds": 0,
+          "completion_rate": null,
+          "played_match_participations": 0,
+          "source_match_count": 0,
+          "result_counts": {},
+          "drop_player_count": 0,
+          "drop_unplayed_rounds": 0,
+          "intentional_draw_opportunities": 0,
+          "bye_count": 0,
+          "top8_lock_player_count": 0,
+          "top8_lock_exemptions": 0,
+          "disqualified_player_count": 0,
+          "high_score": null,
+          "match_record": {
+            "all_matches": {
+              "wins": 0,
+              "losses": 0,
+              "draws": 0,
+              "matches": 0,
+              "win_rate": null,
+              "confidence_interval_95": null,
+              "literal_record": {
+                "wins": 0,
+                "losses": 0,
+                "draws": 0,
+                "matches": 0,
+                "win_rate": null,
+                "win_rate_method": "wins_over_valid_matches",
+                "confidence_interval_95": null
+              }
+            },
+            "non_mirror": {
+              "wins": 0,
+              "losses": 0,
+              "draws": 0,
+              "matches": 0,
+              "win_rate": null,
+              "confidence_interval_95": null,
+              "literal_record": {
+                "wins": 0,
+                "losses": 0,
+                "draws": 0,
+                "matches": 0,
+                "win_rate": null,
+                "win_rate_method": "wins_over_valid_matches",
+                "confidence_interval_95": null
+              }
+            },
+            "mirror_match_count": 0
+          },
+          "day2_conversion": 0.0,
+          "subtypes": []
+        },
+        {
           "group_id": "archetype:cephalid-breakfast",
           "classification_status": "classified",
           "archetype_id": "cephalid-breakfast",
@@ -18068,7 +20276,7 @@
           "group_id": "archetype:non-green-control",
           "classification_status": "classified",
           "archetype_id": "non-green-control",
-          "archetype_name": "Control (Non-Green)",
+          "archetype_name": "Control",
           "expandable": false,
           "deck_count": 0,
           "metagame_share": 0.0,
@@ -21571,7 +23779,7 @@
           "classification_status": "classified",
           "archetype_id": "stiflenought",
           "archetype_name": "Stiflenought",
-          "expandable": false,
+          "expandable": true,
           "deck_count": 0,
           "metagame_share": 0.0,
           "constructed_points": 0,
@@ -21629,7 +23837,512 @@
             "mirror_match_count": 0
           },
           "day2_conversion": 0.0,
-          "subtypes": []
+          "subtypes": [
+            {
+              "group_id": "subtype:stiflenought/esper",
+              "subtype_id": "esper",
+              "subtype_name": "Esper Stiflenought",
+              "display_name": "Esper Stiflenought",
+              "deck_count": 0,
+              "metagame_share": 0.0,
+              "constructed_points": 0,
+              "theoretical_rounds": 0,
+              "effective_theoretical_rounds": 0,
+              "average_points_per_effective_round": null,
+              "completed_or_officially_exempt_rounds": 0,
+              "completion_rate": null,
+              "played_match_participations": 0,
+              "source_match_count": 0,
+              "result_counts": {},
+              "drop_player_count": 0,
+              "drop_unplayed_rounds": 0,
+              "intentional_draw_opportunities": 0,
+              "bye_count": 0,
+              "top8_lock_player_count": 0,
+              "top8_lock_exemptions": 0,
+              "disqualified_player_count": 0,
+              "high_score": null,
+              "match_record": {
+                "all_matches": {
+                  "wins": 0,
+                  "losses": 0,
+                  "draws": 0,
+                  "matches": 0,
+                  "win_rate": null,
+                  "confidence_interval_95": null,
+                  "literal_record": {
+                    "wins": 0,
+                    "losses": 0,
+                    "draws": 0,
+                    "matches": 0,
+                    "win_rate": null,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": null
+                  }
+                },
+                "non_mirror": {
+                  "wins": 0,
+                  "losses": 0,
+                  "draws": 0,
+                  "matches": 0,
+                  "win_rate": null,
+                  "confidence_interval_95": null,
+                  "literal_record": {
+                    "wins": 0,
+                    "losses": 0,
+                    "draws": 0,
+                    "matches": 0,
+                    "win_rate": null,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": null
+                  }
+                },
+                "mirror_match_count": 0
+              },
+              "day2_conversion": 0.0
+            },
+            {
+              "group_id": "subtype:stiflenought/azorius",
+              "subtype_id": "azorius",
+              "subtype_name": "Azorius Stiflenought",
+              "display_name": "Azorius Stiflenought",
+              "deck_count": 0,
+              "metagame_share": 0.0,
+              "constructed_points": 0,
+              "theoretical_rounds": 0,
+              "effective_theoretical_rounds": 0,
+              "average_points_per_effective_round": null,
+              "completed_or_officially_exempt_rounds": 0,
+              "completion_rate": null,
+              "played_match_participations": 0,
+              "source_match_count": 0,
+              "result_counts": {},
+              "drop_player_count": 0,
+              "drop_unplayed_rounds": 0,
+              "intentional_draw_opportunities": 0,
+              "bye_count": 0,
+              "top8_lock_player_count": 0,
+              "top8_lock_exemptions": 0,
+              "disqualified_player_count": 0,
+              "high_score": null,
+              "match_record": {
+                "all_matches": {
+                  "wins": 0,
+                  "losses": 0,
+                  "draws": 0,
+                  "matches": 0,
+                  "win_rate": null,
+                  "confidence_interval_95": null,
+                  "literal_record": {
+                    "wins": 0,
+                    "losses": 0,
+                    "draws": 0,
+                    "matches": 0,
+                    "win_rate": null,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": null
+                  }
+                },
+                "non_mirror": {
+                  "wins": 0,
+                  "losses": 0,
+                  "draws": 0,
+                  "matches": 0,
+                  "win_rate": null,
+                  "confidence_interval_95": null,
+                  "literal_record": {
+                    "wins": 0,
+                    "losses": 0,
+                    "draws": 0,
+                    "matches": 0,
+                    "win_rate": null,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": null
+                  }
+                },
+                "mirror_match_count": 0
+              },
+              "day2_conversion": 0.0
+            },
+            {
+              "group_id": "subtype:stiflenought/dimir",
+              "subtype_id": "dimir",
+              "subtype_name": "Dimir Stiflenought",
+              "display_name": "Dimir Stiflenought",
+              "deck_count": 0,
+              "metagame_share": 0.0,
+              "constructed_points": 0,
+              "theoretical_rounds": 0,
+              "effective_theoretical_rounds": 0,
+              "average_points_per_effective_round": null,
+              "completed_or_officially_exempt_rounds": 0,
+              "completion_rate": null,
+              "played_match_participations": 0,
+              "source_match_count": 0,
+              "result_counts": {},
+              "drop_player_count": 0,
+              "drop_unplayed_rounds": 0,
+              "intentional_draw_opportunities": 0,
+              "bye_count": 0,
+              "top8_lock_player_count": 0,
+              "top8_lock_exemptions": 0,
+              "disqualified_player_count": 0,
+              "high_score": null,
+              "match_record": {
+                "all_matches": {
+                  "wins": 0,
+                  "losses": 0,
+                  "draws": 0,
+                  "matches": 0,
+                  "win_rate": null,
+                  "confidence_interval_95": null,
+                  "literal_record": {
+                    "wins": 0,
+                    "losses": 0,
+                    "draws": 0,
+                    "matches": 0,
+                    "win_rate": null,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": null
+                  }
+                },
+                "non_mirror": {
+                  "wins": 0,
+                  "losses": 0,
+                  "draws": 0,
+                  "matches": 0,
+                  "win_rate": null,
+                  "confidence_interval_95": null,
+                  "literal_record": {
+                    "wins": 0,
+                    "losses": 0,
+                    "draws": 0,
+                    "matches": 0,
+                    "win_rate": null,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": null
+                  }
+                },
+                "mirror_match_count": 0
+              },
+              "day2_conversion": 0.0
+            },
+            {
+              "group_id": "subtype:stiflenought/jeskai",
+              "subtype_id": "jeskai",
+              "subtype_name": "Jeskai Stiflenought",
+              "display_name": "Jeskai Stiflenought",
+              "deck_count": 0,
+              "metagame_share": 0.0,
+              "constructed_points": 0,
+              "theoretical_rounds": 0,
+              "effective_theoretical_rounds": 0,
+              "average_points_per_effective_round": null,
+              "completed_or_officially_exempt_rounds": 0,
+              "completion_rate": null,
+              "played_match_participations": 0,
+              "source_match_count": 0,
+              "result_counts": {},
+              "drop_player_count": 0,
+              "drop_unplayed_rounds": 0,
+              "intentional_draw_opportunities": 0,
+              "bye_count": 0,
+              "top8_lock_player_count": 0,
+              "top8_lock_exemptions": 0,
+              "disqualified_player_count": 0,
+              "high_score": null,
+              "match_record": {
+                "all_matches": {
+                  "wins": 0,
+                  "losses": 0,
+                  "draws": 0,
+                  "matches": 0,
+                  "win_rate": null,
+                  "confidence_interval_95": null,
+                  "literal_record": {
+                    "wins": 0,
+                    "losses": 0,
+                    "draws": 0,
+                    "matches": 0,
+                    "win_rate": null,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": null
+                  }
+                },
+                "non_mirror": {
+                  "wins": 0,
+                  "losses": 0,
+                  "draws": 0,
+                  "matches": 0,
+                  "win_rate": null,
+                  "confidence_interval_95": null,
+                  "literal_record": {
+                    "wins": 0,
+                    "losses": 0,
+                    "draws": 0,
+                    "matches": 0,
+                    "win_rate": null,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": null
+                  }
+                },
+                "mirror_match_count": 0
+              },
+              "day2_conversion": 0.0
+            },
+            {
+              "group_id": "subtype:stiflenought/four-color-non-green",
+              "subtype_id": "four-color-non-green",
+              "subtype_name": "4-Color Stiflenought (Non-Green)",
+              "display_name": "4-Color Stiflenought (Non-Green)",
+              "deck_count": 0,
+              "metagame_share": 0.0,
+              "constructed_points": 0,
+              "theoretical_rounds": 0,
+              "effective_theoretical_rounds": 0,
+              "average_points_per_effective_round": null,
+              "completed_or_officially_exempt_rounds": 0,
+              "completion_rate": null,
+              "played_match_participations": 0,
+              "source_match_count": 0,
+              "result_counts": {},
+              "drop_player_count": 0,
+              "drop_unplayed_rounds": 0,
+              "intentional_draw_opportunities": 0,
+              "bye_count": 0,
+              "top8_lock_player_count": 0,
+              "top8_lock_exemptions": 0,
+              "disqualified_player_count": 0,
+              "high_score": null,
+              "match_record": {
+                "all_matches": {
+                  "wins": 0,
+                  "losses": 0,
+                  "draws": 0,
+                  "matches": 0,
+                  "win_rate": null,
+                  "confidence_interval_95": null,
+                  "literal_record": {
+                    "wins": 0,
+                    "losses": 0,
+                    "draws": 0,
+                    "matches": 0,
+                    "win_rate": null,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": null
+                  }
+                },
+                "non_mirror": {
+                  "wins": 0,
+                  "losses": 0,
+                  "draws": 0,
+                  "matches": 0,
+                  "win_rate": null,
+                  "confidence_interval_95": null,
+                  "literal_record": {
+                    "wins": 0,
+                    "losses": 0,
+                    "draws": 0,
+                    "matches": 0,
+                    "win_rate": null,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": null
+                  }
+                },
+                "mirror_match_count": 0
+              },
+              "day2_conversion": null
+            },
+            {
+              "group_id": "subtype:stiflenought/four-color-non-black",
+              "subtype_id": "four-color-non-black",
+              "subtype_name": "4-Color Stiflenought (Non-Black)",
+              "display_name": "4-Color Stiflenought (Non-Black)",
+              "deck_count": 0,
+              "metagame_share": 0.0,
+              "constructed_points": 0,
+              "theoretical_rounds": 0,
+              "effective_theoretical_rounds": 0,
+              "average_points_per_effective_round": null,
+              "completed_or_officially_exempt_rounds": 0,
+              "completion_rate": null,
+              "played_match_participations": 0,
+              "source_match_count": 0,
+              "result_counts": {},
+              "drop_player_count": 0,
+              "drop_unplayed_rounds": 0,
+              "intentional_draw_opportunities": 0,
+              "bye_count": 0,
+              "top8_lock_player_count": 0,
+              "top8_lock_exemptions": 0,
+              "disqualified_player_count": 0,
+              "high_score": null,
+              "match_record": {
+                "all_matches": {
+                  "wins": 0,
+                  "losses": 0,
+                  "draws": 0,
+                  "matches": 0,
+                  "win_rate": null,
+                  "confidence_interval_95": null,
+                  "literal_record": {
+                    "wins": 0,
+                    "losses": 0,
+                    "draws": 0,
+                    "matches": 0,
+                    "win_rate": null,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": null
+                  }
+                },
+                "non_mirror": {
+                  "wins": 0,
+                  "losses": 0,
+                  "draws": 0,
+                  "matches": 0,
+                  "win_rate": null,
+                  "confidence_interval_95": null,
+                  "literal_record": {
+                    "wins": 0,
+                    "losses": 0,
+                    "draws": 0,
+                    "matches": 0,
+                    "win_rate": null,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": null
+                  }
+                },
+                "mirror_match_count": 0
+              },
+              "day2_conversion": null
+            },
+            {
+              "group_id": "subtype:stiflenought/four-color-non-red",
+              "subtype_id": "four-color-non-red",
+              "subtype_name": "4-Color Stiflenought (Non-Red)",
+              "display_name": "4-Color Stiflenought (Non-Red)",
+              "deck_count": 0,
+              "metagame_share": 0.0,
+              "constructed_points": 0,
+              "theoretical_rounds": 0,
+              "effective_theoretical_rounds": 0,
+              "average_points_per_effective_round": null,
+              "completed_or_officially_exempt_rounds": 0,
+              "completion_rate": null,
+              "played_match_participations": 0,
+              "source_match_count": 0,
+              "result_counts": {},
+              "drop_player_count": 0,
+              "drop_unplayed_rounds": 0,
+              "intentional_draw_opportunities": 0,
+              "bye_count": 0,
+              "top8_lock_player_count": 0,
+              "top8_lock_exemptions": 0,
+              "disqualified_player_count": 0,
+              "high_score": null,
+              "match_record": {
+                "all_matches": {
+                  "wins": 0,
+                  "losses": 0,
+                  "draws": 0,
+                  "matches": 0,
+                  "win_rate": null,
+                  "confidence_interval_95": null,
+                  "literal_record": {
+                    "wins": 0,
+                    "losses": 0,
+                    "draws": 0,
+                    "matches": 0,
+                    "win_rate": null,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": null
+                  }
+                },
+                "non_mirror": {
+                  "wins": 0,
+                  "losses": 0,
+                  "draws": 0,
+                  "matches": 0,
+                  "win_rate": null,
+                  "confidence_interval_95": null,
+                  "literal_record": {
+                    "wins": 0,
+                    "losses": 0,
+                    "draws": 0,
+                    "matches": 0,
+                    "win_rate": null,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": null
+                  }
+                },
+                "mirror_match_count": 0
+              },
+              "day2_conversion": null
+            },
+            {
+              "group_id": "subtype:stiflenought/mono-blue",
+              "subtype_id": "mono-blue",
+              "subtype_name": "Mono-Blue Stiflenought",
+              "display_name": "Mono-Blue Stiflenought",
+              "deck_count": 0,
+              "metagame_share": 0.0,
+              "constructed_points": 0,
+              "theoretical_rounds": 0,
+              "effective_theoretical_rounds": 0,
+              "average_points_per_effective_round": null,
+              "completed_or_officially_exempt_rounds": 0,
+              "completion_rate": null,
+              "played_match_participations": 0,
+              "source_match_count": 0,
+              "result_counts": {},
+              "drop_player_count": 0,
+              "drop_unplayed_rounds": 0,
+              "intentional_draw_opportunities": 0,
+              "bye_count": 0,
+              "top8_lock_player_count": 0,
+              "top8_lock_exemptions": 0,
+              "disqualified_player_count": 0,
+              "high_score": null,
+              "match_record": {
+                "all_matches": {
+                  "wins": 0,
+                  "losses": 0,
+                  "draws": 0,
+                  "matches": 0,
+                  "win_rate": null,
+                  "confidence_interval_95": null,
+                  "literal_record": {
+                    "wins": 0,
+                    "losses": 0,
+                    "draws": 0,
+                    "matches": 0,
+                    "win_rate": null,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": null
+                  }
+                },
+                "non_mirror": {
+                  "wins": 0,
+                  "losses": 0,
+                  "draws": 0,
+                  "matches": 0,
+                  "win_rate": null,
+                  "confidence_interval_95": null,
+                  "literal_record": {
+                    "wins": 0,
+                    "losses": 0,
+                    "draws": 0,
+                    "matches": 0,
+                    "win_rate": null,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": null
+                  }
+                },
+                "mirror_match_count": 0
+              },
+              "day2_conversion": null
+            }
+          ]
         },
         {
           "group_id": "archetype:sultai-control",
@@ -22587,8 +25300,8 @@
             {
               "group_id": "subtype:multicolor-beanstalk-control/wubrg",
               "subtype_id": "wubrg",
-              "subtype_name": "Five-Color Beanstalk Control",
-              "display_name": "Five-Color Beanstalk Control",
+              "subtype_name": "5-Color Beanstalk Control",
+              "display_name": "5-Color Beanstalk Control Multi-Color Beanstalk Control",
               "deck_count": 0,
               "metagame_share": 0.0,
               "constructed_points": 0,
@@ -26126,7 +28839,7 @@
           "classification_status": "classified",
           "archetype_id": "elves",
           "archetype_name": "Elves",
-          "expandable": false,
+          "expandable": true,
           "deck_count": 20,
           "metagame_share": 0.019048,
           "constructed_points": 247,
@@ -26202,29 +28915,293 @@
             },
             "mirror_match_count": 1
           },
-          "subtypes": []
+          "subtypes": [
+            {
+              "group_id": "subtype:elves/golgari",
+              "subtype_id": "golgari",
+              "subtype_name": "Golgari Elves",
+              "display_name": "Golgari Elves",
+              "deck_count": 20,
+              "metagame_share": 0.019048,
+              "constructed_points": 247,
+              "theoretical_rounds": 178,
+              "effective_theoretical_rounds": 178,
+              "average_points_per_effective_round": 1.38764,
+              "completed_or_officially_exempt_rounds": 151,
+              "completion_rate": 0.848315,
+              "played_match_participations": 150,
+              "source_match_count": 151,
+              "result_counts": {
+                "administrative_result": 1,
+                "bye": 1,
+                "drop_unplayed": 26,
+                "played_draw": 1,
+                "played_loss": 68,
+                "played_win": 81
+              },
+              "drop_player_count": 10,
+              "drop_unplayed_rounds": 26,
+              "intentional_draw_opportunities": 0,
+              "bye_count": 1,
+              "top8_lock_player_count": 0,
+              "top8_lock_exemptions": 0,
+              "disqualified_player_count": 0,
+              "high_score": null,
+              "match_record": {
+                "all_matches": {
+                  "wins": 81,
+                  "losses": 68,
+                  "draws": 1,
+                  "matches": 150,
+                  "win_rate": 0.543333,
+                  "confidence_interval_95": {
+                    "lower": 0.463531,
+                    "upper": 0.620971
+                  },
+                  "literal_record": {
+                    "wins": 81,
+                    "losses": 68,
+                    "draws": 1,
+                    "matches": 150,
+                    "win_rate": 0.54,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": {
+                      "lower": 0.460237,
+                      "upper": 0.617766
+                    }
+                  }
+                },
+                "non_mirror": {
+                  "wins": 80,
+                  "losses": 67,
+                  "draws": 1,
+                  "matches": 148,
+                  "win_rate": 0.543919,
+                  "confidence_interval_95": {
+                    "lower": 0.463579,
+                    "upper": 0.622037
+                  },
+                  "literal_record": {
+                    "wins": 80,
+                    "losses": 67,
+                    "draws": 1,
+                    "matches": 148,
+                    "win_rate": 0.540541,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": {
+                      "lower": 0.46024,
+                      "upper": 0.61879
+                    }
+                  }
+                },
+                "mirror_match_count": 1
+              }
+            },
+            {
+              "group_id": "subtype:elves/selesnya",
+              "subtype_id": "selesnya",
+              "subtype_name": "Selesnya Elves",
+              "display_name": "Selesnya Elves",
+              "deck_count": 0,
+              "metagame_share": 0.0,
+              "constructed_points": 0,
+              "theoretical_rounds": 0,
+              "effective_theoretical_rounds": 0,
+              "average_points_per_effective_round": null,
+              "completed_or_officially_exempt_rounds": 0,
+              "completion_rate": null,
+              "played_match_participations": 0,
+              "source_match_count": 0,
+              "result_counts": {},
+              "drop_player_count": 0,
+              "drop_unplayed_rounds": 0,
+              "intentional_draw_opportunities": 0,
+              "bye_count": 0,
+              "top8_lock_player_count": 0,
+              "top8_lock_exemptions": 0,
+              "disqualified_player_count": 0,
+              "high_score": null,
+              "match_record": {
+                "all_matches": {
+                  "wins": 0,
+                  "losses": 0,
+                  "draws": 0,
+                  "matches": 0,
+                  "win_rate": null,
+                  "confidence_interval_95": null,
+                  "literal_record": {
+                    "wins": 0,
+                    "losses": 0,
+                    "draws": 0,
+                    "matches": 0,
+                    "win_rate": null,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": null
+                  }
+                },
+                "non_mirror": {
+                  "wins": 0,
+                  "losses": 0,
+                  "draws": 0,
+                  "matches": 0,
+                  "win_rate": null,
+                  "confidence_interval_95": null,
+                  "literal_record": {
+                    "wins": 0,
+                    "losses": 0,
+                    "draws": 0,
+                    "matches": 0,
+                    "win_rate": null,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": null
+                  }
+                },
+                "mirror_match_count": 0
+              }
+            },
+            {
+              "group_id": "subtype:elves/gruul",
+              "subtype_id": "gruul",
+              "subtype_name": "Gruul Elves",
+              "display_name": "Gruul Elves",
+              "deck_count": 0,
+              "metagame_share": 0.0,
+              "constructed_points": 0,
+              "theoretical_rounds": 0,
+              "effective_theoretical_rounds": 0,
+              "average_points_per_effective_round": null,
+              "completed_or_officially_exempt_rounds": 0,
+              "completion_rate": null,
+              "played_match_participations": 0,
+              "source_match_count": 0,
+              "result_counts": {},
+              "drop_player_count": 0,
+              "drop_unplayed_rounds": 0,
+              "intentional_draw_opportunities": 0,
+              "bye_count": 0,
+              "top8_lock_player_count": 0,
+              "top8_lock_exemptions": 0,
+              "disqualified_player_count": 0,
+              "high_score": null,
+              "match_record": {
+                "all_matches": {
+                  "wins": 0,
+                  "losses": 0,
+                  "draws": 0,
+                  "matches": 0,
+                  "win_rate": null,
+                  "confidence_interval_95": null,
+                  "literal_record": {
+                    "wins": 0,
+                    "losses": 0,
+                    "draws": 0,
+                    "matches": 0,
+                    "win_rate": null,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": null
+                  }
+                },
+                "non_mirror": {
+                  "wins": 0,
+                  "losses": 0,
+                  "draws": 0,
+                  "matches": 0,
+                  "win_rate": null,
+                  "confidence_interval_95": null,
+                  "literal_record": {
+                    "wins": 0,
+                    "losses": 0,
+                    "draws": 0,
+                    "matches": 0,
+                    "win_rate": null,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": null
+                  }
+                },
+                "mirror_match_count": 0
+              }
+            }
+          ],
+          "direct_members": {
+            "deck_count": 0,
+            "metagame_share": 0.0,
+            "constructed_points": 0,
+            "theoretical_rounds": 0,
+            "effective_theoretical_rounds": 0,
+            "average_points_per_effective_round": null,
+            "completed_or_officially_exempt_rounds": 0,
+            "completion_rate": null,
+            "played_match_participations": 0,
+            "source_match_count": 0,
+            "result_counts": {},
+            "drop_player_count": 0,
+            "drop_unplayed_rounds": 0,
+            "intentional_draw_opportunities": 0,
+            "bye_count": 0,
+            "top8_lock_player_count": 0,
+            "top8_lock_exemptions": 0,
+            "disqualified_player_count": 0,
+            "high_score": null,
+            "match_record": {
+              "all_matches": {
+                "wins": 0,
+                "losses": 0,
+                "draws": 0,
+                "matches": 0,
+                "win_rate": null,
+                "confidence_interval_95": null,
+                "literal_record": {
+                  "wins": 0,
+                  "losses": 0,
+                  "draws": 0,
+                  "matches": 0,
+                  "win_rate": null,
+                  "win_rate_method": "wins_over_valid_matches",
+                  "confidence_interval_95": null
+                }
+              },
+              "non_mirror": {
+                "wins": 0,
+                "losses": 0,
+                "draws": 0,
+                "matches": 0,
+                "win_rate": null,
+                "confidence_interval_95": null,
+                "literal_record": {
+                  "wins": 0,
+                  "losses": 0,
+                  "draws": 0,
+                  "matches": 0,
+                  "win_rate": null,
+                  "win_rate_method": "wins_over_valid_matches",
+                  "confidence_interval_95": null
+                }
+              },
+              "mirror_match_count": 0
+            }
+          }
         },
         {
           "group_id": "archetype:mono-red-prison",
           "classification_status": "classified",
           "archetype_id": "mono-red-prison",
-          "archetype_name": "Mono-Red Prison",
+          "archetype_name": "Red Prison",
           "expandable": false,
-          "deck_count": 15,
-          "metagame_share": 0.014286,
-          "constructed_points": 160,
-          "theoretical_rounds": 138,
-          "effective_theoretical_rounds": 138,
-          "average_points_per_effective_round": 1.15942,
-          "completed_or_officially_exempt_rounds": 107,
-          "completion_rate": 0.775362,
-          "played_match_participations": 106,
-          "source_match_count": 107,
+          "deck_count": 14,
+          "metagame_share": 0.013333,
+          "constructed_points": 148,
+          "theoretical_rounds": 130,
+          "effective_theoretical_rounds": 130,
+          "average_points_per_effective_round": 1.138462,
+          "completed_or_officially_exempt_rounds": 99,
+          "completion_rate": 0.761538,
+          "played_match_participations": 98,
+          "source_match_count": 99,
           "result_counts": {
             "drop_unplayed": 31,
             "intentional_draw": 1,
-            "played_loss": 53,
-            "played_win": 53
+            "played_loss": 49,
+            "played_win": 49
           },
           "drop_player_count": 9,
           "drop_unplayed_rounds": 31,
@@ -26236,54 +29213,134 @@
           "high_score": null,
           "match_record": {
             "all_matches": {
-              "wins": 53,
-              "losses": 53,
+              "wins": 49,
+              "losses": 49,
               "draws": 0,
-              "matches": 106,
+              "matches": 98,
               "win_rate": 0.5,
               "confidence_interval_95": {
-                "lower": 0.406495,
-                "upper": 0.593505
+                "lower": 0.402892,
+                "upper": 0.597108
               },
               "literal_record": {
-                "wins": 53,
-                "losses": 53,
+                "wins": 49,
+                "losses": 49,
                 "draws": 0,
-                "matches": 106,
+                "matches": 98,
                 "win_rate": 0.5,
                 "win_rate_method": "wins_over_valid_matches",
                 "confidence_interval_95": {
-                  "lower": 0.406493,
-                  "upper": 0.593507
+                  "lower": 0.40289,
+                  "upper": 0.59711
                 }
               }
             },
             "non_mirror": {
-              "wins": 53,
-              "losses": 53,
+              "wins": 49,
+              "losses": 49,
               "draws": 0,
-              "matches": 106,
+              "matches": 98,
               "win_rate": 0.5,
               "confidence_interval_95": {
-                "lower": 0.406495,
-                "upper": 0.593505
+                "lower": 0.402892,
+                "upper": 0.597108
               },
               "literal_record": {
-                "wins": 53,
-                "losses": 53,
+                "wins": 49,
+                "losses": 49,
                 "draws": 0,
-                "matches": 106,
+                "matches": 98,
                 "win_rate": 0.5,
                 "win_rate_method": "wins_over_valid_matches",
                 "confidence_interval_95": {
-                  "lower": 0.406493,
-                  "upper": 0.593507
+                  "lower": 0.40289,
+                  "upper": 0.59711
                 }
               }
             },
             "mirror_match_count": 0
           },
-          "subtypes": []
+          "subtypes": [
+            {
+              "group_id": "subtype:mono-red-prison/mono-red",
+              "subtype_id": "mono-red",
+              "subtype_name": "Mono-Red Prison",
+              "display_name": "Mono-Red Prison",
+              "deck_count": 14,
+              "metagame_share": 0.013333,
+              "constructed_points": 148,
+              "theoretical_rounds": 130,
+              "effective_theoretical_rounds": 130,
+              "average_points_per_effective_round": 1.138462,
+              "completed_or_officially_exempt_rounds": 99,
+              "completion_rate": 0.761538,
+              "played_match_participations": 98,
+              "source_match_count": 99,
+              "result_counts": {
+                "drop_unplayed": 31,
+                "intentional_draw": 1,
+                "played_loss": 49,
+                "played_win": 49
+              },
+              "drop_player_count": 9,
+              "drop_unplayed_rounds": 31,
+              "intentional_draw_opportunities": 1,
+              "bye_count": 0,
+              "top8_lock_player_count": 0,
+              "top8_lock_exemptions": 0,
+              "disqualified_player_count": 0,
+              "high_score": null,
+              "match_record": {
+                "all_matches": {
+                  "wins": 49,
+                  "losses": 49,
+                  "draws": 0,
+                  "matches": 98,
+                  "win_rate": 0.5,
+                  "confidence_interval_95": {
+                    "lower": 0.402892,
+                    "upper": 0.597108
+                  },
+                  "literal_record": {
+                    "wins": 49,
+                    "losses": 49,
+                    "draws": 0,
+                    "matches": 98,
+                    "win_rate": 0.5,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": {
+                      "lower": 0.40289,
+                      "upper": 0.59711
+                    }
+                  }
+                },
+                "non_mirror": {
+                  "wins": 49,
+                  "losses": 49,
+                  "draws": 0,
+                  "matches": 98,
+                  "win_rate": 0.5,
+                  "confidence_interval_95": {
+                    "lower": 0.402892,
+                    "upper": 0.597108
+                  },
+                  "literal_record": {
+                    "wins": 49,
+                    "losses": 49,
+                    "draws": 0,
+                    "matches": 98,
+                    "win_rate": 0.5,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": {
+                      "lower": 0.40289,
+                      "upper": 0.59711
+                    }
+                  }
+                },
+                "mirror_match_count": 0
+              }
+            }
+          ]
         },
         {
           "group_id": "archetype:jeskai-control",
@@ -26454,7 +29511,7 @@
           "classification_status": "classified",
           "archetype_id": "affinity-stompy",
           "archetype_name": "Affinity",
-          "expandable": false,
+          "expandable": true,
           "deck_count": 11,
           "metagame_share": 0.010476,
           "constructed_points": 103,
@@ -26529,7 +29586,413 @@
             },
             "mirror_match_count": 2
           },
-          "subtypes": []
+          "subtypes": [
+            {
+              "group_id": "subtype:affinity-stompy/mono-blue",
+              "subtype_id": "mono-blue",
+              "subtype_name": "Mono-Blue Affinity",
+              "display_name": "Mono-Blue Affinity",
+              "deck_count": 10,
+              "metagame_share": 0.009524,
+              "constructed_points": 79,
+              "theoretical_rounds": 86,
+              "effective_theoretical_rounds": 86,
+              "average_points_per_effective_round": 0.918605,
+              "completed_or_officially_exempt_rounds": 61,
+              "completion_rate": 0.709302,
+              "played_match_participations": 58,
+              "source_match_count": 59,
+              "result_counts": {
+                "bye": 3,
+                "drop_unplayed": 25,
+                "played_draw": 1,
+                "played_loss": 34,
+                "played_win": 23
+              },
+              "drop_player_count": 7,
+              "drop_unplayed_rounds": 25,
+              "intentional_draw_opportunities": 0,
+              "bye_count": 3,
+              "top8_lock_player_count": 0,
+              "top8_lock_exemptions": 0,
+              "disqualified_player_count": 0,
+              "high_score": null,
+              "match_record": {
+                "all_matches": {
+                  "wins": 23,
+                  "losses": 34,
+                  "draws": 1,
+                  "matches": 58,
+                  "win_rate": 0.405172,
+                  "confidence_interval_95": {
+                    "lower": 0.288566,
+                    "upper": 0.53356
+                  },
+                  "literal_record": {
+                    "wins": 23,
+                    "losses": 34,
+                    "draws": 1,
+                    "matches": 58,
+                    "win_rate": 0.396552,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": {
+                      "lower": 0.280886,
+                      "upper": 0.52507
+                    }
+                  }
+                },
+                "non_mirror": {
+                  "wins": 21,
+                  "losses": 32,
+                  "draws": 1,
+                  "matches": 54,
+                  "win_rate": 0.398148,
+                  "confidence_interval_95": {
+                    "lower": 0.278579,
+                    "upper": 0.531246
+                  },
+                  "literal_record": {
+                    "wins": 21,
+                    "losses": 32,
+                    "draws": 1,
+                    "matches": 54,
+                    "win_rate": 0.388889,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": {
+                      "lower": 0.270417,
+                      "upper": 0.522119
+                    }
+                  }
+                },
+                "mirror_match_count": 2
+              }
+            },
+            {
+              "group_id": "subtype:affinity-stompy/izzet",
+              "subtype_id": "izzet",
+              "subtype_name": "Izzet Affinity",
+              "display_name": "Izzet Affinity",
+              "deck_count": 1,
+              "metagame_share": 0.000952,
+              "constructed_points": 24,
+              "theoretical_rounds": 14,
+              "effective_theoretical_rounds": 14,
+              "average_points_per_effective_round": 1.714286,
+              "completed_or_officially_exempt_rounds": 14,
+              "completion_rate": 1.0,
+              "played_match_participations": 14,
+              "source_match_count": 14,
+              "result_counts": {
+                "played_loss": 6,
+                "played_win": 8
+              },
+              "drop_player_count": 0,
+              "drop_unplayed_rounds": 0,
+              "intentional_draw_opportunities": 0,
+              "bye_count": 0,
+              "top8_lock_player_count": 0,
+              "top8_lock_exemptions": 0,
+              "disqualified_player_count": 0,
+              "high_score": null,
+              "match_record": {
+                "all_matches": {
+                  "wins": 8,
+                  "losses": 6,
+                  "draws": 0,
+                  "matches": 14,
+                  "win_rate": 0.571429,
+                  "confidence_interval_95": {
+                    "lower": 0.325906,
+                    "upper": 0.786192
+                  },
+                  "literal_record": {
+                    "wins": 8,
+                    "losses": 6,
+                    "draws": 0,
+                    "matches": 14,
+                    "win_rate": 0.571429,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": {
+                      "lower": 0.325903,
+                      "upper": 0.786195
+                    }
+                  }
+                },
+                "non_mirror": {
+                  "wins": 8,
+                  "losses": 6,
+                  "draws": 0,
+                  "matches": 14,
+                  "win_rate": 0.571429,
+                  "confidence_interval_95": {
+                    "lower": 0.325906,
+                    "upper": 0.786192
+                  },
+                  "literal_record": {
+                    "wins": 8,
+                    "losses": 6,
+                    "draws": 0,
+                    "matches": 14,
+                    "win_rate": 0.571429,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": {
+                      "lower": 0.325903,
+                      "upper": 0.786195
+                    }
+                  }
+                },
+                "mirror_match_count": 0
+              }
+            },
+            {
+              "group_id": "subtype:affinity-stompy/azorius",
+              "subtype_id": "azorius",
+              "subtype_name": "Azorius Affinity",
+              "display_name": "Azorius Affinity",
+              "deck_count": 0,
+              "metagame_share": 0.0,
+              "constructed_points": 0,
+              "theoretical_rounds": 0,
+              "effective_theoretical_rounds": 0,
+              "average_points_per_effective_round": null,
+              "completed_or_officially_exempt_rounds": 0,
+              "completion_rate": null,
+              "played_match_participations": 0,
+              "source_match_count": 0,
+              "result_counts": {},
+              "drop_player_count": 0,
+              "drop_unplayed_rounds": 0,
+              "intentional_draw_opportunities": 0,
+              "bye_count": 0,
+              "top8_lock_player_count": 0,
+              "top8_lock_exemptions": 0,
+              "disqualified_player_count": 0,
+              "high_score": null,
+              "match_record": {
+                "all_matches": {
+                  "wins": 0,
+                  "losses": 0,
+                  "draws": 0,
+                  "matches": 0,
+                  "win_rate": null,
+                  "confidence_interval_95": null,
+                  "literal_record": {
+                    "wins": 0,
+                    "losses": 0,
+                    "draws": 0,
+                    "matches": 0,
+                    "win_rate": null,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": null
+                  }
+                },
+                "non_mirror": {
+                  "wins": 0,
+                  "losses": 0,
+                  "draws": 0,
+                  "matches": 0,
+                  "win_rate": null,
+                  "confidence_interval_95": null,
+                  "literal_record": {
+                    "wins": 0,
+                    "losses": 0,
+                    "draws": 0,
+                    "matches": 0,
+                    "win_rate": null,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": null
+                  }
+                },
+                "mirror_match_count": 0
+              }
+            },
+            {
+              "group_id": "subtype:affinity-stompy/esper",
+              "subtype_id": "esper",
+              "subtype_name": "Esper Affinity",
+              "display_name": "Esper Affinity",
+              "deck_count": 0,
+              "metagame_share": 0.0,
+              "constructed_points": 0,
+              "theoretical_rounds": 0,
+              "effective_theoretical_rounds": 0,
+              "average_points_per_effective_round": null,
+              "completed_or_officially_exempt_rounds": 0,
+              "completion_rate": null,
+              "played_match_participations": 0,
+              "source_match_count": 0,
+              "result_counts": {},
+              "drop_player_count": 0,
+              "drop_unplayed_rounds": 0,
+              "intentional_draw_opportunities": 0,
+              "bye_count": 0,
+              "top8_lock_player_count": 0,
+              "top8_lock_exemptions": 0,
+              "disqualified_player_count": 0,
+              "high_score": null,
+              "match_record": {
+                "all_matches": {
+                  "wins": 0,
+                  "losses": 0,
+                  "draws": 0,
+                  "matches": 0,
+                  "win_rate": null,
+                  "confidence_interval_95": null,
+                  "literal_record": {
+                    "wins": 0,
+                    "losses": 0,
+                    "draws": 0,
+                    "matches": 0,
+                    "win_rate": null,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": null
+                  }
+                },
+                "non_mirror": {
+                  "wins": 0,
+                  "losses": 0,
+                  "draws": 0,
+                  "matches": 0,
+                  "win_rate": null,
+                  "confidence_interval_95": null,
+                  "literal_record": {
+                    "wins": 0,
+                    "losses": 0,
+                    "draws": 0,
+                    "matches": 0,
+                    "win_rate": null,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": null
+                  }
+                },
+                "mirror_match_count": 0
+              }
+            },
+            {
+              "group_id": "subtype:affinity-stompy/jeskai",
+              "subtype_id": "jeskai",
+              "subtype_name": "Jeskai Affinity",
+              "display_name": "Jeskai Affinity",
+              "deck_count": 0,
+              "metagame_share": 0.0,
+              "constructed_points": 0,
+              "theoretical_rounds": 0,
+              "effective_theoretical_rounds": 0,
+              "average_points_per_effective_round": null,
+              "completed_or_officially_exempt_rounds": 0,
+              "completion_rate": null,
+              "played_match_participations": 0,
+              "source_match_count": 0,
+              "result_counts": {},
+              "drop_player_count": 0,
+              "drop_unplayed_rounds": 0,
+              "intentional_draw_opportunities": 0,
+              "bye_count": 0,
+              "top8_lock_player_count": 0,
+              "top8_lock_exemptions": 0,
+              "disqualified_player_count": 0,
+              "high_score": null,
+              "match_record": {
+                "all_matches": {
+                  "wins": 0,
+                  "losses": 0,
+                  "draws": 0,
+                  "matches": 0,
+                  "win_rate": null,
+                  "confidence_interval_95": null,
+                  "literal_record": {
+                    "wins": 0,
+                    "losses": 0,
+                    "draws": 0,
+                    "matches": 0,
+                    "win_rate": null,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": null
+                  }
+                },
+                "non_mirror": {
+                  "wins": 0,
+                  "losses": 0,
+                  "draws": 0,
+                  "matches": 0,
+                  "win_rate": null,
+                  "confidence_interval_95": null,
+                  "literal_record": {
+                    "wins": 0,
+                    "losses": 0,
+                    "draws": 0,
+                    "matches": 0,
+                    "win_rate": null,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": null
+                  }
+                },
+                "mirror_match_count": 0
+              }
+            },
+            {
+              "group_id": "subtype:affinity-stompy/temur",
+              "subtype_id": "temur",
+              "subtype_name": "Temur Affinity",
+              "display_name": "Temur Affinity",
+              "deck_count": 0,
+              "metagame_share": 0.0,
+              "constructed_points": 0,
+              "theoretical_rounds": 0,
+              "effective_theoretical_rounds": 0,
+              "average_points_per_effective_round": null,
+              "completed_or_officially_exempt_rounds": 0,
+              "completion_rate": null,
+              "played_match_participations": 0,
+              "source_match_count": 0,
+              "result_counts": {},
+              "drop_player_count": 0,
+              "drop_unplayed_rounds": 0,
+              "intentional_draw_opportunities": 0,
+              "bye_count": 0,
+              "top8_lock_player_count": 0,
+              "top8_lock_exemptions": 0,
+              "disqualified_player_count": 0,
+              "high_score": null,
+              "match_record": {
+                "all_matches": {
+                  "wins": 0,
+                  "losses": 0,
+                  "draws": 0,
+                  "matches": 0,
+                  "win_rate": null,
+                  "confidence_interval_95": null,
+                  "literal_record": {
+                    "wins": 0,
+                    "losses": 0,
+                    "draws": 0,
+                    "matches": 0,
+                    "win_rate": null,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": null
+                  }
+                },
+                "non_mirror": {
+                  "wins": 0,
+                  "losses": 0,
+                  "draws": 0,
+                  "matches": 0,
+                  "win_rate": null,
+                  "confidence_interval_95": null,
+                  "literal_record": {
+                    "wins": 0,
+                    "losses": 0,
+                    "draws": 0,
+                    "matches": 0,
+                    "win_rate": null,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": null
+                  }
+                },
+                "mirror_match_count": 0
+              }
+            }
+          ]
         },
         {
           "group_id": "archetype:cephalid-breakfast",
@@ -27021,7 +30484,7 @@
           "classification_status": "classified",
           "archetype_id": "stiflenought",
           "archetype_name": "Stiflenought",
-          "expandable": false,
+          "expandable": true,
           "deck_count": 7,
           "metagame_share": 0.006667,
           "constructed_points": 48,
@@ -27094,7 +30557,568 @@
             },
             "mirror_match_count": 0
           },
-          "subtypes": []
+          "subtypes": [
+            {
+              "group_id": "subtype:stiflenought/esper",
+              "subtype_id": "esper",
+              "subtype_name": "Esper Stiflenought",
+              "display_name": "Esper Stiflenought",
+              "deck_count": 1,
+              "metagame_share": 0.000952,
+              "constructed_points": 6,
+              "theoretical_rounds": 8,
+              "effective_theoretical_rounds": 8,
+              "average_points_per_effective_round": 0.75,
+              "completed_or_officially_exempt_rounds": 4,
+              "completion_rate": 0.5,
+              "played_match_participations": 4,
+              "source_match_count": 4,
+              "result_counts": {
+                "drop_unplayed": 4,
+                "played_loss": 2,
+                "played_win": 2
+              },
+              "drop_player_count": 1,
+              "drop_unplayed_rounds": 4,
+              "intentional_draw_opportunities": 0,
+              "bye_count": 0,
+              "top8_lock_player_count": 0,
+              "top8_lock_exemptions": 0,
+              "disqualified_player_count": 0,
+              "high_score": null,
+              "match_record": {
+                "all_matches": {
+                  "wins": 2,
+                  "losses": 2,
+                  "draws": 0,
+                  "matches": 4,
+                  "win_rate": 0.5,
+                  "confidence_interval_95": {
+                    "lower": 0.150039,
+                    "upper": 0.849961
+                  },
+                  "literal_record": {
+                    "wins": 2,
+                    "losses": 2,
+                    "draws": 0,
+                    "matches": 4,
+                    "win_rate": 0.5,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": {
+                      "lower": 0.150036,
+                      "upper": 0.849964
+                    }
+                  }
+                },
+                "non_mirror": {
+                  "wins": 2,
+                  "losses": 2,
+                  "draws": 0,
+                  "matches": 4,
+                  "win_rate": 0.5,
+                  "confidence_interval_95": {
+                    "lower": 0.150039,
+                    "upper": 0.849961
+                  },
+                  "literal_record": {
+                    "wins": 2,
+                    "losses": 2,
+                    "draws": 0,
+                    "matches": 4,
+                    "win_rate": 0.5,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": {
+                      "lower": 0.150036,
+                      "upper": 0.849964
+                    }
+                  }
+                },
+                "mirror_match_count": 0
+              }
+            },
+            {
+              "group_id": "subtype:stiflenought/azorius",
+              "subtype_id": "azorius",
+              "subtype_name": "Azorius Stiflenought",
+              "display_name": "Azorius Stiflenought",
+              "deck_count": 4,
+              "metagame_share": 0.00381,
+              "constructed_points": 30,
+              "theoretical_rounds": 32,
+              "effective_theoretical_rounds": 32,
+              "average_points_per_effective_round": 0.9375,
+              "completed_or_officially_exempt_rounds": 23,
+              "completion_rate": 0.71875,
+              "played_match_participations": 23,
+              "source_match_count": 23,
+              "result_counts": {
+                "drop_unplayed": 9,
+                "played_loss": 13,
+                "played_win": 10
+              },
+              "drop_player_count": 3,
+              "drop_unplayed_rounds": 9,
+              "intentional_draw_opportunities": 0,
+              "bye_count": 0,
+              "top8_lock_player_count": 0,
+              "top8_lock_exemptions": 0,
+              "disqualified_player_count": 0,
+              "high_score": null,
+              "match_record": {
+                "all_matches": {
+                  "wins": 10,
+                  "losses": 13,
+                  "draws": 0,
+                  "matches": 23,
+                  "win_rate": 0.434783,
+                  "confidence_interval_95": {
+                    "lower": 0.256346,
+                    "upper": 0.631886
+                  },
+                  "literal_record": {
+                    "wins": 10,
+                    "losses": 13,
+                    "draws": 0,
+                    "matches": 23,
+                    "win_rate": 0.434783,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": {
+                      "lower": 0.256344,
+                      "upper": 0.63189
+                    }
+                  }
+                },
+                "non_mirror": {
+                  "wins": 10,
+                  "losses": 13,
+                  "draws": 0,
+                  "matches": 23,
+                  "win_rate": 0.434783,
+                  "confidence_interval_95": {
+                    "lower": 0.256346,
+                    "upper": 0.631886
+                  },
+                  "literal_record": {
+                    "wins": 10,
+                    "losses": 13,
+                    "draws": 0,
+                    "matches": 23,
+                    "win_rate": 0.434783,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": {
+                      "lower": 0.256344,
+                      "upper": 0.63189
+                    }
+                  }
+                },
+                "mirror_match_count": 0
+              }
+            },
+            {
+              "group_id": "subtype:stiflenought/dimir",
+              "subtype_id": "dimir",
+              "subtype_name": "Dimir Stiflenought",
+              "display_name": "Dimir Stiflenought",
+              "deck_count": 1,
+              "metagame_share": 0.000952,
+              "constructed_points": 9,
+              "theoretical_rounds": 8,
+              "effective_theoretical_rounds": 8,
+              "average_points_per_effective_round": 1.125,
+              "completed_or_officially_exempt_rounds": 7,
+              "completion_rate": 0.875,
+              "played_match_participations": 7,
+              "source_match_count": 7,
+              "result_counts": {
+                "drop_unplayed": 1,
+                "played_loss": 4,
+                "played_win": 3
+              },
+              "drop_player_count": 1,
+              "drop_unplayed_rounds": 1,
+              "intentional_draw_opportunities": 0,
+              "bye_count": 0,
+              "top8_lock_player_count": 0,
+              "top8_lock_exemptions": 0,
+              "disqualified_player_count": 0,
+              "high_score": null,
+              "match_record": {
+                "all_matches": {
+                  "wins": 3,
+                  "losses": 4,
+                  "draws": 0,
+                  "matches": 7,
+                  "win_rate": 0.428571,
+                  "confidence_interval_95": {
+                    "lower": 0.15822,
+                    "upper": 0.749542
+                  },
+                  "literal_record": {
+                    "wins": 3,
+                    "losses": 4,
+                    "draws": 0,
+                    "matches": 7,
+                    "win_rate": 0.428571,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": {
+                      "lower": 0.158217,
+                      "upper": 0.749546
+                    }
+                  }
+                },
+                "non_mirror": {
+                  "wins": 3,
+                  "losses": 4,
+                  "draws": 0,
+                  "matches": 7,
+                  "win_rate": 0.428571,
+                  "confidence_interval_95": {
+                    "lower": 0.15822,
+                    "upper": 0.749542
+                  },
+                  "literal_record": {
+                    "wins": 3,
+                    "losses": 4,
+                    "draws": 0,
+                    "matches": 7,
+                    "win_rate": 0.428571,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": {
+                      "lower": 0.158217,
+                      "upper": 0.749546
+                    }
+                  }
+                },
+                "mirror_match_count": 0
+              }
+            },
+            {
+              "group_id": "subtype:stiflenought/jeskai",
+              "subtype_id": "jeskai",
+              "subtype_name": "Jeskai Stiflenought",
+              "display_name": "Jeskai Stiflenought",
+              "deck_count": 1,
+              "metagame_share": 0.000952,
+              "constructed_points": 3,
+              "theoretical_rounds": 8,
+              "effective_theoretical_rounds": 8,
+              "average_points_per_effective_round": 0.375,
+              "completed_or_officially_exempt_rounds": 6,
+              "completion_rate": 0.75,
+              "played_match_participations": 6,
+              "source_match_count": 6,
+              "result_counts": {
+                "drop_unplayed": 2,
+                "played_loss": 5,
+                "played_win": 1
+              },
+              "drop_player_count": 1,
+              "drop_unplayed_rounds": 2,
+              "intentional_draw_opportunities": 0,
+              "bye_count": 0,
+              "top8_lock_player_count": 0,
+              "top8_lock_exemptions": 0,
+              "disqualified_player_count": 0,
+              "high_score": null,
+              "match_record": {
+                "all_matches": {
+                  "wins": 1,
+                  "losses": 5,
+                  "draws": 0,
+                  "matches": 6,
+                  "win_rate": 0.166667,
+                  "confidence_interval_95": {
+                    "lower": 0.030053,
+                    "upper": 0.563503
+                  },
+                  "literal_record": {
+                    "wins": 1,
+                    "losses": 5,
+                    "draws": 0,
+                    "matches": 6,
+                    "win_rate": 0.166667,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": {
+                      "lower": 0.030053,
+                      "upper": 0.563509
+                    }
+                  }
+                },
+                "non_mirror": {
+                  "wins": 1,
+                  "losses": 5,
+                  "draws": 0,
+                  "matches": 6,
+                  "win_rate": 0.166667,
+                  "confidence_interval_95": {
+                    "lower": 0.030053,
+                    "upper": 0.563503
+                  },
+                  "literal_record": {
+                    "wins": 1,
+                    "losses": 5,
+                    "draws": 0,
+                    "matches": 6,
+                    "win_rate": 0.166667,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": {
+                      "lower": 0.030053,
+                      "upper": 0.563509
+                    }
+                  }
+                },
+                "mirror_match_count": 0
+              }
+            },
+            {
+              "group_id": "subtype:stiflenought/four-color-non-green",
+              "subtype_id": "four-color-non-green",
+              "subtype_name": "4-Color Stiflenought (Non-Green)",
+              "display_name": "4-Color Stiflenought (Non-Green)",
+              "deck_count": 0,
+              "metagame_share": 0.0,
+              "constructed_points": 0,
+              "theoretical_rounds": 0,
+              "effective_theoretical_rounds": 0,
+              "average_points_per_effective_round": null,
+              "completed_or_officially_exempt_rounds": 0,
+              "completion_rate": null,
+              "played_match_participations": 0,
+              "source_match_count": 0,
+              "result_counts": {},
+              "drop_player_count": 0,
+              "drop_unplayed_rounds": 0,
+              "intentional_draw_opportunities": 0,
+              "bye_count": 0,
+              "top8_lock_player_count": 0,
+              "top8_lock_exemptions": 0,
+              "disqualified_player_count": 0,
+              "high_score": null,
+              "match_record": {
+                "all_matches": {
+                  "wins": 0,
+                  "losses": 0,
+                  "draws": 0,
+                  "matches": 0,
+                  "win_rate": null,
+                  "confidence_interval_95": null,
+                  "literal_record": {
+                    "wins": 0,
+                    "losses": 0,
+                    "draws": 0,
+                    "matches": 0,
+                    "win_rate": null,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": null
+                  }
+                },
+                "non_mirror": {
+                  "wins": 0,
+                  "losses": 0,
+                  "draws": 0,
+                  "matches": 0,
+                  "win_rate": null,
+                  "confidence_interval_95": null,
+                  "literal_record": {
+                    "wins": 0,
+                    "losses": 0,
+                    "draws": 0,
+                    "matches": 0,
+                    "win_rate": null,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": null
+                  }
+                },
+                "mirror_match_count": 0
+              }
+            },
+            {
+              "group_id": "subtype:stiflenought/four-color-non-black",
+              "subtype_id": "four-color-non-black",
+              "subtype_name": "4-Color Stiflenought (Non-Black)",
+              "display_name": "4-Color Stiflenought (Non-Black)",
+              "deck_count": 0,
+              "metagame_share": 0.0,
+              "constructed_points": 0,
+              "theoretical_rounds": 0,
+              "effective_theoretical_rounds": 0,
+              "average_points_per_effective_round": null,
+              "completed_or_officially_exempt_rounds": 0,
+              "completion_rate": null,
+              "played_match_participations": 0,
+              "source_match_count": 0,
+              "result_counts": {},
+              "drop_player_count": 0,
+              "drop_unplayed_rounds": 0,
+              "intentional_draw_opportunities": 0,
+              "bye_count": 0,
+              "top8_lock_player_count": 0,
+              "top8_lock_exemptions": 0,
+              "disqualified_player_count": 0,
+              "high_score": null,
+              "match_record": {
+                "all_matches": {
+                  "wins": 0,
+                  "losses": 0,
+                  "draws": 0,
+                  "matches": 0,
+                  "win_rate": null,
+                  "confidence_interval_95": null,
+                  "literal_record": {
+                    "wins": 0,
+                    "losses": 0,
+                    "draws": 0,
+                    "matches": 0,
+                    "win_rate": null,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": null
+                  }
+                },
+                "non_mirror": {
+                  "wins": 0,
+                  "losses": 0,
+                  "draws": 0,
+                  "matches": 0,
+                  "win_rate": null,
+                  "confidence_interval_95": null,
+                  "literal_record": {
+                    "wins": 0,
+                    "losses": 0,
+                    "draws": 0,
+                    "matches": 0,
+                    "win_rate": null,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": null
+                  }
+                },
+                "mirror_match_count": 0
+              }
+            },
+            {
+              "group_id": "subtype:stiflenought/four-color-non-red",
+              "subtype_id": "four-color-non-red",
+              "subtype_name": "4-Color Stiflenought (Non-Red)",
+              "display_name": "4-Color Stiflenought (Non-Red)",
+              "deck_count": 0,
+              "metagame_share": 0.0,
+              "constructed_points": 0,
+              "theoretical_rounds": 0,
+              "effective_theoretical_rounds": 0,
+              "average_points_per_effective_round": null,
+              "completed_or_officially_exempt_rounds": 0,
+              "completion_rate": null,
+              "played_match_participations": 0,
+              "source_match_count": 0,
+              "result_counts": {},
+              "drop_player_count": 0,
+              "drop_unplayed_rounds": 0,
+              "intentional_draw_opportunities": 0,
+              "bye_count": 0,
+              "top8_lock_player_count": 0,
+              "top8_lock_exemptions": 0,
+              "disqualified_player_count": 0,
+              "high_score": null,
+              "match_record": {
+                "all_matches": {
+                  "wins": 0,
+                  "losses": 0,
+                  "draws": 0,
+                  "matches": 0,
+                  "win_rate": null,
+                  "confidence_interval_95": null,
+                  "literal_record": {
+                    "wins": 0,
+                    "losses": 0,
+                    "draws": 0,
+                    "matches": 0,
+                    "win_rate": null,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": null
+                  }
+                },
+                "non_mirror": {
+                  "wins": 0,
+                  "losses": 0,
+                  "draws": 0,
+                  "matches": 0,
+                  "win_rate": null,
+                  "confidence_interval_95": null,
+                  "literal_record": {
+                    "wins": 0,
+                    "losses": 0,
+                    "draws": 0,
+                    "matches": 0,
+                    "win_rate": null,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": null
+                  }
+                },
+                "mirror_match_count": 0
+              }
+            },
+            {
+              "group_id": "subtype:stiflenought/mono-blue",
+              "subtype_id": "mono-blue",
+              "subtype_name": "Mono-Blue Stiflenought",
+              "display_name": "Mono-Blue Stiflenought",
+              "deck_count": 0,
+              "metagame_share": 0.0,
+              "constructed_points": 0,
+              "theoretical_rounds": 0,
+              "effective_theoretical_rounds": 0,
+              "average_points_per_effective_round": null,
+              "completed_or_officially_exempt_rounds": 0,
+              "completion_rate": null,
+              "played_match_participations": 0,
+              "source_match_count": 0,
+              "result_counts": {},
+              "drop_player_count": 0,
+              "drop_unplayed_rounds": 0,
+              "intentional_draw_opportunities": 0,
+              "bye_count": 0,
+              "top8_lock_player_count": 0,
+              "top8_lock_exemptions": 0,
+              "disqualified_player_count": 0,
+              "high_score": null,
+              "match_record": {
+                "all_matches": {
+                  "wins": 0,
+                  "losses": 0,
+                  "draws": 0,
+                  "matches": 0,
+                  "win_rate": null,
+                  "confidence_interval_95": null,
+                  "literal_record": {
+                    "wins": 0,
+                    "losses": 0,
+                    "draws": 0,
+                    "matches": 0,
+                    "win_rate": null,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": null
+                  }
+                },
+                "non_mirror": {
+                  "wins": 0,
+                  "losses": 0,
+                  "draws": 0,
+                  "matches": 0,
+                  "win_rate": null,
+                  "confidence_interval_95": null,
+                  "literal_record": {
+                    "wins": 0,
+                    "losses": 0,
+                    "draws": 0,
+                    "matches": 0,
+                    "win_rate": null,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": null
+                  }
+                },
+                "mirror_match_count": 0
+              }
+            }
+          ]
         },
         {
           "group_id": "archetype:hogaak",
@@ -30568,10 +34592,89 @@
           "subtypes": []
         },
         {
+          "group_id": "archetype:boros-stoneblade",
+          "classification_status": "classified",
+          "archetype_id": "boros-stoneblade",
+          "archetype_name": "Boros Stoneblade",
+          "expandable": false,
+          "deck_count": 1,
+          "metagame_share": 0.000952,
+          "constructed_points": 12,
+          "theoretical_rounds": 8,
+          "effective_theoretical_rounds": 8,
+          "average_points_per_effective_round": 1.5,
+          "completed_or_officially_exempt_rounds": 8,
+          "completion_rate": 1.0,
+          "played_match_participations": 8,
+          "source_match_count": 8,
+          "result_counts": {
+            "played_loss": 4,
+            "played_win": 4
+          },
+          "drop_player_count": 0,
+          "drop_unplayed_rounds": 0,
+          "intentional_draw_opportunities": 0,
+          "bye_count": 0,
+          "top8_lock_player_count": 0,
+          "top8_lock_exemptions": 0,
+          "disqualified_player_count": 0,
+          "high_score": null,
+          "match_record": {
+            "all_matches": {
+              "wins": 4,
+              "losses": 4,
+              "draws": 0,
+              "matches": 8,
+              "win_rate": 0.5,
+              "confidence_interval_95": {
+                "lower": 0.215216,
+                "upper": 0.784784
+              },
+              "literal_record": {
+                "wins": 4,
+                "losses": 4,
+                "draws": 0,
+                "matches": 8,
+                "win_rate": 0.5,
+                "win_rate_method": "wins_over_valid_matches",
+                "confidence_interval_95": {
+                  "lower": 0.215213,
+                  "upper": 0.784787
+                }
+              }
+            },
+            "non_mirror": {
+              "wins": 4,
+              "losses": 4,
+              "draws": 0,
+              "matches": 8,
+              "win_rate": 0.5,
+              "confidence_interval_95": {
+                "lower": 0.215216,
+                "upper": 0.784784
+              },
+              "literal_record": {
+                "wins": 4,
+                "losses": 4,
+                "draws": 0,
+                "matches": 8,
+                "win_rate": 0.5,
+                "win_rate_method": "wins_over_valid_matches",
+                "confidence_interval_95": {
+                  "lower": 0.215213,
+                  "upper": 0.784787
+                }
+              }
+            },
+            "mirror_match_count": 0
+          },
+          "subtypes": []
+        },
+        {
           "group_id": "archetype:non-green-control",
           "classification_status": "classified",
           "archetype_id": "non-green-control",
-          "archetype_name": "Control (Non-Green)",
+          "archetype_name": "Control",
           "expandable": false,
           "deck_count": 1,
           "metagame_share": 0.000952,

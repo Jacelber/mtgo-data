@@ -1,39 +1,395 @@
 {
-  "schema_version": "1.2.0",
-  "product": "mtgo-landing",
-  "format": "pioneer",
-  "source": "mtgo",
-  "week": {
-    "id": "2026-W48",
-    "start": "2026-11-23",
-    "end": "2026-11-29"
-  },
-  "state": "ready",
-  "source_event_ids": [
-    "12858961",
-    "12859856",
-    "12859874",
-    "12859884",
-    "12860159"
-  ],
   "classifier": {
-    "digest": "7272e52efb8d4626552682cf31064ef95c4854830877062cafde667a7f9d3cd8"
+    "digest": "c860cab96ae0335fb0bd7b1d38076da71c608acab35c23b42f28b6fe94586073"
   },
   "comparison": {
     "available": true,
     "unavailable_reason": null
   },
-  "thresholds": {
-    "environment_share": 0.03,
-    "share_move_pp": 5.0,
-    "exit_reference_share": 0.05,
-    "build_shift": 20,
-    "build_reference_minimum": 8
+  "data_files": {
+    "completeness": "weeks/2026-W48/completeness.json",
+    "environment_decks": "weeks/2026-W48/environment_decks.json",
+    "feature_decks": "weeks/2026-W48/feature_decks.json",
+    "range": "weeks/2026-W48/range.json"
   },
+  "environment": {
+    "other_classified": {
+      "current": {
+        "count": 14,
+        "denominator": 94,
+        "share": 0.1489
+      },
+      "current_top8": {
+        "count": 4,
+        "denominator": 40,
+        "share": 0.1
+      },
+      "previous_four_weeks": {
+        "count": 149,
+        "denominator": 302,
+        "share": 0.4934
+      },
+      "previous_week": {
+        "count": 24,
+        "denominator": 64,
+        "share": 0.375
+      }
+    },
+    "rows": [
+      {
+        "archetype_id": "izzet-mission",
+        "current": {
+          "count": 21,
+          "denominator": 94,
+          "share": 0.2234
+        },
+        "current_top8": {
+          "count": 8,
+          "denominator": 40,
+          "share": 0.2
+        },
+        "display_name": "Izzet Mission",
+        "key_cards": [
+          {
+            "name": "Anthropological Mission"
+          },
+          {
+            "name": "Vivi Ornitier"
+          }
+        ],
+        "previous_four_weeks": {
+          "count": 1,
+          "denominator": 302,
+          "share": 0.0033
+        },
+        "previous_week": {
+          "count": 1,
+          "denominator": 64,
+          "share": 0.0156
+        }
+      },
+      {
+        "archetype_id": "lotus-scapeshift",
+        "current": {
+          "count": 11,
+          "denominator": 94,
+          "share": 0.117
+        },
+        "current_top8": {
+          "count": 5,
+          "denominator": 40,
+          "share": 0.125
+        },
+        "display_name": "Lotus Scapeshift",
+        "key_cards": [
+          {
+            "name": "Lotus Field"
+          },
+          {
+            "name": "Scapeshift"
+          }
+        ],
+        "previous_four_weeks": {
+          "count": 10,
+          "denominator": 302,
+          "share": 0.0331
+        },
+        "previous_week": {
+          "count": 5,
+          "denominator": 64,
+          "share": 0.0781
+        }
+      },
+      {
+        "archetype_id": "selesnya-company",
+        "current": {
+          "count": 11,
+          "denominator": 94,
+          "share": 0.117
+        },
+        "current_top8": {
+          "count": 6,
+          "denominator": 40,
+          "share": 0.15
+        },
+        "display_name": "Selesnya Company",
+        "key_cards": [
+          {
+            "name": "Collected Company"
+          },
+          {
+            "name": "Badgermole Cub"
+          }
+        ],
+        "previous_four_weeks": {
+          "count": 21,
+          "denominator": 302,
+          "share": 0.0695
+        },
+        "previous_week": {
+          "count": 8,
+          "denominator": 64,
+          "share": 0.125
+        }
+      },
+      {
+        "archetype_id": "golgari-demons",
+        "current": {
+          "count": 10,
+          "denominator": 94,
+          "share": 0.1064
+        },
+        "current_top8": {
+          "count": 4,
+          "denominator": 40,
+          "share": 0.1
+        },
+        "display_name": "Golgari Demons",
+        "key_cards": [
+          {
+            "name": "Unholy Annex // Ritual Chamber"
+          },
+          {
+            "name": "Professor Dellian Fel"
+          }
+        ],
+        "previous_four_weeks": {
+          "count": 57,
+          "denominator": 302,
+          "share": 0.1887
+        },
+        "previous_week": {
+          "count": 14,
+          "denominator": 64,
+          "share": 0.2188
+        }
+      },
+      {
+        "archetype_id": "izzet-elementals",
+        "current": {
+          "count": 8,
+          "denominator": 94,
+          "share": 0.0851
+        },
+        "current_top8": {
+          "count": 3,
+          "denominator": 40,
+          "share": 0.075
+        },
+        "display_name": "Izzet Elementals",
+        "key_cards": [
+          {
+            "name": "Hearth Elemental"
+          },
+          {
+            "name": "Eddymurk Crab"
+          }
+        ],
+        "previous_four_weeks": {
+          "count": 16,
+          "denominator": 302,
+          "share": 0.053
+        },
+        "previous_week": {
+          "count": 2,
+          "denominator": 64,
+          "share": 0.0312
+        }
+      },
+      {
+        "archetype_id": "mono-red-aggro",
+        "current": {
+          "count": 6,
+          "denominator": 94,
+          "share": 0.0638
+        },
+        "current_top8": {
+          "count": 1,
+          "denominator": 40,
+          "share": 0.025
+        },
+        "display_name": "Mono-Red Aggro",
+        "key_cards": [
+          {
+            "name": "Kumano Faces Kakkazan"
+          },
+          {
+            "name": "Sunspine Lynx"
+          }
+        ],
+        "previous_four_weeks": {
+          "count": 11,
+          "denominator": 302,
+          "share": 0.0364
+        },
+        "previous_week": {
+          "count": 0,
+          "denominator": 64,
+          "share": 0.0
+        }
+      },
+      {
+        "archetype_id": "temur-lessons",
+        "current": {
+          "count": 4,
+          "denominator": 94,
+          "share": 0.0426
+        },
+        "current_top8": {
+          "count": 4,
+          "denominator": 40,
+          "share": 0.1
+        },
+        "display_name": "Temur Lessons",
+        "key_cards": [
+          {
+            "name": "Firebending Lesson"
+          },
+          {
+            "name": "Questing Druid"
+          }
+        ],
+        "previous_four_weeks": {
+          "count": 13,
+          "denominator": 302,
+          "share": 0.043
+        },
+        "previous_week": {
+          "count": 6,
+          "denominator": 64,
+          "share": 0.0938
+        }
+      },
+      {
+        "archetype_id": "jeskai-lessons",
+        "current": {
+          "count": 3,
+          "denominator": 94,
+          "share": 0.0319
+        },
+        "current_top8": {
+          "count": 2,
+          "denominator": 40,
+          "share": 0.05
+        },
+        "display_name": "Jeskai Lessons",
+        "key_cards": [
+          {
+            "name": "Gran-Gran"
+          },
+          {
+            "name": "Jeskai Revelation"
+          }
+        ],
+        "previous_four_weeks": {
+          "count": 3,
+          "denominator": 302,
+          "share": 0.0099
+        },
+        "previous_week": {
+          "count": 0,
+          "denominator": 64,
+          "share": 0.0
+        }
+      },
+      {
+        "archetype_id": "jund-artifact-sacrifice",
+        "current": {
+          "count": 3,
+          "denominator": 94,
+          "share": 0.0319
+        },
+        "current_top8": {
+          "count": 2,
+          "denominator": 40,
+          "share": 0.05
+        },
+        "display_name": "Jund Artifact Sacrifice",
+        "key_cards": [
+          {
+            "name": "Oni-Cult Anvil"
+          },
+          {
+            "name": "Biotech Specialist"
+          }
+        ],
+        "previous_four_weeks": {
+          "count": 4,
+          "denominator": 302,
+          "share": 0.0132
+        },
+        "previous_week": {
+          "count": 3,
+          "denominator": 64,
+          "share": 0.0469
+        }
+      },
+      {
+        "archetype_id": "mono-green-devotion",
+        "current": {
+          "count": 3,
+          "denominator": 94,
+          "share": 0.0319
+        },
+        "current_top8": {
+          "count": 1,
+          "denominator": 40,
+          "share": 0.025
+        },
+        "display_name": "Mono-Green Devotion",
+        "key_cards": [
+          {
+            "name": "Nykthos, Shrine to Nyx"
+          },
+          {
+            "name": "Llanowar Elves"
+          }
+        ],
+        "previous_four_weeks": {
+          "count": 17,
+          "denominator": 302,
+          "share": 0.0563
+        },
+        "previous_week": {
+          "count": 1,
+          "denominator": 64,
+          "share": 0.0156
+        }
+      }
+    ],
+    "threshold": 0.03,
+    "unknown": {
+      "current": {
+        "count": 0,
+        "denominator": 94,
+        "share": 0.0
+      },
+      "current_top8": {
+        "count": 0,
+        "denominator": 40,
+        "share": 0.0
+      },
+      "previous_four_weeks": {
+        "count": 0,
+        "denominator": 302,
+        "share": 0.0
+      },
+      "previous_week": {
+        "count": 0,
+        "denominator": 64,
+        "share": 0.0
+      }
+    }
+  },
+  "features": {
+    "items": [],
+    "week": "2026-W48"
+  },
+  "format": "pioneer",
   "populations": {
     "current": {
-      "start": "2026-11-23",
       "end": "2026-11-29",
+      "event_count": 5,
       "event_ids": [
         "12858961",
         "12859856",
@@ -41,26 +397,13 @@
         "12859884",
         "12860159"
       ],
-      "event_count": 5,
       "high_score_count": 94,
+      "start": "2026-11-23",
       "top8_count": 40
     },
-    "previous_week": {
-      "start": "2026-11-16",
-      "end": "2026-11-22",
-      "event_ids": [
-        "12858131",
-        "12858923",
-        "12858941",
-        "12858951"
-      ],
-      "event_count": 4,
-      "high_score_count": 64,
-      "top8_count": 32
-    },
     "previous_four_weeks": {
-      "start": "2026-10-26",
       "end": "2026-11-22",
+      "event_count": 18,
       "event_ids": [
         "12857004",
         "12857379",
@@ -81,414 +424,29 @@
         "12858941",
         "12858951"
       ],
-      "event_count": 18,
       "high_score_count": 302,
+      "start": "2026-10-26",
       "top8_count": 144
-    }
-  },
-  "environment": {
-    "threshold": 0.03,
-    "rows": [
-      {
-        "archetype_id": "izzet-mission",
-        "display_name": "Izzet Mission",
-        "key_cards": [
-          {
-            "name": "Anthropological Mission"
-          },
-          {
-            "name": "Vivi Ornitier"
-          }
-        ],
-        "current": {
-          "count": 21,
-          "denominator": 94,
-          "share": 0.2234
-        },
-        "previous_week": {
-          "count": 1,
-          "denominator": 64,
-          "share": 0.0156
-        },
-        "previous_four_weeks": {
-          "count": 1,
-          "denominator": 302,
-          "share": 0.0033
-        },
-        "current_top8": {
-          "count": 8,
-          "denominator": 40,
-          "share": 0.2
-        }
-      },
-      {
-        "archetype_id": "lotus-scapeshift",
-        "display_name": "Lotus Scapeshift",
-        "key_cards": [
-          {
-            "name": "Lotus Field"
-          },
-          {
-            "name": "Scapeshift"
-          }
-        ],
-        "current": {
-          "count": 11,
-          "denominator": 94,
-          "share": 0.117
-        },
-        "previous_week": {
-          "count": 5,
-          "denominator": 64,
-          "share": 0.0781
-        },
-        "previous_four_weeks": {
-          "count": 10,
-          "denominator": 302,
-          "share": 0.0331
-        },
-        "current_top8": {
-          "count": 5,
-          "denominator": 40,
-          "share": 0.125
-        }
-      },
-      {
-        "archetype_id": "selesnya-company",
-        "display_name": "Selesnya Company",
-        "key_cards": [
-          {
-            "name": "Collected Company"
-          },
-          {
-            "name": "Badgermole Cub"
-          }
-        ],
-        "current": {
-          "count": 11,
-          "denominator": 94,
-          "share": 0.117
-        },
-        "previous_week": {
-          "count": 8,
-          "denominator": 64,
-          "share": 0.125
-        },
-        "previous_four_weeks": {
-          "count": 21,
-          "denominator": 302,
-          "share": 0.0695
-        },
-        "current_top8": {
-          "count": 6,
-          "denominator": 40,
-          "share": 0.15
-        }
-      },
-      {
-        "archetype_id": "golgari-demons",
-        "display_name": "Golgari Demons",
-        "key_cards": [
-          {
-            "name": "Unholy Annex // Ritual Chamber"
-          },
-          {
-            "name": "Professor Dellian Fel"
-          }
-        ],
-        "current": {
-          "count": 10,
-          "denominator": 94,
-          "share": 0.1064
-        },
-        "previous_week": {
-          "count": 14,
-          "denominator": 64,
-          "share": 0.2188
-        },
-        "previous_four_weeks": {
-          "count": 57,
-          "denominator": 302,
-          "share": 0.1887
-        },
-        "current_top8": {
-          "count": 4,
-          "denominator": 40,
-          "share": 0.1
-        }
-      },
-      {
-        "archetype_id": "izzet-elementals",
-        "display_name": "Izzet Elementals",
-        "key_cards": [
-          {
-            "name": "Hearth Elemental"
-          },
-          {
-            "name": "Eddymurk Crab"
-          }
-        ],
-        "current": {
-          "count": 8,
-          "denominator": 94,
-          "share": 0.0851
-        },
-        "previous_week": {
-          "count": 2,
-          "denominator": 64,
-          "share": 0.0312
-        },
-        "previous_four_weeks": {
-          "count": 16,
-          "denominator": 302,
-          "share": 0.053
-        },
-        "current_top8": {
-          "count": 3,
-          "denominator": 40,
-          "share": 0.075
-        }
-      },
-      {
-        "archetype_id": "mono-red-aggro",
-        "display_name": "Mono-Red Aggro",
-        "key_cards": [
-          {
-            "name": "Kumano Faces Kakkazan"
-          },
-          {
-            "name": "Sunspine Lynx"
-          }
-        ],
-        "current": {
-          "count": 6,
-          "denominator": 94,
-          "share": 0.0638
-        },
-        "previous_week": {
-          "count": 0,
-          "denominator": 64,
-          "share": 0.0
-        },
-        "previous_four_weeks": {
-          "count": 11,
-          "denominator": 302,
-          "share": 0.0364
-        },
-        "current_top8": {
-          "count": 1,
-          "denominator": 40,
-          "share": 0.025
-        }
-      },
-      {
-        "archetype_id": "temur-lessons",
-        "display_name": "Temur Lessons",
-        "key_cards": [
-          {
-            "name": "Firebending Lesson"
-          },
-          {
-            "name": "Questing Druid"
-          }
-        ],
-        "current": {
-          "count": 4,
-          "denominator": 94,
-          "share": 0.0426
-        },
-        "previous_week": {
-          "count": 6,
-          "denominator": 64,
-          "share": 0.0938
-        },
-        "previous_four_weeks": {
-          "count": 13,
-          "denominator": 302,
-          "share": 0.043
-        },
-        "current_top8": {
-          "count": 4,
-          "denominator": 40,
-          "share": 0.1
-        }
-      },
-      {
-        "archetype_id": "jeskai-lessons",
-        "display_name": "Jeskai Lessons",
-        "key_cards": [
-          {
-            "name": "Gran-Gran"
-          },
-          {
-            "name": "Jeskai Revelation"
-          }
-        ],
-        "current": {
-          "count": 3,
-          "denominator": 94,
-          "share": 0.0319
-        },
-        "previous_week": {
-          "count": 0,
-          "denominator": 64,
-          "share": 0.0
-        },
-        "previous_four_weeks": {
-          "count": 3,
-          "denominator": 302,
-          "share": 0.0099
-        },
-        "current_top8": {
-          "count": 2,
-          "denominator": 40,
-          "share": 0.05
-        }
-      },
-      {
-        "archetype_id": "jund-artifact-sacrifice",
-        "display_name": "Jund Artifact Sacrifice",
-        "key_cards": [
-          {
-            "name": "Oni-Cult Anvil"
-          },
-          {
-            "name": "Biotech Specialist"
-          }
-        ],
-        "current": {
-          "count": 3,
-          "denominator": 94,
-          "share": 0.0319
-        },
-        "previous_week": {
-          "count": 3,
-          "denominator": 64,
-          "share": 0.0469
-        },
-        "previous_four_weeks": {
-          "count": 4,
-          "denominator": 302,
-          "share": 0.0132
-        },
-        "current_top8": {
-          "count": 2,
-          "denominator": 40,
-          "share": 0.05
-        }
-      },
-      {
-        "archetype_id": "mono-green-devotion",
-        "display_name": "Mono-Green Devotion",
-        "key_cards": [
-          {
-            "name": "Nykthos, Shrine to Nyx"
-          },
-          {
-            "name": "Llanowar Elves"
-          }
-        ],
-        "current": {
-          "count": 3,
-          "denominator": 94,
-          "share": 0.0319
-        },
-        "previous_week": {
-          "count": 1,
-          "denominator": 64,
-          "share": 0.0156
-        },
-        "previous_four_weeks": {
-          "count": 17,
-          "denominator": 302,
-          "share": 0.0563
-        },
-        "current_top8": {
-          "count": 1,
-          "denominator": 40,
-          "share": 0.025
-        }
-      }
-    ],
-    "other_classified": {
-      "current": {
-        "count": 14,
-        "denominator": 94,
-        "share": 0.1489
-      },
-      "previous_week": {
-        "count": 24,
-        "denominator": 64,
-        "share": 0.375
-      },
-      "previous_four_weeks": {
-        "count": 149,
-        "denominator": 302,
-        "share": 0.4934
-      },
-      "current_top8": {
-        "count": 4,
-        "denominator": 40,
-        "share": 0.1
-      }
     },
-    "unknown": {
-      "current": {
-        "count": 0,
-        "denominator": 94,
-        "share": 0.0
-      },
-      "previous_week": {
-        "count": 0,
-        "denominator": 64,
-        "share": 0.0
-      },
-      "previous_four_weeks": {
-        "count": 0,
-        "denominator": 302,
-        "share": 0.0
-      },
-      "current_top8": {
-        "count": 0,
-        "denominator": 40,
-        "share": 0.0
-      }
+    "previous_week": {
+      "end": "2026-11-22",
+      "event_count": 4,
+      "event_ids": [
+        "12858131",
+        "12858923",
+        "12858941",
+        "12858951"
+      ],
+      "high_score_count": 64,
+      "start": "2026-11-16",
+      "top8_count": 32
     }
   },
-  "weekly_summary": {
-    "week": "2026-W48",
-    "items": [
-      {
-        "order": 1,
-        "text": {
-          "zh": "11月30日的禁牌对先驱做了四禁一解：禁掉[[card:Wildgrowth Walker|野生行客]]、[[card:Badgermole Cub|獾地鼠幼兽]]、[[card:Academic Dispute|学术争执]]和[[card:Monstrous Rage|怪物狂怒]]，解禁[[card:Amalia Benavides Aguirre|阿玛利亚]]。官方意图主要是希望放慢环境：[[card:Academic Dispute|学术争执]]的温习与强制阻挡过度压制生物套牌；[[card:Monstrous Rage|怪物狂怒]]让阻挡变得困难，过早斩杀；[[card:Badgermole Cub|獾地鼠幼兽]]则迫使对手在最初两回合就交出互动。[[card:Amalia Benavides Aguirre|阿玛利亚]]的解禁主要是因为在标准赛制已有比较fair的回血构筑可用，因此改禁缺少其他用途的[[card:Wildgrowth Walker|野生行客]]，在不放回旧组合技的前提下释放[[card:Amalia Benavides Aguirre|阿玛利亚]]，看看能不能激活回血思路。",
-          "en": "The November 30 announcement banned four cards in Pioneer and unbanned one. [[card:Wildgrowth Walker|Wildgrowth Walker]], [[card:Badgermole Cub|Badgermole Cub]], [[card:Academic Dispute|Academic Dispute]], and [[card:Monstrous Rage|Monstrous Rage]] were banned, and [[card:Amalia Benavides Aguirre|Amalia Benavides Aguirre]] was unbanned. Wizards mainly wanted to slow the format down. [[card:Academic Dispute|Academic Dispute]] combined learn with a forced block that put too much pressure on creature decks. [[card:Monstrous Rage|Monstrous Rage]] made blocking difficult and helped decks end games too early. [[card:Badgermole Cub|Badgermole Cub]] demanded interaction in the first two turns. With Standard already showing how Amalia can work in a fair life-gain deck, Wizards banned the less widely played Walker and brought back Amalia to see whether she can revive life-gain strategies without restoring the old combo."
-        },
-        "deck_links": []
-      },
-      {
-        "order": 2,
-        "text": {
-          "zh": "本周MO仍是禁牌前的环境，作为环境最后一个切片，本周高分占比top4的套牌中除了变境之外都被动刀。红蓝任务满编[[card:Academic Dispute|学术争执]]，但没有[[card:Academic Dispute|学术争执]]可能强度有下降但依旧可以存在。而军伍和恶魔也类似，獾提升套牌上限，但没有也并不完全影响套牌逻辑。",
-          "en": "This week's MTGO results are the last snapshot before the bans. Of the four decks with the largest share of high-scoring finishes, only Scapeshift escaped the changes. Izzet Mission played four [[card:Academic Dispute|Academic Dispute]] and may lose some power, but the deck should still be viable. The same goes for Company and Demons. The Cub raised their ceiling, and their core plans can still function without it."
-        },
-        "deck_links": []
-      },
-      {
-        "order": 3,
-        "text": {
-          "zh": "另外课程体系在环境中也非常强势，铁木尔课程、洁斯凯课程甚至纯红蓝版本都有一些高分、八强成绩，铁木尔还席卷了188人的Showcase挑战赛，并且四强中还有另外一套。标准的课程＋先驱给的温习强度还是非常高的，同样在禁牌之后的环境中应该会非常强力。",
-          "en": "The Lesson package was also strong. Temur Lessons, Jeskai Lessons, and even straight Izzet all posted high finishes and Top 8s. Temur won the 188-player Showcase Challenge and put a second list in the Top 4. The Lessons available in Standard combine well with Pioneer's learn spells, and the package should remain strong after the bans."
-        },
-        "deck_links": []
-      }
-    ]
-  },
-  "features": {
-    "week": "2026-W48",
-    "items": []
-  },
+  "product": "mtgo-landing",
   "review_binding": {
+    "classifier_digest": "c860cab96ae0335fb0bd7b1d38076da71c608acab35c23b42f28b6fe94586073",
+    "machine_fact_digest": "d52d70a1694836d9dccac8ad206c36de021d5e64943144458ff92042798874a9",
+    "pickup_document_digest": "4ef8085457005a5cf9579f924fa4740eed5d0fe91dfb4871b61a8a398607651b",
     "source_event_ids": [
       "12858961",
       "12859856",
@@ -496,16 +454,58 @@
       "12859884",
       "12860159"
     ],
-    "classifier_digest": "7272e52efb8d4626552682cf31064ef95c4854830877062cafde667a7f9d3cd8",
-    "visual_metadata_digest": "61f0b5a0179b4fa0ea1b449e0f733ae95c3d2b32b551dc682d86f8733d012265",
-    "machine_fact_digest": "efdf62c5b0737537379bbc4a4a6fd6eff1ea708f3c09dbe1795d58a47bbe04a7",
-    "pickup_document_digest": "a27480fc440b9fe07273de74e6e785bd81b866a9d2665d28742afb95d0757ee3",
-    "summary_fact_digest": "059f7fe79ccaa42b8377a0b990056e693485e1d244a1e8a4ffd1a6d06abdd4dc"
+    "summary_fact_digest": "aae05172037b6315ed913774e8e72d85cf9aff4fc989b78cc9f811badab82361",
+    "visual_metadata_digest": "a714c277886bcd3191b92e0e496bf509ce5f3e05519f25a2d70c36bd9de028db"
   },
-  "data_files": {
-    "range": "weeks/2026-W48/range.json",
-    "completeness": "weeks/2026-W48/completeness.json",
-    "environment_decks": "weeks/2026-W48/environment_decks.json",
-    "feature_decks": "weeks/2026-W48/feature_decks.json"
+  "schema_version": "1.2.0",
+  "source": "mtgo",
+  "source_event_ids": [
+    "12858961",
+    "12859856",
+    "12859874",
+    "12859884",
+    "12860159"
+  ],
+  "state": "ready",
+  "thresholds": {
+    "build_reference_minimum": 8,
+    "build_shift": 20,
+    "environment_share": 0.03,
+    "exit_reference_share": 0.05,
+    "share_move_pp": 5.0
+  },
+  "week": {
+    "end": "2026-11-29",
+    "id": "2026-W48",
+    "start": "2026-11-23"
+  },
+  "weekly_summary": {
+    "items": [
+      {
+        "deck_links": [],
+        "order": 1,
+        "text": {
+          "en": "The November 30 announcement banned four cards in Pioneer and unbanned one. [[card:Wildgrowth Walker|Wildgrowth Walker]], [[card:Badgermole Cub|Badgermole Cub]], [[card:Academic Dispute|Academic Dispute]], and [[card:Monstrous Rage|Monstrous Rage]] were banned, and [[card:Amalia Benavides Aguirre|Amalia Benavides Aguirre]] was unbanned. Wizards mainly wanted to slow the format down. [[card:Academic Dispute|Academic Dispute]] combined learn with a forced block that put too much pressure on creature decks. [[card:Monstrous Rage|Monstrous Rage]] made blocking difficult and helped decks end games too early. [[card:Badgermole Cub|Badgermole Cub]] demanded interaction in the first two turns. With Standard already showing how Amalia can work in a fair life-gain deck, Wizards banned the less widely played Walker and brought back Amalia to see whether she can revive life-gain strategies without restoring the old combo.",
+          "zh": "11月30日的禁牌对先驱做了四禁一解：禁掉[[card:Wildgrowth Walker|野生行客]]、[[card:Badgermole Cub|獾地鼠幼兽]]、[[card:Academic Dispute|学术争执]]和[[card:Monstrous Rage|怪物狂怒]]，解禁[[card:Amalia Benavides Aguirre|阿玛利亚]]。官方意图主要是希望放慢环境：[[card:Academic Dispute|学术争执]]的温习与强制阻挡过度压制生物套牌；[[card:Monstrous Rage|怪物狂怒]]让阻挡变得困难，过早斩杀；[[card:Badgermole Cub|獾地鼠幼兽]]则迫使对手在最初两回合就交出互动。[[card:Amalia Benavides Aguirre|阿玛利亚]]的解禁主要是因为在标准赛制已有比较fair的回血构筑可用，因此改禁缺少其他用途的[[card:Wildgrowth Walker|野生行客]]，在不放回旧组合技的前提下释放[[card:Amalia Benavides Aguirre|阿玛利亚]]，看看能不能激活回血思路。"
+        }
+      },
+      {
+        "deck_links": [],
+        "order": 2,
+        "text": {
+          "en": "This week's MTGO results are the last snapshot before the bans. Of the four decks with the largest share of high-scoring finishes, only Scapeshift escaped the changes. Izzet Mission played four [[card:Academic Dispute|Academic Dispute]] and may lose some power, but the deck should still be viable. The same goes for Company and Demons. The Cub raised their ceiling, and their core plans can still function without it.",
+          "zh": "本周MO仍是禁牌前的环境，作为环境最后一个切片，本周高分占比top4的套牌中除了变境之外都被动刀。红蓝任务满编[[card:Academic Dispute|学术争执]]，但没有[[card:Academic Dispute|学术争执]]可能强度有下降但依旧可以存在。而军伍和恶魔也类似，獾提升套牌上限，但没有也并不完全影响套牌逻辑。"
+        }
+      },
+      {
+        "deck_links": [],
+        "order": 3,
+        "text": {
+          "en": "The Lesson package was also strong. Temur Lessons, Jeskai Lessons, and even straight Izzet all posted high finishes and Top 8s. Temur won the 188-player Showcase Challenge and put a second list in the Top 4. The Lessons available in Standard combine well with Pioneer's learn spells, and the package should remain strong after the bans.",
+          "zh": "另外课程体系在环境中也非常强势，铁木尔课程、洁斯凯课程甚至纯红蓝版本都有一些高分、八强成绩，铁木尔还席卷了188人的Showcase挑战赛，并且四强中还有另外一套。标准的课程＋先驱给的温习强度还是非常高的，同样在禁牌之后的环境中应该会非常强力。"
+        }
+      }
+    ],
+    "week": "2026-W48"
   }
 }

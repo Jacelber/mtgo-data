@@ -1,10 +1,10 @@
 {
   "schema_version": "1.1.0",
-  "construction_digest": "97d738291458d1a38c0b99440a1fd4a8abada1678b8f8a2ef04013df66cbe69c",
+  "construction_digest": "96c0977ebcc3845e8db402545ec489203546b55ccfc9532c07f40da3acebf686",
   "document_type": "top8_comparison_bases",
   "source": "mtgo",
   "format": "legacy",
-  "classifier_digest": "327a4424c48e679e29c148f7107a34670c5dd40acc2369170a6d220ba4163d20",
+  "classifier_digest": "aba61c90d8ee68b4f42f8599b8d9f54859d729670b1326e963dab5d7d9a03759",
   "week": {
     "start": "2026-11-16",
     "end": "2026-11-22"
@@ -12,9 +12,9 @@
   "base_period": "4w",
   "base_period_end": "2026-11-22",
   "identities": {
-    "affinity-stompy": {
-      "identity_id": "affinity-stompy",
-      "display_name": "Affinity",
+    "affinity-stompy/mono-blue": {
+      "identity_id": "affinity-stompy/mono-blue",
+      "display_name": "Mono-Blue Affinity",
       "base_status": "unavailable",
       "average_deck": {
         "sample_size": 0,
@@ -951,7 +951,7 @@
       "display_name": "Dimir Hogaak",
       "base_status": "available",
       "average_deck": {
-        "sample_size": 62,
+        "sample_size": 63,
         "medoid": {
           "player": "himihimi",
           "event_id": "12857693",
@@ -1095,11 +1095,6 @@
             "rate": 1.0
           },
           {
-            "name": "Moonshadow",
-            "mean_qty": 4.0,
-            "rate": 1.0
-          },
-          {
             "name": "Stitcher's Supplier",
             "mean_qty": 4.0,
             "rate": 1.0
@@ -1113,6 +1108,11 @@
             "name": "Misty Rainforest",
             "mean_qty": 3.9,
             "rate": 0.968
+          },
+          {
+            "name": "Moonshadow",
+            "mean_qty": 3.9,
+            "rate": 0.984
           },
           {
             "name": "Verdant Catacombs",
@@ -1137,12 +1137,12 @@
           {
             "name": "Mockingbird",
             "mean_qty": 2.8,
-            "rate": 0.935
+            "rate": 0.921
           },
           {
             "name": "Orcish Bowmasters",
             "mean_qty": 2.8,
-            "rate": 0.919
+            "rate": 0.921
           },
           {
             "name": "Kaito, Bane of Nightmares",
@@ -1152,7 +1152,7 @@
           {
             "name": "Thoughtseize",
             "mean_qty": 1.9,
-            "rate": 0.855
+            "rate": 0.857
           },
           {
             "name": "Dryad Arbor",
@@ -1174,17 +1174,17 @@
           {
             "name": "Brazen Borrower",
             "mean_qty": 0.8,
-            "rate": 0.774
+            "rate": 0.778
           },
           {
             "name": "Fatal Push",
             "mean_qty": 0.3,
-            "rate": 0.161
+            "rate": 0.175
           },
           {
             "name": "Polluted Delta",
             "mean_qty": 0.2,
-            "rate": 0.145
+            "rate": 0.159
           }
         ],
         "recent_change": 5,
@@ -1465,20 +1465,20 @@
         "recent_change_reason": null
       }
     },
-    "elves": {
-      "identity_id": "elves",
-      "display_name": "Elves",
+    "elves/golgari": {
+      "identity_id": "elves/golgari",
+      "display_name": "Golgari Elves",
       "base_status": "available",
       "average_deck": {
-        "sample_size": 18,
+        "sample_size": 16,
         "medoid": {
-          "player": "stu909090",
-          "event_id": "12857715",
+          "player": "runkor",
+          "event_id": "12857370",
           "event_name": "Legacy Challenge 32",
-          "final_rank": 2,
-          "swiss_score": 15,
-          "player_count": 57,
-          "starttime": "2026-11-10 14:00:00.0",
+          "final_rank": 20,
+          "swiss_score": 9,
+          "player_count": 47,
+          "starttime": "2026-10-28 21:00:00.0",
           "main_deck": [
             {
               "name": "Allosaurus Shepherd",
@@ -1498,7 +1498,7 @@
             },
             {
               "name": "Boseiju, Who Endures",
-              "qty": 1
+              "qty": 2
             },
             {
               "name": "Collector Ouphe",
@@ -1519,10 +1519,6 @@
             {
               "name": "Elvish Mystic",
               "qty": 2
-            },
-            {
-              "name": "Elvish Visionary",
-              "qty": 1
             },
             {
               "name": "Forest",
@@ -1573,6 +1569,10 @@
               "qty": 2
             },
             {
+              "name": "Vibrance",
+              "qty": 1
+            },
+            {
               "name": "Windswept Heath",
               "qty": 2
             },
@@ -1582,21 +1582,17 @@
             },
             {
               "name": "Wooded Foothills",
-              "qty": 2
+              "qty": 1
             }
           ],
           "side_deck": [
             {
-              "name": "Alpha Deathclaw",
-              "qty": 1
+              "name": "Assassin's Trophy",
+              "qty": 2
             },
             {
               "name": "Choke",
-              "qty": 1
-            },
-            {
-              "name": "Endurance",
-              "qty": 1
+              "qty": 2
             },
             {
               "name": "Force of Vigor",
@@ -1604,7 +1600,11 @@
             },
             {
               "name": "Leyline of the Void",
-              "qty": 3
+              "qty": 4
+            },
+            {
+              "name": "Progenitus",
+              "qty": 1
             },
             {
               "name": "Reclamation Sage",
@@ -1612,11 +1612,7 @@
             },
             {
               "name": "Snuff Out",
-              "qty": 2
-            },
-            {
-              "name": "Thoughtseize",
-              "qty": 4
+              "qty": 3
             }
           ]
         },
@@ -1648,17 +1644,7 @@
           },
           {
             "name": "Wirewood Symbiote",
-            "mean_qty": 3.8,
-            "rate": 1.0
-          },
-          {
-            "name": "Once Upon a Time",
-            "mean_qty": 3.2,
-            "rate": 1.0
-          },
-          {
-            "name": "Allosaurus Shepherd",
-            "mean_qty": 3.1,
+            "mean_qty": 3.9,
             "rate": 1.0
           },
           {
@@ -1667,8 +1653,13 @@
             "rate": 1.0
           },
           {
-            "name": "Forest",
-            "mean_qty": 2.3,
+            "name": "Once Upon a Time",
+            "mean_qty": 3.1,
+            "rate": 1.0
+          },
+          {
+            "name": "Allosaurus Shepherd",
+            "mean_qty": 3.0,
             "rate": 1.0
           },
           {
@@ -1677,8 +1668,18 @@
             "rate": 1.0
           },
           {
+            "name": "Forest",
+            "mean_qty": 2.1,
+            "rate": 1.0
+          },
+          {
             "name": "Llanowar Elves",
             "mean_qty": 2.1,
+            "rate": 1.0
+          },
+          {
+            "name": "Bayou",
+            "mean_qty": 2.0,
             "rate": 1.0
           },
           {
@@ -1687,19 +1688,14 @@
             "rate": 1.0
           },
           {
-            "name": "Verdant Catacombs",
-            "mean_qty": 1.9,
-            "rate": 0.944
-          },
-          {
             "name": "Windswept Heath",
-            "mean_qty": 1.9,
+            "mean_qty": 2.0,
             "rate": 1.0
           },
           {
-            "name": "Bayou",
-            "mean_qty": 1.8,
-            "rate": 0.889
+            "name": "Verdant Catacombs",
+            "mean_qty": 1.9,
+            "rate": 0.938
           },
           {
             "name": "Misty Rainforest",
@@ -1708,18 +1704,18 @@
           },
           {
             "name": "Wooded Foothills",
-            "mean_qty": 1.7,
+            "mean_qty": 1.8,
+            "rate": 1.0
+          },
+          {
+            "name": "Boseiju, Who Endures",
+            "mean_qty": 1.6,
             "rate": 1.0
           },
           {
             "name": "Elvish Mystic",
-            "mean_qty": 1.6,
-            "rate": 0.833
-          },
-          {
-            "name": "Boseiju, Who Endures",
             "mean_qty": 1.5,
-            "rate": 0.944
+            "rate": 0.812
           },
           {
             "name": "Craterhoof Behemoth",
@@ -1734,24 +1730,24 @@
           {
             "name": "Atraxa, Grand Unifier",
             "mean_qty": 0.9,
-            "rate": 0.944
+            "rate": 0.938
+          },
+          {
+            "name": "Vibrance",
+            "mean_qty": 0.8,
+            "rate": 0.812
           }
         ],
         "flex": [
           {
             "name": "Collector Ouphe",
-            "mean_qty": 0.7,
-            "rate": 0.667
-          },
-          {
-            "name": "Vibrance",
-            "mean_qty": 0.7,
-            "rate": 0.722
+            "mean_qty": 0.8,
+            "rate": 0.75
           },
           {
             "name": "Elvish Visionary",
             "mean_qty": 0.6,
-            "rate": 0.556
+            "rate": 0.562
           },
           {
             "name": "Eladamri, Korvecdal",
@@ -1761,15 +1757,10 @@
           {
             "name": "Endurance",
             "mean_qty": 0.2,
-            "rate": 0.222
-          },
-          {
-            "name": "Wasteland",
-            "mean_qty": 0.2,
-            "rate": 0.056
+            "rate": 0.25
           }
         ],
-        "recent_change": 10,
+        "recent_change": 8,
         "recent_change_reason": null
       }
     },

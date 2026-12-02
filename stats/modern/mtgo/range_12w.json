@@ -2,8 +2,8 @@
   "schema_version": "1.1.0",
   "format": "modern",
   "source": "mtgo",
-  "classifier_digest": "67b04a908f822b6ec70f19d7c7428670536fa7801b45fffffa6404b6ccfd5c1b",
-  "construction_digest": "97d738291458d1a38c0b99440a1fd4a8abada1678b8f8a2ef04013df66cbe69c",
+  "classifier_digest": "a254e9139cb338d005be57d3c374b27b5b872d4ecd13c16485e365301f3fb29a",
+  "construction_digest": "96c0977ebcc3845e8db402545ec489203546b55ccfc9532c07f40da3acebf686",
   "period": {
     "type": "12w",
     "start": "2026-09-07",
@@ -28,7 +28,7 @@
       "subtypes": [
         {
           "id": "gruul",
-          "name": "Gruul",
+          "name": "Gruul Broodscale Combo",
           "parent_id": "broodscale-combo",
           "display_name": "Gruul Broodscale Combo",
           "count": 4,
@@ -43,22 +43,22 @@
         },
         {
           "id": "mono-green",
-          "name": "Mono-Green",
+          "name": "Mono-Green Broodscale Combo",
           "parent_id": "broodscale-combo",
           "display_name": "Mono-Green Broodscale Combo",
-          "count": 665,
-          "high_score_count": 511,
-          "high_score_share": 0.1523,
-          "top8_count": 212,
-          "top8_share": 0.1688,
-          "conversion": 0.4149,
-          "avg_points_per_round": 1.97,
-          "parent_share": 0.9852,
+          "count": 659,
+          "high_score_count": 507,
+          "high_score_share": 0.1511,
+          "top8_count": 210,
+          "top8_share": 0.1672,
+          "conversion": 0.4142,
+          "avg_points_per_round": 1.98,
+          "parent_share": 0.9763,
           "avg_deviation": 10
         },
         {
           "id": "golgari",
-          "name": "Golgari",
+          "name": "Golgari Broodscale Combo",
           "parent_id": "broodscale-combo",
           "display_name": "Golgari Broodscale Combo",
           "count": 6,
@@ -73,17 +73,17 @@
         },
         {
           "id": "simic",
-          "name": "Simic",
+          "name": "Simic Broodscale Combo",
           "parent_id": "broodscale-combo",
           "display_name": "Simic Broodscale Combo",
-          "count": 0,
-          "high_score_count": 0,
-          "high_score_share": 0.0,
-          "top8_count": 0,
-          "top8_share": 0.0,
-          "conversion": null,
-          "avg_points_per_round": null,
-          "parent_share": 0.0,
+          "count": 6,
+          "high_score_count": 4,
+          "high_score_share": 0.0012,
+          "top8_count": 2,
+          "top8_share": 0.0016,
+          "conversion": 0.5,
+          "avg_points_per_round": 1.58,
+          "parent_share": 0.0089,
           "avg_deviation": null
         }
       ],
@@ -91,30 +91,77 @@
     },
     {
       "id": "rakdos-delirium",
-      "name": "Rakdos Delirium",
-      "count": 367,
-      "high_score_count": 213,
-      "high_score_share": 0.0635,
-      "top8_count": 98,
-      "top8_share": 0.078,
-      "conversion": 0.4601,
+      "name": "Delirium",
+      "count": 378,
+      "high_score_count": 219,
+      "high_score_share": 0.0653,
+      "top8_count": 101,
+      "top8_share": 0.0804,
+      "conversion": 0.4612,
       "avg_points_per_round": 1.81,
+      "subtypes": [
+        {
+          "id": "rakdos",
+          "name": "Rakdos Delirium",
+          "parent_id": "rakdos-delirium",
+          "display_name": "Rakdos Delirium",
+          "count": 371,
+          "high_score_count": 215,
+          "high_score_share": 0.0641,
+          "top8_count": 98,
+          "top8_share": 0.078,
+          "conversion": 0.4558,
+          "avg_points_per_round": 1.81,
+          "parent_share": 0.9815,
+          "avg_deviation": 22
+        },
+        {
+          "id": "mardu",
+          "name": "Mardu Delirium",
+          "parent_id": "rakdos-delirium",
+          "display_name": "Mardu Delirium",
+          "count": 3,
+          "high_score_count": 2,
+          "high_score_share": 0.0006,
+          "top8_count": 2,
+          "top8_share": 0.0016,
+          "conversion": 1.0,
+          "avg_points_per_round": 2.05,
+          "parent_share": 0.0079,
+          "avg_deviation": null
+        },
+        {
+          "id": "grixis",
+          "name": "Grixis Delirium",
+          "parent_id": "rakdos-delirium",
+          "display_name": "Grixis Delirium",
+          "count": 4,
+          "high_score_count": 2,
+          "high_score_share": 0.0006,
+          "top8_count": 1,
+          "top8_share": 0.0008,
+          "conversion": 0.5,
+          "avg_points_per_round": 1.7,
+          "parent_share": 0.0106,
+          "avg_deviation": null
+        }
+      ],
       "avg_deviation": 22
     },
     {
       "id": "prowess",
       "name": "Prowess",
-      "count": 364,
-      "high_score_count": 266,
-      "high_score_share": 0.0793,
-      "top8_count": 81,
-      "top8_share": 0.0645,
-      "conversion": 0.3045,
-      "avg_points_per_round": 1.88,
+      "count": 358,
+      "high_score_count": 263,
+      "high_score_share": 0.0784,
+      "top8_count": 80,
+      "top8_share": 0.0637,
+      "conversion": 0.3042,
+      "avg_points_per_round": 1.89,
       "subtypes": [
         {
           "id": "izzet",
-          "name": "Izzet",
+          "name": "Izzet Prowess",
           "parent_id": "prowess",
           "display_name": "Izzet Prowess",
           "count": 276,
@@ -124,12 +171,12 @@
           "top8_share": 0.0462,
           "conversion": 0.2816,
           "avg_points_per_round": 1.87,
-          "parent_share": 0.7582,
+          "parent_share": 0.7709,
           "avg_deviation": 17
         },
         {
           "id": "temur",
-          "name": "Temur",
+          "name": "Temur Prowess",
           "parent_id": "prowess",
           "display_name": "Temur Prowess",
           "count": 60,
@@ -139,12 +186,12 @@
           "top8_share": 0.0119,
           "conversion": 0.3947,
           "avg_points_per_round": 1.91,
-          "parent_share": 0.1648,
+          "parent_share": 0.1676,
           "avg_deviation": 10
         },
         {
           "id": "grixis",
-          "name": "Grixis",
+          "name": "Grixis Prowess",
           "parent_id": "prowess",
           "display_name": "Grixis Prowess",
           "count": 5,
@@ -154,12 +201,12 @@
           "top8_share": 0.0008,
           "conversion": 0.25,
           "avg_points_per_round": 1.91,
-          "parent_share": 0.0137,
+          "parent_share": 0.014,
           "avg_deviation": null
         },
         {
           "id": "jeskai",
-          "name": "Jeskai",
+          "name": "Jeskai Prowess",
           "parent_id": "prowess",
           "display_name": "Jeskai Prowess",
           "count": 8,
@@ -169,12 +216,12 @@
           "top8_share": 0.0024,
           "conversion": 0.4286,
           "avg_points_per_round": 2.06,
-          "parent_share": 0.022,
+          "parent_share": 0.0223,
           "avg_deviation": null
         },
         {
           "id": "lessons",
-          "name": "Lessons",
+          "name": "Lessons Prowess",
           "parent_id": "prowess",
           "display_name": "Lessons Prowess",
           "count": 9,
@@ -184,27 +231,27 @@
           "top8_share": 0.0024,
           "conversion": 0.375,
           "avg_points_per_round": 2.0,
-          "parent_share": 0.0247,
+          "parent_share": 0.0251,
           "avg_deviation": null
         },
         {
           "id": "boros",
-          "name": "Boros",
+          "name": "Boros Prowess",
           "parent_id": "prowess",
           "display_name": "Boros Prowess",
-          "count": 6,
-          "high_score_count": 3,
-          "high_score_share": 0.0009,
-          "top8_count": 1,
-          "top8_share": 0.0008,
-          "conversion": 0.3333,
-          "avg_points_per_round": 1.54,
-          "parent_share": 0.0165,
+          "count": 0,
+          "high_score_count": 0,
+          "high_score_share": 0.0,
+          "top8_count": 0,
+          "top8_share": 0.0,
+          "conversion": null,
+          "avg_points_per_round": null,
+          "parent_share": 0.0,
           "avg_deviation": null
         },
         {
           "id": "mono-red",
-          "name": "Mono-Red",
+          "name": "Mono-Red Prowess",
           "parent_id": "prowess",
           "display_name": "Mono-Red Prowess",
           "count": 0,
@@ -219,7 +266,7 @@
         },
         {
           "id": "mardu",
-          "name": "Mardu",
+          "name": "Mardu Prowess",
           "parent_id": "prowess",
           "display_name": "Mardu Prowess",
           "count": 0,
@@ -234,7 +281,7 @@
         },
         {
           "id": "rakdos",
-          "name": "Rakdos",
+          "name": "Rakdos Prowess",
           "parent_id": "prowess",
           "display_name": "Rakdos Prowess",
           "count": 0,
@@ -248,7 +295,7 @@
           "avg_deviation": null
         }
       ],
-      "avg_deviation": 19
+      "avg_deviation": 17
     },
     {
       "id": "affinity",
@@ -260,6 +307,83 @@
       "top8_share": 0.0637,
       "conversion": 0.3791,
       "avg_points_per_round": 1.92,
+      "subtypes": [
+        {
+          "id": "izzet",
+          "name": "Izzet Affinity",
+          "parent_id": "affinity",
+          "display_name": "Izzet Affinity",
+          "count": 230,
+          "high_score_count": 173,
+          "high_score_share": 0.0515,
+          "top8_count": 61,
+          "top8_share": 0.0486,
+          "conversion": 0.3526,
+          "avg_points_per_round": 1.91,
+          "parent_share": 0.7986,
+          "avg_deviation": 14
+        },
+        {
+          "id": "grixis",
+          "name": "Grixis Affinity",
+          "parent_id": "affinity",
+          "display_name": "Grixis Affinity",
+          "count": 55,
+          "high_score_count": 36,
+          "high_score_share": 0.0107,
+          "top8_count": 19,
+          "top8_share": 0.0151,
+          "conversion": 0.5278,
+          "avg_points_per_round": 1.98,
+          "parent_share": 0.191,
+          "avg_deviation": 24
+        },
+        {
+          "id": "jeskai",
+          "name": "Jeskai Affinity",
+          "parent_id": "affinity",
+          "display_name": "Jeskai Affinity",
+          "count": 3,
+          "high_score_count": 2,
+          "high_score_share": 0.0006,
+          "top8_count": 0,
+          "top8_share": 0.0,
+          "conversion": 0.0,
+          "avg_points_per_round": 1.74,
+          "parent_share": 0.0104,
+          "avg_deviation": null
+        },
+        {
+          "id": "temur",
+          "name": "Temur Affinity",
+          "parent_id": "affinity",
+          "display_name": "Temur Affinity",
+          "count": 0,
+          "high_score_count": 0,
+          "high_score_share": 0.0,
+          "top8_count": 0,
+          "top8_share": 0.0,
+          "conversion": null,
+          "avg_points_per_round": null,
+          "parent_share": 0.0,
+          "avg_deviation": null
+        },
+        {
+          "id": "four-color-non-green",
+          "name": "4-Color Affinity",
+          "parent_id": "affinity",
+          "display_name": "4-Color Affinity",
+          "count": 0,
+          "high_score_count": 0,
+          "high_score_share": 0.0,
+          "top8_count": 0,
+          "top8_share": 0.0,
+          "conversion": null,
+          "avg_points_per_round": null,
+          "parent_share": 0.0,
+          "avg_deviation": null
+        }
+      ],
       "avg_deviation": 26
     },
     {
@@ -277,17 +401,17 @@
     {
       "id": "chant-control",
       "name": "Chant Control",
-      "count": 239,
-      "high_score_count": 155,
-      "high_score_share": 0.0462,
+      "count": 241,
+      "high_score_count": 157,
+      "high_score_share": 0.0468,
       "top8_count": 73,
       "top8_share": 0.0581,
-      "conversion": 0.471,
+      "conversion": 0.465,
       "avg_points_per_round": 1.87,
       "subtypes": [
         {
           "id": "azorius",
-          "name": "Azorius",
+          "name": "Azorius Chant Control",
           "parent_id": "chant-control",
           "display_name": "Azorius Chant Control",
           "count": 201,
@@ -297,12 +421,12 @@
           "top8_share": 0.0494,
           "conversion": 0.4844,
           "avg_points_per_round": 1.86,
-          "parent_share": 0.841,
+          "parent_share": 0.834,
           "avg_deviation": 16
         },
         {
           "id": "esper",
-          "name": "Esper",
+          "name": "Esper Chant Control",
           "parent_id": "chant-control",
           "display_name": "Esper Chant Control",
           "count": 2,
@@ -312,12 +436,12 @@
           "top8_share": 0.0,
           "conversion": null,
           "avg_points_per_round": 1.09,
-          "parent_share": 0.0084,
+          "parent_share": 0.0083,
           "avg_deviation": null
         },
         {
           "id": "jeskai",
-          "name": "Jeskai",
+          "name": "Jeskai Chant Control",
           "parent_id": "chant-control",
           "display_name": "Jeskai Chant Control",
           "count": 35,
@@ -327,26 +451,56 @@
           "top8_share": 0.0088,
           "conversion": 0.4231,
           "avg_points_per_round": 1.91,
-          "parent_share": 0.1464,
+          "parent_share": 0.1452,
           "avg_deviation": null
         },
         {
           "id": "bant",
-          "name": "Bant",
+          "name": "Bant Chant Control",
           "parent_id": "chant-control",
           "display_name": "Bant Chant Control",
-          "count": 1,
-          "high_score_count": 1,
-          "high_score_share": 0.0003,
+          "count": 3,
+          "high_score_count": 3,
+          "high_score_share": 0.0009,
           "top8_count": 0,
           "top8_share": 0.0,
           "conversion": 0.0,
-          "avg_points_per_round": 2.14,
-          "parent_share": 0.0042,
+          "avg_points_per_round": 2.0,
+          "parent_share": 0.0124,
+          "avg_deviation": null
+        },
+        {
+          "id": "four-color-non-black",
+          "name": "4-Color Chant Control (Non-Black)",
+          "parent_id": "chant-control",
+          "display_name": "4-Color Chant Control (Non-Black)",
+          "count": 0,
+          "high_score_count": 0,
+          "high_score_share": 0.0,
+          "top8_count": 0,
+          "top8_share": 0.0,
+          "conversion": null,
+          "avg_points_per_round": null,
+          "parent_share": 0.0,
+          "avg_deviation": null
+        },
+        {
+          "id": "four-color-non-green",
+          "name": "4-Color Chant Control (Non-Green)",
+          "parent_id": "chant-control",
+          "display_name": "4-Color Chant Control (Non-Green)",
+          "count": 0,
+          "high_score_count": 0,
+          "high_score_share": 0.0,
+          "top8_count": 0,
+          "top8_share": 0.0,
+          "conversion": null,
+          "avg_points_per_round": null,
+          "parent_share": 0.0,
           "avg_deviation": null
         }
       ],
-      "avg_deviation": 20
+      "avg_deviation": 21
     },
     {
       "id": "ruby-storm",
@@ -385,7 +539,7 @@
       "subtypes": [
         {
           "id": "colorless",
-          "name": "Colorless",
+          "name": "Colorless Eldrazi Tron",
           "parent_id": "eldrazi-tron",
           "display_name": "Colorless Eldrazi Tron",
           "count": 91,
@@ -400,7 +554,7 @@
         },
         {
           "id": "mono-green",
-          "name": "Mono-Green",
+          "name": "Mono-Green Eldrazi Tron",
           "parent_id": "eldrazi-tron",
           "display_name": "Mono-Green Eldrazi Tron",
           "count": 71,
@@ -415,7 +569,7 @@
         },
         {
           "id": "mono-black",
-          "name": "Mono-Black",
+          "name": "Mono-Black Eldrazi Tron",
           "parent_id": "eldrazi-tron",
           "display_name": "Mono-Black Eldrazi Tron",
           "count": 0,
@@ -430,7 +584,7 @@
         },
         {
           "id": "simic",
-          "name": "Simic",
+          "name": "Simic Eldrazi Tron",
           "parent_id": "eldrazi-tron",
           "display_name": "Simic Eldrazi Tron",
           "count": 13,
@@ -445,7 +599,7 @@
         },
         {
           "id": "selesnya",
-          "name": "Selesnya",
+          "name": "Selesnya Eldrazi Tron",
           "parent_id": "eldrazi-tron",
           "display_name": "Selesnya Eldrazi Tron",
           "count": 1,
@@ -460,7 +614,7 @@
         },
         {
           "id": "mono-blue",
-          "name": "Mono-Blue",
+          "name": "Mono-Blue Eldrazi Tron",
           "parent_id": "eldrazi-tron",
           "display_name": "Mono-Blue Eldrazi Tron",
           "count": 13,
@@ -471,6 +625,66 @@
           "conversion": 0.4286,
           "avg_points_per_round": 1.78,
           "parent_share": 0.0688,
+          "avg_deviation": null
+        },
+        {
+          "id": "mono-white",
+          "name": "Mono-White Eldrazi Tron",
+          "parent_id": "eldrazi-tron",
+          "display_name": "Mono-White Eldrazi Tron",
+          "count": 0,
+          "high_score_count": 0,
+          "high_score_share": 0.0,
+          "top8_count": 0,
+          "top8_share": 0.0,
+          "conversion": null,
+          "avg_points_per_round": null,
+          "parent_share": 0.0,
+          "avg_deviation": null
+        },
+        {
+          "id": "mono-red",
+          "name": "Mono-Red Eldrazi Tron",
+          "parent_id": "eldrazi-tron",
+          "display_name": "Mono-Red Eldrazi Tron",
+          "count": 0,
+          "high_score_count": 0,
+          "high_score_share": 0.0,
+          "top8_count": 0,
+          "top8_share": 0.0,
+          "conversion": null,
+          "avg_points_per_round": null,
+          "parent_share": 0.0,
+          "avg_deviation": null
+        },
+        {
+          "id": "gruul",
+          "name": "Gruul Eldrazi Tron",
+          "parent_id": "eldrazi-tron",
+          "display_name": "Gruul Eldrazi Tron",
+          "count": 0,
+          "high_score_count": 0,
+          "high_score_share": 0.0,
+          "top8_count": 0,
+          "top8_share": 0.0,
+          "conversion": null,
+          "avg_points_per_round": null,
+          "parent_share": 0.0,
+          "avg_deviation": null
+        },
+        {
+          "id": "golgari",
+          "name": "Golgari Eldrazi Tron",
+          "parent_id": "eldrazi-tron",
+          "display_name": "Golgari Eldrazi Tron",
+          "count": 0,
+          "high_score_count": 0,
+          "high_score_share": 0.0,
+          "top8_count": 0,
+          "top8_share": 0.0,
+          "conversion": null,
+          "avg_points_per_round": null,
+          "parent_share": 0.0,
           "avg_deviation": null
         }
       ],
@@ -489,7 +703,7 @@
       "subtypes": [
         {
           "id": "abzan",
-          "name": "Abzan",
+          "name": "Abzan Devoted Druid Combo",
           "parent_id": "devoted-druid-combo",
           "display_name": "Abzan Devoted Druid Combo",
           "count": 162,
@@ -504,9 +718,24 @@
         },
         {
           "id": "selesnya",
-          "name": "Selesnya",
+          "name": "Selesnya Devoted Druid Combo",
           "parent_id": "devoted-druid-combo",
           "display_name": "Selesnya Devoted Druid Combo",
+          "count": 0,
+          "high_score_count": 0,
+          "high_score_share": 0.0,
+          "top8_count": 0,
+          "top8_share": 0.0,
+          "conversion": null,
+          "avg_points_per_round": null,
+          "parent_share": 0.0,
+          "avg_deviation": null
+        },
+        {
+          "id": "four-color-non-red",
+          "name": "4-Color Devoted Druid Combo",
+          "parent_id": "devoted-druid-combo",
+          "display_name": "4-Color Devoted Druid Combo",
           "count": 0,
           "high_score_count": 0,
           "high_score_share": 0.0,
@@ -545,9 +774,9 @@
       "subtypes": [
         {
           "id": "four-color",
-          "name": "4-Color Living End",
+          "name": "4-Color Living End (Non-White)",
           "parent_id": "living-end",
-          "display_name": "4-Color Living End",
+          "display_name": "4-Color Living End (Non-White)",
           "count": 1,
           "high_score_count": 1,
           "high_score_share": 0.0003,
@@ -560,37 +789,37 @@
         },
         {
           "id": "temur",
-          "name": "Temur",
+          "name": "Temur Living End",
           "parent_id": "living-end",
           "display_name": "Temur Living End",
-          "count": 113,
-          "high_score_count": 74,
-          "high_score_share": 0.0221,
-          "top8_count": 31,
-          "top8_share": 0.0247,
-          "conversion": 0.4189,
-          "avg_points_per_round": 1.85,
-          "parent_share": 0.7902,
-          "avg_deviation": 8
+          "count": 9,
+          "high_score_count": 9,
+          "high_score_share": 0.0027,
+          "top8_count": 4,
+          "top8_share": 0.0032,
+          "conversion": 0.4444,
+          "avg_points_per_round": 2.12,
+          "parent_share": 0.0629,
+          "avg_deviation": null
         },
         {
           "id": "sultai",
-          "name": "Sultai",
+          "name": "Sultai Living End",
           "parent_id": "living-end",
           "display_name": "Sultai Living End",
-          "count": 29,
-          "high_score_count": 20,
-          "high_score_share": 0.006,
-          "top8_count": 12,
-          "top8_share": 0.0096,
-          "conversion": 0.6,
-          "avg_points_per_round": 1.88,
-          "parent_share": 0.2028,
-          "avg_deviation": 9
+          "count": 23,
+          "high_score_count": 14,
+          "high_score_share": 0.0042,
+          "top8_count": 9,
+          "top8_share": 0.0072,
+          "conversion": 0.6429,
+          "avg_points_per_round": 1.86,
+          "parent_share": 0.1608,
+          "avg_deviation": 8
         },
         {
           "id": "bant",
-          "name": "Bant",
+          "name": "Bant Living End",
           "parent_id": "living-end",
           "display_name": "Bant Living End",
           "count": 0,
@@ -605,9 +834,54 @@
         },
         {
           "id": "rakdos",
-          "name": "Rakdos",
+          "name": "Rakdos Living End",
           "parent_id": "living-end",
           "display_name": "Rakdos Living End",
+          "count": 0,
+          "high_score_count": 0,
+          "high_score_share": 0.0,
+          "top8_count": 0,
+          "top8_share": 0.0,
+          "conversion": null,
+          "avg_points_per_round": null,
+          "parent_share": 0.0,
+          "avg_deviation": null
+        },
+        {
+          "id": "four-color-non-black",
+          "name": "4-Color Living End (Non-Black)",
+          "parent_id": "living-end",
+          "display_name": "4-Color Living End (Non-Black)",
+          "count": 104,
+          "high_score_count": 65,
+          "high_score_share": 0.0194,
+          "top8_count": 27,
+          "top8_share": 0.0215,
+          "conversion": 0.4154,
+          "avg_points_per_round": 1.82,
+          "parent_share": 0.7273,
+          "avg_deviation": 7
+        },
+        {
+          "id": "four-color-non-red",
+          "name": "4-Color Living End (Non-Red)",
+          "parent_id": "living-end",
+          "display_name": "4-Color Living End (Non-Red)",
+          "count": 6,
+          "high_score_count": 6,
+          "high_score_share": 0.0018,
+          "top8_count": 3,
+          "top8_share": 0.0024,
+          "conversion": 0.5,
+          "avg_points_per_round": 1.95,
+          "parent_share": 0.042,
+          "avg_deviation": null
+        },
+        {
+          "id": "five-color",
+          "name": "5-Color Living End",
+          "parent_id": "living-end",
+          "display_name": "5-Color Living End",
           "count": 0,
           "high_score_count": 0,
           "high_score_share": 0.0,
@@ -634,7 +908,7 @@
       "subtypes": [
         {
           "id": "esper",
-          "name": "Esper",
+          "name": "Esper Goryo's",
           "parent_id": "esper-goryos",
           "display_name": "Esper Goryo's",
           "count": 140,
@@ -649,7 +923,7 @@
         },
         {
           "id": "wubg",
-          "name": "WUBG",
+          "name": "WUBG Goryo's",
           "parent_id": "esper-goryos",
           "display_name": "WUBG Goryo's",
           "count": 0,
@@ -722,7 +996,7 @@
       "subtypes": [
         {
           "id": "dimir",
-          "name": "Dimir",
+          "name": "Dimir Tempo",
           "parent_id": "dimir-tempo",
           "display_name": "Dimir Tempo",
           "count": 123,
@@ -737,7 +1011,7 @@
         },
         {
           "id": "grixis",
-          "name": "Dimir Red Splash",
+          "name": "Dimir Red Splash Tempo",
           "parent_id": "dimir-tempo",
           "display_name": "Dimir Red Splash Tempo",
           "count": 5,
@@ -752,7 +1026,7 @@
         },
         {
           "id": "esper",
-          "name": "Dimir White Splash",
+          "name": "Dimir White Splash Tempo",
           "parent_id": "dimir-tempo",
           "display_name": "Dimir White Splash Tempo",
           "count": 4,
@@ -767,7 +1041,7 @@
         },
         {
           "id": "sultai",
-          "name": "Dimir Green Splash",
+          "name": "Dimir Green Splash Tempo",
           "parent_id": "dimir-tempo",
           "display_name": "Dimir Green Splash Tempo",
           "count": 1,
@@ -786,14 +1060,14 @@
     {
       "id": "simic-neoform",
       "name": "Simic Neoform",
-      "count": 99,
+      "count": 98,
       "high_score_count": 59,
       "high_score_share": 0.0176,
       "top8_count": 19,
       "top8_share": 0.0151,
       "conversion": 0.322,
-      "avg_points_per_round": 1.64,
-      "avg_deviation": 18
+      "avg_points_per_round": 1.65,
+      "avg_deviation": 16
     },
     {
       "id": "jeskai-energy",
@@ -808,58 +1082,34 @@
       "avg_deviation": 9
     },
     {
-      "id": "boros-land-destruction",
-      "name": "Boros Ponza",
-      "count": 63,
-      "high_score_count": 49,
-      "high_score_share": 0.0146,
-      "top8_count": 13,
-      "top8_share": 0.0104,
-      "conversion": 0.2653,
-      "avg_points_per_round": 1.88,
-      "avg_deviation": null
-    },
-    {
-      "id": "mono-blue-belcher",
-      "name": "Mono-Blue Belcher",
-      "count": 63,
-      "high_score_count": 44,
-      "high_score_share": 0.0131,
-      "top8_count": 18,
-      "top8_share": 0.0143,
-      "conversion": 0.4091,
-      "avg_points_per_round": 1.82,
-      "avg_deviation": 9
-    },
-    {
       "id": "burn",
       "name": "Burn",
-      "count": 60,
-      "high_score_count": 33,
-      "high_score_share": 0.0098,
-      "top8_count": 11,
-      "top8_share": 0.0088,
+      "count": 66,
+      "high_score_count": 36,
+      "high_score_share": 0.0107,
+      "top8_count": 12,
+      "top8_share": 0.0096,
       "conversion": 0.3333,
-      "avg_points_per_round": 1.7,
+      "avg_points_per_round": 1.69,
       "subtypes": [
         {
           "id": "mono-red-cutter",
           "name": "Mono-Red Cutter Burn",
           "parent_id": "burn",
           "display_name": "Mono-Red Cutter Burn",
-          "count": 12,
-          "high_score_count": 8,
-          "high_score_share": 0.0024,
-          "top8_count": 3,
-          "top8_share": 0.0024,
-          "conversion": 0.375,
-          "avg_points_per_round": 1.73,
-          "parent_share": 0.2,
+          "count": 3,
+          "high_score_count": 3,
+          "high_score_share": 0.0009,
+          "top8_count": 1,
+          "top8_share": 0.0008,
+          "conversion": 0.3333,
+          "avg_points_per_round": 1.89,
+          "parent_share": 0.0455,
           "avg_deviation": null
         },
         {
           "id": "boros",
-          "name": "Boros",
+          "name": "Boros Burn",
           "parent_id": "burn",
           "display_name": "Boros Burn",
           "count": 33,
@@ -869,12 +1119,12 @@
           "top8_share": 0.0048,
           "conversion": 0.375,
           "avg_points_per_round": 1.67,
-          "parent_share": 0.55,
+          "parent_share": 0.5,
           "avg_deviation": null
         },
         {
           "id": "rakdos",
-          "name": "Rakdos",
+          "name": "Rakdos Burn",
           "parent_id": "burn",
           "display_name": "Rakdos Burn",
           "count": 3,
@@ -884,12 +1134,12 @@
           "top8_share": 0.0,
           "conversion": 0.0,
           "avg_points_per_round": 1.42,
-          "parent_share": 0.05,
+          "parent_share": 0.0455,
           "avg_deviation": null
         },
         {
           "id": "mono-red",
-          "name": "Mono-Red",
+          "name": "Mono-Red Burn",
           "parent_id": "burn",
           "display_name": "Mono-Red Burn",
           "count": 10,
@@ -899,7 +1149,7 @@
           "top8_share": 0.0016,
           "conversion": 0.25,
           "avg_points_per_round": 1.92,
-          "parent_share": 0.1667,
+          "parent_share": 0.1515,
           "avg_deviation": null
         },
         {
@@ -914,7 +1164,7 @@
           "top8_share": 0.0,
           "conversion": null,
           "avg_points_per_round": 1.0,
-          "parent_share": 0.0167,
+          "parent_share": 0.0152,
           "avg_deviation": null
         },
         {
@@ -929,11 +1179,127 @@
           "top8_share": 0.0,
           "conversion": null,
           "avg_points_per_round": 1.5,
-          "parent_share": 0.0167,
+          "parent_share": 0.0152,
+          "avg_deviation": null
+        },
+        {
+          "id": "boros-cutter",
+          "name": "Boros Cutter Burn",
+          "parent_id": "burn",
+          "display_name": "Boros Cutter Burn",
+          "count": 15,
+          "high_score_count": 8,
+          "high_score_share": 0.0024,
+          "top8_count": 3,
+          "top8_share": 0.0024,
+          "conversion": 0.375,
+          "avg_points_per_round": 1.62,
+          "parent_share": 0.2273,
+          "avg_deviation": null
+        },
+        {
+          "id": "izzet-cutter",
+          "name": "Izzet Cutter Burn",
+          "parent_id": "burn",
+          "display_name": "Izzet Cutter Burn",
+          "count": 0,
+          "high_score_count": 0,
+          "high_score_share": 0.0,
+          "top8_count": 0,
+          "top8_share": 0.0,
+          "conversion": null,
+          "avg_points_per_round": null,
+          "parent_share": 0.0,
           "avg_deviation": null
         }
       ],
-      "avg_deviation": 39
+      "avg_deviation": 43
+    },
+    {
+      "id": "boros-land-destruction",
+      "name": "Ponza",
+      "count": 64,
+      "high_score_count": 50,
+      "high_score_share": 0.0149,
+      "top8_count": 13,
+      "top8_share": 0.0104,
+      "conversion": 0.26,
+      "avg_points_per_round": 1.88,
+      "subtypes": [
+        {
+          "id": "boros",
+          "name": "Boros Ponza",
+          "parent_id": "boros-land-destruction",
+          "display_name": "Boros Ponza",
+          "count": 63,
+          "high_score_count": 49,
+          "high_score_share": 0.0146,
+          "top8_count": 13,
+          "top8_share": 0.0104,
+          "conversion": 0.2653,
+          "avg_points_per_round": 1.88,
+          "parent_share": 0.9844,
+          "avg_deviation": null
+        },
+        {
+          "id": "jeskai",
+          "name": "Jeskai Ponza",
+          "parent_id": "boros-land-destruction",
+          "display_name": "Jeskai Ponza",
+          "count": 1,
+          "high_score_count": 1,
+          "high_score_share": 0.0003,
+          "top8_count": 0,
+          "top8_share": 0.0,
+          "conversion": 0.0,
+          "avg_points_per_round": 1.71,
+          "parent_share": 0.0156,
+          "avg_deviation": null
+        },
+        {
+          "id": "naya",
+          "name": "Naya Ponza",
+          "parent_id": "boros-land-destruction",
+          "display_name": "Naya Ponza",
+          "count": 0,
+          "high_score_count": 0,
+          "high_score_share": 0.0,
+          "top8_count": 0,
+          "top8_share": 0.0,
+          "conversion": null,
+          "avg_points_per_round": null,
+          "parent_share": 0.0,
+          "avg_deviation": null
+        },
+        {
+          "id": "mono-red",
+          "name": "Mono-Red Ponza",
+          "parent_id": "boros-land-destruction",
+          "display_name": "Mono-Red Ponza",
+          "count": 0,
+          "high_score_count": 0,
+          "high_score_share": 0.0,
+          "top8_count": 0,
+          "top8_share": 0.0,
+          "conversion": null,
+          "avg_points_per_round": null,
+          "parent_share": 0.0,
+          "avg_deviation": null
+        }
+      ],
+      "avg_deviation": null
+    },
+    {
+      "id": "mono-blue-belcher",
+      "name": "Mono-Blue Belcher",
+      "count": 63,
+      "high_score_count": 44,
+      "high_score_share": 0.0131,
+      "top8_count": 18,
+      "top8_share": 0.0143,
+      "conversion": 0.4091,
+      "avg_points_per_round": 1.82,
+      "avg_deviation": 9
     },
     {
       "id": "izzet-tempo",
@@ -960,7 +1326,7 @@
       "subtypes": [
         {
           "id": "gruul",
-          "name": "Gruul",
+          "name": "Gruul Eldrazi Ramp",
           "parent_id": "eldrazi-ramp",
           "display_name": "Gruul Eldrazi Ramp",
           "count": 31,
@@ -975,7 +1341,7 @@
         },
         {
           "id": "temur",
-          "name": "Temur",
+          "name": "Temur Eldrazi Ramp",
           "parent_id": "eldrazi-ramp",
           "display_name": "Temur Eldrazi Ramp",
           "count": 2,
@@ -990,7 +1356,7 @@
         },
         {
           "id": "sultai",
-          "name": "Sultai",
+          "name": "Sultai Eldrazi Ramp",
           "parent_id": "eldrazi-ramp",
           "display_name": "Sultai Eldrazi Ramp",
           "count": 2,
@@ -1005,7 +1371,7 @@
         },
         {
           "id": "simic",
-          "name": "Simic",
+          "name": "Simic Eldrazi Ramp",
           "parent_id": "eldrazi-ramp",
           "display_name": "Simic Eldrazi Ramp",
           "count": 0,
@@ -1020,7 +1386,7 @@
         },
         {
           "id": "golgari",
-          "name": "Golgari",
+          "name": "Golgari Eldrazi Ramp",
           "parent_id": "eldrazi-ramp",
           "display_name": "Golgari Eldrazi Ramp",
           "count": 13,
@@ -1035,7 +1401,7 @@
         },
         {
           "id": "mono-green",
-          "name": "Mono-Green",
+          "name": "Mono-Green Eldrazi Ramp",
           "parent_id": "eldrazi-ramp",
           "display_name": "Mono-Green Eldrazi Ramp",
           "count": 3,
@@ -1050,7 +1416,7 @@
         },
         {
           "id": "selesnya",
-          "name": "Selesnya",
+          "name": "Selesnya Eldrazi Ramp",
           "parent_id": "eldrazi-ramp",
           "display_name": "Selesnya Eldrazi Ramp",
           "count": 0,
@@ -1067,18 +1433,6 @@
       "avg_deviation": 30
     },
     {
-      "id": "mono-black-eldrazi",
-      "name": "Mono-Black Eldrazi",
-      "count": 51,
-      "high_score_count": 26,
-      "high_score_share": 0.0077,
-      "top8_count": 11,
-      "top8_share": 0.0088,
-      "conversion": 0.4231,
-      "avg_points_per_round": 1.74,
-      "avg_deviation": 4
-    },
-    {
       "id": "jeskai-blink",
       "name": "Jeskai Blink",
       "count": 51,
@@ -1089,6 +1443,18 @@
       "conversion": 0.4483,
       "avg_points_per_round": 1.69,
       "avg_deviation": null
+    },
+    {
+      "id": "mono-black-eldrazi",
+      "name": "Mono-Black Eldrazi",
+      "count": 50,
+      "high_score_count": 26,
+      "high_score_share": 0.0077,
+      "top8_count": 11,
+      "top8_share": 0.0088,
+      "conversion": 0.4231,
+      "avg_points_per_round": 1.75,
+      "avg_deviation": 0
     },
     {
       "id": "grixis-persist",
@@ -1112,6 +1478,53 @@
       "top8_share": 0.0096,
       "conversion": 0.4444,
       "avg_points_per_round": 1.87,
+      "subtypes": [
+        {
+          "id": "abzan",
+          "name": "Abzan Sam Combo",
+          "parent_id": "sam-combo",
+          "display_name": "Abzan Sam Combo",
+          "count": 6,
+          "high_score_count": 4,
+          "high_score_share": 0.0012,
+          "top8_count": 2,
+          "top8_share": 0.0016,
+          "conversion": 0.5,
+          "avg_points_per_round": 1.83,
+          "parent_share": 0.1463,
+          "avg_deviation": null
+        },
+        {
+          "id": "four-color-non-blue",
+          "name": "4-Color Sam Combo (Non-Blue)",
+          "parent_id": "sam-combo",
+          "display_name": "4-Color Sam Combo (Non-Blue)",
+          "count": 33,
+          "high_score_count": 21,
+          "high_score_share": 0.0063,
+          "top8_count": 8,
+          "top8_share": 0.0064,
+          "conversion": 0.381,
+          "avg_points_per_round": 1.83,
+          "parent_share": 0.8049,
+          "avg_deviation": 7
+        },
+        {
+          "id": "four-color-non-red",
+          "name": "4-Color Sam Combo (Non-Red)",
+          "parent_id": "sam-combo",
+          "display_name": "4-Color Sam Combo (Non-Red)",
+          "count": 2,
+          "high_score_count": 2,
+          "high_score_share": 0.0006,
+          "top8_count": 2,
+          "top8_share": 0.0016,
+          "conversion": 1.0,
+          "avg_points_per_round": 2.54,
+          "parent_share": 0.0488,
+          "avg_deviation": null
+        }
+      ],
       "avg_deviation": 14
     },
     {
@@ -1127,7 +1540,7 @@
       "subtypes": [
         {
           "id": "mono-black",
-          "name": "Mono-Black",
+          "name": "Mono-Black Necrodominance",
           "parent_id": "necrodominance",
           "display_name": "Mono-Black Necrodominance",
           "count": 7,
@@ -1142,7 +1555,7 @@
         },
         {
           "id": "orzhov",
-          "name": "Orzhov",
+          "name": "Orzhov Necrodominance",
           "parent_id": "necrodominance",
           "display_name": "Orzhov Necrodominance",
           "count": 1,
@@ -1157,7 +1570,7 @@
         },
         {
           "id": "golgari",
-          "name": "Golgari",
+          "name": "Golgari Necrodominance",
           "parent_id": "necrodominance",
           "display_name": "Golgari Necrodominance",
           "count": 24,
@@ -1172,7 +1585,7 @@
         },
         {
           "id": "dimir",
-          "name": "Dimir",
+          "name": "Dimir Necrodominance",
           "parent_id": "necrodominance",
           "display_name": "Dimir Necrodominance",
           "count": 4,
@@ -1187,7 +1600,7 @@
         },
         {
           "id": "rakdos",
-          "name": "Rakdos",
+          "name": "Rakdos Necrodominance",
           "parent_id": "necrodominance",
           "display_name": "Rakdos Necrodominance",
           "count": 1,
@@ -1217,7 +1630,7 @@
         },
         {
           "id": "abzan",
-          "name": "Abzan",
+          "name": "Abzan Necrodominance",
           "parent_id": "necrodominance",
           "display_name": "Abzan Necrodominance",
           "count": 2,
@@ -1228,6 +1641,21 @@
           "conversion": 0.0,
           "avg_points_per_round": 1.5,
           "parent_share": 0.0513,
+          "avg_deviation": null
+        },
+        {
+          "id": "sultai",
+          "name": "Sultai Necrodominance",
+          "parent_id": "necrodominance",
+          "display_name": "Sultai Necrodominance",
+          "count": 0,
+          "high_score_count": 0,
+          "high_score_share": 0.0,
+          "top8_count": 0,
+          "top8_share": 0.0,
+          "conversion": null,
+          "avg_points_per_round": null,
+          "parent_share": 0.0,
           "avg_deviation": null
         }
       ],
@@ -1258,7 +1686,7 @@
       "subtypes": [
         {
           "id": "rakdos",
-          "name": "Rakdos",
+          "name": "Rakdos Hollowvine",
           "parent_id": "hollowvine",
           "display_name": "Rakdos Hollowvine",
           "count": 1,
@@ -1273,7 +1701,7 @@
         },
         {
           "id": "boros",
-          "name": "Boros",
+          "name": "Boros Hollowvine",
           "parent_id": "hollowvine",
           "display_name": "Boros Hollowvine",
           "count": 29,
@@ -1288,9 +1716,99 @@
         },
         {
           "id": "mardu",
-          "name": "Mardu",
+          "name": "Mardu Hollowvine",
           "parent_id": "hollowvine",
           "display_name": "Mardu Hollowvine",
+          "count": 0,
+          "high_score_count": 0,
+          "high_score_share": 0.0,
+          "top8_count": 0,
+          "top8_share": 0.0,
+          "conversion": null,
+          "avg_points_per_round": null,
+          "parent_share": 0.0,
+          "avg_deviation": null
+        },
+        {
+          "id": "grixis",
+          "name": "Grixis Hollowvine",
+          "parent_id": "hollowvine",
+          "display_name": "Grixis Hollowvine",
+          "count": 0,
+          "high_score_count": 0,
+          "high_score_share": 0.0,
+          "top8_count": 0,
+          "top8_share": 0.0,
+          "conversion": null,
+          "avg_points_per_round": null,
+          "parent_share": 0.0,
+          "avg_deviation": null
+        },
+        {
+          "id": "gruul",
+          "name": "Gruul Hollowvine",
+          "parent_id": "hollowvine",
+          "display_name": "Gruul Hollowvine",
+          "count": 0,
+          "high_score_count": 0,
+          "high_score_share": 0.0,
+          "top8_count": 0,
+          "top8_share": 0.0,
+          "conversion": null,
+          "avg_points_per_round": null,
+          "parent_share": 0.0,
+          "avg_deviation": null
+        },
+        {
+          "id": "naya",
+          "name": "Naya Hollowvine",
+          "parent_id": "hollowvine",
+          "display_name": "Naya Hollowvine",
+          "count": 0,
+          "high_score_count": 0,
+          "high_score_share": 0.0,
+          "top8_count": 0,
+          "top8_share": 0.0,
+          "conversion": null,
+          "avg_points_per_round": null,
+          "parent_share": 0.0,
+          "avg_deviation": null
+        },
+        {
+          "id": "jund",
+          "name": "Jund Hollowvine",
+          "parent_id": "hollowvine",
+          "display_name": "Jund Hollowvine",
+          "count": 0,
+          "high_score_count": 0,
+          "high_score_share": 0.0,
+          "top8_count": 0,
+          "top8_share": 0.0,
+          "conversion": null,
+          "avg_points_per_round": null,
+          "parent_share": 0.0,
+          "avg_deviation": null
+        },
+        {
+          "id": "four-color-non-blue",
+          "name": "4-Color Hollowvine (Non-Blue)",
+          "parent_id": "hollowvine",
+          "display_name": "4-Color Hollowvine (Non-Blue)",
+          "count": 0,
+          "high_score_count": 0,
+          "high_score_share": 0.0,
+          "top8_count": 0,
+          "top8_share": 0.0,
+          "conversion": null,
+          "avg_points_per_round": null,
+          "parent_share": 0.0,
+          "avg_deviation": null
+        },
+        {
+          "id": "four-color-non-green",
+          "name": "4-Color Hollowvine (Non-Green)",
+          "parent_id": "hollowvine",
+          "display_name": "4-Color Hollowvine (Non-Green)",
           "count": 1,
           "high_score_count": 1,
           "high_score_share": 0.0003,
@@ -1330,7 +1848,7 @@
     },
     {
       "id": "five-color-creativity",
-      "name": "Five-Color Creativity",
+      "name": "5-Color Creativity",
       "count": 28,
       "high_score_count": 14,
       "high_score_share": 0.0042,
@@ -1365,7 +1883,7 @@
       "subtypes": [
         {
           "id": "izzet",
-          "name": "Izzet",
+          "name": "Izzet Steel-Cutter",
           "parent_id": "steel-cutter",
           "display_name": "Izzet Steel-Cutter",
           "count": 22,
@@ -1380,7 +1898,7 @@
         },
         {
           "id": "jeskai",
-          "name": "Jeskai",
+          "name": "Jeskai Steel-Cutter",
           "parent_id": "steel-cutter",
           "display_name": "Jeskai Steel-Cutter",
           "count": 0,
@@ -1397,7 +1915,7 @@
           "id": "temur",
           "name": "Temur Steel Cutter",
           "parent_id": "steel-cutter",
-          "display_name": "Temur Steel Cutter Steel-Cutter",
+          "display_name": "Temur Steel Cutter",
           "count": 0,
           "high_score_count": 0,
           "high_score_share": 0.0,
@@ -1424,7 +1942,7 @@
       "subtypes": [
         {
           "id": "azorius",
-          "name": "Azorius",
+          "name": "Azorius Sewer Combo",
           "parent_id": "sewer-combo",
           "display_name": "Azorius Sewer Combo",
           "count": 9,
@@ -1439,37 +1957,37 @@
         },
         {
           "id": "simic",
-          "name": "Simic",
+          "name": "Simic Sewer Combo",
           "parent_id": "sewer-combo",
           "display_name": "Simic Sewer Combo",
-          "count": 8,
-          "high_score_count": 5,
-          "high_score_share": 0.0015,
+          "count": 11,
+          "high_score_count": 7,
+          "high_score_share": 0.0021,
           "top8_count": 2,
           "top8_share": 0.0016,
-          "conversion": 0.4,
-          "avg_points_per_round": 1.8,
-          "parent_share": 0.4,
+          "conversion": 0.2857,
+          "avg_points_per_round": 1.76,
+          "parent_share": 0.55,
           "avg_deviation": null
         },
         {
           "id": "mono-blue",
-          "name": "Mono-Blue",
+          "name": "Mono-Blue Sewer Combo",
           "parent_id": "sewer-combo",
           "display_name": "Mono-Blue Sewer Combo",
-          "count": 3,
-          "high_score_count": 2,
-          "high_score_share": 0.0006,
+          "count": 0,
+          "high_score_count": 0,
+          "high_score_share": 0.0,
           "top8_count": 0,
           "top8_share": 0.0,
-          "conversion": 0.0,
-          "avg_points_per_round": 1.67,
-          "parent_share": 0.15,
+          "conversion": null,
+          "avg_points_per_round": null,
+          "parent_share": 0.0,
           "avg_deviation": null
         },
         {
           "id": "izzet",
-          "name": "Izzet",
+          "name": "Izzet Sewer Combo",
           "parent_id": "sewer-combo",
           "display_name": "Izzet Sewer Combo",
           "count": 0,
@@ -1484,7 +2002,7 @@
         },
         {
           "id": "jeskai",
-          "name": "Jeskai",
+          "name": "Jeskai Sewer Combo",
           "parent_id": "sewer-combo",
           "display_name": "Jeskai Sewer Combo",
           "count": 0,
@@ -1540,6 +2058,38 @@
       "top8_share": 0.0,
       "conversion": 0.0,
       "avg_points_per_round": 1.7,
+      "subtypes": [
+        {
+          "id": "golgari",
+          "name": "Golgari Darklight Vengevine",
+          "parent_id": "darklight-vengevine",
+          "display_name": "Golgari Darklight Vengevine",
+          "count": 16,
+          "high_score_count": 8,
+          "high_score_share": 0.0024,
+          "top8_count": 0,
+          "top8_share": 0.0,
+          "conversion": 0.0,
+          "avg_points_per_round": 1.69,
+          "parent_share": 0.8889,
+          "avg_deviation": 10
+        },
+        {
+          "id": "rakdos",
+          "name": "Rakdos Darklight Vengevine",
+          "parent_id": "darklight-vengevine",
+          "display_name": "Rakdos Darklight Vengevine",
+          "count": 2,
+          "high_score_count": 1,
+          "high_score_share": 0.0003,
+          "top8_count": 0,
+          "top8_share": 0.0,
+          "conversion": 0.0,
+          "avg_points_per_round": 1.75,
+          "parent_share": 0.1111,
+          "avg_deviation": null
+        }
+      ],
       "avg_deviation": 13
     },
     {
@@ -1579,7 +2129,7 @@
       "subtypes": [
         {
           "id": "sultai",
-          "name": "Sultai",
+          "name": "Sultai Oculus Ritual",
           "parent_id": "oculus-ritual",
           "display_name": "Sultai Oculus Ritual",
           "count": 1,
@@ -1594,7 +2144,7 @@
         },
         {
           "id": "simic",
-          "name": "Simic",
+          "name": "Simic Oculus Ritual",
           "parent_id": "oculus-ritual",
           "display_name": "Simic Oculus Ritual",
           "count": 4,
@@ -1609,7 +2159,7 @@
         },
         {
           "id": "temur",
-          "name": "Temur",
+          "name": "Temur Oculus Ritual",
           "parent_id": "oculus-ritual",
           "display_name": "Temur Oculus Ritual",
           "count": 0,
@@ -1624,7 +2174,7 @@
         },
         {
           "id": "bant",
-          "name": "Bant",
+          "name": "Bant Oculus Ritual",
           "parent_id": "oculus-ritual",
           "display_name": "Bant Oculus Ritual",
           "count": 8,
@@ -1639,7 +2189,7 @@
         },
         {
           "id": "four-color",
-          "name": "4-Color",
+          "name": "4-Color Oculus Ritual",
           "parent_id": "oculus-ritual",
           "display_name": "4-Color Oculus Ritual",
           "count": 0,
@@ -1657,7 +2207,7 @@
     },
     {
       "id": "five-color-ritual",
-      "name": "Five-Color Ritual",
+      "name": "Multicolor Ritual",
       "count": 12,
       "high_score_count": 12,
       "high_score_share": 0.0036,
@@ -1677,6 +2227,53 @@
       "top8_share": 0.0024,
       "conversion": 0.75,
       "avg_points_per_round": 1.46,
+      "subtypes": [
+        {
+          "id": "mono-green",
+          "name": "Mono-Green Hardened Scales",
+          "parent_id": "hardened-scales",
+          "display_name": "Mono-Green Hardened Scales",
+          "count": 11,
+          "high_score_count": 4,
+          "high_score_share": 0.0012,
+          "top8_count": 3,
+          "top8_share": 0.0024,
+          "conversion": 0.75,
+          "avg_points_per_round": 1.48,
+          "parent_share": 0.9167,
+          "avg_deviation": 6
+        },
+        {
+          "id": "gruul",
+          "name": "Gruul Hardened Scales",
+          "parent_id": "hardened-scales",
+          "display_name": "Gruul Hardened Scales",
+          "count": 0,
+          "high_score_count": 0,
+          "high_score_share": 0.0,
+          "top8_count": 0,
+          "top8_share": 0.0,
+          "conversion": null,
+          "avg_points_per_round": null,
+          "parent_share": 0.0,
+          "avg_deviation": null
+        },
+        {
+          "id": "simic",
+          "name": "Simic Hardened Scales",
+          "parent_id": "hardened-scales",
+          "display_name": "Simic Hardened Scales",
+          "count": 1,
+          "high_score_count": 0,
+          "high_score_share": 0.0,
+          "top8_count": 0,
+          "top8_share": 0.0,
+          "conversion": null,
+          "avg_points_per_round": 1.2,
+          "parent_share": 0.0833,
+          "avg_deviation": null
+        }
+      ],
       "avg_deviation": 9
     },
     {
@@ -1692,65 +2289,6 @@
       "avg_deviation": null
     },
     {
-      "id": "deaths-shadow",
-      "name": "Death's Shadow",
-      "count": 10,
-      "high_score_count": 4,
-      "high_score_share": 0.0012,
-      "top8_count": 0,
-      "top8_share": 0.0,
-      "conversion": 0.0,
-      "avg_points_per_round": 1.5,
-      "subtypes": [
-        {
-          "id": "grixis",
-          "name": "Grixis",
-          "parent_id": "deaths-shadow",
-          "display_name": "Grixis Death's Shadow",
-          "count": 1,
-          "high_score_count": 0,
-          "high_score_share": 0.0,
-          "top8_count": 0,
-          "top8_share": 0.0,
-          "conversion": null,
-          "avg_points_per_round": 0.6,
-          "parent_share": 0.1,
-          "avg_deviation": null
-        },
-        {
-          "id": "dimir",
-          "name": "Dimir",
-          "parent_id": "deaths-shadow",
-          "display_name": "Dimir Death's Shadow",
-          "count": 2,
-          "high_score_count": 1,
-          "high_score_share": 0.0003,
-          "top8_count": 0,
-          "top8_share": 0.0,
-          "conversion": 0.0,
-          "avg_points_per_round": 1.38,
-          "parent_share": 0.2,
-          "avg_deviation": null
-        },
-        {
-          "id": "rakdos",
-          "name": "Rakdos",
-          "parent_id": "deaths-shadow",
-          "display_name": "Rakdos Death's Shadow",
-          "count": 7,
-          "high_score_count": 3,
-          "high_score_share": 0.0009,
-          "top8_count": 0,
-          "top8_share": 0.0,
-          "conversion": 0.0,
-          "avg_points_per_round": 1.64,
-          "parent_share": 0.7,
-          "avg_deviation": null
-        }
-      ],
-      "avg_deviation": null
-    },
-    {
       "id": "hammer-time",
       "name": "Hammer Time",
       "count": 10,
@@ -1763,7 +2301,7 @@
       "subtypes": [
         {
           "id": "esper",
-          "name": "Esper",
+          "name": "Esper Hammer Time",
           "parent_id": "hammer-time",
           "display_name": "Esper Hammer Time",
           "count": 1,
@@ -1778,7 +2316,7 @@
         },
         {
           "id": "azorius",
-          "name": "Azorius",
+          "name": "Azorius Hammer Time",
           "parent_id": "hammer-time",
           "display_name": "Azorius Hammer Time",
           "count": 8,
@@ -1793,7 +2331,7 @@
         },
         {
           "id": "boros",
-          "name": "Boros",
+          "name": "Boros Hammer Time",
           "parent_id": "hammer-time",
           "display_name": "Boros Hammer Time",
           "count": 1,
@@ -1808,7 +2346,7 @@
         },
         {
           "id": "jeskai",
-          "name": "Jeskai",
+          "name": "Jeskai Hammer Time",
           "parent_id": "hammer-time",
           "display_name": "Jeskai Hammer Time",
           "count": 0,
@@ -1823,7 +2361,7 @@
         },
         {
           "id": "mono-white",
-          "name": "Mono-White",
+          "name": "Mono-White Hammer Time",
           "parent_id": "hammer-time",
           "display_name": "Mono-White Hammer Time",
           "count": 0,
@@ -1838,7 +2376,7 @@
         },
         {
           "id": "orzhov",
-          "name": "Orzhov",
+          "name": "Orzhov Hammer Time",
           "parent_id": "hammer-time",
           "display_name": "Orzhov Hammer Time",
           "count": 0,
@@ -1853,7 +2391,7 @@
         },
         {
           "id": "bant",
-          "name": "Bant",
+          "name": "Bant Hammer Time",
           "parent_id": "hammer-time",
           "display_name": "Bant Hammer Time",
           "count": 0,
@@ -1918,7 +2456,7 @@
       "subtypes": [
         {
           "id": "mono-green",
-          "name": "Mono-Green",
+          "name": "Mono-Green Tron",
           "parent_id": "tron",
           "display_name": "Mono-Green Tron",
           "count": 7,
@@ -1933,7 +2471,7 @@
         },
         {
           "id": "selesnya",
-          "name": "Selesnya",
+          "name": "Selesnya Tron",
           "parent_id": "tron",
           "display_name": "Selesnya Tron",
           "count": 0,
@@ -1948,7 +2486,7 @@
         },
         {
           "id": "simic",
-          "name": "Simic",
+          "name": "Simic Tron",
           "parent_id": "tron",
           "display_name": "Simic Tron",
           "count": 2,
@@ -1963,7 +2501,7 @@
         },
         {
           "id": "izzet",
-          "name": "Izzet",
+          "name": "Izzet Tron",
           "parent_id": "tron",
           "display_name": "Izzet Tron",
           "count": 0,
@@ -2077,7 +2615,7 @@
     },
     {
       "id": "dimir-mill",
-      "name": "Dimir Mill",
+      "name": "Mill",
       "count": 6,
       "high_score_count": 1,
       "high_score_share": 0.0003,
@@ -2085,6 +2623,112 @@
       "top8_share": 0.0,
       "conversion": 0.0,
       "avg_points_per_round": 1.3,
+      "subtypes": [
+        {
+          "id": "dimir",
+          "name": "Dimir Mill",
+          "parent_id": "dimir-mill",
+          "display_name": "Dimir Mill",
+          "count": 6,
+          "high_score_count": 1,
+          "high_score_share": 0.0003,
+          "top8_count": 0,
+          "top8_share": 0.0,
+          "conversion": 0.0,
+          "avg_points_per_round": 1.3,
+          "parent_share": 1.0,
+          "avg_deviation": null
+        },
+        {
+          "id": "esper",
+          "name": "Esper Mill",
+          "parent_id": "dimir-mill",
+          "display_name": "Esper Mill",
+          "count": 0,
+          "high_score_count": 0,
+          "high_score_share": 0.0,
+          "top8_count": 0,
+          "top8_share": 0.0,
+          "conversion": null,
+          "avg_points_per_round": null,
+          "parent_share": 0.0,
+          "avg_deviation": null
+        },
+        {
+          "id": "azorius",
+          "name": "Azorius Mill",
+          "parent_id": "dimir-mill",
+          "display_name": "Azorius Mill",
+          "count": 0,
+          "high_score_count": 0,
+          "high_score_share": 0.0,
+          "top8_count": 0,
+          "top8_share": 0.0,
+          "conversion": null,
+          "avg_points_per_round": null,
+          "parent_share": 0.0,
+          "avg_deviation": null
+        }
+      ],
+      "avg_deviation": null
+    },
+    {
+      "id": "deaths-shadow",
+      "name": "Death's Shadow",
+      "count": 6,
+      "high_score_count": 2,
+      "high_score_share": 0.0006,
+      "top8_count": 0,
+      "top8_share": 0.0,
+      "conversion": 0.0,
+      "avg_points_per_round": 1.37,
+      "subtypes": [
+        {
+          "id": "grixis",
+          "name": "Grixis Death's Shadow",
+          "parent_id": "deaths-shadow",
+          "display_name": "Grixis Death's Shadow",
+          "count": 1,
+          "high_score_count": 0,
+          "high_score_share": 0.0,
+          "top8_count": 0,
+          "top8_share": 0.0,
+          "conversion": null,
+          "avg_points_per_round": 0.6,
+          "parent_share": 0.1667,
+          "avg_deviation": null
+        },
+        {
+          "id": "dimir",
+          "name": "Dimir Death's Shadow",
+          "parent_id": "deaths-shadow",
+          "display_name": "Dimir Death's Shadow",
+          "count": 2,
+          "high_score_count": 1,
+          "high_score_share": 0.0003,
+          "top8_count": 0,
+          "top8_share": 0.0,
+          "conversion": 0.0,
+          "avg_points_per_round": 1.38,
+          "parent_share": 0.3333,
+          "avg_deviation": null
+        },
+        {
+          "id": "rakdos",
+          "name": "Rakdos Death's Shadow",
+          "parent_id": "deaths-shadow",
+          "display_name": "Rakdos Death's Shadow",
+          "count": 3,
+          "high_score_count": 1,
+          "high_score_share": 0.0003,
+          "top8_count": 0,
+          "top8_share": 0.0,
+          "conversion": 0.0,
+          "avg_points_per_round": 1.59,
+          "parent_share": 0.5,
+          "avg_deviation": null
+        }
+      ],
       "avg_deviation": null
     },
     {
@@ -2112,18 +2756,6 @@
       "avg_deviation": null
     },
     {
-      "id": "grixis-tempo",
-      "name": "Grixis Tempo",
-      "count": 6,
-      "high_score_count": 5,
-      "high_score_share": 0.0015,
-      "top8_count": 2,
-      "top8_share": 0.0016,
-      "conversion": 0.4,
-      "avg_points_per_round": 1.97,
-      "avg_deviation": null
-    },
-    {
       "id": "mono-blue-tron",
       "name": "Mono-Blue Tron",
       "count": 6,
@@ -2137,7 +2769,7 @@
     },
     {
       "id": "five-color-elementals",
-      "name": "Five-Color Elementals",
+      "name": "5-Color Elementals",
       "count": 5,
       "high_score_count": 4,
       "high_score_share": 0.0012,
@@ -2216,7 +2848,7 @@
       "subtypes": [
         {
           "id": "golgari",
-          "name": "Golgari",
+          "name": "Golgari Badgermole Combo",
           "parent_id": "badgermole-combo",
           "display_name": "Golgari Badgermole Combo",
           "count": 0,
@@ -2231,7 +2863,7 @@
         },
         {
           "id": "mono-green",
-          "name": "Mono-Green",
+          "name": "Mono-Green Badgermole Combo",
           "parent_id": "badgermole-combo",
           "display_name": "Mono-Green Badgermole Combo",
           "count": 3,
@@ -2246,7 +2878,7 @@
         },
         {
           "id": "landfall",
-          "name": "Landfall",
+          "name": "Landfall Badgermole Combo",
           "parent_id": "badgermole-combo",
           "display_name": "Landfall Badgermole Combo",
           "count": 0,
@@ -2261,7 +2893,7 @@
         },
         {
           "id": "selesnya",
-          "name": "Selesnya",
+          "name": "Selesnya Badgermole Combo",
           "parent_id": "badgermole-combo",
           "display_name": "Selesnya Badgermole Combo",
           "count": 1,
@@ -2290,7 +2922,7 @@
       "subtypes": [
         {
           "id": "naya",
-          "name": "Naya",
+          "name": "Naya Scapeshift",
           "parent_id": "scapeshift",
           "display_name": "Naya Scapeshift",
           "count": 4,
@@ -2305,9 +2937,9 @@
         },
         {
           "id": "four-color",
-          "name": "Four-Color",
+          "name": "4-Color Scapeshift",
           "parent_id": "scapeshift",
-          "display_name": "Four-Color Scapeshift",
+          "display_name": "4-Color Scapeshift",
           "count": 0,
           "high_score_count": 0,
           "high_score_share": 0.0,
@@ -2320,7 +2952,7 @@
         },
         {
           "id": "gruul",
-          "name": "Gruul",
+          "name": "Gruul Scapeshift",
           "parent_id": "scapeshift",
           "display_name": "Gruul Scapeshift",
           "count": 0,
@@ -2374,7 +3006,7 @@
     },
     {
       "id": "azorius-miracles",
-      "name": "Azorius Miracles",
+      "name": "Miracles",
       "count": 3,
       "high_score_count": 0,
       "high_score_share": 0.0,
@@ -2382,6 +3014,53 @@
       "top8_share": 0.0,
       "conversion": null,
       "avg_points_per_round": 0.71,
+      "subtypes": [
+        {
+          "id": "azorius",
+          "name": "Azorius Miracles",
+          "parent_id": "azorius-miracles",
+          "display_name": "Azorius Miracles",
+          "count": 3,
+          "high_score_count": 0,
+          "high_score_share": 0.0,
+          "top8_count": 0,
+          "top8_share": 0.0,
+          "conversion": null,
+          "avg_points_per_round": 0.71,
+          "parent_share": 1.0,
+          "avg_deviation": null
+        },
+        {
+          "id": "bant",
+          "name": "Bant Miracles",
+          "parent_id": "azorius-miracles",
+          "display_name": "Bant Miracles",
+          "count": 0,
+          "high_score_count": 0,
+          "high_score_share": 0.0,
+          "top8_count": 0,
+          "top8_share": 0.0,
+          "conversion": null,
+          "avg_points_per_round": null,
+          "parent_share": 0.0,
+          "avg_deviation": null
+        },
+        {
+          "id": "four-color-non-black",
+          "name": "4-Color Miracles",
+          "parent_id": "azorius-miracles",
+          "display_name": "4-Color Miracles",
+          "count": 0,
+          "high_score_count": 0,
+          "high_score_share": 0.0,
+          "top8_count": 0,
+          "top8_share": 0.0,
+          "conversion": null,
+          "avg_points_per_round": null,
+          "parent_share": 0.0,
+          "avg_deviation": null
+        }
+      ],
       "avg_deviation": null
     },
     {
@@ -2418,6 +3097,38 @@
       "top8_share": 0.0,
       "conversion": null,
       "avg_points_per_round": 1.06,
+      "subtypes": [
+        {
+          "id": "rakdos",
+          "name": "Rakdos Leyline Fling",
+          "parent_id": "leyline-fling",
+          "display_name": "Rakdos Leyline Fling",
+          "count": 3,
+          "high_score_count": 0,
+          "high_score_share": 0.0,
+          "top8_count": 0,
+          "top8_share": 0.0,
+          "conversion": null,
+          "avg_points_per_round": 1.06,
+          "parent_share": 1.0,
+          "avg_deviation": null
+        },
+        {
+          "id": "gruul",
+          "name": "Gruul Leyline Fling",
+          "parent_id": "leyline-fling",
+          "display_name": "Gruul Leyline Fling",
+          "count": 0,
+          "high_score_count": 0,
+          "high_score_share": 0.0,
+          "top8_count": 0,
+          "top8_share": 0.0,
+          "conversion": null,
+          "avg_points_per_round": null,
+          "parent_share": 0.0,
+          "avg_deviation": null
+        }
+      ],
       "avg_deviation": null
     },
     {
@@ -2457,15 +3168,104 @@
       "avg_deviation": null
     },
     {
-      "id": "mardu-delirium",
-      "name": "Mardu Delirium",
+      "id": "grixis-tempo",
+      "name": "Grixis Tempo",
+      "count": 3,
+      "high_score_count": 3,
+      "high_score_share": 0.0009,
+      "top8_count": 1,
+      "top8_share": 0.0008,
+      "conversion": 0.3333,
+      "avg_points_per_round": 2.1,
+      "avg_deviation": null
+    },
+    {
+      "id": "shape-anew",
+      "name": "Shape Anew",
       "count": 3,
       "high_score_count": 2,
       "high_score_share": 0.0006,
       "top8_count": 2,
       "top8_share": 0.0016,
       "conversion": 1.0,
-      "avg_points_per_round": 2.05,
+      "avg_points_per_round": 1.74,
+      "subtypes": [
+        {
+          "id": "izzet",
+          "name": "Izzet Shape Anew",
+          "parent_id": "shape-anew",
+          "display_name": "Izzet Shape Anew",
+          "count": 0,
+          "high_score_count": 0,
+          "high_score_share": 0.0,
+          "top8_count": 0,
+          "top8_share": 0.0,
+          "conversion": null,
+          "avg_points_per_round": null,
+          "parent_share": 0.0,
+          "avg_deviation": null
+        },
+        {
+          "id": "grixis",
+          "name": "Grixis Shape Anew",
+          "parent_id": "shape-anew",
+          "display_name": "Grixis Shape Anew",
+          "count": 1,
+          "high_score_count": 0,
+          "high_score_share": 0.0,
+          "top8_count": 0,
+          "top8_share": 0.0,
+          "conversion": null,
+          "avg_points_per_round": 1.29,
+          "parent_share": 0.3333,
+          "avg_deviation": null
+        },
+        {
+          "id": "four-color-non-black",
+          "name": "4-Color Shape Anew",
+          "parent_id": "shape-anew",
+          "display_name": "4-Color Shape Anew",
+          "count": 0,
+          "high_score_count": 0,
+          "high_score_share": 0.0,
+          "top8_count": 0,
+          "top8_share": 0.0,
+          "conversion": null,
+          "avg_points_per_round": null,
+          "parent_share": 0.0,
+          "avg_deviation": null
+        },
+        {
+          "id": "azorius",
+          "name": "Azorius Shape Anew",
+          "parent_id": "shape-anew",
+          "display_name": "Azorius Shape Anew",
+          "count": 1,
+          "high_score_count": 1,
+          "high_score_share": 0.0003,
+          "top8_count": 1,
+          "top8_share": 0.0008,
+          "conversion": 1.0,
+          "avg_points_per_round": 2.0,
+          "parent_share": 0.3333,
+          "avg_deviation": null
+        },
+        {
+          "id": "mono-blue",
+          "name": "Mono-Blue Shape Anew",
+          "parent_id": "shape-anew",
+          "display_name": "Mono-Blue Shape Anew",
+          "count": 1,
+          "high_score_count": 1,
+          "high_score_share": 0.0003,
+          "top8_count": 1,
+          "top8_share": 0.0008,
+          "conversion": 1.0,
+          "avg_points_per_round": 2.0,
+          "parent_share": 0.3333,
+          "avg_deviation": null
+        }
+      ],
       "avg_deviation": null
     },
     {
@@ -2493,7 +3293,7 @@
       "subtypes": [
         {
           "id": "golgari",
-          "name": "Golgari",
+          "name": "Golgari Soultrader",
           "parent_id": "soultrader",
           "display_name": "Golgari Soultrader",
           "count": 3,
@@ -2508,7 +3308,7 @@
         },
         {
           "id": "sultai",
-          "name": "Sultai",
+          "name": "Sultai Soultrader",
           "parent_id": "soultrader",
           "display_name": "Sultai Soultrader",
           "count": 0,
@@ -2523,7 +3323,7 @@
         },
         {
           "id": "dimir",
-          "name": "Dimir",
+          "name": "Dimir Soultrader",
           "parent_id": "soultrader",
           "display_name": "Dimir Soultrader",
           "count": 0,
@@ -2538,9 +3338,39 @@
         },
         {
           "id": "orzhov",
-          "name": "Orzhov",
+          "name": "Orzhov Soultrader",
           "parent_id": "soultrader",
           "display_name": "Orzhov Soultrader",
+          "count": 0,
+          "high_score_count": 0,
+          "high_score_share": 0.0,
+          "top8_count": 0,
+          "top8_share": 0.0,
+          "conversion": null,
+          "avg_points_per_round": null,
+          "parent_share": 0.0,
+          "avg_deviation": null
+        },
+        {
+          "id": "rakdos",
+          "name": "Rakdos Soultrader",
+          "parent_id": "soultrader",
+          "display_name": "Rakdos Soultrader",
+          "count": 0,
+          "high_score_count": 0,
+          "high_score_share": 0.0,
+          "top8_count": 0,
+          "top8_share": 0.0,
+          "conversion": null,
+          "avg_points_per_round": null,
+          "parent_share": 0.0,
+          "avg_deviation": null
+        },
+        {
+          "id": "mardu",
+          "name": "Mardu Soultrader",
+          "parent_id": "soultrader",
+          "display_name": "Mardu Soultrader",
           "count": 0,
           "high_score_count": 0,
           "high_score_share": 0.0,
@@ -2651,7 +3481,7 @@
       "subtypes": [
         {
           "id": "mono-green",
-          "name": "Mono-Green",
+          "name": "Mono-Green Infect",
           "parent_id": "infect",
           "display_name": "Mono-Green Infect",
           "count": 1,
@@ -2666,7 +3496,7 @@
         },
         {
           "id": "simic",
-          "name": "Simic",
+          "name": "Simic Infect",
           "parent_id": "infect",
           "display_name": "Simic Infect",
           "count": 1,
@@ -2681,7 +3511,7 @@
         },
         {
           "id": "sultai",
-          "name": "Sultai",
+          "name": "Sultai Infect",
           "parent_id": "infect",
           "display_name": "Sultai Infect",
           "count": 0,
@@ -2696,7 +3526,7 @@
         },
         {
           "id": "bant",
-          "name": "Bant",
+          "name": "Bant Infect",
           "parent_id": "infect",
           "display_name": "Bant Infect",
           "count": 0,
@@ -2710,18 +3540,6 @@
           "avg_deviation": null
         }
       ],
-      "avg_deviation": null
-    },
-    {
-      "id": "bant-chant",
-      "name": "Bant Chant",
-      "count": 2,
-      "high_score_count": 2,
-      "high_score_share": 0.0006,
-      "top8_count": 0,
-      "top8_share": 0.0,
-      "conversion": 0.0,
-      "avg_points_per_round": 1.93,
       "avg_deviation": null
     },
     {
@@ -2793,7 +3611,7 @@
       "subtypes": [
         {
           "id": "rakdos",
-          "name": "Rakdos",
+          "name": "Rakdos Darklight Phoenix",
           "parent_id": "darklight-phoenix",
           "display_name": "Rakdos Darklight Phoenix",
           "count": 0,
@@ -2808,7 +3626,7 @@
         },
         {
           "id": "golgari",
-          "name": "Golgari",
+          "name": "Golgari Darklight Phoenix",
           "parent_id": "darklight-phoenix",
           "display_name": "Golgari Darklight Phoenix",
           "count": 2,
@@ -2823,7 +3641,7 @@
         },
         {
           "id": "grixis",
-          "name": "Grixis",
+          "name": "Grixis Darklight Phoenix",
           "parent_id": "darklight-phoenix",
           "display_name": "Grixis Darklight Phoenix",
           "count": 0,
@@ -2838,7 +3656,7 @@
         },
         {
           "id": "sultai",
-          "name": "Sultai",
+          "name": "Sultai Darklight Phoenix",
           "parent_id": "darklight-phoenix",
           "display_name": "Sultai Darklight Phoenix",
           "count": 0,
@@ -2852,18 +3670,6 @@
           "avg_deviation": null
         }
       ],
-      "avg_deviation": null
-    },
-    {
-      "id": "shape-anew",
-      "name": "Shape Anew",
-      "count": 2,
-      "high_score_count": 1,
-      "high_score_share": 0.0003,
-      "top8_count": 1,
-      "top8_share": 0.0008,
-      "conversion": 1.0,
-      "avg_points_per_round": 1.62,
       "avg_deviation": null
     },
     {
@@ -2951,7 +3757,7 @@
       "subtypes": [
         {
           "id": "rakdos",
-          "name": "Rakdos",
+          "name": "Rakdos Hollow One",
           "parent_id": "rakdos-hollow-one",
           "display_name": "Rakdos Hollow One",
           "count": 1,
@@ -2966,7 +3772,7 @@
         },
         {
           "id": "mardu",
-          "name": "Mardu",
+          "name": "Mardu Hollow One",
           "parent_id": "rakdos-hollow-one",
           "display_name": "Mardu Hollow One",
           "count": 0,
@@ -2995,18 +3801,6 @@
       "avg_deviation": null
     },
     {
-      "id": "grixis-delirium",
-      "name": "Grixis Delirium",
-      "count": 1,
-      "high_score_count": 0,
-      "high_score_share": 0.0,
-      "top8_count": 0,
-      "top8_share": 0.0,
-      "conversion": null,
-      "avg_points_per_round": 1.2,
-      "avg_deviation": null
-    },
-    {
       "id": "calibrated-blast",
       "name": "Calibrated Blast",
       "count": 1,
@@ -3028,18 +3822,6 @@
       "top8_share": 0.0,
       "conversion": null,
       "avg_points_per_round": 1.2,
-      "avg_deviation": null
-    },
-    {
-      "id": "jeskai-ponza",
-      "name": "Jeskai Ponza",
-      "count": 1,
-      "high_score_count": 1,
-      "high_score_share": 0.0003,
-      "top8_count": 0,
-      "top8_share": 0.0,
-      "conversion": 0.0,
-      "avg_points_per_round": 1.71,
       "avg_deviation": null
     },
     {
@@ -3199,6 +3981,62 @@
       "avg_deviation": null
     },
     {
+      "id": "colorless-eldrazi-ramp",
+      "name": "Colorless Eldrazi Ramp",
+      "count": 1,
+      "high_score_count": 0,
+      "high_score_share": 0.0,
+      "top8_count": 0,
+      "top8_share": 0.0,
+      "conversion": null,
+      "avg_points_per_round": 1.0,
+      "avg_deviation": null
+    },
+    {
+      "id": "neoform-oops",
+      "name": "Neoform Oops",
+      "count": 1,
+      "high_score_count": 0,
+      "high_score_share": 0.0,
+      "top8_count": 0,
+      "top8_share": 0.0,
+      "conversion": null,
+      "avg_points_per_round": 1.0,
+      "subtypes": [
+        {
+          "id": "simic",
+          "name": "Simic Neoform Oops",
+          "parent_id": "neoform-oops",
+          "display_name": "Simic Neoform Oops",
+          "count": 1,
+          "high_score_count": 0,
+          "high_score_share": 0.0,
+          "top8_count": 0,
+          "top8_share": 0.0,
+          "conversion": null,
+          "avg_points_per_round": 1.0,
+          "parent_share": 1.0,
+          "avg_deviation": null
+        },
+        {
+          "id": "golgari",
+          "name": "Golgari Neoform Oops",
+          "parent_id": "neoform-oops",
+          "display_name": "Golgari Neoform Oops",
+          "count": 0,
+          "high_score_count": 0,
+          "high_score_share": 0.0,
+          "top8_count": 0,
+          "top8_share": 0.0,
+          "conversion": null,
+          "avg_points_per_round": null,
+          "parent_share": 0.0,
+          "avg_deviation": null
+        }
+      ],
+      "avg_deviation": null
+    },
+    {
       "id": "jund-sagavan",
       "name": "Jund Sagavan",
       "count": 1,
@@ -3207,18 +4045,6 @@
       "top8_count": 0,
       "top8_share": 0.0,
       "conversion": 0.0,
-      "avg_points_per_round": 2.0,
-      "avg_deviation": null
-    },
-    {
-      "id": "mono-blue-shape-anew",
-      "name": "Mono-Blue Shape Anew",
-      "count": 1,
-      "high_score_count": 1,
-      "high_score_share": 0.0003,
-      "top8_count": 1,
-      "top8_share": 0.0008,
-      "conversion": 1.0,
       "avg_points_per_round": 2.0,
       "avg_deviation": null
     },
@@ -3336,6 +4162,53 @@
       "top8_share": 0.0,
       "conversion": 0.0,
       "avg_points_per_round": 2.14,
+      "subtypes": [
+        {
+          "id": "rakdos",
+          "name": "Rakdos Cremator Goryo's",
+          "parent_id": "cremator-goryos",
+          "display_name": "Rakdos Cremator Goryo's",
+          "count": 0,
+          "high_score_count": 0,
+          "high_score_share": 0.0,
+          "top8_count": 0,
+          "top8_share": 0.0,
+          "conversion": null,
+          "avg_points_per_round": null,
+          "parent_share": 0.0,
+          "avg_deviation": null
+        },
+        {
+          "id": "grixis",
+          "name": "Grixis Cremator Goryo's",
+          "parent_id": "cremator-goryos",
+          "display_name": "Grixis Cremator Goryo's",
+          "count": 1,
+          "high_score_count": 1,
+          "high_score_share": 0.0003,
+          "top8_count": 0,
+          "top8_share": 0.0,
+          "conversion": 0.0,
+          "avg_points_per_round": 2.14,
+          "parent_share": 1.0,
+          "avg_deviation": null
+        },
+        {
+          "id": "jund",
+          "name": "Jund Cremator Goryo's",
+          "parent_id": "cremator-goryos",
+          "display_name": "Jund Cremator Goryo's",
+          "count": 0,
+          "high_score_count": 0,
+          "high_score_share": 0.0,
+          "top8_count": 0,
+          "top8_share": 0.0,
+          "conversion": null,
+          "avg_points_per_round": null,
+          "parent_share": 0.0,
+          "avg_deviation": null
+        }
+      ],
       "avg_deviation": null
     },
     {
@@ -3351,7 +4224,7 @@
       "subtypes": [
         {
           "id": "jeskai",
-          "name": "Jeskai",
+          "name": "Jeskai Ascendancy Combo",
           "parent_id": "jeskai-ascendancy-combo",
           "display_name": "Jeskai Ascendancy Combo",
           "count": 1,
@@ -3366,9 +4239,9 @@
         },
         {
           "id": "four-color",
-          "name": "Four-Color",
+          "name": "4-Color Ascendancy Combo",
           "parent_id": "jeskai-ascendancy-combo",
-          "display_name": "Four-Color Ascendancy Combo",
+          "display_name": "4-Color Ascendancy Combo",
           "count": 0,
           "high_score_count": 0,
           "high_score_share": 0.0,
@@ -3384,7 +4257,7 @@
     },
     {
       "id": "erayo",
-      "name": "Dimir Erayo",
+      "name": "Erayo",
       "count": 1,
       "high_score_count": 1,
       "high_score_share": 0.0003,
@@ -3392,6 +4265,83 @@
       "top8_share": 0.0,
       "conversion": 0.0,
       "avg_points_per_round": 1.71,
+      "subtypes": [
+        {
+          "id": "mono-blue",
+          "name": "Mono-Blue Erayo",
+          "parent_id": "erayo",
+          "display_name": "Mono-Blue Erayo",
+          "count": 0,
+          "high_score_count": 0,
+          "high_score_share": 0.0,
+          "top8_count": 0,
+          "top8_share": 0.0,
+          "conversion": null,
+          "avg_points_per_round": null,
+          "parent_share": 0.0,
+          "avg_deviation": null
+        },
+        {
+          "id": "dimir",
+          "name": "Dimir Erayo",
+          "parent_id": "erayo",
+          "display_name": "Dimir Erayo",
+          "count": 1,
+          "high_score_count": 1,
+          "high_score_share": 0.0003,
+          "top8_count": 0,
+          "top8_share": 0.0,
+          "conversion": 0.0,
+          "avg_points_per_round": 1.71,
+          "parent_share": 1.0,
+          "avg_deviation": null
+        },
+        {
+          "id": "izzet",
+          "name": "Izzet Erayo",
+          "parent_id": "erayo",
+          "display_name": "Izzet Erayo",
+          "count": 0,
+          "high_score_count": 0,
+          "high_score_share": 0.0,
+          "top8_count": 0,
+          "top8_share": 0.0,
+          "conversion": null,
+          "avg_points_per_round": null,
+          "parent_share": 0.0,
+          "avg_deviation": null
+        },
+        {
+          "id": "azorius",
+          "name": "Azorius Erayo",
+          "parent_id": "erayo",
+          "display_name": "Azorius Erayo",
+          "count": 0,
+          "high_score_count": 0,
+          "high_score_share": 0.0,
+          "top8_count": 0,
+          "top8_share": 0.0,
+          "conversion": null,
+          "avg_points_per_round": null,
+          "parent_share": 0.0,
+          "avg_deviation": null
+        },
+        {
+          "id": "jeskai",
+          "name": "Jeskai Erayo",
+          "parent_id": "erayo",
+          "display_name": "Jeskai Erayo",
+          "count": 0,
+          "high_score_count": 0,
+          "high_score_share": 0.0,
+          "top8_count": 0,
+          "top8_share": 0.0,
+          "conversion": null,
+          "avg_points_per_round": null,
+          "parent_share": 0.0,
+          "avg_deviation": null
+        }
+      ],
       "avg_deviation": null
     },
     {

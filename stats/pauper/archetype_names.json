@@ -2,11 +2,20 @@
   "schema_version": "1.1.0",
   "format": "pauper",
   "provenance": {
-    "classifier_identity_digest": "a93479aa4d9d09353e83ad8d971d303ed4ff5d8615be3ca4e04d8f9636665a8f",
-    "name_catalog_digest": "2c1997ce73e8725af3d7dbd047e59d2a00eb2a2396118a19e9799aa60ea13379",
-    "projection_subject_digest": "79f507a92d1e936fde617dc0f5d227ca5f2b2c99972a6ea3e72a2b48dfa01913"
+    "classifier_identity_digest": "7252dac1adb8e7c697bbf83a41889471953fd957b0b7b3e89ea329122c3d1472",
+    "name_catalog_digest": "f7dae07e6dc9a0e8b059d069aa71cb91c6200031e33128a9009b32fa0ebb1403",
+    "projection_subject_digest": "839c9b25c7e14fc68daa92c9696834efcecaefab51d7c766b205fa40264e9eb6"
   },
   "names": [
+    {
+      "identity_id": "abzan-gates",
+      "parent_id": "abzan-gates",
+      "subtype_id": null,
+      "display": {
+        "en": "Abzan Gates",
+        "zh": "阿布赞门"
+      }
+    },
     {
       "identity_id": "affinity-combo",
       "parent_id": "affinity-combo",
@@ -71,6 +80,15 @@
       }
     },
     {
+      "identity_id": "bant-gates",
+      "parent_id": "bant-gates",
+      "subtype_id": null,
+      "display": {
+        "en": "Bant Gates",
+        "zh": "班特门"
+      }
+    },
+    {
       "identity_id": "battle-screech",
       "parent_id": "battle-screech",
       "subtype_id": null,
@@ -113,6 +131,15 @@
       "display": {
         "en": "Orzhov Battle Screech",
         "zh": "黑白战呼"
+      }
+    },
+    {
+      "identity_id": "battle-screech/selesnya",
+      "parent_id": "battle-screech",
+      "subtype_id": "selesnya",
+      "display": {
+        "en": "Selesnya Battle Screech",
+        "zh": "白绿战呼"
       }
     },
     {
@@ -278,6 +305,60 @@
       }
     },
     {
+      "identity_id": "elves/gruul",
+      "parent_id": "elves",
+      "subtype_id": "gruul",
+      "display": {
+        "en": "Gruul Elves",
+        "zh": "红绿妖精"
+      }
+    },
+    {
+      "identity_id": "elves/mono-green",
+      "parent_id": "elves",
+      "subtype_id": "mono-green",
+      "display": {
+        "en": "Mono-Green Elves",
+        "zh": "纯绿妖精"
+      }
+    },
+    {
+      "identity_id": "elves/selesnya",
+      "parent_id": "elves",
+      "subtype_id": "selesnya",
+      "display": {
+        "en": "Selesnya Elves",
+        "zh": "白绿妖精"
+      }
+    },
+    {
+      "identity_id": "elves/simic",
+      "parent_id": "elves",
+      "subtype_id": "simic",
+      "display": {
+        "en": "Simic Elves",
+        "zh": "蓝绿妖精"
+      }
+    },
+    {
+      "identity_id": "elves/sultai",
+      "parent_id": "elves",
+      "subtype_id": "sultai",
+      "display": {
+        "en": "Sultai Elves",
+        "zh": "苏勒台妖精"
+      }
+    },
+    {
+      "identity_id": "elves/temur",
+      "parent_id": "elves",
+      "subtype_id": "temur",
+      "display": {
+        "en": "Temur Elves",
+        "zh": "蓝红绿妖精"
+      }
+    },
+    {
       "identity_id": "ephemerate",
       "parent_id": "ephemerate",
       "subtype_id": null,
@@ -296,12 +377,39 @@
       }
     },
     {
+      "identity_id": "ephemerate/five-color",
+      "parent_id": "ephemerate",
+      "subtype_id": "five-color",
+      "display": {
+        "en": "5-Color Ephemerate",
+        "zh": "五色流光"
+      }
+    },
+    {
       "identity_id": "ephemerate/four-color",
       "parent_id": "ephemerate",
       "subtype_id": "four-color",
       "display": {
-        "en": "Four-Color Ephemerate",
+        "en": "4-Color Ephemerate",
         "zh": "四色流光"
+      }
+    },
+    {
+      "identity_id": "ephemerate/four-color-non-black",
+      "parent_id": "ephemerate",
+      "subtype_id": "four-color-non-black",
+      "display": {
+        "en": "4-Color Ephemerate (Non-Black)",
+        "zh": "四色流光（无黑）"
+      }
+    },
+    {
+      "identity_id": "ephemerate/four-color-non-green",
+      "parent_id": "ephemerate",
+      "subtype_id": "four-color-non-green",
+      "display": {
+        "en": "4-Color Ephemerate (Non-Green)",
+        "zh": "四色流光（无绿）"
       }
     },
     {
@@ -341,6 +449,15 @@
       }
     },
     {
+      "identity_id": "five-color-gates",
+      "parent_id": "five-color-gates",
+      "subtype_id": null,
+      "display": {
+        "en": "5-Color Gates",
+        "zh": "五色门"
+      }
+    },
+    {
       "identity_id": "food-gardens",
       "parent_id": "food-gardens",
       "subtype_id": null,
@@ -354,8 +471,35 @@
       "parent_id": "four-color-affinity",
       "subtype_id": null,
       "display": {
-        "en": "Four-Color Affinity",
+        "en": "4-Color Affinity",
         "zh": "四色共鸣"
+      }
+    },
+    {
+      "identity_id": "four-color-gates-non-black",
+      "parent_id": "four-color-gates-non-black",
+      "subtype_id": null,
+      "display": {
+        "en": "4-Color Gates (Non-Black)",
+        "zh": "四色门（无黑）"
+      }
+    },
+    {
+      "identity_id": "four-color-gates-non-blue",
+      "parent_id": "four-color-gates-non-blue",
+      "subtype_id": null,
+      "display": {
+        "en": "4-Color Gates (Non-Blue)",
+        "zh": "四色门（无蓝）"
+      }
+    },
+    {
+      "identity_id": "four-color-hawkeye-non-blue",
+      "parent_id": "four-color-hawkeye-non-blue",
+      "subtype_id": null,
+      "display": {
+        "en": "4-Color Hawkeye",
+        "zh": "四色鹰眼弓"
       }
     },
     {
@@ -365,6 +509,15 @@
       "display": {
         "en": "4-Color Pestilence Gate",
         "zh": "四色瘟疫门"
+      }
+    },
+    {
+      "identity_id": "four-color-snacker-non-white",
+      "parent_id": "four-color-snacker-non-white",
+      "subtype_id": null,
+      "display": {
+        "en": "4-Color Snacker",
+        "zh": "四色贪吃灵"
       }
     },
     {
@@ -539,6 +692,42 @@
       }
     },
     {
+      "identity_id": "inside-out/azorius",
+      "parent_id": "inside-out",
+      "subtype_id": "azorius",
+      "display": {
+        "en": "Azorius Inside Out",
+        "zh": "蓝白坚忍部族"
+      }
+    },
+    {
+      "identity_id": "inside-out/boros",
+      "parent_id": "inside-out",
+      "subtype_id": "boros",
+      "display": {
+        "en": "Boros Inside Out",
+        "zh": "红白坚忍部族"
+      }
+    },
+    {
+      "identity_id": "inside-out/four-color-non-black",
+      "parent_id": "inside-out",
+      "subtype_id": "four-color-non-black",
+      "display": {
+        "en": "4-Color Inside Out",
+        "zh": "四色坚忍部族"
+      }
+    },
+    {
+      "identity_id": "inside-out/jeskai",
+      "parent_id": "inside-out",
+      "subtype_id": "jeskai",
+      "display": {
+        "en": "Jeskai Inside Out",
+        "zh": "洁斯凯坚忍部族"
+      }
+    },
+    {
       "identity_id": "izzet-control",
       "parent_id": "izzet-control",
       "subtype_id": null,
@@ -597,6 +786,69 @@
       "parent_id": "jeskai-caw-gates",
       "subtype_id": null,
       "display": {
+        "en": "Caw Gates",
+        "zh": "鸟门"
+      }
+    },
+    {
+      "identity_id": "jeskai-caw-gates/azorius",
+      "parent_id": "jeskai-caw-gates",
+      "subtype_id": "azorius",
+      "display": {
+        "en": "Azorius Caw Gates",
+        "zh": "蓝白鸟门"
+      }
+    },
+    {
+      "identity_id": "jeskai-caw-gates/bant",
+      "parent_id": "jeskai-caw-gates",
+      "subtype_id": "bant",
+      "display": {
+        "en": "Bant Caw Gates",
+        "zh": "班特鸟门"
+      }
+    },
+    {
+      "identity_id": "jeskai-caw-gates/esper",
+      "parent_id": "jeskai-caw-gates",
+      "subtype_id": "esper",
+      "display": {
+        "en": "Esper Caw Gates",
+        "zh": "艾斯波鸟门"
+      }
+    },
+    {
+      "identity_id": "jeskai-caw-gates/five-color",
+      "parent_id": "jeskai-caw-gates",
+      "subtype_id": "five-color",
+      "display": {
+        "en": "5-Color Caw Gates",
+        "zh": "五色鸟门"
+      }
+    },
+    {
+      "identity_id": "jeskai-caw-gates/four-color-non-black",
+      "parent_id": "jeskai-caw-gates",
+      "subtype_id": "four-color-non-black",
+      "display": {
+        "en": "4-Color Caw Gates (Non-Black)",
+        "zh": "四色鸟门（无黑）"
+      }
+    },
+    {
+      "identity_id": "jeskai-caw-gates/four-color-non-green",
+      "parent_id": "jeskai-caw-gates",
+      "subtype_id": "four-color-non-green",
+      "display": {
+        "en": "4-Color Caw Gates (Non-Green)",
+        "zh": "四色鸟门（无绿）"
+      }
+    },
+    {
+      "identity_id": "jeskai-caw-gates/jeskai",
+      "parent_id": "jeskai-caw-gates",
+      "subtype_id": "jeskai",
+      "display": {
         "en": "Jeskai Caw Gates",
         "zh": "洁斯凯鸟门"
       }
@@ -617,6 +869,15 @@
       "display": {
         "en": "Jund Gardens",
         "zh": "勇得控制"
+      }
+    },
+    {
+      "identity_id": "jund-hawkeye",
+      "parent_id": "jund-hawkeye",
+      "subtype_id": null,
+      "display": {
+        "en": "Jund Hawkeye",
+        "zh": "勇德鹰眼弓"
       }
     },
     {
@@ -980,6 +1241,51 @@
       }
     },
     {
+      "identity_id": "snacker-gates/boros",
+      "parent_id": "snacker-gates",
+      "subtype_id": "boros",
+      "display": {
+        "en": "Boros Snacker Gates",
+        "zh": "红白贪吃灵门"
+      }
+    },
+    {
+      "identity_id": "snacker-gates/four-color-nonblack",
+      "parent_id": "snacker-gates",
+      "subtype_id": "four-color-nonblack",
+      "display": {
+        "en": "4-Color Snacker Gates",
+        "zh": "四色贪吃灵门"
+      }
+    },
+    {
+      "identity_id": "snacker-gates/jeskai",
+      "parent_id": "snacker-gates",
+      "subtype_id": "jeskai",
+      "display": {
+        "en": "Jeskai Snacker Gates",
+        "zh": "洁斯凯贪吃灵门"
+      }
+    },
+    {
+      "identity_id": "snacker-gates/mardu",
+      "parent_id": "snacker-gates",
+      "subtype_id": "mardu",
+      "display": {
+        "en": "Mardu Snacker Gates",
+        "zh": "玛尔都贪吃灵门"
+      }
+    },
+    {
+      "identity_id": "snacker-gates/naya",
+      "parent_id": "snacker-gates",
+      "subtype_id": "naya",
+      "display": {
+        "en": "Naya Snacker Gates",
+        "zh": "纳雅贪吃灵门"
+      }
+    },
+    {
       "identity_id": "spy-combo",
       "parent_id": "spy-combo",
       "subtype_id": null,
@@ -1031,6 +1337,24 @@
       "display": {
         "en": "Turbo Fog",
         "zh": "TurboFog"
+      }
+    },
+    {
+      "identity_id": "turbo-fog/golgari",
+      "parent_id": "turbo-fog",
+      "subtype_id": "golgari",
+      "display": {
+        "en": "Golgari Turbo Fog",
+        "zh": "黑绿 TurboFog"
+      }
+    },
+    {
+      "identity_id": "turbo-fog/simic",
+      "parent_id": "turbo-fog",
+      "subtype_id": "simic",
+      "display": {
+        "en": "Simic Turbo Fog",
+        "zh": "蓝绿 TurboFog"
       }
     },
     {

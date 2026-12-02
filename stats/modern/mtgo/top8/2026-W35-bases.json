@@ -1,10 +1,10 @@
 {
   "schema_version": "1.1.0",
-  "construction_digest": "97d738291458d1a38c0b99440a1fd4a8abada1678b8f8a2ef04013df66cbe69c",
+  "construction_digest": "96c0977ebcc3845e8db402545ec489203546b55ccfc9532c07f40da3acebf686",
   "document_type": "top8_comparison_bases",
   "source": "mtgo",
   "format": "modern",
-  "classifier_digest": "67b04a908f822b6ec70f19d7c7428670536fa7801b45fffffa6404b6ccfd5c1b",
+  "classifier_digest": "a254e9139cb338d005be57d3c374b27b5b872d4ecd13c16485e365301f3fb29a",
   "week": {
     "start": "2026-08-24",
     "end": "2026-08-30"
@@ -12,12 +12,25 @@
   "base_period": "4w",
   "base_period_end": "2026-08-30",
   "identities": {
-    "affinity": {
-      "identity_id": "affinity",
-      "display_name": "Affinity",
+    "affinity/grixis": {
+      "identity_id": "affinity/grixis",
+      "display_name": "Grixis Affinity",
+      "base_status": "unavailable",
+      "average_deck": {
+        "sample_size": 0,
+        "medoid": null,
+        "core": [],
+        "flex": [],
+        "recent_change": null,
+        "recent_change_reason": "nobase"
+      }
+    },
+    "affinity/izzet": {
+      "identity_id": "affinity/izzet",
+      "display_name": "Izzet Affinity",
       "base_status": "available",
       "average_deck": {
-        "sample_size": 67,
+        "sample_size": 64,
         "medoid": {
           "player": "Haunter56",
           "event_id": "12852731",
@@ -161,6 +174,11 @@
         },
         "core": [
           {
+            "name": "Engineered Explosives",
+            "mean_qty": 4.0,
+            "rate": 1.0
+          },
+          {
             "name": "Kappa Cannoneer",
             "mean_qty": 4.0,
             "rate": 1.0
@@ -186,9 +204,9 @@
             "rate": 1.0
           },
           {
-            "name": "Engineered Explosives",
+            "name": "Spirebluff Canal",
             "mean_qty": 3.9,
-            "rate": 0.985
+            "rate": 1.0
           },
           {
             "name": "Tormod's Crypt",
@@ -196,24 +214,19 @@
             "rate": 1.0
           },
           {
-            "name": "Spirebluff Canal",
-            "mean_qty": 3.7,
-            "rate": 0.955
-          },
-          {
             "name": "Weapons Manufacturing",
-            "mean_qty": 3.7,
-            "rate": 0.97
+            "mean_qty": 3.8,
+            "rate": 0.984
           },
           {
             "name": "Fiery Islet",
-            "mean_qty": 3.5,
-            "rate": 0.955
+            "mean_qty": 3.7,
+            "rate": 1.0
           },
           {
             "name": "Claws of Gix",
             "mean_qty": 2.8,
-            "rate": 0.955
+            "rate": 0.969
           },
           {
             "name": "Island",
@@ -221,29 +234,24 @@
             "rate": 1.0
           },
           {
-            "name": "Emry, Lurker of the Loch",
-            "mean_qty": 1.7,
-            "rate": 0.806
-          },
-          {
             "name": "Welding Jar",
-            "mean_qty": 1.7,
-            "rate": 0.955
+            "mean_qty": 1.8,
+            "rate": 0.969
           },
           {
             "name": "Shivan Reef",
             "mean_qty": 1.4,
-            "rate": 0.851
+            "rate": 0.891
           },
           {
             "name": "Steam Vents",
             "mean_qty": 1.1,
-            "rate": 0.97
+            "rate": 0.984
           },
           {
             "name": "Pithing Needle",
             "mean_qty": 1.0,
-            "rate": 0.97
+            "rate": 0.984
           },
           {
             "name": "Shadowspear",
@@ -260,55 +268,60 @@
           {
             "name": "Metallic Rebuke",
             "mean_qty": 2.1,
-            "rate": 0.761
+            "rate": 0.766
+          },
+          {
+            "name": "Emry, Lurker of the Loch",
+            "mean_qty": 1.8,
+            "rate": 0.797
           },
           {
             "name": "Preordain",
             "mean_qty": 1.4,
-            "rate": 0.657
+            "rate": 0.656
           },
           {
             "name": "Sink into Stupor",
             "mean_qty": 0.9,
-            "rate": 0.552
+            "rate": 0.562
           },
           {
             "name": "Arcbound Ravager",
             "mean_qty": 0.4,
-            "rate": 0.328
+            "rate": 0.312
           },
           {
-            "name": "Scalding Tarn",
+            "name": "Salvage Titan",
             "mean_qty": 0.4,
-            "rate": 0.164
+            "rate": 0.172
           },
           {
             "name": "Thoughtcast",
             "mean_qty": 0.4,
-            "rate": 0.149
+            "rate": 0.156
           },
           {
-            "name": "Salvage Titan",
+            "name": "Scalding Tarn",
             "mean_qty": 0.3,
-            "rate": 0.164
+            "rate": 0.141
           },
           {
             "name": "Experimental Synthesizer",
             "mean_qty": 0.2,
-            "rate": 0.045
+            "rate": 0.047
           },
           {
             "name": "Galvanic Blast",
             "mean_qty": 0.2,
-            "rate": 0.119
+            "rate": 0.125
           },
           {
             "name": "Memnite",
             "mean_qty": 0.2,
-            "rate": 0.104
+            "rate": 0.094
           }
         ],
-        "recent_change": 7,
+        "recent_change": 6,
         "recent_change_reason": null
       }
     },
@@ -655,12 +668,12 @@
         "recent_change_reason": null
       }
     },
-    "boros-land-destruction": {
-      "identity_id": "boros-land-destruction",
+    "boros-land-destruction/boros": {
+      "identity_id": "boros-land-destruction/boros",
       "display_name": "Boros Ponza",
       "base_status": "available",
       "average_deck": {
-        "sample_size": 35,
+        "sample_size": 34,
         "medoid": {
           "player": "bomberboss",
           "event_id": "12852770",
@@ -839,14 +852,14 @@
             "rate": 1.0
           },
           {
-            "name": "Avengers Disassembled",
-            "mean_qty": 3.0,
+            "name": "Sunken Citadel",
+            "mean_qty": 3.1,
             "rate": 1.0
           },
           {
-            "name": "Sunken Citadel",
+            "name": "Avengers Disassembled",
             "mean_qty": 3.0,
-            "rate": 0.971
+            "rate": 1.0
           },
           {
             "name": "Sacred Foundry",
@@ -855,8 +868,8 @@
           },
           {
             "name": "High Noon",
-            "mean_qty": 2.6,
-            "rate": 0.886
+            "mean_qty": 2.7,
+            "rate": 0.912
           },
           {
             "name": "Mountain",
@@ -871,17 +884,17 @@
           {
             "name": "The Legend of Roku",
             "mean_qty": 1.0,
-            "rate": 0.914
+            "rate": 0.941
           }
         ],
         "flex": [
           {
             "name": "Reprieve",
-            "mean_qty": 0.3,
-            "rate": 0.114
+            "mean_qty": 0.2,
+            "rate": 0.088
           }
         ],
-        "recent_change": 3,
+        "recent_change": 2,
         "recent_change_reason": null
       }
     },
@@ -1883,7 +1896,7 @@
       "display_name": "Abzan Devoted Druid Combo",
       "base_status": "available",
       "average_deck": {
-        "sample_size": 119,
+        "sample_size": 118,
         "medoid": {
           "player": "littesir095",
           "event_id": "12849509",
@@ -2110,7 +2123,7 @@
           {
             "name": "Misty Rainforest",
             "mean_qty": 1.9,
-            "rate": 0.899
+            "rate": 0.898
           },
           {
             "name": "Wooded Foothills",
@@ -2120,7 +2133,7 @@
           {
             "name": "Boseiju, Who Endures",
             "mean_qty": 1.3,
-            "rate": 0.992
+            "rate": 1.0
           },
           {
             "name": "Shang-Chi, Master of Kung Fu",
@@ -2140,7 +2153,7 @@
           {
             "name": "Underground Mortuary",
             "mean_qty": 1.0,
-            "rate": 0.933
+            "rate": 0.932
           },
           {
             "name": "Vizier of Remedies",
@@ -2150,64 +2163,64 @@
           {
             "name": "Duskwatch Recruiter",
             "mean_qty": 0.9,
-            "rate": 0.899
+            "rate": 0.898
           },
           {
             "name": "Nurturing Peatland",
             "mean_qty": 0.9,
-            "rate": 0.824
+            "rate": 0.831
           }
         ],
         "flex": [
           {
             "name": "Agatha's Soul Cauldron",
             "mean_qty": 1.3,
-            "rate": 0.723
+            "rate": 0.72
           },
           {
             "name": "Craterhoof Behemoth",
             "mean_qty": 0.7,
-            "rate": 0.697
+            "rate": 0.695
           },
           {
             "name": "Walking Ballista",
             "mean_qty": 0.7,
-            "rate": 0.672
+            "rate": 0.669
           },
           {
             "name": "Tyvar, the Pummeler",
             "mean_qty": 0.6,
-            "rate": 0.588
+            "rate": 0.593
           },
           {
             "name": "Formidable Speaker",
             "mean_qty": 0.5,
-            "rate": 0.462
+            "rate": 0.466
           },
           {
             "name": "Eternal Witness",
             "mean_qty": 0.3,
-            "rate": 0.303
+            "rate": 0.297
           },
           {
             "name": "Malevolent Rumble",
             "mean_qty": 0.3,
-            "rate": 0.118
+            "rate": 0.119
           },
           {
             "name": "Ouroboroid",
             "mean_qty": 0.3,
-            "rate": 0.328
+            "rate": 0.331
           },
           {
             "name": "Horizon Canopy",
             "mean_qty": 0.2,
-            "rate": 0.193
+            "rate": 0.195
           },
           {
             "name": "Summoner's Pact",
             "mean_qty": 0.2,
-            "rate": 0.151
+            "rate": 0.153
           }
         ],
         "recent_change": 7,
@@ -4799,7 +4812,7 @@
     },
     "five-color-ritual": {
       "identity_id": "five-color-ritual",
-      "display_name": "Five-Color Ritual",
+      "display_name": "Multicolor Ritual",
       "base_status": "unavailable",
       "average_deck": {
         "sample_size": 0,
@@ -5425,7 +5438,7 @@
       "display_name": "Boros Hollowvine",
       "base_status": "available",
       "average_deck": {
-        "sample_size": 27,
+        "sample_size": 28,
         "medoid": {
           "player": "Marmotte_Lambda",
           "event_id": "12853187",
@@ -5597,11 +5610,11 @@
           {
             "name": "Lightning Bolt",
             "mean_qty": 3.7,
-            "rate": 0.963
+            "rate": 0.964
           },
           {
             "name": "Bloodstained Mire",
-            "mean_qty": 3.3,
+            "mean_qty": 3.2,
             "rate": 1.0
           },
           {
@@ -5617,7 +5630,7 @@
           {
             "name": "Wooded Foothills",
             "mean_qty": 2.1,
-            "rate": 0.889
+            "rate": 0.893
           },
           {
             "name": "Practiced Offense",
@@ -5626,8 +5639,8 @@
           },
           {
             "name": "Scalding Tarn",
-            "mean_qty": 1.7,
-            "rate": 0.852
+            "mean_qty": 1.8,
+            "rate": 0.857
           },
           {
             "name": "Elegant Parlor",
@@ -5637,11 +5650,11 @@
           {
             "name": "Arena of Glory",
             "mean_qty": 0.9,
-            "rate": 0.926
+            "rate": 0.929
           }
         ],
         "flex": [],
-        "recent_change": 6,
+        "recent_change": 5,
         "recent_change_reason": null
       }
     },
@@ -5663,15 +5676,15 @@
       "display_name": "Jeskai Energy",
       "base_status": "available",
       "average_deck": {
-        "sample_size": 27,
+        "sample_size": 28,
         "medoid": {
-          "player": "ShadowTitan1",
-          "event_id": "12851686",
+          "player": "MayoDominaria",
+          "event_id": "12852752",
           "event_name": "Modern Challenge 64",
-          "final_rank": 7,
+          "final_rank": 13,
           "swiss_score": 15,
-          "player_count": 72,
-          "starttime": "2026-08-17 01:00:00.0",
+          "player_count": 84,
+          "starttime": "2026-08-23 11:00:00.0",
           "main_deck": [
             {
               "name": "Ajani, Nacatl Pariah",
@@ -5698,6 +5711,10 @@
               "qty": 4
             },
             {
+              "name": "Galvanic Discharge",
+              "qty": 2
+            },
+            {
               "name": "Goblin Bombardment",
               "qty": 3
             },
@@ -5722,10 +5739,6 @@
               "qty": 4
             },
             {
-              "name": "Phelia, Exuberant Shepherd",
-              "qty": 1
-            },
-            {
               "name": "Plains",
               "qty": 2
             },
@@ -5735,7 +5748,7 @@
             },
             {
               "name": "Ragavan, Nimble Pilferer",
-              "qty": 4
+              "qty": 3
             },
             {
               "name": "Sacred Foundry",
@@ -5811,11 +5824,6 @@
         },
         "core": [
           {
-            "name": "Ajani, Nacatl Pariah",
-            "mean_qty": 4.0,
-            "rate": 1.0
-          },
-          {
             "name": "Arid Mesa",
             "mean_qty": 4.0,
             "rate": 1.0
@@ -5846,24 +5854,29 @@
             "rate": 1.0
           },
           {
-            "name": "Ragavan, Nimble Pilferer",
-            "mean_qty": 3.6,
-            "rate": 1.0
+            "name": "Ajani, Nacatl Pariah",
+            "mean_qty": 3.9,
+            "rate": 0.964
           },
           {
-            "name": "Goblin Bombardment",
-            "mean_qty": 3.0,
+            "name": "Ragavan, Nimble Pilferer",
+            "mean_qty": 3.5,
             "rate": 1.0
           },
           {
             "name": "Ephemerate",
             "mean_qty": 2.9,
-            "rate": 0.963
+            "rate": 0.964
+          },
+          {
+            "name": "Goblin Bombardment",
+            "mean_qty": 2.9,
+            "rate": 0.964
           },
           {
             "name": "Voice of Victory",
-            "mean_qty": 2.9,
-            "rate": 0.926
+            "mean_qty": 2.8,
+            "rate": 0.893
           },
           {
             "name": "Hallowed Fountain",
@@ -5882,18 +5895,18 @@
           },
           {
             "name": "Thraben Charm",
-            "mean_qty": 2.0,
-            "rate": 0.963
+            "mean_qty": 1.9,
+            "rate": 0.964
           },
           {
             "name": "Starfield Shepherd",
-            "mean_qty": 1.7,
-            "rate": 0.963
+            "mean_qty": 1.8,
+            "rate": 0.964
           },
           {
             "name": "Dalkovan Encampment",
-            "mean_qty": 1.6,
-            "rate": 0.963
+            "mean_qty": 1.5,
+            "rate": 0.929
           },
           {
             "name": "Scalding Tarn",
@@ -5903,7 +5916,7 @@
           {
             "name": "Windswept Heath",
             "mean_qty": 1.1,
-            "rate": 0.963
+            "rate": 0.929
           },
           {
             "name": "Elegant Parlor",
@@ -5923,27 +5936,37 @@
           {
             "name": "Mountain",
             "mean_qty": 0.9,
-            "rate": 0.852
+            "rate": 0.857
           }
         ],
         "flex": [
           {
             "name": "Galvanic Discharge",
-            "mean_qty": 1.1,
-            "rate": 0.519
+            "mean_qty": 1.2,
+            "rate": 0.536
           },
           {
             "name": "Phelia, Exuberant Shepherd",
-            "mean_qty": 0.5,
-            "rate": 0.37
+            "mean_qty": 0.6,
+            "rate": 0.393
           },
           {
             "name": "Arena of Glory",
             "mean_qty": 0.4,
-            "rate": 0.407
+            "rate": 0.429
+          },
+          {
+            "name": "Fable of the Mirror-Breaker",
+            "mean_qty": 0.2,
+            "rate": 0.107
+          },
+          {
+            "name": "Prismatic Ending",
+            "mean_qty": 0.2,
+            "rate": 0.143
           }
         ],
-        "recent_change": 5,
+        "recent_change": 6,
         "recent_change_reason": null
       }
     },
@@ -5960,378 +5983,12 @@
         "recent_change_reason": "nobase"
       }
     },
-    "living-end/sultai": {
-      "identity_id": "living-end/sultai",
-      "display_name": "Sultai Living End",
+    "living-end/four-color-non-black": {
+      "identity_id": "living-end/four-color-non-black",
+      "display_name": "4-Color Living End (Non-Black)",
       "base_status": "available",
       "average_deck": {
-        "sample_size": 8,
-        "medoid": {
-          "player": "niuwaid001",
-          "event_id": "12851118",
-          "event_name": "Modern Challenge 64",
-          "final_rank": 30,
-          "swiss_score": 12,
-          "player_count": 90,
-          "starttime": "2026-08-10 01:00:00.0",
-          "main_deck": [
-            {
-              "name": "Breeding Pool",
-              "qty": 1
-            },
-            {
-              "name": "Colossal Skyturtle",
-              "qty": 1
-            },
-            {
-              "name": "Curator of Mysteries",
-              "qty": 1
-            },
-            {
-              "name": "Disciple of Freyalise",
-              "qty": 1
-            },
-            {
-              "name": "Endurance",
-              "qty": 4
-            },
-            {
-              "name": "Flare of Denial",
-              "qty": 1
-            },
-            {
-              "name": "Flooded Grove",
-              "qty": 1
-            },
-            {
-              "name": "Force of Negation",
-              "qty": 4
-            },
-            {
-              "name": "Forest",
-              "qty": 1
-            },
-            {
-              "name": "Formidable Speaker",
-              "qty": 2
-            },
-            {
-              "name": "Generous Ent",
-              "qty": 4
-            },
-            {
-              "name": "Halo Forager",
-              "qty": 1
-            },
-            {
-              "name": "Hedge Maze",
-              "qty": 1
-            },
-            {
-              "name": "Island",
-              "qty": 1
-            },
-            {
-              "name": "Living End",
-              "qty": 3
-            },
-            {
-              "name": "Mistrise Village",
-              "qty": 1
-            },
-            {
-              "name": "Misty Rainforest",
-              "qty": 4
-            },
-            {
-              "name": "Overgrown Tomb",
-              "qty": 1
-            },
-            {
-              "name": "Overlord of the Balemurk",
-              "qty": 4
-            },
-            {
-              "name": "Shardless Agent",
-              "qty": 4
-            },
-            {
-              "name": "Sink into Stupor",
-              "qty": 1
-            },
-            {
-              "name": "Street Wraith",
-              "qty": 2
-            },
-            {
-              "name": "Subtlety",
-              "qty": 4
-            },
-            {
-              "name": "Superior Spider-Man",
-              "qty": 1
-            },
-            {
-              "name": "Swamp",
-              "qty": 1
-            },
-            {
-              "name": "Temple Garden",
-              "qty": 1
-            },
-            {
-              "name": "Troll of Khazad-dûm",
-              "qty": 2
-            },
-            {
-              "name": "Undercity Sewers",
-              "qty": 1
-            },
-            {
-              "name": "Underground Mortuary",
-              "qty": 1
-            },
-            {
-              "name": "Watery Grave",
-              "qty": 1
-            },
-            {
-              "name": "Wistfulness",
-              "qty": 4
-            }
-          ],
-          "side_deck": [
-            {
-              "name": "Clarion Conqueror",
-              "qty": 2
-            },
-            {
-              "name": "Culling Ritual",
-              "qty": 2
-            },
-            {
-              "name": "Dismember",
-              "qty": 1
-            },
-            {
-              "name": "Ethersworn Canonist",
-              "qty": 1
-            },
-            {
-              "name": "Force of Vigor",
-              "qty": 1
-            },
-            {
-              "name": "Foundation Breaker",
-              "qty": 1
-            },
-            {
-              "name": "Harvester of Misery",
-              "qty": 1
-            },
-            {
-              "name": "Inevitable Betrayal",
-              "qty": 2
-            },
-            {
-              "name": "Murderous Rider",
-              "qty": 1
-            },
-            {
-              "name": "Mystical Dispute",
-              "qty": 3
-            }
-          ]
-        },
-        "core": [
-          {
-            "name": "Endurance",
-            "mean_qty": 4.0,
-            "rate": 1.0
-          },
-          {
-            "name": "Force of Negation",
-            "mean_qty": 4.0,
-            "rate": 1.0
-          },
-          {
-            "name": "Generous Ent",
-            "mean_qty": 4.0,
-            "rate": 1.0
-          },
-          {
-            "name": "Overlord of the Balemurk",
-            "mean_qty": 4.0,
-            "rate": 1.0
-          },
-          {
-            "name": "Shardless Agent",
-            "mean_qty": 4.0,
-            "rate": 1.0
-          },
-          {
-            "name": "Subtlety",
-            "mean_qty": 4.0,
-            "rate": 1.0
-          },
-          {
-            "name": "Wistfulness",
-            "mean_qty": 4.0,
-            "rate": 1.0
-          },
-          {
-            "name": "Misty Rainforest",
-            "mean_qty": 3.8,
-            "rate": 1.0
-          },
-          {
-            "name": "Living End",
-            "mean_qty": 3.0,
-            "rate": 1.0
-          },
-          {
-            "name": "Street Wraith",
-            "mean_qty": 2.0,
-            "rate": 0.875
-          },
-          {
-            "name": "Formidable Speaker",
-            "mean_qty": 1.9,
-            "rate": 1.0
-          },
-          {
-            "name": "Troll of Khazad-dûm",
-            "mean_qty": 1.9,
-            "rate": 0.875
-          },
-          {
-            "name": "Sink into Stupor",
-            "mean_qty": 1.2,
-            "rate": 1.0
-          },
-          {
-            "name": "Underground Mortuary",
-            "mean_qty": 1.1,
-            "rate": 1.0
-          },
-          {
-            "name": "Breeding Pool",
-            "mean_qty": 1.0,
-            "rate": 1.0
-          },
-          {
-            "name": "Forest",
-            "mean_qty": 1.0,
-            "rate": 1.0
-          },
-          {
-            "name": "Island",
-            "mean_qty": 1.0,
-            "rate": 1.0
-          },
-          {
-            "name": "Overgrown Tomb",
-            "mean_qty": 1.0,
-            "rate": 1.0
-          },
-          {
-            "name": "Undercity Sewers",
-            "mean_qty": 1.0,
-            "rate": 1.0
-          },
-          {
-            "name": "Watery Grave",
-            "mean_qty": 1.0,
-            "rate": 1.0
-          },
-          {
-            "name": "Colossal Skyturtle",
-            "mean_qty": 0.9,
-            "rate": 0.875
-          },
-          {
-            "name": "Disciple of Freyalise",
-            "mean_qty": 0.9,
-            "rate": 0.875
-          },
-          {
-            "name": "Flooded Grove",
-            "mean_qty": 0.9,
-            "rate": 0.875
-          },
-          {
-            "name": "Halo Forager",
-            "mean_qty": 0.9,
-            "rate": 0.875
-          },
-          {
-            "name": "Hedge Maze",
-            "mean_qty": 0.9,
-            "rate": 0.875
-          },
-          {
-            "name": "Superior Spider-Man",
-            "mean_qty": 0.9,
-            "rate": 0.875
-          }
-        ],
-        "flex": [
-          {
-            "name": "Curator of Mysteries",
-            "mean_qty": 0.8,
-            "rate": 0.625
-          },
-          {
-            "name": "Flare of Denial",
-            "mean_qty": 0.8,
-            "rate": 0.75
-          },
-          {
-            "name": "Mistrise Village",
-            "mean_qty": 0.8,
-            "rate": 0.75
-          },
-          {
-            "name": "Temple Garden",
-            "mean_qty": 0.8,
-            "rate": 0.75
-          },
-          {
-            "name": "Polluted Delta",
-            "mean_qty": 0.6,
-            "rate": 0.25
-          },
-          {
-            "name": "Swamp",
-            "mean_qty": 0.6,
-            "rate": 0.625
-          },
-          {
-            "name": "Deceit",
-            "mean_qty": 0.5,
-            "rate": 0.125
-          },
-          {
-            "name": "Godless Shrine",
-            "mean_qty": 0.2,
-            "rate": 0.25
-          },
-          {
-            "name": "Waker of Waves",
-            "mean_qty": 0.2,
-            "rate": 0.25
-          }
-        ],
-        "recent_change": null,
-        "recent_change_reason": "recent"
-      }
-    },
-    "living-end/temur": {
-      "identity_id": "living-end/temur",
-      "display_name": "Temur Living End",
-      "base_status": "available",
-      "average_deck": {
-        "sample_size": 46,
+        "sample_size": 39,
         "medoid": {
           "player": "Sorathrix",
           "event_id": "12852770",
@@ -6526,23 +6183,28 @@
           },
           {
             "name": "Oliphaunt",
-            "mean_qty": 3.0,
+            "mean_qty": 2.9,
             "rate": 1.0
           },
           {
+            "name": "Striped Riverwinder",
+            "mean_qty": 2.8,
+            "rate": 0.923
+          },
+          {
             "name": "Waker of Waves",
-            "mean_qty": 1.8,
-            "rate": 0.87
+            "mean_qty": 1.9,
+            "rate": 0.949
           },
           {
             "name": "Breeding Pool",
-            "mean_qty": 1.1,
+            "mean_qty": 1.0,
             "rate": 1.0
           },
           {
             "name": "Colossal Skyturtle",
             "mean_qty": 1.0,
-            "rate": 0.935
+            "rate": 1.0
           },
           {
             "name": "Commercial District",
@@ -6567,7 +6229,7 @@
           {
             "name": "Sink into Stupor",
             "mean_qty": 1.0,
-            "rate": 0.978
+            "rate": 0.974
           },
           {
             "name": "Steam Vents",
@@ -6580,45 +6242,61 @@
             "rate": 1.0
           },
           {
+            "name": "Temple Garden",
+            "mean_qty": 1.0,
+            "rate": 1.0
+          },
+          {
             "name": "Thundering Falls",
             "mean_qty": 1.0,
             "rate": 1.0
           },
           {
-            "name": "Valakut Awakening",
+            "name": "Sacred Foundry",
             "mean_qty": 0.9,
-            "rate": 0.87
+            "rate": 0.872
           },
           {
-            "name": "Temple Garden",
-            "mean_qty": 0.8,
-            "rate": 0.848
+            "name": "Valakut Awakening",
+            "mean_qty": 0.9,
+            "rate": 0.949
           }
         ],
         "flex": [
           {
-            "name": "Striped Riverwinder",
-            "mean_qty": 2.4,
-            "rate": 0.783
-          },
-          {
-            "name": "Sacred Foundry",
-            "mean_qty": 0.7,
-            "rate": 0.739
-          },
-          {
             "name": "Curator of Mysteries",
-            "mean_qty": 0.6,
-            "rate": 0.152
-          },
-          {
-            "name": "Brazen Borrower",
-            "mean_qty": 0.2,
-            "rate": 0.065
+            "mean_qty": 0.3,
+            "rate": 0.077
           }
         ],
         "recent_change": 2,
         "recent_change_reason": null
+      }
+    },
+    "living-end/sultai": {
+      "identity_id": "living-end/sultai",
+      "display_name": "Sultai Living End",
+      "base_status": "unavailable",
+      "average_deck": {
+        "sample_size": 0,
+        "medoid": null,
+        "core": [],
+        "flex": [],
+        "recent_change": null,
+        "recent_change_reason": "nobase"
+      }
+    },
+    "living-end/temur": {
+      "identity_id": "living-end/temur",
+      "display_name": "Temur Living End",
+      "base_status": "unavailable",
+      "average_deck": {
+        "sample_size": 0,
+        "medoid": null,
+        "core": [],
+        "flex": [],
+        "recent_change": null,
+        "recent_change_reason": "nobase"
       }
     },
     "mono-black-eldrazi": {
@@ -7947,391 +7625,17 @@
         "recent_change_reason": null
       }
     },
-    "sam-combo": {
-      "identity_id": "sam-combo",
-      "display_name": "Sam Combo",
-      "base_status": "available",
+    "sam-combo/abzan": {
+      "identity_id": "sam-combo/abzan",
+      "display_name": "Abzan Sam Combo",
+      "base_status": "unavailable",
       "average_deck": {
-        "sample_size": 8,
-        "medoid": {
-          "player": "Sam_Lewin",
-          "event_id": "12851707",
-          "event_name": "Modern Challenge 32",
-          "final_rank": 25,
-          "swiss_score": 12,
-          "player_count": 69,
-          "starttime": "2026-08-19 00:00:00.0",
-          "main_deck": [
-            {
-              "name": "Abhorrent Oculus",
-              "qty": 1
-            },
-            {
-              "name": "Badgermole Cub",
-              "qty": 3
-            },
-            {
-              "name": "Birds of Paradise",
-              "qty": 1
-            },
-            {
-              "name": "Birthing Ritual",
-              "qty": 4
-            },
-            {
-              "name": "Boseiju, Who Endures",
-              "qty": 2
-            },
-            {
-              "name": "Breeding Pool",
-              "qty": 1
-            },
-            {
-              "name": "Carrion Feeder",
-              "qty": 1
-            },
-            {
-              "name": "Cauldron Familiar",
-              "qty": 4
-            },
-            {
-              "name": "Chord of Calling",
-              "qty": 4
-            },
-            {
-              "name": "City of Brass",
-              "qty": 1
-            },
-            {
-              "name": "Dewdrop Cure",
-              "qty": 1
-            },
-            {
-              "name": "Dryad Arbor",
-              "qty": 1
-            },
-            {
-              "name": "Endurance",
-              "qty": 1
-            },
-            {
-              "name": "Fatal Push",
-              "qty": 1
-            },
-            {
-              "name": "Forest",
-              "qty": 1
-            },
-            {
-              "name": "Gilded Goose",
-              "qty": 4
-            },
-            {
-              "name": "Godless Shrine",
-              "qty": 1
-            },
-            {
-              "name": "Haywire Mite",
-              "qty": 1
-            },
-            {
-              "name": "Lush Portico",
-              "qty": 1
-            },
-            {
-              "name": "Nurturing Peatland",
-              "qty": 1
-            },
-            {
-              "name": "Overgrown Tomb",
-              "qty": 1
-            },
-            {
-              "name": "Samwise Gamgee",
-              "qty": 4
-            },
-            {
-              "name": "Skyclave Apparition",
-              "qty": 1
-            },
-            {
-              "name": "Sylvan Safekeeper",
-              "qty": 1
-            },
-            {
-              "name": "Temple Garden",
-              "qty": 1
-            },
-            {
-              "name": "Underground Mortuary",
-              "qty": 1
-            },
-            {
-              "name": "Verdant Catacombs",
-              "qty": 4
-            },
-            {
-              "name": "Viscera Seer",
-              "qty": 2
-            },
-            {
-              "name": "Voice of Victory",
-              "qty": 1
-            },
-            {
-              "name": "Windswept Heath",
-              "qty": 4
-            },
-            {
-              "name": "Wooded Foothills",
-              "qty": 1
-            },
-            {
-              "name": "Yawgmoth, Thran Physician",
-              "qty": 1
-            },
-            {
-              "name": "Young Wolf",
-              "qty": 3
-            }
-          ],
-          "side_deck": [
-            {
-              "name": "Crystal Barricade",
-              "qty": 1
-            },
-            {
-              "name": "Drannith Magistrate",
-              "qty": 1
-            },
-            {
-              "name": "Endurance",
-              "qty": 1
-            },
-            {
-              "name": "Fatal Push",
-              "qty": 1
-            },
-            {
-              "name": "Force of Vigor",
-              "qty": 2
-            },
-            {
-              "name": "High Noon",
-              "qty": 2
-            },
-            {
-              "name": "Lavinia, Azorius Renegade",
-              "qty": 1
-            },
-            {
-              "name": "Loran of the Third Path",
-              "qty": 1
-            },
-            {
-              "name": "Mistcaller",
-              "qty": 1
-            },
-            {
-              "name": "Suncleanser",
-              "qty": 1
-            },
-            {
-              "name": "Thoughtseize",
-              "qty": 2
-            },
-            {
-              "name": "Volatile Stormdrake",
-              "qty": 1
-            }
-          ]
-        },
-        "core": [
-          {
-            "name": "Birthing Ritual",
-            "mean_qty": 4.0,
-            "rate": 1.0
-          },
-          {
-            "name": "Cauldron Familiar",
-            "mean_qty": 4.0,
-            "rate": 1.0
-          },
-          {
-            "name": "Chord of Calling",
-            "mean_qty": 4.0,
-            "rate": 1.0
-          },
-          {
-            "name": "Samwise Gamgee",
-            "mean_qty": 4.0,
-            "rate": 1.0
-          },
-          {
-            "name": "Verdant Catacombs",
-            "mean_qty": 4.0,
-            "rate": 1.0
-          },
-          {
-            "name": "Windswept Heath",
-            "mean_qty": 4.0,
-            "rate": 1.0
-          },
-          {
-            "name": "Gilded Goose",
-            "mean_qty": 3.9,
-            "rate": 1.0
-          },
-          {
-            "name": "Badgermole Cub",
-            "mean_qty": 2.9,
-            "rate": 1.0
-          },
-          {
-            "name": "Young Wolf",
-            "mean_qty": 2.9,
-            "rate": 1.0
-          },
-          {
-            "name": "Viscera Seer",
-            "mean_qty": 2.2,
-            "rate": 1.0
-          },
-          {
-            "name": "Boseiju, Who Endures",
-            "mean_qty": 2.0,
-            "rate": 1.0
-          },
-          {
-            "name": "Birds of Paradise",
-            "mean_qty": 1.1,
-            "rate": 1.0
-          },
-          {
-            "name": "Forest",
-            "mean_qty": 1.1,
-            "rate": 1.0
-          },
-          {
-            "name": "Overgrown Tomb",
-            "mean_qty": 1.1,
-            "rate": 1.0
-          },
-          {
-            "name": "Carrion Feeder",
-            "mean_qty": 1.0,
-            "rate": 1.0
-          },
-          {
-            "name": "Dewdrop Cure",
-            "mean_qty": 1.0,
-            "rate": 1.0
-          },
-          {
-            "name": "Dryad Arbor",
-            "mean_qty": 1.0,
-            "rate": 1.0
-          },
-          {
-            "name": "Endurance",
-            "mean_qty": 1.0,
-            "rate": 1.0
-          },
-          {
-            "name": "Godless Shrine",
-            "mean_qty": 1.0,
-            "rate": 1.0
-          },
-          {
-            "name": "Haywire Mite",
-            "mean_qty": 1.0,
-            "rate": 1.0
-          },
-          {
-            "name": "Nurturing Peatland",
-            "mean_qty": 1.0,
-            "rate": 1.0
-          },
-          {
-            "name": "Sylvan Safekeeper",
-            "mean_qty": 1.0,
-            "rate": 1.0
-          },
-          {
-            "name": "Temple Garden",
-            "mean_qty": 1.0,
-            "rate": 1.0
-          },
-          {
-            "name": "Underground Mortuary",
-            "mean_qty": 1.0,
-            "rate": 1.0
-          },
-          {
-            "name": "Voice of Victory",
-            "mean_qty": 1.0,
-            "rate": 0.875
-          },
-          {
-            "name": "Wooded Foothills",
-            "mean_qty": 1.0,
-            "rate": 1.0
-          },
-          {
-            "name": "Yawgmoth, Thran Physician",
-            "mean_qty": 1.0,
-            "rate": 1.0
-          },
-          {
-            "name": "Abhorrent Oculus",
-            "mean_qty": 0.9,
-            "rate": 0.875
-          },
-          {
-            "name": "Breeding Pool",
-            "mean_qty": 0.9,
-            "rate": 0.875
-          },
-          {
-            "name": "City of Brass",
-            "mean_qty": 0.9,
-            "rate": 0.875
-          },
-          {
-            "name": "Lush Portico",
-            "mean_qty": 0.9,
-            "rate": 0.875
-          }
-        ],
-        "flex": [
-          {
-            "name": "Fatal Push",
-            "mean_qty": 0.5,
-            "rate": 0.5
-          },
-          {
-            "name": "Skyclave Apparition",
-            "mean_qty": 0.5,
-            "rate": 0.5
-          },
-          {
-            "name": "Witherbloom Charm",
-            "mean_qty": 0.5,
-            "rate": 0.375
-          },
-          {
-            "name": "Malevolent Rumble",
-            "mean_qty": 0.4,
-            "rate": 0.125
-          },
-          {
-            "name": "Haliya, Guided by Light",
-            "mean_qty": 0.2,
-            "rate": 0.25
-          }
-        ],
-        "recent_change": 9,
-        "recent_change_reason": null
+        "sample_size": 0,
+        "medoid": null,
+        "core": [],
+        "flex": [],
+        "recent_change": null,
+        "recent_change_reason": "nobase"
       }
     },
     "selesnya-energy": {

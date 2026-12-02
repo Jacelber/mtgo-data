@@ -1,10 +1,10 @@
 {
   "schema_version": "1.1.0",
-  "construction_digest": "97d738291458d1a38c0b99440a1fd4a8abada1678b8f8a2ef04013df66cbe69c",
+  "construction_digest": "96c0977ebcc3845e8db402545ec489203546b55ccfc9532c07f40da3acebf686",
   "document_type": "top8_week",
   "source": "mtgo",
   "format": "pauper",
-  "classifier_digest": "8aeaedf5cb6117b100be467ea6dddf5792a626011a9112bd18d5d691ac8e58b6",
+  "classifier_digest": "05969c43916f1e8597914c0463b15846892b71d0bc97c2a39398ca0942124e1c",
   "week": {
     "start": "2026-09-07",
     "end": "2026-09-13"
@@ -24,7 +24,7 @@
             "identity_id": "four-color-affinity",
             "parent_id": "four-color-affinity",
             "subtype_id": null,
-            "display_name": "Four-Color Affinity",
+            "display_name": "4-Color Affinity",
             "detail_id": "four-color-affinity"
           },
           "exact_deck": {
@@ -1464,11 +1464,11 @@
           "rank": 2,
           "deck_status": "available",
           "identity": {
-            "identity_id": "elves",
+            "identity_id": "elves/mono-green",
             "parent_id": "elves",
-            "subtype_id": null,
-            "display_name": "Elves",
-            "detail_id": "elves"
+            "subtype_id": "mono-green",
+            "display_name": "Mono-Green Elves",
+            "detail_id": "elves/mono-green"
           },
           "exact_deck": {
             "player": "Shiib",
@@ -1560,7 +1560,7 @@
                 "qty": 3
               }
             ],
-            "deviation": 8,
+            "deviation": 7,
             "deviation_diff": {
               "fewer": [
                 {
@@ -1569,14 +1569,9 @@
                   "typical_qty": 3.6
                 },
                 {
-                  "name": "Birchlore Rangers",
-                  "deck_qty": 0,
-                  "typical_qty": 0.4
-                },
-                {
-                  "name": "Jaspera Sentinel",
-                  "deck_qty": 0,
-                  "typical_qty": 0.4
+                  "name": "Forest",
+                  "deck_qty": 11,
+                  "typical_qty": 11.5
                 },
                 {
                   "name": "Wellwisher",
@@ -1584,9 +1579,14 @@
                   "typical_qty": 0.4
                 },
                 {
-                  "name": "Forest",
-                  "deck_qty": 11,
-                  "typical_qty": 11.4
+                  "name": "Llanowar Elves",
+                  "deck_qty": 3,
+                  "typical_qty": 3.3
+                },
+                {
+                  "name": "Birchlore Rangers",
+                  "deck_qty": 0,
+                  "typical_qty": 0.3
                 },
                 {
                   "name": "Elvish Vanguard",
@@ -1594,41 +1594,31 @@
                   "typical_qty": 0.3
                 },
                 {
-                  "name": "Vines of Vastwood",
+                  "name": "Jaspera Sentinel",
                   "deck_qty": 0,
                   "typical_qty": 0.3
                 },
                 {
-                  "name": "Llanowar Elves",
-                  "deck_qty": 3,
-                  "typical_qty": 3.2
+                  "name": "Vines of Vastwood",
+                  "deck_qty": 0,
+                  "typical_qty": 0.3
                 }
               ],
               "more": [
                 {
-                  "name": "Fyndhorn Elves",
-                  "deck_qty": 3,
-                  "typical_qty": 2.1
-                },
-                {
                   "name": "Land Grant",
                   "deck_qty": 2,
-                  "typical_qty": 1.2
+                  "typical_qty": 1.1
                 },
                 {
-                  "name": "Masked Vandal",
-                  "deck_qty": 4,
-                  "typical_qty": 3.6
+                  "name": "Fyndhorn Elves",
+                  "deck_qty": 3,
+                  "typical_qty": 2.2
                 },
                 {
                   "name": "Elvish Mystic",
                   "deck_qty": 3,
-                  "typical_qty": 2.6
-                },
-                {
-                  "name": "Avenging Hunter",
-                  "deck_qty": 4,
-                  "typical_qty": 3.7
+                  "typical_qty": 2.7
                 },
                 {
                   "name": "Generous Ent",
@@ -1641,19 +1631,29 @@
                   "typical_qty": 3.7
                 },
                 {
-                  "name": "Nyxborn Hydra",
+                  "name": "Masked Vandal",
                   "deck_qty": 4,
-                  "typical_qty": 3.9
+                  "typical_qty": 3.7
+                },
+                {
+                  "name": "Avenging Hunter",
+                  "deck_qty": 4,
+                  "typical_qty": 3.8
+                },
+                {
+                  "name": "Gingerbread Cabin",
+                  "deck_qty": 1,
+                  "typical_qty": 0.9
                 }
               ]
             }
           },
           "comparison": {
-            "identity_id": "elves",
+            "identity_id": "elves/mono-green",
             "base_period": "4w",
             "base_period_end": "2026-09-13",
             "base_status": "available",
-            "average_deck_ref": "2026-W37-bases.json#identity/elves"
+            "average_deck_ref": "2026-W37-bases.json#identity/elves/mono-green"
           }
         },
         {
@@ -6813,11 +6813,11 @@
           "rank": 6,
           "deck_status": "available",
           "identity": {
-            "identity_id": "elves",
+            "identity_id": "elves/mono-green",
             "parent_id": "elves",
-            "subtype_id": null,
-            "display_name": "Elves",
-            "detail_id": "elves"
+            "subtype_id": "mono-green",
+            "display_name": "Mono-Green Elves",
+            "detail_id": "elves/mono-green"
           },
           "exact_deck": {
             "player": "QueMario",
@@ -6901,33 +6901,23 @@
                 "qty": 4
               }
             ],
-            "deviation": 14,
+            "deviation": 13,
             "deviation_diff": {
               "fewer": [
                 {
-                  "name": "Land Grant",
-                  "deck_qty": 0,
-                  "typical_qty": 1.2
-                },
-                {
                   "name": "Fyndhorn Elves",
                   "deck_qty": 1,
-                  "typical_qty": 2.1
+                  "typical_qty": 2.2
                 },
                 {
                   "name": "Sagu Wildling",
                   "deck_qty": 1,
-                  "typical_qty": 2.0
+                  "typical_qty": 2.1
                 },
                 {
-                  "name": "Birchlore Rangers",
+                  "name": "Land Grant",
                   "deck_qty": 0,
-                  "typical_qty": 0.4
-                },
-                {
-                  "name": "Jaspera Sentinel",
-                  "deck_qty": 0,
-                  "typical_qty": 0.4
+                  "typical_qty": 1.1
                 },
                 {
                   "name": "Wellwisher",
@@ -6935,7 +6925,17 @@
                   "typical_qty": 0.4
                 },
                 {
+                  "name": "Birchlore Rangers",
+                  "deck_qty": 0,
+                  "typical_qty": 0.3
+                },
+                {
                   "name": "Elvish Vanguard",
+                  "deck_qty": 0,
+                  "typical_qty": 0.3
+                },
+                {
+                  "name": "Jaspera Sentinel",
                   "deck_qty": 0,
                   "typical_qty": 0.3
                 },
@@ -6949,32 +6949,22 @@
                 {
                   "name": "Forest",
                   "deck_qty": 13,
-                  "typical_qty": 11.4
+                  "typical_qty": 11.5
                 },
                 {
                   "name": "Elvish Mystic",
                   "deck_qty": 4,
-                  "typical_qty": 2.6
+                  "typical_qty": 2.7
                 },
                 {
                   "name": "Llanowar Elves",
                   "deck_qty": 4,
-                  "typical_qty": 3.2
-                },
-                {
-                  "name": "Masked Vandal",
-                  "deck_qty": 4,
-                  "typical_qty": 3.6
+                  "typical_qty": 3.3
                 },
                 {
                   "name": "Timberwatch Elf",
                   "deck_qty": 4,
                   "typical_qty": 3.6
-                },
-                {
-                  "name": "Avenging Hunter",
-                  "deck_qty": 4,
-                  "typical_qty": 3.7
                 },
                 {
                   "name": "Generous Ent",
@@ -6985,16 +6975,26 @@
                   "name": "Lead the Stampede",
                   "deck_qty": 4,
                   "typical_qty": 3.7
+                },
+                {
+                  "name": "Masked Vandal",
+                  "deck_qty": 4,
+                  "typical_qty": 3.7
+                },
+                {
+                  "name": "Avenging Hunter",
+                  "deck_qty": 4,
+                  "typical_qty": 3.8
                 }
               ]
             }
           },
           "comparison": {
-            "identity_id": "elves",
+            "identity_id": "elves/mono-green",
             "base_period": "4w",
             "base_period_end": "2026-09-13",
             "base_status": "available",
-            "average_deck_ref": "2026-W37-bases.json#identity/elves"
+            "average_deck_ref": "2026-W37-bases.json#identity/elves/mono-green"
           }
         },
         {
@@ -7323,7 +7323,7 @@
             "identity_id": "four-color-affinity",
             "parent_id": "four-color-affinity",
             "subtype_id": null,
-            "display_name": "Four-Color Affinity",
+            "display_name": "4-Color Affinity",
             "detail_id": "four-color-affinity"
           },
           "exact_deck": {
@@ -7732,11 +7732,11 @@
           "rank": 4,
           "deck_status": "available",
           "identity": {
-            "identity_id": "elves",
+            "identity_id": "elves/mono-green",
             "parent_id": "elves",
-            "subtype_id": null,
-            "display_name": "Elves",
-            "detail_id": "elves"
+            "subtype_id": "mono-green",
+            "display_name": "Mono-Green Elves",
+            "detail_id": "elves/mono-green"
           },
           "exact_deck": {
             "player": "QueMario",
@@ -7820,33 +7820,23 @@
                 "qty": 4
               }
             ],
-            "deviation": 14,
+            "deviation": 13,
             "deviation_diff": {
               "fewer": [
                 {
-                  "name": "Land Grant",
-                  "deck_qty": 0,
-                  "typical_qty": 1.2
-                },
-                {
                   "name": "Fyndhorn Elves",
                   "deck_qty": 1,
-                  "typical_qty": 2.1
+                  "typical_qty": 2.2
                 },
                 {
                   "name": "Sagu Wildling",
                   "deck_qty": 1,
-                  "typical_qty": 2.0
+                  "typical_qty": 2.1
                 },
                 {
-                  "name": "Birchlore Rangers",
+                  "name": "Land Grant",
                   "deck_qty": 0,
-                  "typical_qty": 0.4
-                },
-                {
-                  "name": "Jaspera Sentinel",
-                  "deck_qty": 0,
-                  "typical_qty": 0.4
+                  "typical_qty": 1.1
                 },
                 {
                   "name": "Wellwisher",
@@ -7854,7 +7844,17 @@
                   "typical_qty": 0.4
                 },
                 {
+                  "name": "Birchlore Rangers",
+                  "deck_qty": 0,
+                  "typical_qty": 0.3
+                },
+                {
                   "name": "Elvish Vanguard",
+                  "deck_qty": 0,
+                  "typical_qty": 0.3
+                },
+                {
+                  "name": "Jaspera Sentinel",
                   "deck_qty": 0,
                   "typical_qty": 0.3
                 },
@@ -7868,32 +7868,22 @@
                 {
                   "name": "Forest",
                   "deck_qty": 13,
-                  "typical_qty": 11.4
+                  "typical_qty": 11.5
                 },
                 {
                   "name": "Elvish Mystic",
                   "deck_qty": 4,
-                  "typical_qty": 2.6
+                  "typical_qty": 2.7
                 },
                 {
                   "name": "Llanowar Elves",
                   "deck_qty": 4,
-                  "typical_qty": 3.2
-                },
-                {
-                  "name": "Masked Vandal",
-                  "deck_qty": 4,
-                  "typical_qty": 3.6
+                  "typical_qty": 3.3
                 },
                 {
                   "name": "Timberwatch Elf",
                   "deck_qty": 4,
                   "typical_qty": 3.6
-                },
-                {
-                  "name": "Avenging Hunter",
-                  "deck_qty": 4,
-                  "typical_qty": 3.7
                 },
                 {
                   "name": "Generous Ent",
@@ -7904,16 +7894,26 @@
                   "name": "Lead the Stampede",
                   "deck_qty": 4,
                   "typical_qty": 3.7
+                },
+                {
+                  "name": "Masked Vandal",
+                  "deck_qty": 4,
+                  "typical_qty": 3.7
+                },
+                {
+                  "name": "Avenging Hunter",
+                  "deck_qty": 4,
+                  "typical_qty": 3.8
                 }
               ]
             }
           },
           "comparison": {
-            "identity_id": "elves",
+            "identity_id": "elves/mono-green",
             "base_period": "4w",
             "base_period_end": "2026-09-13",
             "base_status": "available",
-            "average_deck_ref": "2026-W37-bases.json#identity/elves"
+            "average_deck_ref": "2026-W37-bases.json#identity/elves/mono-green"
           }
         },
         {

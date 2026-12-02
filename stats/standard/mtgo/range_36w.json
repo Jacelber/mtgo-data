@@ -2,8 +2,8 @@
   "schema_version": "1.1.0",
   "format": "standard",
   "source": "mtgo",
-  "classifier_digest": "f01046b7fcdbc1e175cf9ae66b717a81399e60cb334562965c743c52a51a9cf9",
-  "construction_digest": "97d738291458d1a38c0b99440a1fd4a8abada1678b8f8a2ef04013df66cbe69c",
+  "classifier_digest": "969a49f21b14961526af64cd007d706df356a612241151aa113508a1a160b463",
+  "construction_digest": "96c0977ebcc3845e8db402545ec489203546b55ccfc9532c07f40da3acebf686",
   "period": {
     "type": "36w",
     "start": "2026-03-23",
@@ -113,14 +113,14 @@
     {
       "id": "selesnya-offense",
       "name": "Selesnya Offense",
-      "count": 531,
-      "high_score_count": 245,
-      "high_score_share": 0.0532,
+      "count": 520,
+      "high_score_count": 239,
+      "high_score_share": 0.0519,
       "top8_count": 132,
       "top8_share": 0.0602,
-      "conversion": 0.5388,
-      "avg_points_per_round": 1.64,
-      "avg_deviation": 34
+      "conversion": 0.5523,
+      "avg_points_per_round": 1.63,
+      "avg_deviation": 33
     },
     {
       "id": "4-color-tablet",
@@ -313,7 +313,7 @@
       "subtypes": [
         {
           "id": "traditional",
-          "name": "Azorius",
+          "name": "Azorius Control",
           "parent_id": "azorius-control",
           "display_name": "Azorius Control",
           "count": 150,
@@ -328,7 +328,7 @@
         },
         {
           "id": "prepare",
-          "name": "Azorius Prepare",
+          "name": "Azorius Prepare Control",
           "parent_id": "azorius-control",
           "display_name": "Azorius Prepare Control",
           "count": 6,
@@ -437,7 +437,7 @@
       "subtypes": [
         {
           "id": "izzet",
-          "name": "Izzet",
+          "name": "Izzet Dwarves",
           "parent_id": "dwarves",
           "display_name": "Izzet Dwarves",
           "count": 1,
@@ -452,7 +452,7 @@
         },
         {
           "id": "boros",
-          "name": "Boros",
+          "name": "Boros Dwarves",
           "parent_id": "dwarves",
           "display_name": "Boros Dwarves",
           "count": 105,
@@ -467,7 +467,7 @@
         },
         {
           "id": "mono-red",
-          "name": "Mono-Red",
+          "name": "Mono-Red Dwarves",
           "parent_id": "dwarves",
           "display_name": "Mono-Red Dwarves",
           "count": 1,
@@ -520,18 +520,6 @@
       "avg_deviation": null
     },
     {
-      "id": "mono-red-aggro",
-      "name": "Mono-Red Aggro",
-      "count": 79,
-      "high_score_count": 34,
-      "high_score_share": 0.0074,
-      "top8_count": 13,
-      "top8_share": 0.0059,
-      "conversion": 0.3824,
-      "avg_points_per_round": 1.53,
-      "avg_deviation": 47
-    },
-    {
       "id": "sultai-reanimator",
       "name": "Sultai Reanimator",
       "count": 79,
@@ -558,13 +546,25 @@
     {
       "id": "izzet-lessons",
       "name": "Izzet Lessons",
-      "count": 74,
+      "count": 73,
       "high_score_count": 30,
       "high_score_share": 0.0065,
       "top8_count": 15,
       "top8_share": 0.0068,
       "conversion": 0.5,
-      "avg_points_per_round": 1.62,
+      "avg_points_per_round": 1.63,
+      "avg_deviation": null
+    },
+    {
+      "id": "izzet-aggro",
+      "name": "Izzet Aggro",
+      "count": 70,
+      "high_score_count": 30,
+      "high_score_share": 0.0065,
+      "top8_count": 9,
+      "top8_share": 0.0041,
+      "conversion": 0.3,
+      "avg_points_per_round": 1.63,
       "avg_deviation": null
     },
     {
@@ -580,7 +580,7 @@
       "subtypes": [
         {
           "id": "temur",
-          "name": "Temur",
+          "name": "Temur Kona Omniscience",
           "parent_id": "kona-omniscience",
           "display_name": "Temur Kona Omniscience",
           "count": 43,
@@ -595,7 +595,7 @@
         },
         {
           "id": "bant",
-          "name": "Bant",
+          "name": "Bant Kona Omniscience",
           "parent_id": "kona-omniscience",
           "display_name": "Bant Kona Omniscience",
           "count": 3,
@@ -610,7 +610,7 @@
         },
         {
           "id": "simic",
-          "name": "Simic",
+          "name": "Simic Kona Omniscience",
           "parent_id": "kona-omniscience",
           "display_name": "Simic Kona Omniscience",
           "count": 15,
@@ -625,7 +625,7 @@
         },
         {
           "id": "sultai",
-          "name": "Sultai",
+          "name": "Sultai Kona Omniscience",
           "parent_id": "kona-omniscience",
           "display_name": "Sultai Kona Omniscience",
           "count": 3,
@@ -640,9 +640,9 @@
         },
         {
           "id": "four-color",
-          "name": "Four-Color",
+          "name": "4-Color Kona Omniscience",
           "parent_id": "kona-omniscience",
-          "display_name": "Four-Color Kona Omniscience",
+          "display_name": "4-Color Kona Omniscience",
           "count": 2,
           "high_score_count": 1,
           "high_score_share": 0.0002,
@@ -681,27 +681,27 @@
       "avg_deviation": null
     },
     {
-      "id": "golgari-demon",
-      "name": "Golgari Demon",
-      "count": 55,
+      "id": "mono-red-aggro",
+      "name": "Mono-Red Aggro",
+      "count": 63,
       "high_score_count": 28,
       "high_score_share": 0.0061,
-      "top8_count": 9,
-      "top8_share": 0.0041,
-      "conversion": 0.3214,
-      "avg_points_per_round": 1.67,
-      "avg_deviation": null
+      "top8_count": 12,
+      "top8_share": 0.0055,
+      "conversion": 0.4286,
+      "avg_points_per_round": 1.52,
+      "avg_deviation": 45
     },
     {
-      "id": "izzet-aggro",
-      "name": "Izzet Aggro",
-      "count": 54,
-      "high_score_count": 24,
-      "high_score_share": 0.0052,
+      "id": "golgari-demon",
+      "name": "Golgari Demon",
+      "count": 52,
+      "high_score_count": 27,
+      "high_score_share": 0.0059,
       "top8_count": 8,
       "top8_share": 0.0036,
-      "conversion": 0.3333,
-      "avg_points_per_round": 1.65,
+      "conversion": 0.2963,
+      "avg_points_per_round": 1.68,
       "avg_deviation": null
     },
     {
@@ -717,7 +717,7 @@
       "subtypes": [
         {
           "id": "jeskai",
-          "name": "Jeskai",
+          "name": "Jeskai Manufacturing",
           "parent_id": "boros-manufacturing",
           "display_name": "Jeskai Manufacturing",
           "count": 16,
@@ -732,7 +732,7 @@
         },
         {
           "id": "mardu",
-          "name": "Mardu",
+          "name": "Mardu Manufacturing",
           "parent_id": "boros-manufacturing",
           "display_name": "Mardu Manufacturing",
           "count": 7,
@@ -747,7 +747,7 @@
         },
         {
           "id": "boros",
-          "name": "Boros",
+          "name": "Boros Manufacturing",
           "parent_id": "boros-manufacturing",
           "display_name": "Boros Manufacturing",
           "count": 17,
@@ -762,7 +762,7 @@
         },
         {
           "id": "wubr",
-          "name": "WUBR",
+          "name": "WUBR Manufacturing",
           "parent_id": "boros-manufacturing",
           "display_name": "WUBR Manufacturing",
           "count": 3,
@@ -923,7 +923,7 @@
       "subtypes": [
         {
           "id": "izzet",
-          "name": "Izzet",
+          "name": "Izzet Leyline Aggro",
           "parent_id": "leyline-aggro",
           "display_name": "Izzet Leyline Aggro",
           "count": 17,
@@ -938,7 +938,7 @@
         },
         {
           "id": "gruul",
-          "name": "Gruul",
+          "name": "Gruul Leyline Aggro",
           "parent_id": "leyline-aggro",
           "display_name": "Gruul Leyline Aggro",
           "count": 2,
@@ -953,7 +953,7 @@
         },
         {
           "id": "boros",
-          "name": "Boros",
+          "name": "Boros Leyline Aggro",
           "parent_id": "leyline-aggro",
           "display_name": "Boros Leyline Aggro",
           "count": 3,
@@ -968,7 +968,7 @@
         },
         {
           "id": "rakdos",
-          "name": "Rakdos",
+          "name": "Rakdos Leyline Aggro",
           "parent_id": "leyline-aggro",
           "display_name": "Rakdos Leyline Aggro",
           "count": 1,
@@ -983,7 +983,7 @@
         },
         {
           "id": "mono-red",
-          "name": "Mono-Red",
+          "name": "Mono-Red Leyline Aggro",
           "parent_id": "leyline-aggro",
           "display_name": "Mono-Red Leyline Aggro",
           "count": 2,
@@ -1012,6 +1012,18 @@
       "avg_deviation": null
     },
     {
+      "id": "sultai-demon",
+      "name": "Sultai Demon",
+      "count": 23,
+      "high_score_count": 9,
+      "high_score_share": 0.002,
+      "top8_count": 4,
+      "top8_share": 0.0018,
+      "conversion": 0.4444,
+      "avg_points_per_round": 1.51,
+      "avg_deviation": null
+    },
+    {
       "id": "dimir-oculus",
       "name": "Dimir Oculus",
       "count": 23,
@@ -1025,7 +1037,7 @@
     },
     {
       "id": "five-color-humans",
-      "name": "Five-Color Humans",
+      "name": "5-Color Humans",
       "count": 22,
       "high_score_count": 11,
       "high_score_share": 0.0024,
@@ -1033,18 +1045,6 @@
       "top8_share": 0.0027,
       "conversion": 0.5455,
       "avg_points_per_round": 1.8,
-      "avg_deviation": null
-    },
-    {
-      "id": "sultai-demon",
-      "name": "Sultai Demon",
-      "count": 20,
-      "high_score_count": 8,
-      "high_score_share": 0.0017,
-      "top8_count": 3,
-      "top8_share": 0.0014,
-      "conversion": 0.375,
-      "avg_points_per_round": 1.53,
       "avg_deviation": null
     },
     {
@@ -1084,20 +1084,8 @@
       "avg_deviation": null
     },
     {
-      "id": "temur-harmonizer",
-      "name": "Temur Harmonizer",
-      "count": 12,
-      "high_score_count": 7,
-      "high_score_share": 0.0015,
-      "top8_count": 3,
-      "top8_share": 0.0014,
-      "conversion": 0.4286,
-      "avg_points_per_round": 1.6,
-      "avg_deviation": null
-    },
-    {
       "id": "dark-jeskai-control",
-      "name": "Four-Color Control",
+      "name": "4-Color Control",
       "count": 12,
       "high_score_count": 5,
       "high_score_share": 0.0011,
@@ -1108,9 +1096,9 @@
       "subtypes": [
         {
           "id": "non-green",
-          "name": "Four-Color Control",
+          "name": "4-Color Control",
           "parent_id": "dark-jeskai-control",
-          "display_name": "Four-Color Control",
+          "display_name": "4-Color Control",
           "count": 11,
           "high_score_count": 5,
           "high_score_share": 0.0011,
@@ -1123,9 +1111,9 @@
         },
         {
           "id": "non-white",
-          "name": "Four-Color Control",
+          "name": "4-Color Control",
           "parent_id": "dark-jeskai-control",
-          "display_name": "Four-Color Control",
+          "display_name": "4-Color Control",
           "count": 1,
           "high_score_count": 0,
           "high_score_share": 0.0,
@@ -1137,6 +1125,18 @@
           "avg_deviation": null
         }
       ],
+      "avg_deviation": null
+    },
+    {
+      "id": "naya-delirium",
+      "name": "Naya Delirium",
+      "count": 12,
+      "high_score_count": 7,
+      "high_score_share": 0.0015,
+      "top8_count": 0,
+      "top8_share": 0.0,
+      "conversion": 0.0,
+      "avg_points_per_round": 1.82,
       "avg_deviation": null
     },
     {
@@ -1173,6 +1173,18 @@
       "top8_share": 0.0014,
       "conversion": 1.0,
       "avg_points_per_round": 1.08,
+      "avg_deviation": null
+    },
+    {
+      "id": "temur-harmonizer",
+      "name": "Temur Harmonizer",
+      "count": 10,
+      "high_score_count": 5,
+      "high_score_share": 0.0011,
+      "top8_count": 2,
+      "top8_share": 0.0009,
+      "conversion": 0.4,
+      "avg_points_per_round": 1.52,
       "avg_deviation": null
     },
     {
@@ -1317,6 +1329,18 @@
       "top8_share": 0.0009,
       "conversion": 0.5,
       "avg_points_per_round": 1.92,
+      "avg_deviation": null
+    },
+    {
+      "id": "gruul-landfall",
+      "name": "Gruul Landfall",
+      "count": 6,
+      "high_score_count": 2,
+      "high_score_share": 0.0004,
+      "top8_count": 1,
+      "top8_share": 0.0005,
+      "conversion": 0.5,
+      "avg_points_per_round": 1.59,
       "avg_deviation": null
     },
     {
@@ -1593,18 +1617,6 @@
       "top8_share": 0.0,
       "conversion": null,
       "avg_points_per_round": 0.83,
-      "avg_deviation": null
-    },
-    {
-      "id": "gruul-landfall",
-      "name": "Gruul Landfall",
-      "count": 3,
-      "high_score_count": 0,
-      "high_score_share": 0.0,
-      "top8_count": 0,
-      "top8_share": 0.0,
-      "conversion": null,
-      "avg_points_per_round": 1.31,
       "avg_deviation": null
     },
     {
@@ -2445,18 +2457,6 @@
       "top8_share": 0.0,
       "conversion": null,
       "avg_points_per_round": 1.5,
-      "avg_deviation": null
-    },
-    {
-      "id": "naya-delirium",
-      "name": "Naya Delirium",
-      "count": 1,
-      "high_score_count": 1,
-      "high_score_share": 0.0002,
-      "top8_count": 0,
-      "top8_share": 0.0,
-      "conversion": 0.0,
-      "avg_points_per_round": 2.0,
       "avg_deviation": null
     },
     {

@@ -2,12 +2,12 @@
   "schema_version": "1.1.0",
   "format": "modern",
   "source": "mtgo",
-  "classifier_digest": "67b04a908f822b6ec70f19d7c7428670536fa7801b45fffffa6404b6ccfd5c1b",
-  "rules_updated": "2026-12-01T00:18:05Z",
+  "classifier_digest": "a254e9139cb338d005be57d3c374b27b5b872d4ecd13c16485e365301f3fb29a",
+  "rules_updated": "2026-12-02T04:57:35Z",
   "summary": {
-    "parents": 250,
-    "leaves": 345,
-    "expandable_parents": 31
+    "parents": 256,
+    "leaves": 408,
+    "expandable_parents": 48
   },
   "parents": [
     {
@@ -25,8 +25,14 @@
     {
       "id": "affinity",
       "name": "Affinity",
-      "expandable": false,
-      "subtype_ids": []
+      "expandable": true,
+      "subtype_ids": [
+        "affinity/four-color-non-green",
+        "affinity/grixis",
+        "affinity/izzet",
+        "affinity/jeskai",
+        "affinity/temur"
+      ]
     },
     {
       "id": "agadeem-nightmare",
@@ -37,8 +43,12 @@
     {
       "id": "agadeem-persist",
       "name": "Agadeem Persist",
-      "expandable": false,
-      "subtype_ids": []
+      "expandable": true,
+      "subtype_ids": [
+        "agadeem-persist/golgari",
+        "agadeem-persist/rakdos",
+        "agadeem-persist/sultai"
+      ]
     },
     {
       "id": "allies",
@@ -126,9 +136,13 @@
     },
     {
       "id": "azorius-miracles",
-      "name": "Azorius Miracles",
-      "expandable": false,
-      "subtype_ids": []
+      "name": "Miracles",
+      "expandable": true,
+      "subtype_ids": [
+        "azorius-miracles/azorius",
+        "azorius-miracles/bant",
+        "azorius-miracles/four-color-non-black"
+      ]
     },
     {
       "id": "badgermole-combo",
@@ -215,9 +229,14 @@
     },
     {
       "id": "boros-land-destruction",
-      "name": "Boros Ponza",
-      "expandable": false,
-      "subtype_ids": []
+      "name": "Ponza",
+      "expandable": true,
+      "subtype_ids": [
+        "boros-land-destruction/boros",
+        "boros-land-destruction/jeskai",
+        "boros-land-destruction/mono-red",
+        "boros-land-destruction/naya"
+      ]
     },
     {
       "id": "boros-legend",
@@ -242,6 +261,8 @@
       "expandable": true,
       "subtype_ids": [
         "burn/boros",
+        "burn/boros-cutter",
+        "burn/izzet-cutter",
         "burn/mono-red",
         "burn/mono-red-cutter",
         "burn/naya",
@@ -263,6 +284,8 @@
         "chant-control/azorius",
         "chant-control/bant",
         "chant-control/esper",
+        "chant-control/four-color-non-black",
+        "chant-control/four-color-non-green",
         "chant-control/jeskai"
       ]
     },
@@ -284,6 +307,18 @@
       ]
     },
     {
+      "id": "colorless-eldrazi-ramp",
+      "name": "Colorless Eldrazi Ramp",
+      "expandable": false,
+      "subtype_ids": []
+    },
+    {
+      "id": "conspiracy-reanimator",
+      "name": "Conspiracy Reanimator",
+      "expandable": false,
+      "subtype_ids": []
+    },
+    {
       "id": "crabvine",
       "name": "Crabvine",
       "expandable": false,
@@ -292,8 +327,12 @@
     {
       "id": "cremator-goryos",
       "name": "Cremator Goryo's",
-      "expandable": false,
-      "subtype_ids": []
+      "expandable": true,
+      "subtype_ids": [
+        "cremator-goryos/grixis",
+        "cremator-goryos/jund",
+        "cremator-goryos/rakdos"
+      ]
     },
     {
       "id": "dark-maestro",
@@ -315,8 +354,11 @@
     {
       "id": "darklight-vengevine",
       "name": "Darklight Vengevine",
-      "expandable": false,
-      "subtype_ids": []
+      "expandable": true,
+      "subtype_ids": [
+        "darklight-vengevine/golgari",
+        "darklight-vengevine/rakdos"
+      ]
     },
     {
       "id": "death-and-taxes",
@@ -340,6 +382,7 @@
       "expandable": true,
       "subtype_ids": [
         "devoted-druid-combo/abzan",
+        "devoted-druid-combo/four-color-non-red",
         "devoted-druid-combo/selesnya"
       ]
     },
@@ -381,9 +424,13 @@
     },
     {
       "id": "dimir-mill",
-      "name": "Dimir Mill",
-      "expandable": false,
-      "subtype_ids": []
+      "name": "Mill",
+      "expandable": true,
+      "subtype_ids": [
+        "dimir-mill/azorius",
+        "dimir-mill/dimir",
+        "dimir-mill/esper"
+      ]
     },
     {
       "id": "dimir-persist",
@@ -417,6 +464,12 @@
     {
       "id": "domain-blink",
       "name": "Domain Blink",
+      "expandable": false,
+      "subtype_ids": []
+    },
+    {
+      "id": "domain-energy",
+      "name": "Domain Energy",
       "expandable": false,
       "subtype_ids": []
     },
@@ -494,18 +547,35 @@
       "expandable": true,
       "subtype_ids": [
         "eldrazi-tron/colorless",
+        "eldrazi-tron/golgari",
+        "eldrazi-tron/gruul",
         "eldrazi-tron/mono-black",
         "eldrazi-tron/mono-blue",
         "eldrazi-tron/mono-green",
+        "eldrazi-tron/mono-red",
+        "eldrazi-tron/mono-white",
         "eldrazi-tron/selesnya",
         "eldrazi-tron/simic"
       ]
     },
     {
+      "id": "electro-living-end",
+      "name": "Electro Living End",
+      "expandable": true,
+      "subtype_ids": [
+        "electro-living-end/jund",
+        "electro-living-end/rakdos"
+      ]
+    },
+    {
       "id": "elves",
       "name": "Elves",
-      "expandable": false,
-      "subtype_ids": []
+      "expandable": true,
+      "subtype_ids": [
+        "elves/golgari",
+        "elves/mono-green",
+        "elves/selesnya"
+      ]
     },
     {
       "id": "enchantress",
@@ -515,9 +585,15 @@
     },
     {
       "id": "erayo",
-      "name": "Dimir Erayo",
-      "expandable": false,
-      "subtype_ids": []
+      "name": "Erayo",
+      "expandable": true,
+      "subtype_ids": [
+        "erayo/azorius",
+        "erayo/dimir",
+        "erayo/izzet",
+        "erayo/jeskai",
+        "erayo/mono-blue"
+      ]
     },
     {
       "id": "esper-blink",
@@ -587,37 +663,37 @@
     },
     {
       "id": "five-color-creativity",
-      "name": "Five-Color Creativity",
+      "name": "5-Color Creativity",
       "expandable": false,
       "subtype_ids": []
     },
     {
       "id": "five-color-elementals",
-      "name": "Five-Color Elementals",
+      "name": "5-Color Elementals",
       "expandable": false,
       "subtype_ids": []
     },
     {
       "id": "five-color-enigmatic",
-      "name": "Five-Color Enigmatic",
+      "name": "5-Color Enigmatic",
       "expandable": false,
       "subtype_ids": []
     },
     {
       "id": "five-color-humans",
-      "name": "Five-Color Humans",
+      "name": "5-Color Humans",
       "expandable": false,
       "subtype_ids": []
     },
     {
       "id": "five-color-ritual",
-      "name": "Five-Color Ritual",
+      "name": "Multicolor Ritual",
       "expandable": false,
       "subtype_ids": []
     },
     {
       "id": "five-color-superfriends",
-      "name": "Five-Color Superfriends",
+      "name": "5-Color Superfriends",
       "expandable": false,
       "subtype_ids": []
     },
@@ -635,7 +711,7 @@
     },
     {
       "id": "four-color-control",
-      "name": "Four-Color Control",
+      "name": "4-Color Control",
       "expandable": false,
       "subtype_ids": []
     },
@@ -830,8 +906,12 @@
     {
       "id": "hardened-scales",
       "name": "Hardened Scales",
-      "expandable": false,
-      "subtype_ids": []
+      "expandable": true,
+      "subtype_ids": [
+        "hardened-scales/gruul",
+        "hardened-scales/mono-green",
+        "hardened-scales/simic"
+      ]
     },
     {
       "id": "heliod-company",
@@ -845,7 +925,13 @@
       "expandable": true,
       "subtype_ids": [
         "hollowvine/boros",
+        "hollowvine/four-color-non-blue",
+        "hollowvine/four-color-non-green",
+        "hollowvine/grixis",
+        "hollowvine/gruul",
+        "hollowvine/jund",
         "hollowvine/mardu",
+        "hollowvine/naya",
         "hollowvine/rakdos"
       ]
     },
@@ -973,9 +1059,12 @@
     },
     {
       "id": "jeskai-stoneforge",
-      "name": "Jeskai Stoneforge",
-      "expandable": false,
-      "subtype_ids": []
+      "name": "Stoneforge",
+      "expandable": true,
+      "subtype_ids": [
+        "jeskai-stoneforge/azorius",
+        "jeskai-stoneforge/jeskai"
+      ]
     },
     {
       "id": "jeskai-twin",
@@ -1043,8 +1132,11 @@
     {
       "id": "leyline-fling",
       "name": "Leyline Fling",
-      "expandable": false,
-      "subtype_ids": []
+      "expandable": true,
+      "subtype_ids": [
+        "leyline-fling/gruul",
+        "leyline-fling/rakdos"
+      ]
     },
     {
       "id": "living-end",
@@ -1052,7 +1144,10 @@
       "expandable": true,
       "subtype_ids": [
         "living-end/bant",
+        "living-end/five-color",
         "living-end/four-color",
+        "living-end/four-color-non-black",
+        "living-end/four-color-non-red",
         "living-end/rakdos",
         "living-end/sultai",
         "living-end/temur"
@@ -1260,6 +1355,12 @@
       "subtype_ids": []
     },
     {
+      "id": "naya-energy",
+      "name": "Naya Energy",
+      "expandable": false,
+      "subtype_ids": []
+    },
+    {
       "id": "naya-midrange",
       "name": "Naya Midrange",
       "expandable": false,
@@ -1276,7 +1377,8 @@
         "necrodominance/golgari",
         "necrodominance/mono-black",
         "necrodominance/orzhov",
-        "necrodominance/rakdos"
+        "necrodominance/rakdos",
+        "necrodominance/sultai"
       ]
     },
     {
@@ -1284,6 +1386,15 @@
       "name": "Necrotic Ooze Combo",
       "expandable": false,
       "subtype_ids": []
+    },
+    {
+      "id": "neoform-oops",
+      "name": "Neoform Oops",
+      "expandable": true,
+      "subtype_ids": [
+        "neoform-oops/golgari",
+        "neoform-oops/simic"
+      ]
     },
     {
       "id": "oculus-ritual",
@@ -1387,9 +1498,13 @@
     },
     {
       "id": "rakdos-delirium",
-      "name": "Rakdos Delirium",
-      "expandable": false,
-      "subtype_ids": []
+      "name": "Delirium",
+      "expandable": true,
+      "subtype_ids": [
+        "rakdos-delirium/grixis",
+        "rakdos-delirium/mardu",
+        "rakdos-delirium/rakdos"
+      ]
     },
     {
       "id": "rakdos-hollow-one",
@@ -1467,8 +1582,12 @@
     {
       "id": "sam-combo",
       "name": "Sam Combo",
-      "expandable": false,
-      "subtype_ids": []
+      "expandable": true,
+      "subtype_ids": [
+        "sam-combo/abzan",
+        "sam-combo/four-color-non-blue",
+        "sam-combo/four-color-non-red"
+      ]
     },
     {
       "id": "scapeshift",
@@ -1509,8 +1628,14 @@
     {
       "id": "shape-anew",
       "name": "Shape Anew",
-      "expandable": false,
-      "subtype_ids": []
+      "expandable": true,
+      "subtype_ids": [
+        "shape-anew/azorius",
+        "shape-anew/four-color-non-black",
+        "shape-anew/grixis",
+        "shape-anew/izzet",
+        "shape-anew/mono-blue"
+      ]
     },
     {
       "id": "shifting-omni",
@@ -1573,7 +1698,9 @@
       "subtype_ids": [
         "soultrader/dimir",
         "soultrader/golgari",
+        "soultrader/mardu",
         "soultrader/orzhov",
+        "soultrader/rakdos",
         "soultrader/sultai"
       ]
     },
@@ -1688,12 +1815,44 @@
       "subtype_id": null
     },
     {
-      "id": "affinity",
-      "kind": "archetype",
-      "name": "Affinity",
-      "display_name": "Affinity",
+      "id": "affinity/four-color-non-green",
+      "kind": "subtype",
+      "name": "4-Color Affinity",
+      "display_name": "4-Color Affinity",
       "parent_id": "affinity",
-      "subtype_id": null
+      "subtype_id": "four-color-non-green"
+    },
+    {
+      "id": "affinity/grixis",
+      "kind": "subtype",
+      "name": "Grixis Affinity",
+      "display_name": "Grixis Affinity",
+      "parent_id": "affinity",
+      "subtype_id": "grixis"
+    },
+    {
+      "id": "affinity/izzet",
+      "kind": "subtype",
+      "name": "Izzet Affinity",
+      "display_name": "Izzet Affinity",
+      "parent_id": "affinity",
+      "subtype_id": "izzet"
+    },
+    {
+      "id": "affinity/jeskai",
+      "kind": "subtype",
+      "name": "Jeskai Affinity",
+      "display_name": "Jeskai Affinity",
+      "parent_id": "affinity",
+      "subtype_id": "jeskai"
+    },
+    {
+      "id": "affinity/temur",
+      "kind": "subtype",
+      "name": "Temur Affinity",
+      "display_name": "Temur Affinity",
+      "parent_id": "affinity",
+      "subtype_id": "temur"
     },
     {
       "id": "agadeem-nightmare",
@@ -1704,12 +1863,28 @@
       "subtype_id": null
     },
     {
-      "id": "agadeem-persist",
-      "kind": "archetype",
-      "name": "Agadeem Persist",
-      "display_name": "Agadeem Persist",
+      "id": "agadeem-persist/golgari",
+      "kind": "subtype",
+      "name": "Golgari Agadeem Persist",
+      "display_name": "Golgari Agadeem Persist",
       "parent_id": "agadeem-persist",
-      "subtype_id": null
+      "subtype_id": "golgari"
+    },
+    {
+      "id": "agadeem-persist/rakdos",
+      "kind": "subtype",
+      "name": "Rakdos Agadeem Persist",
+      "display_name": "Rakdos Agadeem Persist",
+      "parent_id": "agadeem-persist",
+      "subtype_id": "rakdos"
+    },
+    {
+      "id": "agadeem-persist/sultai",
+      "kind": "subtype",
+      "name": "Sultai Agadeem Persist",
+      "display_name": "Sultai Agadeem Persist",
+      "parent_id": "agadeem-persist",
+      "subtype_id": "sultai"
     },
     {
       "id": "allies",
@@ -1824,17 +1999,33 @@
       "subtype_id": null
     },
     {
-      "id": "azorius-miracles",
-      "kind": "archetype",
+      "id": "azorius-miracles/azorius",
+      "kind": "subtype",
       "name": "Azorius Miracles",
       "display_name": "Azorius Miracles",
       "parent_id": "azorius-miracles",
-      "subtype_id": null
+      "subtype_id": "azorius"
+    },
+    {
+      "id": "azorius-miracles/bant",
+      "kind": "subtype",
+      "name": "Bant Miracles",
+      "display_name": "Bant Miracles",
+      "parent_id": "azorius-miracles",
+      "subtype_id": "bant"
+    },
+    {
+      "id": "azorius-miracles/four-color-non-black",
+      "kind": "subtype",
+      "name": "4-Color Miracles",
+      "display_name": "4-Color Miracles",
+      "parent_id": "azorius-miracles",
+      "subtype_id": "four-color-non-black"
     },
     {
       "id": "badgermole-combo/golgari",
       "kind": "subtype",
-      "name": "Golgari",
+      "name": "Golgari Badgermole Combo",
       "display_name": "Golgari Badgermole Combo",
       "parent_id": "badgermole-combo",
       "subtype_id": "golgari"
@@ -1842,7 +2033,7 @@
     {
       "id": "badgermole-combo/landfall",
       "kind": "subtype",
-      "name": "Landfall",
+      "name": "Landfall Badgermole Combo",
       "display_name": "Landfall Badgermole Combo",
       "parent_id": "badgermole-combo",
       "subtype_id": "landfall"
@@ -1850,7 +2041,7 @@
     {
       "id": "badgermole-combo/mono-green",
       "kind": "subtype",
-      "name": "Mono-Green",
+      "name": "Mono-Green Badgermole Combo",
       "display_name": "Mono-Green Badgermole Combo",
       "parent_id": "badgermole-combo",
       "subtype_id": "mono-green"
@@ -1858,7 +2049,7 @@
     {
       "id": "badgermole-combo/selesnya",
       "kind": "subtype",
-      "name": "Selesnya",
+      "name": "Selesnya Badgermole Combo",
       "display_name": "Selesnya Badgermole Combo",
       "parent_id": "badgermole-combo",
       "subtype_id": "selesnya"
@@ -1960,12 +2151,36 @@
       "subtype_id": null
     },
     {
-      "id": "boros-land-destruction",
-      "kind": "archetype",
+      "id": "boros-land-destruction/boros",
+      "kind": "subtype",
       "name": "Boros Ponza",
       "display_name": "Boros Ponza",
       "parent_id": "boros-land-destruction",
-      "subtype_id": null
+      "subtype_id": "boros"
+    },
+    {
+      "id": "boros-land-destruction/jeskai",
+      "kind": "subtype",
+      "name": "Jeskai Ponza",
+      "display_name": "Jeskai Ponza",
+      "parent_id": "boros-land-destruction",
+      "subtype_id": "jeskai"
+    },
+    {
+      "id": "boros-land-destruction/mono-red",
+      "kind": "subtype",
+      "name": "Mono-Red Ponza",
+      "display_name": "Mono-Red Ponza",
+      "parent_id": "boros-land-destruction",
+      "subtype_id": "mono-red"
+    },
+    {
+      "id": "boros-land-destruction/naya",
+      "kind": "subtype",
+      "name": "Naya Ponza",
+      "display_name": "Naya Ponza",
+      "parent_id": "boros-land-destruction",
+      "subtype_id": "naya"
     },
     {
       "id": "boros-legend",
@@ -1978,7 +2193,7 @@
     {
       "id": "broodscale-combo/golgari",
       "kind": "subtype",
-      "name": "Golgari",
+      "name": "Golgari Broodscale Combo",
       "display_name": "Golgari Broodscale Combo",
       "parent_id": "broodscale-combo",
       "subtype_id": "golgari"
@@ -1986,7 +2201,7 @@
     {
       "id": "broodscale-combo/gruul",
       "kind": "subtype",
-      "name": "Gruul",
+      "name": "Gruul Broodscale Combo",
       "display_name": "Gruul Broodscale Combo",
       "parent_id": "broodscale-combo",
       "subtype_id": "gruul"
@@ -1994,7 +2209,7 @@
     {
       "id": "broodscale-combo/mono-green",
       "kind": "subtype",
-      "name": "Mono-Green",
+      "name": "Mono-Green Broodscale Combo",
       "display_name": "Mono-Green Broodscale Combo",
       "parent_id": "broodscale-combo",
       "subtype_id": "mono-green"
@@ -2002,7 +2217,7 @@
     {
       "id": "broodscale-combo/simic",
       "kind": "subtype",
-      "name": "Simic",
+      "name": "Simic Broodscale Combo",
       "display_name": "Simic Broodscale Combo",
       "parent_id": "broodscale-combo",
       "subtype_id": "simic"
@@ -2010,15 +2225,31 @@
     {
       "id": "burn/boros",
       "kind": "subtype",
-      "name": "Boros",
+      "name": "Boros Burn",
       "display_name": "Boros Burn",
       "parent_id": "burn",
       "subtype_id": "boros"
     },
     {
+      "id": "burn/boros-cutter",
+      "kind": "subtype",
+      "name": "Boros Cutter Burn",
+      "display_name": "Boros Cutter Burn",
+      "parent_id": "burn",
+      "subtype_id": "boros-cutter"
+    },
+    {
+      "id": "burn/izzet-cutter",
+      "kind": "subtype",
+      "name": "Izzet Cutter Burn",
+      "display_name": "Izzet Cutter Burn",
+      "parent_id": "burn",
+      "subtype_id": "izzet-cutter"
+    },
+    {
       "id": "burn/mono-red",
       "kind": "subtype",
-      "name": "Mono-Red",
+      "name": "Mono-Red Burn",
       "display_name": "Mono-Red Burn",
       "parent_id": "burn",
       "subtype_id": "mono-red"
@@ -2042,7 +2273,7 @@
     {
       "id": "burn/rakdos",
       "kind": "subtype",
-      "name": "Rakdos",
+      "name": "Rakdos Burn",
       "display_name": "Rakdos Burn",
       "parent_id": "burn",
       "subtype_id": "rakdos"
@@ -2066,7 +2297,7 @@
     {
       "id": "chant-control/azorius",
       "kind": "subtype",
-      "name": "Azorius",
+      "name": "Azorius Chant Control",
       "display_name": "Azorius Chant Control",
       "parent_id": "chant-control",
       "subtype_id": "azorius"
@@ -2074,7 +2305,7 @@
     {
       "id": "chant-control/bant",
       "kind": "subtype",
-      "name": "Bant",
+      "name": "Bant Chant Control",
       "display_name": "Bant Chant Control",
       "parent_id": "chant-control",
       "subtype_id": "bant"
@@ -2082,15 +2313,31 @@
     {
       "id": "chant-control/esper",
       "kind": "subtype",
-      "name": "Esper",
+      "name": "Esper Chant Control",
       "display_name": "Esper Chant Control",
       "parent_id": "chant-control",
       "subtype_id": "esper"
     },
     {
+      "id": "chant-control/four-color-non-black",
+      "kind": "subtype",
+      "name": "4-Color Chant Control (Non-Black)",
+      "display_name": "4-Color Chant Control (Non-Black)",
+      "parent_id": "chant-control",
+      "subtype_id": "four-color-non-black"
+    },
+    {
+      "id": "chant-control/four-color-non-green",
+      "kind": "subtype",
+      "name": "4-Color Chant Control (Non-Green)",
+      "display_name": "4-Color Chant Control (Non-Green)",
+      "parent_id": "chant-control",
+      "subtype_id": "four-color-non-green"
+    },
+    {
       "id": "chant-control/jeskai",
       "kind": "subtype",
-      "name": "Jeskai",
+      "name": "Jeskai Chant Control",
       "display_name": "Jeskai Chant Control",
       "parent_id": "chant-control",
       "subtype_id": "jeskai"
@@ -2106,7 +2353,7 @@
     {
       "id": "coffers/dimir",
       "kind": "subtype",
-      "name": "Dimir",
+      "name": "Dimir Coffers",
       "display_name": "Dimir Coffers",
       "parent_id": "coffers",
       "subtype_id": "dimir"
@@ -2114,7 +2361,7 @@
     {
       "id": "coffers/golgari",
       "kind": "subtype",
-      "name": "Golgari",
+      "name": "Golgari Coffers",
       "display_name": "Golgari Coffers",
       "parent_id": "coffers",
       "subtype_id": "golgari"
@@ -2122,7 +2369,7 @@
     {
       "id": "coffers/mono-black",
       "kind": "subtype",
-      "name": "Mono-Black",
+      "name": "Mono-Black Coffers",
       "display_name": "Mono-Black Coffers",
       "parent_id": "coffers",
       "subtype_id": "mono-black"
@@ -2130,10 +2377,26 @@
     {
       "id": "coffers/umori",
       "kind": "subtype",
-      "name": "Umori",
+      "name": "Umori Coffers",
       "display_name": "Umori Coffers",
       "parent_id": "coffers",
       "subtype_id": "umori"
+    },
+    {
+      "id": "colorless-eldrazi-ramp",
+      "kind": "archetype",
+      "name": "Colorless Eldrazi Ramp",
+      "display_name": "Colorless Eldrazi Ramp",
+      "parent_id": "colorless-eldrazi-ramp",
+      "subtype_id": null
+    },
+    {
+      "id": "conspiracy-reanimator",
+      "kind": "archetype",
+      "name": "Conspiracy Reanimator",
+      "display_name": "Conspiracy Reanimator",
+      "parent_id": "conspiracy-reanimator",
+      "subtype_id": null
     },
     {
       "id": "crabvine",
@@ -2144,12 +2407,28 @@
       "subtype_id": null
     },
     {
-      "id": "cremator-goryos",
-      "kind": "archetype",
-      "name": "Cremator Goryo's",
-      "display_name": "Cremator Goryo's",
+      "id": "cremator-goryos/grixis",
+      "kind": "subtype",
+      "name": "Grixis Cremator Goryo's",
+      "display_name": "Grixis Cremator Goryo's",
       "parent_id": "cremator-goryos",
-      "subtype_id": null
+      "subtype_id": "grixis"
+    },
+    {
+      "id": "cremator-goryos/jund",
+      "kind": "subtype",
+      "name": "Jund Cremator Goryo's",
+      "display_name": "Jund Cremator Goryo's",
+      "parent_id": "cremator-goryos",
+      "subtype_id": "jund"
+    },
+    {
+      "id": "cremator-goryos/rakdos",
+      "kind": "subtype",
+      "name": "Rakdos Cremator Goryo's",
+      "display_name": "Rakdos Cremator Goryo's",
+      "parent_id": "cremator-goryos",
+      "subtype_id": "rakdos"
     },
     {
       "id": "dark-maestro",
@@ -2162,7 +2441,7 @@
     {
       "id": "darklight-phoenix/golgari",
       "kind": "subtype",
-      "name": "Golgari",
+      "name": "Golgari Darklight Phoenix",
       "display_name": "Golgari Darklight Phoenix",
       "parent_id": "darklight-phoenix",
       "subtype_id": "golgari"
@@ -2170,7 +2449,7 @@
     {
       "id": "darklight-phoenix/grixis",
       "kind": "subtype",
-      "name": "Grixis",
+      "name": "Grixis Darklight Phoenix",
       "display_name": "Grixis Darklight Phoenix",
       "parent_id": "darklight-phoenix",
       "subtype_id": "grixis"
@@ -2178,7 +2457,7 @@
     {
       "id": "darklight-phoenix/rakdos",
       "kind": "subtype",
-      "name": "Rakdos",
+      "name": "Rakdos Darklight Phoenix",
       "display_name": "Rakdos Darklight Phoenix",
       "parent_id": "darklight-phoenix",
       "subtype_id": "rakdos"
@@ -2186,18 +2465,26 @@
     {
       "id": "darklight-phoenix/sultai",
       "kind": "subtype",
-      "name": "Sultai",
+      "name": "Sultai Darklight Phoenix",
       "display_name": "Sultai Darklight Phoenix",
       "parent_id": "darklight-phoenix",
       "subtype_id": "sultai"
     },
     {
-      "id": "darklight-vengevine",
-      "kind": "archetype",
-      "name": "Darklight Vengevine",
-      "display_name": "Darklight Vengevine",
+      "id": "darklight-vengevine/golgari",
+      "kind": "subtype",
+      "name": "Golgari Darklight Vengevine",
+      "display_name": "Golgari Darklight Vengevine",
       "parent_id": "darklight-vengevine",
-      "subtype_id": null
+      "subtype_id": "golgari"
+    },
+    {
+      "id": "darklight-vengevine/rakdos",
+      "kind": "subtype",
+      "name": "Rakdos Darklight Vengevine",
+      "display_name": "Rakdos Darklight Vengevine",
+      "parent_id": "darklight-vengevine",
+      "subtype_id": "rakdos"
     },
     {
       "id": "death-and-taxes",
@@ -2210,7 +2497,7 @@
     {
       "id": "deaths-shadow/dimir",
       "kind": "subtype",
-      "name": "Dimir",
+      "name": "Dimir Death's Shadow",
       "display_name": "Dimir Death's Shadow",
       "parent_id": "deaths-shadow",
       "subtype_id": "dimir"
@@ -2218,7 +2505,7 @@
     {
       "id": "deaths-shadow/grixis",
       "kind": "subtype",
-      "name": "Grixis",
+      "name": "Grixis Death's Shadow",
       "display_name": "Grixis Death's Shadow",
       "parent_id": "deaths-shadow",
       "subtype_id": "grixis"
@@ -2226,7 +2513,7 @@
     {
       "id": "deaths-shadow/rakdos",
       "kind": "subtype",
-      "name": "Rakdos",
+      "name": "Rakdos Death's Shadow",
       "display_name": "Rakdos Death's Shadow",
       "parent_id": "deaths-shadow",
       "subtype_id": "rakdos"
@@ -2234,15 +2521,23 @@
     {
       "id": "devoted-druid-combo/abzan",
       "kind": "subtype",
-      "name": "Abzan",
+      "name": "Abzan Devoted Druid Combo",
       "display_name": "Abzan Devoted Druid Combo",
       "parent_id": "devoted-druid-combo",
       "subtype_id": "abzan"
     },
     {
+      "id": "devoted-druid-combo/four-color-non-red",
+      "kind": "subtype",
+      "name": "4-Color Devoted Druid Combo",
+      "display_name": "4-Color Devoted Druid Combo",
+      "parent_id": "devoted-druid-combo",
+      "subtype_id": "four-color-non-red"
+    },
+    {
       "id": "devoted-druid-combo/selesnya",
       "kind": "subtype",
-      "name": "Selesnya",
+      "name": "Selesnya Devoted Druid Combo",
       "display_name": "Selesnya Devoted Druid Combo",
       "parent_id": "devoted-druid-combo",
       "subtype_id": "selesnya"
@@ -2296,12 +2591,28 @@
       "subtype_id": null
     },
     {
-      "id": "dimir-mill",
-      "kind": "archetype",
+      "id": "dimir-mill/azorius",
+      "kind": "subtype",
+      "name": "Azorius Mill",
+      "display_name": "Azorius Mill",
+      "parent_id": "dimir-mill",
+      "subtype_id": "azorius"
+    },
+    {
+      "id": "dimir-mill/dimir",
+      "kind": "subtype",
       "name": "Dimir Mill",
       "display_name": "Dimir Mill",
       "parent_id": "dimir-mill",
-      "subtype_id": null
+      "subtype_id": "dimir"
+    },
+    {
+      "id": "dimir-mill/esper",
+      "kind": "subtype",
+      "name": "Esper Mill",
+      "display_name": "Esper Mill",
+      "parent_id": "dimir-mill",
+      "subtype_id": "esper"
     },
     {
       "id": "dimir-persist",
@@ -2314,7 +2625,7 @@
     {
       "id": "dimir-tempo/dimir",
       "kind": "subtype",
-      "name": "Dimir",
+      "name": "Dimir Tempo",
       "display_name": "Dimir Tempo",
       "parent_id": "dimir-tempo",
       "subtype_id": "dimir"
@@ -2322,7 +2633,7 @@
     {
       "id": "dimir-tempo/esper",
       "kind": "subtype",
-      "name": "Dimir White Splash",
+      "name": "Dimir White Splash Tempo",
       "display_name": "Dimir White Splash Tempo",
       "parent_id": "dimir-tempo",
       "subtype_id": "esper"
@@ -2330,7 +2641,7 @@
     {
       "id": "dimir-tempo/grixis",
       "kind": "subtype",
-      "name": "Dimir Red Splash",
+      "name": "Dimir Red Splash Tempo",
       "display_name": "Dimir Red Splash Tempo",
       "parent_id": "dimir-tempo",
       "subtype_id": "grixis"
@@ -2338,7 +2649,7 @@
     {
       "id": "dimir-tempo/sultai",
       "kind": "subtype",
-      "name": "Dimir Green Splash",
+      "name": "Dimir Green Splash Tempo",
       "display_name": "Dimir Green Splash Tempo",
       "parent_id": "dimir-tempo",
       "subtype_id": "sultai"
@@ -2365,6 +2676,14 @@
       "name": "Domain Blink",
       "display_name": "Domain Blink",
       "parent_id": "domain-blink",
+      "subtype_id": null
+    },
+    {
+      "id": "domain-energy",
+      "kind": "archetype",
+      "name": "Domain Energy",
+      "display_name": "Domain Energy",
+      "parent_id": "domain-energy",
       "subtype_id": null
     },
     {
@@ -2442,7 +2761,7 @@
     {
       "id": "eldrazi-ramp/golgari",
       "kind": "subtype",
-      "name": "Golgari",
+      "name": "Golgari Eldrazi Ramp",
       "display_name": "Golgari Eldrazi Ramp",
       "parent_id": "eldrazi-ramp",
       "subtype_id": "golgari"
@@ -2450,7 +2769,7 @@
     {
       "id": "eldrazi-ramp/gruul",
       "kind": "subtype",
-      "name": "Gruul",
+      "name": "Gruul Eldrazi Ramp",
       "display_name": "Gruul Eldrazi Ramp",
       "parent_id": "eldrazi-ramp",
       "subtype_id": "gruul"
@@ -2458,7 +2777,7 @@
     {
       "id": "eldrazi-ramp/mono-green",
       "kind": "subtype",
-      "name": "Mono-Green",
+      "name": "Mono-Green Eldrazi Ramp",
       "display_name": "Mono-Green Eldrazi Ramp",
       "parent_id": "eldrazi-ramp",
       "subtype_id": "mono-green"
@@ -2466,7 +2785,7 @@
     {
       "id": "eldrazi-ramp/selesnya",
       "kind": "subtype",
-      "name": "Selesnya",
+      "name": "Selesnya Eldrazi Ramp",
       "display_name": "Selesnya Eldrazi Ramp",
       "parent_id": "eldrazi-ramp",
       "subtype_id": "selesnya"
@@ -2474,7 +2793,7 @@
     {
       "id": "eldrazi-ramp/simic",
       "kind": "subtype",
-      "name": "Simic",
+      "name": "Simic Eldrazi Ramp",
       "display_name": "Simic Eldrazi Ramp",
       "parent_id": "eldrazi-ramp",
       "subtype_id": "simic"
@@ -2482,7 +2801,7 @@
     {
       "id": "eldrazi-ramp/sultai",
       "kind": "subtype",
-      "name": "Sultai",
+      "name": "Sultai Eldrazi Ramp",
       "display_name": "Sultai Eldrazi Ramp",
       "parent_id": "eldrazi-ramp",
       "subtype_id": "sultai"
@@ -2490,7 +2809,7 @@
     {
       "id": "eldrazi-ramp/temur",
       "kind": "subtype",
-      "name": "Temur",
+      "name": "Temur Eldrazi Ramp",
       "display_name": "Temur Eldrazi Ramp",
       "parent_id": "eldrazi-ramp",
       "subtype_id": "temur"
@@ -2498,15 +2817,31 @@
     {
       "id": "eldrazi-tron/colorless",
       "kind": "subtype",
-      "name": "Colorless",
+      "name": "Colorless Eldrazi Tron",
       "display_name": "Colorless Eldrazi Tron",
       "parent_id": "eldrazi-tron",
       "subtype_id": "colorless"
     },
     {
+      "id": "eldrazi-tron/golgari",
+      "kind": "subtype",
+      "name": "Golgari Eldrazi Tron",
+      "display_name": "Golgari Eldrazi Tron",
+      "parent_id": "eldrazi-tron",
+      "subtype_id": "golgari"
+    },
+    {
+      "id": "eldrazi-tron/gruul",
+      "kind": "subtype",
+      "name": "Gruul Eldrazi Tron",
+      "display_name": "Gruul Eldrazi Tron",
+      "parent_id": "eldrazi-tron",
+      "subtype_id": "gruul"
+    },
+    {
       "id": "eldrazi-tron/mono-black",
       "kind": "subtype",
-      "name": "Mono-Black",
+      "name": "Mono-Black Eldrazi Tron",
       "display_name": "Mono-Black Eldrazi Tron",
       "parent_id": "eldrazi-tron",
       "subtype_id": "mono-black"
@@ -2514,7 +2849,7 @@
     {
       "id": "eldrazi-tron/mono-blue",
       "kind": "subtype",
-      "name": "Mono-Blue",
+      "name": "Mono-Blue Eldrazi Tron",
       "display_name": "Mono-Blue Eldrazi Tron",
       "parent_id": "eldrazi-tron",
       "subtype_id": "mono-blue"
@@ -2522,15 +2857,31 @@
     {
       "id": "eldrazi-tron/mono-green",
       "kind": "subtype",
-      "name": "Mono-Green",
+      "name": "Mono-Green Eldrazi Tron",
       "display_name": "Mono-Green Eldrazi Tron",
       "parent_id": "eldrazi-tron",
       "subtype_id": "mono-green"
     },
     {
+      "id": "eldrazi-tron/mono-red",
+      "kind": "subtype",
+      "name": "Mono-Red Eldrazi Tron",
+      "display_name": "Mono-Red Eldrazi Tron",
+      "parent_id": "eldrazi-tron",
+      "subtype_id": "mono-red"
+    },
+    {
+      "id": "eldrazi-tron/mono-white",
+      "kind": "subtype",
+      "name": "Mono-White Eldrazi Tron",
+      "display_name": "Mono-White Eldrazi Tron",
+      "parent_id": "eldrazi-tron",
+      "subtype_id": "mono-white"
+    },
+    {
       "id": "eldrazi-tron/selesnya",
       "kind": "subtype",
-      "name": "Selesnya",
+      "name": "Selesnya Eldrazi Tron",
       "display_name": "Selesnya Eldrazi Tron",
       "parent_id": "eldrazi-tron",
       "subtype_id": "selesnya"
@@ -2538,18 +2889,50 @@
     {
       "id": "eldrazi-tron/simic",
       "kind": "subtype",
-      "name": "Simic",
+      "name": "Simic Eldrazi Tron",
       "display_name": "Simic Eldrazi Tron",
       "parent_id": "eldrazi-tron",
       "subtype_id": "simic"
     },
     {
-      "id": "elves",
-      "kind": "archetype",
-      "name": "Elves",
-      "display_name": "Elves",
+      "id": "electro-living-end/jund",
+      "kind": "subtype",
+      "name": "Jund Electro Living End",
+      "display_name": "Jund Electro Living End",
+      "parent_id": "electro-living-end",
+      "subtype_id": "jund"
+    },
+    {
+      "id": "electro-living-end/rakdos",
+      "kind": "subtype",
+      "name": "Rakdos Electro Living End",
+      "display_name": "Rakdos Electro Living End",
+      "parent_id": "electro-living-end",
+      "subtype_id": "rakdos"
+    },
+    {
+      "id": "elves/golgari",
+      "kind": "subtype",
+      "name": "Golgari Elves",
+      "display_name": "Golgari Elves",
       "parent_id": "elves",
-      "subtype_id": null
+      "subtype_id": "golgari"
+    },
+    {
+      "id": "elves/mono-green",
+      "kind": "subtype",
+      "name": "Mono-Green Elves",
+      "display_name": "Mono-Green Elves",
+      "parent_id": "elves",
+      "subtype_id": "mono-green"
+    },
+    {
+      "id": "elves/selesnya",
+      "kind": "subtype",
+      "name": "Selesnya Elves",
+      "display_name": "Selesnya Elves",
+      "parent_id": "elves",
+      "subtype_id": "selesnya"
     },
     {
       "id": "enchantress",
@@ -2560,12 +2943,44 @@
       "subtype_id": null
     },
     {
-      "id": "erayo",
-      "kind": "archetype",
+      "id": "erayo/azorius",
+      "kind": "subtype",
+      "name": "Azorius Erayo",
+      "display_name": "Azorius Erayo",
+      "parent_id": "erayo",
+      "subtype_id": "azorius"
+    },
+    {
+      "id": "erayo/dimir",
+      "kind": "subtype",
       "name": "Dimir Erayo",
       "display_name": "Dimir Erayo",
       "parent_id": "erayo",
-      "subtype_id": null
+      "subtype_id": "dimir"
+    },
+    {
+      "id": "erayo/izzet",
+      "kind": "subtype",
+      "name": "Izzet Erayo",
+      "display_name": "Izzet Erayo",
+      "parent_id": "erayo",
+      "subtype_id": "izzet"
+    },
+    {
+      "id": "erayo/jeskai",
+      "kind": "subtype",
+      "name": "Jeskai Erayo",
+      "display_name": "Jeskai Erayo",
+      "parent_id": "erayo",
+      "subtype_id": "jeskai"
+    },
+    {
+      "id": "erayo/mono-blue",
+      "kind": "subtype",
+      "name": "Mono-Blue Erayo",
+      "display_name": "Mono-Blue Erayo",
+      "parent_id": "erayo",
+      "subtype_id": "mono-blue"
     },
     {
       "id": "esper-blink/esper",
@@ -2610,7 +3025,7 @@
     {
       "id": "esper-goryos/esper",
       "kind": "subtype",
-      "name": "Esper",
+      "name": "Esper Goryo's",
       "display_name": "Esper Goryo's",
       "parent_id": "esper-goryos",
       "subtype_id": "esper"
@@ -2618,7 +3033,7 @@
     {
       "id": "esper-goryos/wubg",
       "kind": "subtype",
-      "name": "WUBG",
+      "name": "WUBG Goryo's",
       "display_name": "WUBG Goryo's",
       "parent_id": "esper-goryos",
       "subtype_id": "wubg"
@@ -2666,48 +3081,48 @@
     {
       "id": "five-color-creativity",
       "kind": "archetype",
-      "name": "Five-Color Creativity",
-      "display_name": "Five-Color Creativity",
+      "name": "5-Color Creativity",
+      "display_name": "5-Color Creativity",
       "parent_id": "five-color-creativity",
       "subtype_id": null
     },
     {
       "id": "five-color-elementals",
       "kind": "archetype",
-      "name": "Five-Color Elementals",
-      "display_name": "Five-Color Elementals",
+      "name": "5-Color Elementals",
+      "display_name": "5-Color Elementals",
       "parent_id": "five-color-elementals",
       "subtype_id": null
     },
     {
       "id": "five-color-enigmatic",
       "kind": "archetype",
-      "name": "Five-Color Enigmatic",
-      "display_name": "Five-Color Enigmatic",
+      "name": "5-Color Enigmatic",
+      "display_name": "5-Color Enigmatic",
       "parent_id": "five-color-enigmatic",
       "subtype_id": null
     },
     {
       "id": "five-color-humans",
       "kind": "archetype",
-      "name": "Five-Color Humans",
-      "display_name": "Five-Color Humans",
+      "name": "5-Color Humans",
+      "display_name": "5-Color Humans",
       "parent_id": "five-color-humans",
       "subtype_id": null
     },
     {
       "id": "five-color-ritual",
       "kind": "archetype",
-      "name": "Five-Color Ritual",
-      "display_name": "Five-Color Ritual",
+      "name": "Multicolor Ritual",
+      "display_name": "Multicolor Ritual",
       "parent_id": "five-color-ritual",
       "subtype_id": null
     },
     {
       "id": "five-color-superfriends",
       "kind": "archetype",
-      "name": "Five-Color Superfriends",
-      "display_name": "Five-Color Superfriends",
+      "name": "5-Color Superfriends",
+      "display_name": "5-Color Superfriends",
       "parent_id": "five-color-superfriends",
       "subtype_id": null
     },
@@ -2730,8 +3145,8 @@
     {
       "id": "four-color-control",
       "kind": "archetype",
-      "name": "Four-Color Control",
-      "display_name": "Four-Color Control",
+      "name": "4-Color Control",
+      "display_name": "4-Color Control",
       "parent_id": "four-color-control",
       "subtype_id": null
     },
@@ -2970,7 +3385,7 @@
     {
       "id": "hammer-time/azorius",
       "kind": "subtype",
-      "name": "Azorius",
+      "name": "Azorius Hammer Time",
       "display_name": "Azorius Hammer Time",
       "parent_id": "hammer-time",
       "subtype_id": "azorius"
@@ -2978,7 +3393,7 @@
     {
       "id": "hammer-time/bant",
       "kind": "subtype",
-      "name": "Bant",
+      "name": "Bant Hammer Time",
       "display_name": "Bant Hammer Time",
       "parent_id": "hammer-time",
       "subtype_id": "bant"
@@ -2986,7 +3401,7 @@
     {
       "id": "hammer-time/boros",
       "kind": "subtype",
-      "name": "Boros",
+      "name": "Boros Hammer Time",
       "display_name": "Boros Hammer Time",
       "parent_id": "hammer-time",
       "subtype_id": "boros"
@@ -2994,7 +3409,7 @@
     {
       "id": "hammer-time/esper",
       "kind": "subtype",
-      "name": "Esper",
+      "name": "Esper Hammer Time",
       "display_name": "Esper Hammer Time",
       "parent_id": "hammer-time",
       "subtype_id": "esper"
@@ -3002,7 +3417,7 @@
     {
       "id": "hammer-time/jeskai",
       "kind": "subtype",
-      "name": "Jeskai",
+      "name": "Jeskai Hammer Time",
       "display_name": "Jeskai Hammer Time",
       "parent_id": "hammer-time",
       "subtype_id": "jeskai"
@@ -3010,7 +3425,7 @@
     {
       "id": "hammer-time/mono-white",
       "kind": "subtype",
-      "name": "Mono-White",
+      "name": "Mono-White Hammer Time",
       "display_name": "Mono-White Hammer Time",
       "parent_id": "hammer-time",
       "subtype_id": "mono-white"
@@ -3018,18 +3433,34 @@
     {
       "id": "hammer-time/orzhov",
       "kind": "subtype",
-      "name": "Orzhov",
+      "name": "Orzhov Hammer Time",
       "display_name": "Orzhov Hammer Time",
       "parent_id": "hammer-time",
       "subtype_id": "orzhov"
     },
     {
-      "id": "hardened-scales",
-      "kind": "archetype",
-      "name": "Hardened Scales",
-      "display_name": "Hardened Scales",
+      "id": "hardened-scales/gruul",
+      "kind": "subtype",
+      "name": "Gruul Hardened Scales",
+      "display_name": "Gruul Hardened Scales",
       "parent_id": "hardened-scales",
-      "subtype_id": null
+      "subtype_id": "gruul"
+    },
+    {
+      "id": "hardened-scales/mono-green",
+      "kind": "subtype",
+      "name": "Mono-Green Hardened Scales",
+      "display_name": "Mono-Green Hardened Scales",
+      "parent_id": "hardened-scales",
+      "subtype_id": "mono-green"
+    },
+    {
+      "id": "hardened-scales/simic",
+      "kind": "subtype",
+      "name": "Simic Hardened Scales",
+      "display_name": "Simic Hardened Scales",
+      "parent_id": "hardened-scales",
+      "subtype_id": "simic"
     },
     {
       "id": "heliod-company",
@@ -3042,23 +3473,71 @@
     {
       "id": "hollowvine/boros",
       "kind": "subtype",
-      "name": "Boros",
+      "name": "Boros Hollowvine",
       "display_name": "Boros Hollowvine",
       "parent_id": "hollowvine",
       "subtype_id": "boros"
     },
     {
+      "id": "hollowvine/four-color-non-blue",
+      "kind": "subtype",
+      "name": "4-Color Hollowvine (Non-Blue)",
+      "display_name": "4-Color Hollowvine (Non-Blue)",
+      "parent_id": "hollowvine",
+      "subtype_id": "four-color-non-blue"
+    },
+    {
+      "id": "hollowvine/four-color-non-green",
+      "kind": "subtype",
+      "name": "4-Color Hollowvine (Non-Green)",
+      "display_name": "4-Color Hollowvine (Non-Green)",
+      "parent_id": "hollowvine",
+      "subtype_id": "four-color-non-green"
+    },
+    {
+      "id": "hollowvine/grixis",
+      "kind": "subtype",
+      "name": "Grixis Hollowvine",
+      "display_name": "Grixis Hollowvine",
+      "parent_id": "hollowvine",
+      "subtype_id": "grixis"
+    },
+    {
+      "id": "hollowvine/gruul",
+      "kind": "subtype",
+      "name": "Gruul Hollowvine",
+      "display_name": "Gruul Hollowvine",
+      "parent_id": "hollowvine",
+      "subtype_id": "gruul"
+    },
+    {
+      "id": "hollowvine/jund",
+      "kind": "subtype",
+      "name": "Jund Hollowvine",
+      "display_name": "Jund Hollowvine",
+      "parent_id": "hollowvine",
+      "subtype_id": "jund"
+    },
+    {
       "id": "hollowvine/mardu",
       "kind": "subtype",
-      "name": "Mardu",
+      "name": "Mardu Hollowvine",
       "display_name": "Mardu Hollowvine",
       "parent_id": "hollowvine",
       "subtype_id": "mardu"
     },
     {
+      "id": "hollowvine/naya",
+      "kind": "subtype",
+      "name": "Naya Hollowvine",
+      "display_name": "Naya Hollowvine",
+      "parent_id": "hollowvine",
+      "subtype_id": "naya"
+    },
+    {
       "id": "hollowvine/rakdos",
       "kind": "subtype",
-      "name": "Rakdos",
+      "name": "Rakdos Hollowvine",
       "display_name": "Rakdos Hollowvine",
       "parent_id": "hollowvine",
       "subtype_id": "rakdos"
@@ -3066,7 +3545,7 @@
     {
       "id": "infect/bant",
       "kind": "subtype",
-      "name": "Bant",
+      "name": "Bant Infect",
       "display_name": "Bant Infect",
       "parent_id": "infect",
       "subtype_id": "bant"
@@ -3074,7 +3553,7 @@
     {
       "id": "infect/mono-green",
       "kind": "subtype",
-      "name": "Mono-Green",
+      "name": "Mono-Green Infect",
       "display_name": "Mono-Green Infect",
       "parent_id": "infect",
       "subtype_id": "mono-green"
@@ -3082,7 +3561,7 @@
     {
       "id": "infect/simic",
       "kind": "subtype",
-      "name": "Simic",
+      "name": "Simic Infect",
       "display_name": "Simic Infect",
       "parent_id": "infect",
       "subtype_id": "simic"
@@ -3090,7 +3569,7 @@
     {
       "id": "infect/sultai",
       "kind": "subtype",
-      "name": "Sultai",
+      "name": "Sultai Infect",
       "display_name": "Sultai Infect",
       "parent_id": "infect",
       "subtype_id": "sultai"
@@ -3194,15 +3673,15 @@
     {
       "id": "jeskai-ascendancy-combo/four-color",
       "kind": "subtype",
-      "name": "Four-Color",
-      "display_name": "Four-Color Ascendancy Combo",
+      "name": "4-Color Ascendancy Combo",
+      "display_name": "4-Color Ascendancy Combo",
       "parent_id": "jeskai-ascendancy-combo",
       "subtype_id": "four-color"
     },
     {
       "id": "jeskai-ascendancy-combo/jeskai",
       "kind": "subtype",
-      "name": "Jeskai",
+      "name": "Jeskai Ascendancy Combo",
       "display_name": "Jeskai Ascendancy Combo",
       "parent_id": "jeskai-ascendancy-combo",
       "subtype_id": "jeskai"
@@ -3248,12 +3727,20 @@
       "subtype_id": null
     },
     {
-      "id": "jeskai-stoneforge",
-      "kind": "archetype",
+      "id": "jeskai-stoneforge/azorius",
+      "kind": "subtype",
+      "name": "Azorius Stoneforge",
+      "display_name": "Azorius Stoneforge",
+      "parent_id": "jeskai-stoneforge",
+      "subtype_id": "azorius"
+    },
+    {
+      "id": "jeskai-stoneforge/jeskai",
+      "kind": "subtype",
       "name": "Jeskai Stoneforge",
       "display_name": "Jeskai Stoneforge",
       "parent_id": "jeskai-stoneforge",
-      "subtype_id": null
+      "subtype_id": "jeskai"
     },
     {
       "id": "jeskai-twin",
@@ -3344,33 +3831,65 @@
       "subtype_id": null
     },
     {
-      "id": "leyline-fling",
-      "kind": "archetype",
-      "name": "Leyline Fling",
-      "display_name": "Leyline Fling",
+      "id": "leyline-fling/gruul",
+      "kind": "subtype",
+      "name": "Gruul Leyline Fling",
+      "display_name": "Gruul Leyline Fling",
       "parent_id": "leyline-fling",
-      "subtype_id": null
+      "subtype_id": "gruul"
+    },
+    {
+      "id": "leyline-fling/rakdos",
+      "kind": "subtype",
+      "name": "Rakdos Leyline Fling",
+      "display_name": "Rakdos Leyline Fling",
+      "parent_id": "leyline-fling",
+      "subtype_id": "rakdos"
     },
     {
       "id": "living-end/bant",
       "kind": "subtype",
-      "name": "Bant",
+      "name": "Bant Living End",
       "display_name": "Bant Living End",
       "parent_id": "living-end",
       "subtype_id": "bant"
     },
     {
+      "id": "living-end/five-color",
+      "kind": "subtype",
+      "name": "5-Color Living End",
+      "display_name": "5-Color Living End",
+      "parent_id": "living-end",
+      "subtype_id": "five-color"
+    },
+    {
       "id": "living-end/four-color",
       "kind": "subtype",
-      "name": "4-Color Living End",
-      "display_name": "4-Color Living End",
+      "name": "4-Color Living End (Non-White)",
+      "display_name": "4-Color Living End (Non-White)",
       "parent_id": "living-end",
       "subtype_id": "four-color"
     },
     {
+      "id": "living-end/four-color-non-black",
+      "kind": "subtype",
+      "name": "4-Color Living End (Non-Black)",
+      "display_name": "4-Color Living End (Non-Black)",
+      "parent_id": "living-end",
+      "subtype_id": "four-color-non-black"
+    },
+    {
+      "id": "living-end/four-color-non-red",
+      "kind": "subtype",
+      "name": "4-Color Living End (Non-Red)",
+      "display_name": "4-Color Living End (Non-Red)",
+      "parent_id": "living-end",
+      "subtype_id": "four-color-non-red"
+    },
+    {
       "id": "living-end/rakdos",
       "kind": "subtype",
-      "name": "Rakdos",
+      "name": "Rakdos Living End",
       "display_name": "Rakdos Living End",
       "parent_id": "living-end",
       "subtype_id": "rakdos"
@@ -3378,7 +3897,7 @@
     {
       "id": "living-end/sultai",
       "kind": "subtype",
-      "name": "Sultai",
+      "name": "Sultai Living End",
       "display_name": "Sultai Living End",
       "parent_id": "living-end",
       "subtype_id": "sultai"
@@ -3386,7 +3905,7 @@
     {
       "id": "living-end/temur",
       "kind": "subtype",
-      "name": "Temur",
+      "name": "Temur Living End",
       "display_name": "Temur Living End",
       "parent_id": "living-end",
       "subtype_id": "temur"
@@ -3664,6 +4183,14 @@
       "subtype_id": null
     },
     {
+      "id": "naya-energy",
+      "kind": "archetype",
+      "name": "Naya Energy",
+      "display_name": "Naya Energy",
+      "parent_id": "naya-energy",
+      "subtype_id": null
+    },
+    {
       "id": "naya-midrange",
       "kind": "archetype",
       "name": "Naya Midrange",
@@ -3674,7 +4201,7 @@
     {
       "id": "necrodominance/abzan",
       "kind": "subtype",
-      "name": "Abzan",
+      "name": "Abzan Necrodominance",
       "display_name": "Abzan Necrodominance",
       "parent_id": "necrodominance",
       "subtype_id": "abzan"
@@ -3690,7 +4217,7 @@
     {
       "id": "necrodominance/dimir",
       "kind": "subtype",
-      "name": "Dimir",
+      "name": "Dimir Necrodominance",
       "display_name": "Dimir Necrodominance",
       "parent_id": "necrodominance",
       "subtype_id": "dimir"
@@ -3698,7 +4225,7 @@
     {
       "id": "necrodominance/golgari",
       "kind": "subtype",
-      "name": "Golgari",
+      "name": "Golgari Necrodominance",
       "display_name": "Golgari Necrodominance",
       "parent_id": "necrodominance",
       "subtype_id": "golgari"
@@ -3706,7 +4233,7 @@
     {
       "id": "necrodominance/mono-black",
       "kind": "subtype",
-      "name": "Mono-Black",
+      "name": "Mono-Black Necrodominance",
       "display_name": "Mono-Black Necrodominance",
       "parent_id": "necrodominance",
       "subtype_id": "mono-black"
@@ -3714,7 +4241,7 @@
     {
       "id": "necrodominance/orzhov",
       "kind": "subtype",
-      "name": "Orzhov",
+      "name": "Orzhov Necrodominance",
       "display_name": "Orzhov Necrodominance",
       "parent_id": "necrodominance",
       "subtype_id": "orzhov"
@@ -3722,10 +4249,18 @@
     {
       "id": "necrodominance/rakdos",
       "kind": "subtype",
-      "name": "Rakdos",
+      "name": "Rakdos Necrodominance",
       "display_name": "Rakdos Necrodominance",
       "parent_id": "necrodominance",
       "subtype_id": "rakdos"
+    },
+    {
+      "id": "necrodominance/sultai",
+      "kind": "subtype",
+      "name": "Sultai Necrodominance",
+      "display_name": "Sultai Necrodominance",
+      "parent_id": "necrodominance",
+      "subtype_id": "sultai"
     },
     {
       "id": "necrotic-ooze-combo",
@@ -3736,9 +4271,25 @@
       "subtype_id": null
     },
     {
+      "id": "neoform-oops/golgari",
+      "kind": "subtype",
+      "name": "Golgari Neoform Oops",
+      "display_name": "Golgari Neoform Oops",
+      "parent_id": "neoform-oops",
+      "subtype_id": "golgari"
+    },
+    {
+      "id": "neoform-oops/simic",
+      "kind": "subtype",
+      "name": "Simic Neoform Oops",
+      "display_name": "Simic Neoform Oops",
+      "parent_id": "neoform-oops",
+      "subtype_id": "simic"
+    },
+    {
       "id": "oculus-ritual/bant",
       "kind": "subtype",
-      "name": "Bant",
+      "name": "Bant Oculus Ritual",
       "display_name": "Bant Oculus Ritual",
       "parent_id": "oculus-ritual",
       "subtype_id": "bant"
@@ -3746,7 +4297,7 @@
     {
       "id": "oculus-ritual/four-color",
       "kind": "subtype",
-      "name": "4-Color",
+      "name": "4-Color Oculus Ritual",
       "display_name": "4-Color Oculus Ritual",
       "parent_id": "oculus-ritual",
       "subtype_id": "four-color"
@@ -3754,7 +4305,7 @@
     {
       "id": "oculus-ritual/simic",
       "kind": "subtype",
-      "name": "Simic",
+      "name": "Simic Oculus Ritual",
       "display_name": "Simic Oculus Ritual",
       "parent_id": "oculus-ritual",
       "subtype_id": "simic"
@@ -3762,7 +4313,7 @@
     {
       "id": "oculus-ritual/sultai",
       "kind": "subtype",
-      "name": "Sultai",
+      "name": "Sultai Oculus Ritual",
       "display_name": "Sultai Oculus Ritual",
       "parent_id": "oculus-ritual",
       "subtype_id": "sultai"
@@ -3770,7 +4321,7 @@
     {
       "id": "oculus-ritual/temur",
       "kind": "subtype",
-      "name": "Temur",
+      "name": "Temur Oculus Ritual",
       "display_name": "Temur Oculus Ritual",
       "parent_id": "oculus-ritual",
       "subtype_id": "temur"
@@ -3850,7 +4401,7 @@
     {
       "id": "prowess/boros",
       "kind": "subtype",
-      "name": "Boros",
+      "name": "Boros Prowess",
       "display_name": "Boros Prowess",
       "parent_id": "prowess",
       "subtype_id": "boros"
@@ -3858,7 +4409,7 @@
     {
       "id": "prowess/grixis",
       "kind": "subtype",
-      "name": "Grixis",
+      "name": "Grixis Prowess",
       "display_name": "Grixis Prowess",
       "parent_id": "prowess",
       "subtype_id": "grixis"
@@ -3866,7 +4417,7 @@
     {
       "id": "prowess/izzet",
       "kind": "subtype",
-      "name": "Izzet",
+      "name": "Izzet Prowess",
       "display_name": "Izzet Prowess",
       "parent_id": "prowess",
       "subtype_id": "izzet"
@@ -3874,7 +4425,7 @@
     {
       "id": "prowess/jeskai",
       "kind": "subtype",
-      "name": "Jeskai",
+      "name": "Jeskai Prowess",
       "display_name": "Jeskai Prowess",
       "parent_id": "prowess",
       "subtype_id": "jeskai"
@@ -3882,7 +4433,7 @@
     {
       "id": "prowess/lessons",
       "kind": "subtype",
-      "name": "Lessons",
+      "name": "Lessons Prowess",
       "display_name": "Lessons Prowess",
       "parent_id": "prowess",
       "subtype_id": "lessons"
@@ -3890,7 +4441,7 @@
     {
       "id": "prowess/mardu",
       "kind": "subtype",
-      "name": "Mardu",
+      "name": "Mardu Prowess",
       "display_name": "Mardu Prowess",
       "parent_id": "prowess",
       "subtype_id": "mardu"
@@ -3898,7 +4449,7 @@
     {
       "id": "prowess/mono-red",
       "kind": "subtype",
-      "name": "Mono-Red",
+      "name": "Mono-Red Prowess",
       "display_name": "Mono-Red Prowess",
       "parent_id": "prowess",
       "subtype_id": "mono-red"
@@ -3906,7 +4457,7 @@
     {
       "id": "prowess/rakdos",
       "kind": "subtype",
-      "name": "Rakdos",
+      "name": "Rakdos Prowess",
       "display_name": "Rakdos Prowess",
       "parent_id": "prowess",
       "subtype_id": "rakdos"
@@ -3914,7 +4465,7 @@
     {
       "id": "prowess/temur",
       "kind": "subtype",
-      "name": "Temur",
+      "name": "Temur Prowess",
       "display_name": "Temur Prowess",
       "parent_id": "prowess",
       "subtype_id": "temur"
@@ -3944,17 +4495,33 @@
       "subtype_id": null
     },
     {
-      "id": "rakdos-delirium",
-      "kind": "archetype",
+      "id": "rakdos-delirium/grixis",
+      "kind": "subtype",
+      "name": "Grixis Delirium",
+      "display_name": "Grixis Delirium",
+      "parent_id": "rakdos-delirium",
+      "subtype_id": "grixis"
+    },
+    {
+      "id": "rakdos-delirium/mardu",
+      "kind": "subtype",
+      "name": "Mardu Delirium",
+      "display_name": "Mardu Delirium",
+      "parent_id": "rakdos-delirium",
+      "subtype_id": "mardu"
+    },
+    {
+      "id": "rakdos-delirium/rakdos",
+      "kind": "subtype",
       "name": "Rakdos Delirium",
       "display_name": "Rakdos Delirium",
       "parent_id": "rakdos-delirium",
-      "subtype_id": null
+      "subtype_id": "rakdos"
     },
     {
       "id": "rakdos-hollow-one/mardu",
       "kind": "subtype",
-      "name": "Mardu",
+      "name": "Mardu Hollow One",
       "display_name": "Mardu Hollow One",
       "parent_id": "rakdos-hollow-one",
       "subtype_id": "mardu"
@@ -3962,7 +4529,7 @@
     {
       "id": "rakdos-hollow-one/rakdos",
       "kind": "subtype",
-      "name": "Rakdos",
+      "name": "Rakdos Hollow One",
       "display_name": "Rakdos Hollow One",
       "parent_id": "rakdos-hollow-one",
       "subtype_id": "rakdos"
@@ -4026,7 +4593,7 @@
     {
       "id": "rhinos/domain",
       "kind": "subtype",
-      "name": "Domain",
+      "name": "Domain Rhinos",
       "display_name": "Domain Rhinos",
       "parent_id": "rhinos",
       "subtype_id": "domain"
@@ -4034,15 +4601,15 @@
     {
       "id": "rhinos/four-color",
       "kind": "subtype",
-      "name": "Four-Color",
-      "display_name": "Four-Color Rhinos",
+      "name": "4-Color Rhinos",
+      "display_name": "4-Color Rhinos",
       "parent_id": "rhinos",
       "subtype_id": "four-color"
     },
     {
       "id": "rhinos/temur",
       "kind": "subtype",
-      "name": "Temur",
+      "name": "Temur Rhinos",
       "display_name": "Temur Rhinos",
       "parent_id": "rhinos",
       "subtype_id": "temur"
@@ -4064,25 +4631,41 @@
       "subtype_id": null
     },
     {
-      "id": "sam-combo",
-      "kind": "archetype",
-      "name": "Sam Combo",
-      "display_name": "Sam Combo",
+      "id": "sam-combo/abzan",
+      "kind": "subtype",
+      "name": "Abzan Sam Combo",
+      "display_name": "Abzan Sam Combo",
       "parent_id": "sam-combo",
-      "subtype_id": null
+      "subtype_id": "abzan"
+    },
+    {
+      "id": "sam-combo/four-color-non-blue",
+      "kind": "subtype",
+      "name": "4-Color Sam Combo (Non-Blue)",
+      "display_name": "4-Color Sam Combo (Non-Blue)",
+      "parent_id": "sam-combo",
+      "subtype_id": "four-color-non-blue"
+    },
+    {
+      "id": "sam-combo/four-color-non-red",
+      "kind": "subtype",
+      "name": "4-Color Sam Combo (Non-Red)",
+      "display_name": "4-Color Sam Combo (Non-Red)",
+      "parent_id": "sam-combo",
+      "subtype_id": "four-color-non-red"
     },
     {
       "id": "scapeshift/four-color",
       "kind": "subtype",
-      "name": "Four-Color",
-      "display_name": "Four-Color Scapeshift",
+      "name": "4-Color Scapeshift",
+      "display_name": "4-Color Scapeshift",
       "parent_id": "scapeshift",
       "subtype_id": "four-color"
     },
     {
       "id": "scapeshift/gruul",
       "kind": "subtype",
-      "name": "Gruul",
+      "name": "Gruul Scapeshift",
       "display_name": "Gruul Scapeshift",
       "parent_id": "scapeshift",
       "subtype_id": "gruul"
@@ -4090,7 +4673,7 @@
     {
       "id": "scapeshift/naya",
       "kind": "subtype",
-      "name": "Naya",
+      "name": "Naya Scapeshift",
       "display_name": "Naya Scapeshift",
       "parent_id": "scapeshift",
       "subtype_id": "naya"
@@ -4114,7 +4697,7 @@
     {
       "id": "sewer-combo/azorius",
       "kind": "subtype",
-      "name": "Azorius",
+      "name": "Azorius Sewer Combo",
       "display_name": "Azorius Sewer Combo",
       "parent_id": "sewer-combo",
       "subtype_id": "azorius"
@@ -4130,7 +4713,7 @@
     {
       "id": "sewer-combo/izzet",
       "kind": "subtype",
-      "name": "Izzet",
+      "name": "Izzet Sewer Combo",
       "display_name": "Izzet Sewer Combo",
       "parent_id": "sewer-combo",
       "subtype_id": "izzet"
@@ -4138,7 +4721,7 @@
     {
       "id": "sewer-combo/jeskai",
       "kind": "subtype",
-      "name": "Jeskai",
+      "name": "Jeskai Sewer Combo",
       "display_name": "Jeskai Sewer Combo",
       "parent_id": "sewer-combo",
       "subtype_id": "jeskai"
@@ -4146,7 +4729,7 @@
     {
       "id": "sewer-combo/mono-blue",
       "kind": "subtype",
-      "name": "Mono-Blue",
+      "name": "Mono-Blue Sewer Combo",
       "display_name": "Mono-Blue Sewer Combo",
       "parent_id": "sewer-combo",
       "subtype_id": "mono-blue"
@@ -4154,7 +4737,7 @@
     {
       "id": "sewer-combo/simic",
       "kind": "subtype",
-      "name": "Simic",
+      "name": "Simic Sewer Combo",
       "display_name": "Simic Sewer Combo",
       "parent_id": "sewer-combo",
       "subtype_id": "simic"
@@ -4168,12 +4751,44 @@
       "subtype_id": "temur"
     },
     {
-      "id": "shape-anew",
-      "kind": "archetype",
-      "name": "Shape Anew",
-      "display_name": "Shape Anew",
+      "id": "shape-anew/azorius",
+      "kind": "subtype",
+      "name": "Azorius Shape Anew",
+      "display_name": "Azorius Shape Anew",
       "parent_id": "shape-anew",
-      "subtype_id": null
+      "subtype_id": "azorius"
+    },
+    {
+      "id": "shape-anew/four-color-non-black",
+      "kind": "subtype",
+      "name": "4-Color Shape Anew",
+      "display_name": "4-Color Shape Anew",
+      "parent_id": "shape-anew",
+      "subtype_id": "four-color-non-black"
+    },
+    {
+      "id": "shape-anew/grixis",
+      "kind": "subtype",
+      "name": "Grixis Shape Anew",
+      "display_name": "Grixis Shape Anew",
+      "parent_id": "shape-anew",
+      "subtype_id": "grixis"
+    },
+    {
+      "id": "shape-anew/izzet",
+      "kind": "subtype",
+      "name": "Izzet Shape Anew",
+      "display_name": "Izzet Shape Anew",
+      "parent_id": "shape-anew",
+      "subtype_id": "izzet"
+    },
+    {
+      "id": "shape-anew/mono-blue",
+      "kind": "subtype",
+      "name": "Mono-Blue Shape Anew",
+      "display_name": "Mono-Blue Shape Anew",
+      "parent_id": "shape-anew",
+      "subtype_id": "mono-blue"
     },
     {
       "id": "shifting-omni",
@@ -4250,7 +4865,7 @@
     {
       "id": "soultrader/dimir",
       "kind": "subtype",
-      "name": "Dimir",
+      "name": "Dimir Soultrader",
       "display_name": "Dimir Soultrader",
       "parent_id": "soultrader",
       "subtype_id": "dimir"
@@ -4258,23 +4873,39 @@
     {
       "id": "soultrader/golgari",
       "kind": "subtype",
-      "name": "Golgari",
+      "name": "Golgari Soultrader",
       "display_name": "Golgari Soultrader",
       "parent_id": "soultrader",
       "subtype_id": "golgari"
     },
     {
+      "id": "soultrader/mardu",
+      "kind": "subtype",
+      "name": "Mardu Soultrader",
+      "display_name": "Mardu Soultrader",
+      "parent_id": "soultrader",
+      "subtype_id": "mardu"
+    },
+    {
       "id": "soultrader/orzhov",
       "kind": "subtype",
-      "name": "Orzhov",
+      "name": "Orzhov Soultrader",
       "display_name": "Orzhov Soultrader",
       "parent_id": "soultrader",
       "subtype_id": "orzhov"
     },
     {
+      "id": "soultrader/rakdos",
+      "kind": "subtype",
+      "name": "Rakdos Soultrader",
+      "display_name": "Rakdos Soultrader",
+      "parent_id": "soultrader",
+      "subtype_id": "rakdos"
+    },
+    {
       "id": "soultrader/sultai",
       "kind": "subtype",
-      "name": "Sultai",
+      "name": "Sultai Soultrader",
       "display_name": "Sultai Soultrader",
       "parent_id": "soultrader",
       "subtype_id": "sultai"
@@ -4290,7 +4921,7 @@
     {
       "id": "steel-cutter/izzet",
       "kind": "subtype",
-      "name": "Izzet",
+      "name": "Izzet Steel-Cutter",
       "display_name": "Izzet Steel-Cutter",
       "parent_id": "steel-cutter",
       "subtype_id": "izzet"
@@ -4298,7 +4929,7 @@
     {
       "id": "steel-cutter/jeskai",
       "kind": "subtype",
-      "name": "Jeskai",
+      "name": "Jeskai Steel-Cutter",
       "display_name": "Jeskai Steel-Cutter",
       "parent_id": "steel-cutter",
       "subtype_id": "jeskai"
@@ -4307,7 +4938,7 @@
       "id": "steel-cutter/temur",
       "kind": "subtype",
       "name": "Temur Steel Cutter",
-      "display_name": "Temur Steel Cutter Steel-Cutter",
+      "display_name": "Temur Steel Cutter",
       "parent_id": "steel-cutter",
       "subtype_id": "temur"
     },
@@ -4362,7 +4993,7 @@
     {
       "id": "thopter-sword/bant",
       "kind": "subtype",
-      "name": "Bant",
+      "name": "Bant Thopter Sword",
       "display_name": "Bant Thopter Sword",
       "parent_id": "thopter-sword",
       "subtype_id": "bant"
@@ -4394,7 +5025,7 @@
     {
       "id": "tron/izzet",
       "kind": "subtype",
-      "name": "Izzet",
+      "name": "Izzet Tron",
       "display_name": "Izzet Tron",
       "parent_id": "tron",
       "subtype_id": "izzet"
@@ -4402,7 +5033,7 @@
     {
       "id": "tron/mono-green",
       "kind": "subtype",
-      "name": "Mono-Green",
+      "name": "Mono-Green Tron",
       "display_name": "Mono-Green Tron",
       "parent_id": "tron",
       "subtype_id": "mono-green"
@@ -4410,7 +5041,7 @@
     {
       "id": "tron/selesnya",
       "kind": "subtype",
-      "name": "Selesnya",
+      "name": "Selesnya Tron",
       "display_name": "Selesnya Tron",
       "parent_id": "tron",
       "subtype_id": "selesnya"
@@ -4418,7 +5049,7 @@
     {
       "id": "tron/simic",
       "kind": "subtype",
-      "name": "Simic",
+      "name": "Simic Tron",
       "display_name": "Simic Tron",
       "parent_id": "tron",
       "subtype_id": "simic"

@@ -2,12 +2,12 @@
   "schema_version": "1.1.0",
   "format": "standard",
   "source": "mtgo",
-  "classifier_digest": "f01046b7fcdbc1e175cf9ae66b717a81399e60cb334562965c743c52a51a9cf9",
-  "rules_updated": "2026-12-01T00:18:05Z",
+  "classifier_digest": "969a49f21b14961526af64cd007d706df356a612241151aa113508a1a160b463",
+  "rules_updated": "2026-12-02T04:57:35Z",
   "summary": {
-    "parents": 214,
-    "leaves": 236,
-    "expandable_parents": 10
+    "parents": 217,
+    "leaves": 240,
+    "expandable_parents": 11
   },
   "parents": [
     {
@@ -267,12 +267,15 @@
     {
       "id": "changelings",
       "name": "Changelings",
-      "expandable": false,
-      "subtype_ids": []
+      "expandable": true,
+      "subtype_ids": [
+        "changelings/five-color",
+        "changelings/four-color-non-white"
+      ]
     },
     {
       "id": "dark-jeskai-control",
-      "name": "Four-Color Control",
+      "name": "4-Color Control",
       "expandable": true,
       "subtype_ids": [
         "dark-jeskai-control/non-green",
@@ -415,13 +418,25 @@
     },
     {
       "id": "five-color-humans",
-      "name": "Five-Color Humans",
+      "name": "5-Color Humans",
       "expandable": false,
       "subtype_ids": []
     },
     {
       "id": "five-color-ramp",
-      "name": "Five-Color Ramp",
+      "name": "5-Color Ramp",
+      "expandable": false,
+      "subtype_ids": []
+    },
+    {
+      "id": "four-color-lessons",
+      "name": "4-Color Lessons",
+      "expandable": false,
+      "subtype_ids": []
+    },
+    {
+      "id": "four-color-reanimator",
+      "name": "4-Color Reanimator",
       "expandable": false,
       "subtype_ids": []
     },
@@ -752,6 +767,12 @@
     {
       "id": "jund-delirium",
       "name": "Jund Delirium",
+      "expandable": false,
+      "subtype_ids": []
+    },
+    {
+      "id": "jund-demon",
+      "name": "Jund Demons",
       "expandable": false,
       "subtype_ids": []
     },
@@ -1421,7 +1442,7 @@
     {
       "id": "azorius-control/prepare",
       "kind": "subtype",
-      "name": "Azorius Prepare",
+      "name": "Azorius Prepare Control",
       "display_name": "Azorius Prepare Control",
       "parent_id": "azorius-control",
       "subtype_id": "prepare"
@@ -1429,7 +1450,7 @@
     {
       "id": "azorius-control/traditional",
       "kind": "subtype",
-      "name": "Azorius",
+      "name": "Azorius Control",
       "display_name": "Azorius Control",
       "parent_id": "azorius-control",
       "subtype_id": "traditional"
@@ -1597,7 +1618,7 @@
     {
       "id": "boros-manufacturing/boros",
       "kind": "subtype",
-      "name": "Boros",
+      "name": "Boros Manufacturing",
       "display_name": "Boros Manufacturing",
       "parent_id": "boros-manufacturing",
       "subtype_id": "boros"
@@ -1605,7 +1626,7 @@
     {
       "id": "boros-manufacturing/jeskai",
       "kind": "subtype",
-      "name": "Jeskai",
+      "name": "Jeskai Manufacturing",
       "display_name": "Jeskai Manufacturing",
       "parent_id": "boros-manufacturing",
       "subtype_id": "jeskai"
@@ -1613,7 +1634,7 @@
     {
       "id": "boros-manufacturing/mardu",
       "kind": "subtype",
-      "name": "Mardu",
+      "name": "Mardu Manufacturing",
       "display_name": "Mardu Manufacturing",
       "parent_id": "boros-manufacturing",
       "subtype_id": "mardu"
@@ -1621,7 +1642,7 @@
     {
       "id": "boros-manufacturing/wubr",
       "kind": "subtype",
-      "name": "WUBR",
+      "name": "WUBR Manufacturing",
       "display_name": "WUBR Manufacturing",
       "parent_id": "boros-manufacturing",
       "subtype_id": "wubr"
@@ -1699,26 +1720,34 @@
       "subtype_id": null
     },
     {
-      "id": "changelings",
-      "kind": "archetype",
-      "name": "Changelings",
-      "display_name": "Changelings",
+      "id": "changelings/five-color",
+      "kind": "subtype",
+      "name": "5-Color Changelings",
+      "display_name": "5-Color Changelings",
       "parent_id": "changelings",
-      "subtype_id": null
+      "subtype_id": "five-color"
+    },
+    {
+      "id": "changelings/four-color-non-white",
+      "kind": "subtype",
+      "name": "4-Color Changelings",
+      "display_name": "4-Color Changelings",
+      "parent_id": "changelings",
+      "subtype_id": "four-color-non-white"
     },
     {
       "id": "dark-jeskai-control/non-green",
       "kind": "subtype",
-      "name": "Four-Color Control",
-      "display_name": "Four-Color Control",
+      "name": "4-Color Control",
+      "display_name": "4-Color Control",
       "parent_id": "dark-jeskai-control",
       "subtype_id": "non-green"
     },
     {
       "id": "dark-jeskai-control/non-white",
       "kind": "subtype",
-      "name": "Four-Color Control",
-      "display_name": "Four-Color Control",
+      "name": "4-Color Control",
+      "display_name": "4-Color Control",
       "parent_id": "dark-jeskai-control",
       "subtype_id": "non-white"
     },
@@ -1853,7 +1882,7 @@
     {
       "id": "dwarves/boros",
       "kind": "subtype",
-      "name": "Boros",
+      "name": "Boros Dwarves",
       "display_name": "Boros Dwarves",
       "parent_id": "dwarves",
       "subtype_id": "boros"
@@ -1861,7 +1890,7 @@
     {
       "id": "dwarves/izzet",
       "kind": "subtype",
-      "name": "Izzet",
+      "name": "Izzet Dwarves",
       "display_name": "Izzet Dwarves",
       "parent_id": "dwarves",
       "subtype_id": "izzet"
@@ -1869,7 +1898,7 @@
     {
       "id": "dwarves/mono-red",
       "kind": "subtype",
-      "name": "Mono-Red",
+      "name": "Mono-Red Dwarves",
       "display_name": "Mono-Red Dwarves",
       "parent_id": "dwarves",
       "subtype_id": "mono-red"
@@ -1925,17 +1954,33 @@
     {
       "id": "five-color-humans",
       "kind": "archetype",
-      "name": "Five-Color Humans",
-      "display_name": "Five-Color Humans",
+      "name": "5-Color Humans",
+      "display_name": "5-Color Humans",
       "parent_id": "five-color-humans",
       "subtype_id": null
     },
     {
       "id": "five-color-ramp",
       "kind": "archetype",
-      "name": "Five-Color Ramp",
-      "display_name": "Five-Color Ramp",
+      "name": "5-Color Ramp",
+      "display_name": "5-Color Ramp",
       "parent_id": "five-color-ramp",
+      "subtype_id": null
+    },
+    {
+      "id": "four-color-lessons",
+      "kind": "archetype",
+      "name": "4-Color Lessons",
+      "display_name": "4-Color Lessons",
+      "parent_id": "four-color-lessons",
+      "subtype_id": null
+    },
+    {
+      "id": "four-color-reanimator",
+      "kind": "archetype",
+      "name": "4-Color Reanimator",
+      "display_name": "4-Color Reanimator",
+      "parent_id": "four-color-reanimator",
       "subtype_id": null
     },
     {
@@ -2387,6 +2432,14 @@
       "subtype_id": null
     },
     {
+      "id": "jund-demon",
+      "kind": "archetype",
+      "name": "Jund Demons",
+      "display_name": "Jund Demons",
+      "parent_id": "jund-demon",
+      "subtype_id": null
+    },
+    {
       "id": "jund-midrange",
       "kind": "archetype",
       "name": "Jund Midrange",
@@ -2405,7 +2458,7 @@
     {
       "id": "kona-omniscience/bant",
       "kind": "subtype",
-      "name": "Bant",
+      "name": "Bant Kona Omniscience",
       "display_name": "Bant Kona Omniscience",
       "parent_id": "kona-omniscience",
       "subtype_id": "bant"
@@ -2413,15 +2466,15 @@
     {
       "id": "kona-omniscience/four-color",
       "kind": "subtype",
-      "name": "Four-Color",
-      "display_name": "Four-Color Kona Omniscience",
+      "name": "4-Color Kona Omniscience",
+      "display_name": "4-Color Kona Omniscience",
       "parent_id": "kona-omniscience",
       "subtype_id": "four-color"
     },
     {
       "id": "kona-omniscience/simic",
       "kind": "subtype",
-      "name": "Simic",
+      "name": "Simic Kona Omniscience",
       "display_name": "Simic Kona Omniscience",
       "parent_id": "kona-omniscience",
       "subtype_id": "simic"
@@ -2429,7 +2482,7 @@
     {
       "id": "kona-omniscience/sultai",
       "kind": "subtype",
-      "name": "Sultai",
+      "name": "Sultai Kona Omniscience",
       "display_name": "Sultai Kona Omniscience",
       "parent_id": "kona-omniscience",
       "subtype_id": "sultai"
@@ -2437,7 +2490,7 @@
     {
       "id": "kona-omniscience/temur",
       "kind": "subtype",
-      "name": "Temur",
+      "name": "Temur Kona Omniscience",
       "display_name": "Temur Kona Omniscience",
       "parent_id": "kona-omniscience",
       "subtype_id": "temur"
@@ -2445,7 +2498,7 @@
     {
       "id": "leyline-aggro/boros",
       "kind": "subtype",
-      "name": "Boros",
+      "name": "Boros Leyline Aggro",
       "display_name": "Boros Leyline Aggro",
       "parent_id": "leyline-aggro",
       "subtype_id": "boros"
@@ -2453,7 +2506,7 @@
     {
       "id": "leyline-aggro/gruul",
       "kind": "subtype",
-      "name": "Gruul",
+      "name": "Gruul Leyline Aggro",
       "display_name": "Gruul Leyline Aggro",
       "parent_id": "leyline-aggro",
       "subtype_id": "gruul"
@@ -2461,7 +2514,7 @@
     {
       "id": "leyline-aggro/izzet",
       "kind": "subtype",
-      "name": "Izzet",
+      "name": "Izzet Leyline Aggro",
       "display_name": "Izzet Leyline Aggro",
       "parent_id": "leyline-aggro",
       "subtype_id": "izzet"
@@ -2469,7 +2522,7 @@
     {
       "id": "leyline-aggro/mono-red",
       "kind": "subtype",
-      "name": "Mono-Red",
+      "name": "Mono-Red Leyline Aggro",
       "display_name": "Mono-Red Leyline Aggro",
       "parent_id": "leyline-aggro",
       "subtype_id": "mono-red"
@@ -2477,7 +2530,7 @@
     {
       "id": "leyline-aggro/rakdos",
       "kind": "subtype",
-      "name": "Rakdos",
+      "name": "Rakdos Leyline Aggro",
       "display_name": "Rakdos Leyline Aggro",
       "parent_id": "leyline-aggro",
       "subtype_id": "rakdos"

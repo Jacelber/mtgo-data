@@ -1,46 +1,16 @@
 {
-  "schema_version": "1.0.0",
-  "product": "mtgo-landing-features",
-  "format": "modern",
-  "source": "mtgo",
-  "week": {
-    "id": "2026-W48",
-    "start": "2026-11-23",
-    "end": "2026-11-29"
-  },
-  "source_event_ids": [
-    "12858955",
-    "12858957",
-    "12858963",
-    "12858964",
-    "12858970",
-    "12858972",
-    "12858975",
-    "12859861",
-    "12859866",
-    "12859867",
-    "12859880",
-    "12860062",
-    "12860158"
-  ],
-  "classifier_digest": "67b04a908f822b6ec70f19d7c7428670536fa7801b45fffffa6404b6ccfd5c1b",
+  "classifier_digest": "a254e9139cb338d005be57d3c374b27b5b872d4ecd13c16485e365301f3fb29a",
+  "content_digest": "da18be0f6a1a3f2ed5b50bdc2c2a480f2ace7f580a86e30f6004aece0723343e",
   "features": {
     "items": [
       {
-        "category": "new_deck",
-        "order": 1,
-        "destination_id": "deck:fc511707e8ec1067a671",
         "archetype_id": "four-color-copycat",
-        "subtype_id": null,
-        "display_name": "4-Color Copycat",
+        "category": "new_deck",
         "deck": {
-          "event_id": "12858970",
-          "deck_id": "fc511707e8ec1067a671",
           "deck_fingerprint_sha256": "6c3870f6bd8b7b4a1e2f04891f1abf45af221b4e6ba89fc223f10743589ac2c2",
-          "player": "xfile",
+          "deck_id": "fc511707e8ec1067a671",
+          "event_id": "12858970",
           "final_rank": 5,
-          "player_count": 62,
-          "starttime": "2026-11-24 21:00:00.0",
           "main_deck": [
             {
               "name": "Breeding Pool",
@@ -135,6 +105,8 @@
               "qty": 1
             }
           ],
+          "player": "xfile",
+          "player_count": 62,
           "side_deck": [
             {
               "name": "Acidic Slime",
@@ -168,16 +140,11 @@
               "name": "Temporary Lockdown",
               "qty": 2
             }
-          ]
+          ],
+          "starttime": "2026-11-24 21:00:00.0"
         },
-        "headline": {
-          "en": "4-Color Copycat",
-          "zh": "四色复制猫"
-        },
-        "positioning": {
-          "zh": "重塑型体拉出深空九号，配合复制猫组件继续展开。",
-          "en": "Shape Anew finds Deep Space 9, which can keep the chain going with either Copycat piece."
-        },
+        "destination_id": "deck:fc511707e8ec1067a671",
+        "display_name": "4-Color Copycat",
         "featured_cards": [
           {
             "name": "Shape Anew"
@@ -192,6 +159,16 @@
             "name": "Felidar Guardian"
           }
         ],
+        "headline": {
+          "en": "4-Color Copycat",
+          "zh": "四色复制猫"
+        },
+        "order": 1,
+        "positioning": {
+          "en": "Shape Anew finds Deep Space 9, which can keep the chain going with either Copycat piece.",
+          "zh": "重塑型体拉出深空九号，配合复制猫组件继续展开。"
+        },
+        "subtype_id": null,
         "supporting_facts": [
           {
             "type": "new_archetype",
@@ -202,20 +179,13 @@
         ]
       },
       {
-        "category": "new_deck",
-        "order": 2,
-        "destination_id": "deck:a591f1f0dc19779ea921",
         "archetype_id": "shape-anew",
-        "subtype_id": null,
-        "display_name": "Shape Anew",
+        "category": "new_deck",
         "deck": {
-          "event_id": "12859866",
-          "deck_id": "a591f1f0dc19779ea921",
           "deck_fingerprint_sha256": "70236d01412a1ae81b0bcb22eed5eb1016c8b28b25b4121ab9671d341f3a9b49",
-          "player": "xfile",
+          "deck_id": "a591f1f0dc19779ea921",
+          "event_id": "12859866",
           "final_rank": 2,
-          "player_count": 50,
-          "starttime": "2026-11-28 02:00:00.0",
           "main_deck": [
             {
               "name": "Consign to Memory",
@@ -294,6 +264,8 @@
               "qty": 4
             }
           ],
+          "player": "xfile",
+          "player_count": 50,
           "side_deck": [
             {
               "name": "Clarion Conqueror",
@@ -319,16 +291,11 @@
               "name": "Wrath of the Skies",
               "qty": 2
             }
-          ]
+          ],
+          "starttime": "2026-11-28 02:00:00.0"
         },
-        "headline": {
-          "en": "Shape Anew",
-          "zh": "重塑型体"
-        },
-        "positioning": {
-          "zh": "蓝白云移加入重塑型体，以线索换出深空九号。",
-          "en": "Azorius Blink adds Shape Anew to turn Clues into Deep Space 9."
-        },
+        "destination_id": "deck:a591f1f0dc19779ea921",
+        "display_name": "Azorius Shape Anew",
         "featured_cards": [
           {
             "name": "Shape Anew"
@@ -343,23 +310,26 @@
             "name": "Phelia, Exuberant Shepherd"
           }
         ],
+        "headline": {
+          "en": "Azorius Shape Anew",
+          "zh": "蓝白重塑形体"
+        },
+        "order": 2,
+        "positioning": {
+          "en": "Azorius Blink adds Shape Anew to turn Clues into Deep Space 9.",
+          "zh": "蓝白云移加入重塑型体，以线索换出深空九号。"
+        },
+        "subtype_id": "azorius",
         "supporting_facts": []
       },
       {
+        "archetype_id": "shape-anew",
         "category": "new_deck",
-        "order": 3,
-        "destination_id": "deck:330a5039d66db83414c2",
-        "archetype_id": "mono-blue-shape-anew",
-        "subtype_id": null,
-        "display_name": "Mono-Blue Shape Anew",
         "deck": {
-          "event_id": "12858972",
-          "deck_id": "330a5039d66db83414c2",
           "deck_fingerprint_sha256": "902576c0e5bd465cea612a9c8d57b800d4f27fad6df20e5af331e3a0a4331aef",
-          "player": "tailorman",
+          "deck_id": "330a5039d66db83414c2",
+          "event_id": "12858972",
           "final_rank": 7,
-          "player_count": 58,
-          "starttime": "2026-11-25 01:30:00.0",
           "main_deck": [
             {
               "name": "Adarkar Wastes",
@@ -438,6 +408,8 @@
               "qty": 4
             }
           ],
+          "player": "tailorman",
+          "player_count": 58,
           "side_deck": [
             {
               "name": "Cursed Totem",
@@ -495,16 +467,11 @@
               "name": "Walking Ballista",
               "qty": 1
             }
-          ]
+          ],
+          "starttime": "2026-11-25 01:30:00.0"
         },
-        "headline": {
-          "en": "Mono-Blue Shape Anew",
-          "zh": "纯蓝重塑形体"
-        },
-        "positioning": {
-          "zh": "奥札奇Ramp加入重塑型体，以衍生神器换出深空九号。",
-          "en": "Eldrazi Ramp adds Shape Anew to turn artifact tokens into Deep Space 9."
-        },
+        "destination_id": "deck:330a5039d66db83414c2",
+        "display_name": "Mono-Blue Shape Anew",
         "featured_cards": [
           {
             "name": "Shape Anew"
@@ -519,6 +486,16 @@
             "name": "Karn, the Great Creator"
           }
         ],
+        "headline": {
+          "en": "Mono-Blue Shape Anew",
+          "zh": "纯蓝重塑形体"
+        },
+        "order": 3,
+        "positioning": {
+          "en": "Eldrazi Ramp adds Shape Anew to turn artifact tokens into Deep Space 9.",
+          "zh": "奥札奇Ramp加入重塑型体，以衍生神器换出深空九号。"
+        },
+        "subtype_id": "mono-blue",
         "supporting_facts": [
           {
             "type": "new_archetype",
@@ -529,20 +506,13 @@
         ]
       },
       {
-        "category": "new_technology",
-        "order": 1,
-        "destination_id": "deck:ca97a0a5aee817ec8f79",
         "archetype_id": "necrodominance",
-        "subtype_id": "mono-black",
-        "display_name": "Mono-Black Necrodominance",
+        "category": "new_technology",
         "deck": {
-          "event_id": "12858975",
-          "deck_id": "ca97a0a5aee817ec8f79",
           "deck_fingerprint_sha256": "d4a2cf5901aec519e5de3855ac92eaf3b2fccf798acb24c84bcf948fe12258a5",
-          "player": "CarlosZ",
+          "deck_id": "ca97a0a5aee817ec8f79",
+          "event_id": "12858975",
           "final_rank": 6,
-          "player_count": 76,
-          "starttime": "2026-11-25 17:00:00.0",
           "main_deck": [
             {
               "name": "Boggart Trawler",
@@ -617,6 +587,8 @@
               "qty": 1
             }
           ],
+          "player": "CarlosZ",
+          "player_count": 76,
           "side_deck": [
             {
               "name": "Break the Ice",
@@ -646,16 +618,11 @@
               "name": "Toxic Deluge",
               "qty": 1
             }
-          ]
+          ],
+          "starttime": "2026-11-25 17:00:00.0"
         },
-        "headline": {
-          "en": "Mono-Black Necrodominance",
-          "zh": "纯黑死冥"
-        },
-        "positioning": {
-          "zh": "加入三张复仇之心可汗，配合死冥霸权及放逐手牌的咒语。",
-          "en": "Three Khan, Vengeful Heart work with Necrodominance and spells that exile cards from hand."
-        },
+        "destination_id": "deck:ca97a0a5aee817ec8f79",
+        "display_name": "Mono-Black Necrodominance",
         "featured_cards": [
           {
             "name": "Khan, Vengeful Heart"
@@ -670,23 +637,26 @@
             "name": "March of Wretched Sorrow"
           }
         ],
+        "headline": {
+          "en": "Mono-Black Necrodominance",
+          "zh": "纯黑死冥"
+        },
+        "order": 1,
+        "positioning": {
+          "en": "Three Khan, Vengeful Heart work with Necrodominance and spells that exile cards from hand.",
+          "zh": "加入三张复仇之心可汗，配合死冥霸权及放逐手牌的咒语。"
+        },
+        "subtype_id": "mono-black",
         "supporting_facts": []
       },
       {
-        "category": "new_technology",
-        "order": 2,
-        "destination_id": "deck:85a81a3b24cdc6260f46",
         "archetype_id": "bant-landfall",
-        "subtype_id": null,
-        "display_name": "Bant Landfall",
+        "category": "new_technology",
         "deck": {
-          "event_id": "12859861",
-          "deck_id": "85a81a3b24cdc6260f46",
           "deck_fingerprint_sha256": "b7f52854c337e217a9130d63828890529de07a126e8ab974f6aa0c9a1594efb4",
-          "player": "ghostcherries_",
+          "deck_id": "85a81a3b24cdc6260f46",
+          "event_id": "12859861",
           "final_rank": 1,
-          "player_count": 69,
-          "starttime": "2026-11-27 16:00:00.0",
           "main_deck": [
             {
               "name": "Ashaya, Soul of the Wild",
@@ -769,6 +739,8 @@
               "qty": 4
             }
           ],
+          "player": "ghostcherries_",
+          "player_count": 69,
           "side_deck": [
             {
               "name": "Chomping Changeling",
@@ -806,16 +778,11 @@
               "name": "Test of Talents",
               "qty": 2
             }
-          ]
+          ],
+          "starttime": "2026-11-27 16:00:00.0"
         },
-        "headline": {
-          "en": "Bant Landfall",
-          "zh": "班特地落"
-        },
-        "positioning": {
-          "zh": "满编繁响化身，配合奎利恩流浪汉、荒野之魂艾莎娅与春溢螳人实现大量地落。",
-          "en": "Four Avatar of Burgeoning Echoes join Quirion Ranger, Ashaya, Soul of the Wild, and Springheart Nantuko to generate a flood of landfall triggers."
-        },
+        "destination_id": "deck:85a81a3b24cdc6260f46",
+        "display_name": "Bant Landfall",
         "featured_cards": [
           {
             "name": "Avatar of Burgeoning Echoes"
@@ -830,6 +797,16 @@
             "name": "Springheart Nantuko"
           }
         ],
+        "headline": {
+          "en": "Bant Landfall",
+          "zh": "班特地落"
+        },
+        "order": 2,
+        "positioning": {
+          "en": "Four Avatar of Burgeoning Echoes join Quirion Ranger, Ashaya, Soul of the Wild, and Springheart Nantuko to generate a flood of landfall triggers.",
+          "zh": "满编繁响化身，配合奎利恩流浪汉、荒野之魂艾莎娅与春溢螳人实现大量地落。"
+        },
+        "subtype_id": null,
         "supporting_facts": [
           {
             "type": "new_archetype",
@@ -841,5 +818,28 @@
       }
     ]
   },
-  "content_digest": "4d9b7111628ae75a4ebe4dd6b70a55bfa6e2c0ad3bb2331cec1e2119943743d8"
+  "format": "modern",
+  "product": "mtgo-landing-features",
+  "schema_version": "1.0.0",
+  "source": "mtgo",
+  "source_event_ids": [
+    "12858955",
+    "12858957",
+    "12858963",
+    "12858964",
+    "12858970",
+    "12858972",
+    "12858975",
+    "12859861",
+    "12859866",
+    "12859867",
+    "12859880",
+    "12860062",
+    "12860158"
+  ],
+  "week": {
+    "end": "2026-11-29",
+    "id": "2026-W48",
+    "start": "2026-11-23"
+  }
 }
