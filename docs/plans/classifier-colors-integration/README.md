@@ -1,75 +1,69 @@
-# W48 与亚洲薪传冠军赛验证及正式接入准备
+# 已确认颜色规则的正式接入
 
-Owner 已授权先验证最新 W48 和薪传大赛，再正式接入。
-当前处于新分类边界集中审阅；不是等待技术提交、合并或发布的再次许可。
-S01 至 S09 尚未获确认，不得把本目录的建议当作已批准预期。
+Owner 已授权完成 W48、最新薪传大赛验证后正式接入。2026-12-02 已确认 S01–S09；
+S05以最新回复为准：亚洲赛298、496归蓝黑霍佳葛，357保留黑绿霍佳葛。
+代码已接到共享分类入口，目前在隔离候选中验证统计、既有内容和发布链；尚未发布。
 
-## 审阅入口
+## 已实施范围
 
-- [集中审阅与全部 15 份主备牌](https://chatgpt.com/space/page_0d21c870b9688191b594ae070a85ca74)
-- [摩登既有规则变化 95 份](https://chatgpt.com/space/page_187ce51a7680819181fec2033e0c4452)
-- [先驱既有规则变化 1 份](https://chatgpt.com/space/page_b5045b5e918481919e29638e354fe673)
-- [纯铁既有规则变化 16 份](https://chatgpt.com/space/page_fd4c7407af588191bfc558cf6741827c)
-- [薪传既有规则变化 93 份](https://chatgpt.com/space/page_f11ddf3941788191931721f30037312b)
+- 五赛制共享支付证据、已确认策略识别与家族映射。MO、Melee和历史沙盒工具调用同一实现；
+  正式运行不依赖临时目录或赛事／选手／记录编号。
+- 只有已批准家族分支才改变类别；不分子类的家族、用途例外与内部记色保持。
+  未登记颜色分支保留识别身份及审阅提示，不造名称、不变成Unknown。
+- 保留现主分支的 Memorial、备牌Six、North Wind Avatar及薪传家族用途等近期决定。
+- 四色复制猫保持独立父类、组合技识别优先；纯蓝重塑形体归重塑形体父类下纯蓝子类，
+  同时登记S02蓝白子类。统一使用“重塑形体”字样。
+- 霍佳葛的完整蓝黑节奏计划优先于宽泛Supplier规则；支持Mockingbird及Manipulator路线。
+  排除Altar、Bridge、Vengevine及Faithless Looting墓地计划，357不因红色改为勇德。
+  全库另修复MO 12856624:24、12858936:7两份相同边界的漏识别。
+- 五份艾斯波云移跨家族路由统一到已经存在的esper子类标识；不改变名称与策略判断。
+- 保留当前“吟颂控制”父类中文，撤销沙盒仅删“控制”的名称残留，遵守不得纯改名的原则。
+- R07已明确“纯绿妖精由父类承接，不新建子类”。统计层新增显式直属成员支持，仅在该
+  已批准家族开启；直属成员与子类合计守恒，对局保留父类叶节点，不新增分类或显示色名。
+  其他家族仍适用原有不得遗漏子类的规则。
+- 内部用色与边界证据进入周审和Melee覆盖层，不拼入公开套牌名；生成缓存绑定政策实现和元数据。
 
-已读回核对 220 个牌表标题及 440 个主备牌代码块；原始记录只有 14 张备牌的如实保留，
-不补造旅伴或其他单卡。页面渲染未另行用浏览器检视。
+## 独立验证
 
-## 输入与结果
+基线为最新主分支 `efe9446df70a615ebfaea9b088e55b7377ce67a9`。
+旧确认政策来自沙盒 `afae307a`；14,160项已确认预期原样保留，未从新输出刷新答案。
 
-基线是主分支 `efe9446df70a615ebfaea9b088e55b7377ce67a9`，
-包括最新 W48 数据及已完成的双语 Landing/Feature 维护。
-策略和用途决定来自已确认沙盒 `afae307a`，叠加当前主分支已有决定。
+| 赛制 | 全量同输入牌表 | 父类或子类标识变化 | 原Unknown |
+| --- | ---: | ---: | ---: |
+| 摩登 | 21,785 | 3,215 | 23 |
+| 标准 | 10,421 | 42 | 13 |
+| 先驱 | 6,369 | 0 | 0 |
+| 纯铁 | 7,045 | 728 | 2 |
+| 薪传 | 7,850 | 251 | 1 |
+| 合计 | 53,470 | 4,236 | 39 |
 
-W48 的 40 场、1,263 份牌表与现有接纳记录的赛事集合、分类主体和审阅摘要完全一致。
-薪传大赛选 2026-11-28 至 29 日亚洲冠军赛 484136：700 位参赛者、694 份可用牌表，
-6 位无可用牌表；694 份留存分类可完整重现。没有以较早、规模更大的北美大赛代替最新赛事。
+以上变化主要是已审颜色层级迁移，并非4,236份策略错误。输入逐份一致，分类状态零变化、
+没有新增Unknown；14,160项历史检查全部通过。完整分组见[full-audit.json](full-audit.json)。
+26份本轮／一致性样本由独立字面预期覆盖；S05三份、纯蓝和蓝白重塑形体均核对，另全量检查9份复制猫。
+20项共享执行机制检查、19项政策与本轮保护检查、2项直属成员统计检查通过；核心类型及有限静态检查通过。
 
-本轮有两种独立验证，不能把它们的结果混称为已完成正式接入：
-
-1. 在冻结的已确认身份上运行候选分类层：共 207 份字段差异，包含层级、父类名和指示，
-   其中 S01 两份待审，其余 205 份沿历史已确认决定。
-2. 仅合并共享支付引擎与薪传既有家族用途，重跑实际分类入口：1,953 份身份不变，
-   4 份变化为 S06 至 S08。修复白黑死税旧内部标识映射后，没有新增 Unknown；原 Unknown 1 份保持。
-
-人工复核另提出 9 份建议，对应 S02 至 S05、S09，目前仍保留原分类。
-合计 9 组、15 份待审，详见 [pending-decisions.json](pending-decisions.json)。
-计数与逐来源哈希见 [verification.json](verification.json)。41 个赛事输入文件保持不变。
-
-## 已完成的兼容修复
-
-- 共享支付语义保留当前先驱 `pioneer-scapeshift-memorial-v1`，没有用旧沙盒覆盖它。
-- W48 已确认的备牌 Six 怨灵例外和单张 North Wind Avatar 班特变境例外保持。
-- 约哥继续不分子类，保留当前 `Yawgmoth Combo` 英文；删除沙盒纯改名残留。
-- 白黑死税的既有类别使用旧内部 ID；统一到实际已登记身份，避免产生 Unknown。
-- 分类引擎标记为 `1.3.0-color-integration-draft`，不冒用旧版本的接纳摘要。
-
-机制检查：原 13 项沙盒保护加当前 2 项 Memorial 检查通过；另 1 项约哥纯改名保护通过。
-这 16 项不是最新全库无漂移证明。没有改写旧已确认预期以掩盖差异。
-`trial-implementation-hashes.json` 固定此次草稿实现；版本标记变化不影响逐牌表分类语义。
+W48范围仍是40场1,263份；最新大赛是11月28–29日亚洲薪传冠军赛484136，
+700位参赛者、694份可用牌表、6份不可用。早期[verification.json](verification.json)、
+[pending-decisions.json](pending-decisions.json)及实现哈希保留为首次审阅历史，
+当前决定以[confirmed-decisions.json](confirmed-decisions.json)及本说明为准。
 
 ## 可复算入口
 
-`tools/classifier_color_validation/capture.py --source-root BASELINE --output-dir OUT`
-从未修改的基线工作树捕获 W48 及 484136，拒绝与接纳记录不一致的基线。
+- `capture_full.py --source-root BASELINE --output-dir OUT/baseline --format FORMAT`
+- `capture_full.py --source-root CANDIDATE --output-dir OUT/runtime --format FORMAT`
+- `verify_full.py --source-root CANDIDATE --output-dir OUT`
 
-`tools/classifier_color_validation/evaluate.py --source-root CANDIDATE --output-dir OUT`
-读取已捕获输入，用候选工作树的牌面事实、当期指示登记和已确认沙盒映射复算候选分类层。
+这些脚本位于`tools/classifier_color_validation/`，不写赛事或接纳数据。
+验证器核对输入、状态、完整成员与独立历史判断。专项样本在
+`tests/fixtures/classifier_color_s_confirmed.json`；记录编号只绑定测试证据，分类器不读取它们。
 
-`tools/classifier_color_validation/check_engine.py --source-root CANDIDATE --output-dir OUT`
-读取同一捕获输入，检查实际分类入口的共享支付变更。
+## 审阅材料
 
-三者均不写正式赛事、分类覆盖层、周接纳或 Feature。捕获输入及逐条结果保留于本次
-`/workspace/scratch/classifier-colors-unified/w48-legacy-validation-20261202/`；
-以上源码和基线提交可用于重建，不以该临时目录作为运行时依赖。
+- [S01–S09及15份完整主备牌](https://chatgpt.com/space/page_0d21c870b9688191b594ae070a85ca74)
+- [摩登95份既有规则变化](https://chatgpt.com/space/page_187ce51a7680819181fec2033e0c4452)
+- [先驱1份](https://chatgpt.com/space/page_b5045b5e918481919e29638e354fe673)
+- [纯铁16份](https://chatgpt.com/space/page_fd4c7407af588191bfc558cf6741827c)
+- [薪传93份](https://chatgpt.com/space/page_f11ddf3941788191931721f30037312b)
 
-## 确认后继续的接入工作
-
-- 把获确认的新边界落到同一通用规则，不能以赛事、选手或记录 ID 制造例外。
-- 将观察用途、策略路由和已确认家族映射迁入正式运行路径；目前工具中的候选层尚未接到生产分类入口。
-- 合并现有完整分类目录、名称及指示，不覆盖 W48 近期新增父类、策略子类和专用例外。
-- 补齐调用方的证据、摘要与输出目录，使 MO 和 Melee 消费同一结果；禁止依赖 scratch 或绝对工作区路径。
-- 在最新完整输入上做同输入漂移核对，复用旧 50,822 份及已确认预期作为历史依据，解释新差异。
-- 完成适用的接纳和消费者更新、PR、合并及发布确认，保留现有 Landing 和 Feature 的人工选择与文案。
-
-本分支目前没有正式接入、没有发布，也没有改动既有周维护数据。
+剩余技术收尾：核对完整候选、当前周接纳及已有Feature内容绑定，完成PR、合并与适用发布。
+沿已经批准的分类决定同步标签，不重新选择Feature或重写正文。真正新增的内容判断另行明确。

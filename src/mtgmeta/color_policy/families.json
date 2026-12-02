@@ -1,5 +1,5 @@
 {
-  "version": 8,
+  "version": 9,
   "indicators": {
     "standard": {
       "bant-offense": "WUG",
@@ -242,7 +242,16 @@
       "orzhov-self-mill": "WB",
       "esper-midrange": "WUB",
       "sultai-spider-man": "UBG",
-      "esper-toughness": "WUB"
+      "esper-toughness": "WUB",
+      "izzet-kobayashi-maru": "UR",
+      "dark-jeskai-control/non-white": "UBRG",
+      "dark-jeskai-control/non-green": "WUBR",
+      "abzan-yuna": "WBG",
+      "boros-tune-up": "WR",
+      "grixis-mission": "UBR",
+      "izzet-twins": "UR",
+      "mardu-darklight-phoenix": "WBR",
+      "discover-combo": "URG"
     },
     "modern": {
       "grixis-delirium": "UBR",
@@ -611,7 +620,21 @@
       "grixis-twin": "UBR",
       "jund-midrange": "BRG",
       "kiki-chord": "WRG",
-      "infect/mono-green": "G"
+      "infect/mono-green": "G",
+      "simic-mission": "UG",
+      "burn/rakdos-cutter": "BR",
+      "burn/naya": "WRG",
+      "titan-canopy-ramp/mono-green": "G",
+      "titan-canopy-ramp/naya": "WRG",
+      "four-color-copycat": "WURG",
+      "mono-blue-shape-anew": "U",
+      "azorius-martyr": "WU",
+      "goryos-sewer-combo": "UB",
+      "bant-landfall": "WUG",
+      "multi-color-aggro": "WUBRG",
+      "merfolk": "U",
+      "merfolk/mono-blue": "U",
+      "merfolk/azorius": "WU"
     },
     "pauper": {
       "dimir-self-bounce": "UB",
@@ -664,7 +687,7 @@
       "gruul-ponza": "RG",
       "gruul-ramp": "RG",
       "infect": "G",
-      "inside-out": "WU",
+      "inside-out": "WR",
       "izzet-control": "UR",
       "izzet-faeries": "UR",
       "izzet-madness": "UR",
@@ -728,7 +751,8 @@
       "dimir-control/dimir": "UB",
       "azorius-familiars/azorius": "WU",
       "golgari-gardens/golgari": "BG",
-      "golgari-gardens/sultai": "UBG"
+      "golgari-gardens/sultai": "UBG",
+      "four-color-wildfire": "WUBR"
     },
     "pioneer": {
       "lotus-scapeshift/bant": "WUG",
@@ -884,7 +908,12 @@
       "orzhov-self-mill": "WB",
       "bant-rhythm": "WUG",
       "mono-blue-spirits": "U",
-      "rakdos-madness": "BR"
+      "rakdos-madness": "BR",
+      "nine-lives-combo": "WU",
+      "izzet-mission": "UR",
+      "dimir-mission": "UB",
+      "four-color-beanstalk": "WUBG",
+      "discover-combo": "WRG"
     },
     "legacy": {
       "multicolor-post": "WUBRG",
@@ -1135,14 +1164,36 @@
       "tron/azorius": "WU",
       "tron/mono-green": "G",
       "tron/mono-red": "R",
-      "tron/selesnya": "WG"
+      "tron/selesnya": "WG",
+      "goblin-belcher": "RG",
+      "thought-lash-oracles": "U",
+      "azorius-paradigm-shift-oracles": "WU",
+      "mono-black-necrodominance": "B",
+      "mono-black-dreadnought": "B",
+      "mono-white-lifegain": "W",
+      "copycat": "WUR",
+      "dimir-vial": "UB",
+      "power-artifact": "U",
+      "mono-red-sneak-attack": "R",
+      "boros-equipments": "WR",
+      "bant-toughness": "WUG",
+      "jund-delirium": "BRG",
+      "goblins/jund": "BRG",
+      "selesnya-post": "WG",
+      "boros-stoneblade-welder": "WR",
+      "non-black-miracles": "WURG",
+      "painters-storm": "WBR",
+      "mono-black-darklight-phoenix": "B",
+      "mono-blue-mission": "U",
+      "esper-humans": "WUB",
+      "jeskai-surveillance": "WUR",
+      "non-red-depths": "WUBG"
     }
   },
   "families": {
     "modern/affinity": {
       "mode": "approved-branches",
       "reason": "沿此前已确认的本家族结构与颜色分支",
-      "source": "/workspace/scratch/classifier-colors-unified/affinity-subtype-names-review.json",
       "branches": {
         "UR": {
           "parent_id": "affinity",
@@ -1194,7 +1245,6 @@
     "modern/sam-combo": {
       "mode": "sam-engine",
       "reason": "轰炸＋阿耶尼等构筑体系划分山姆版本；红地仅作支付证据",
-      "source": "/workspace/scratch/classifier-colors-unified/sam-combo-color-structure-review.json",
       "branches": {
         "WBG": {
           "parent_id": "sam-combo",
@@ -1228,7 +1278,6 @@
     "modern/living-end": {
       "mode": "approved-branches",
       "reason": "沿此前已确认的本家族结构与颜色分支",
-      "source": "/workspace/scratch/classifier-colors-unified/living-end-color-structure-review.json",
       "branches": {
         "URG": {
           "parent_id": "living-end",
@@ -1298,7 +1347,6 @@
     "modern/darklight-vengevine": {
       "mode": "approved-branches",
       "reason": "沿此前已确认的本家族结构与颜色分支",
-      "source": "/workspace/scratch/classifier-colors-unified/darklight-vengevine-color-structure-review.json",
       "branches": {
         "BG": {
           "parent_id": "darklight-vengevine",
@@ -1323,7 +1371,6 @@
     "modern/hardened-scales": {
       "mode": "approved-branches",
       "reason": "沿此前已确认的本家族结构与颜色分支",
-      "source": "/workspace/scratch/classifier-colors-unified/scales-zabaz-color-structure-review.json",
       "branches": {
         "G": {
           "parent_id": "hardened-scales",
@@ -1357,7 +1404,6 @@
     "modern/dimir-mill": {
       "mode": "approved-branches",
       "reason": "沿此前已确认的本家族结构与颜色分支",
-      "source": "/workspace/scratch/classifier-colors-unified/mill-color-structure-review.json",
       "branches": {
         "UB": {
           "parent_id": "dimir-mill",
@@ -1402,7 +1448,6 @@
     "modern/hollowvine": {
       "mode": "approved-branches",
       "reason": "沿此前已确认的本家族结构与颜色分支",
-      "source": "/workspace/scratch/classifier-colors-unified/hollowvine-color-structure-review.json",
       "branches": {
         "WR": {
           "parent_id": "hollowvine",
@@ -1490,7 +1535,6 @@
     "modern/devoted-druid-combo": {
       "mode": "approved-branches",
       "reason": "沿此前已确认的本家族结构与颜色分支",
-      "source": "/workspace/scratch/classifier-colors-unified/devoted-druid-four-color-structure-review.json",
       "branches": {
         "WBG": {
           "parent_id": "devoted-druid-combo",
@@ -1524,7 +1568,6 @@
     "modern/agadeem-persist": {
       "mode": "approved-branches",
       "reason": "沿此前已确认的本家族结构与颜色分支",
-      "source": "/workspace/scratch/classifier-colors-unified/agadeem-persist-color-structure-review.json",
       "branches": {
         "BG": {
           "parent_id": "agadeem-persist",
@@ -1558,7 +1601,6 @@
     "modern/cremator-goryos": {
       "mode": "approved-branches",
       "reason": "沿此前已确认的本家族结构与颜色分支",
-      "source": "/workspace/scratch/classifier-colors-unified/cremator-goryos-color-structure-review.json",
       "branches": {
         "BR": {
           "parent_id": "cremator-goryos",
@@ -1592,7 +1634,6 @@
     "modern/leyline-fling": {
       "mode": "approved-branches",
       "reason": "沿此前已确认的本家族结构与颜色分支",
-      "source": "/workspace/scratch/classifier-colors-unified/leyline-fling-color-structure-review.json",
       "branches": {
         "BR": {
           "parent_id": "leyline-fling",
@@ -1617,7 +1658,6 @@
     "modern/elves": {
       "mode": "approved-branches",
       "reason": "沿此前已确认的本家族结构与颜色分支",
-      "source": "/workspace/scratch/classifier-colors-unified/elves-color-structure-review.json",
       "branches": {
         "G": {
           "parent_id": "elves",
@@ -1661,7 +1701,6 @@
     "modern/azorius-miracles": {
       "mode": "approved-branches",
       "reason": "沿此前已确认的本家族结构与颜色分支",
-      "source": "/workspace/scratch/classifier-colors-unified/miracles-color-structure-review.json",
       "branches": {
         "WU": {
           "parent_id": "azorius-miracles",
@@ -1695,7 +1734,6 @@
     "pauper/inside-out": {
       "mode": "approved-branches",
       "reason": "沿此前已确认的本家族结构与颜色分支",
-      "source": "/workspace/scratch/classifier-colors-unified/inside-out-colors-structure-review.json",
       "branches": {
         "WU": {
           "parent_id": "inside-out",
@@ -1738,7 +1776,6 @@
     "pauper/jeskai-caw-gates": {
       "mode": "approved-branches",
       "reason": "沿此前已确认的本家族结构与颜色分支",
-      "source": "/workspace/scratch/classifier-colors-unified/caw-gates-colors-structure-review.json",
       "branches": {
         "WU": {
           "parent_id": "jeskai-caw-gates",
@@ -1808,7 +1845,6 @@
     "pauper/turbo-fog": {
       "mode": "fog-engine",
       "reason": "沿此前已确认的本家族结构与颜色分支",
-      "source": "/workspace/scratch/classifier-colors-unified/turbofog-family-colors-structure-review.json",
       "branches": {
         "UG": {
           "parent_id": "turbo-fog",
@@ -1833,7 +1869,6 @@
     "modern/rakdos-delirium": {
       "mode": "approved-branches",
       "reason": "此前已确认躁狂家族按实际颜色分支",
-      "source": "/workspace/scratch/classifier-colors-unified/delirium-family-structure-review.json",
       "branches": {
         "BR": {
           "parent_id": "rakdos-delirium",
@@ -1867,7 +1902,6 @@
     "modern/amulet-titan": {
       "mode": "unsplit",
       "reason": "沿此前已确认的本家族结构与颜色分支",
-      "source": "/workspace/scratch/classifier-colors-unified/amulet-titan-color-structure-review.json",
       "target": {
         "parent_id": "amulet-titan",
         "subtype_id": null,
@@ -1881,7 +1915,6 @@
     "modern/domain-zoo": {
       "mode": "unsplit",
       "reason": "沿此前已确认的本家族结构与颜色分支",
-      "source": "/workspace/scratch/classifier-colors-unified/domain-zoo-color-structure-review.json",
       "target": {
         "parent_id": "domain-zoo",
         "subtype_id": null,
@@ -1895,7 +1928,6 @@
     "modern/ruby-storm": {
       "mode": "unsplit",
       "reason": "沿此前已确认的本家族结构与颜色分支",
-      "source": "/workspace/scratch/classifier-colors-unified/ruby-storm-structure-decision-review.json",
       "target": {
         "parent_id": "ruby-storm",
         "subtype_id": null,
@@ -1909,7 +1941,6 @@
     "modern/fling-goyf": {
       "mode": "unsplit",
       "reason": "沿此前已确认的本家族结构与颜色分支",
-      "source": "/workspace/scratch/classifier-colors-unified/fling-goyf-color-structure-review.json",
       "target": {
         "parent_id": "fling-goyf",
         "subtype_id": null,
@@ -1923,13 +1954,11 @@
     "modern/five-color-elementals": {
       "mode": "unsplit",
       "reason": "保持五色元素既有名称、不设子类；不恢复纯命名调整",
-      "source": "/workspace/scratch/classifier-colors-unified/elementals-unsplit-structure-review.json",
       "target": {}
     },
     "modern/lantern-control": {
       "mode": "unsplit",
       "reason": "沿此前已确认的本家族结构与颜色分支",
-      "source": "/workspace/scratch/classifier-colors-unified/lantern-control-color-structure-review.json",
       "target": {
         "parent_id": "lantern-control",
         "subtype_id": null,
@@ -1943,7 +1972,6 @@
     "modern/simic-neoform": {
       "mode": "unsplit",
       "reason": "沿此前已确认的本家族结构与颜色分支",
-      "source": "/workspace/scratch/classifier-colors-unified/neoform-family-color-structure-review.json",
       "target": {
         "parent_id": "simic-neoform",
         "subtype_id": null,
@@ -1957,7 +1985,6 @@
     "modern/eldrazi-aggro": {
       "mode": "unsplit",
       "reason": "沿此前已确认的本家族结构与颜色分支",
-      "source": "/workspace/scratch/classifier-colors-unified/eldrazi-aggro-color-structure-review.json",
       "target": {
         "parent_id": "eldrazi-aggro",
         "subtype_id": null,
@@ -1971,7 +1998,6 @@
     "modern/asmo-persist": {
       "mode": "unsplit",
       "reason": "沿此前已确认的本家族结构与颜色分支",
-      "source": "/workspace/scratch/classifier-colors-unified/asmo-persist-color-structure-review.json",
       "target": {
         "parent_id": "asmo-persist",
         "subtype_id": null,
@@ -1985,41 +2011,61 @@
     "modern/shape-anew": {
       "mode": "approved-branches",
       "reason": "沿此前已确认的本家族结构与颜色分支",
-      "source": "/workspace/scratch/classifier-colors-unified/shape-anew-family-structure-review.json",
       "branches": {
         "UR": {
           "parent_id": "shape-anew",
           "subtype_id": "izzet",
-          "chinese": "红蓝重塑型体",
+          "chinese": "红蓝重塑形体",
           "english": "Izzet Shape Anew",
           "indicator": "UR",
-          "parent_chinese": "重塑型体",
+          "parent_chinese": "重塑形体",
           "parent_english": "Shape Anew"
         },
         "UBR": {
           "parent_id": "shape-anew",
           "subtype_id": "grixis",
-          "chinese": "格利极重塑型体",
+          "chinese": "格利极重塑形体",
           "english": "Grixis Shape Anew",
           "indicator": "UBR",
-          "parent_chinese": "重塑型体",
+          "parent_chinese": "重塑形体",
           "parent_english": "Shape Anew"
         },
         "WURG": {
           "parent_id": "shape-anew",
           "subtype_id": "four-color-non-black",
-          "chinese": "四色重塑型体（无黑）",
+          "chinese": "四色重塑形体（无黑）",
           "english": "4-Color Shape Anew (Non-Black)",
           "indicator": "WURG",
-          "parent_chinese": "重塑型体",
+          "parent_chinese": "重塑形体",
+          "parent_english": "Shape Anew"
+        },
+        "WU": {
+          "parent_id": "shape-anew",
+          "subtype_id": "azorius",
+          "chinese": "蓝白重塑形体",
+          "english": "Azorius Shape Anew",
+          "indicator": "WU",
+          "parent_chinese": "重塑形体",
+          "parent_english": "Shape Anew"
+        },
+        "U": {
+          "parent_id": "shape-anew",
+          "subtype_id": "mono-blue",
+          "chinese": "纯蓝重塑形体",
+          "english": "Mono-Blue Shape Anew",
+          "indicator": "U",
+          "parent_chinese": "重塑形体",
           "parent_english": "Shape Anew"
         }
+      },
+      "parent_names": {
+        "parent_chinese": "重塑形体",
+        "parent_english": "Shape Anew"
       }
     },
     "pauper/snacker-gates": {
       "mode": "approved-branches",
       "reason": "此前已确认门系选色支付例外；贪吃灵回场本身不强制加蓝黑",
-      "source": "/workspace/scratch/classifier-colors-unified/snacker-gates-plan-projection.json",
       "branches": {
         "WR": {
           "parent_id": "snacker-gates",
@@ -2070,7 +2116,6 @@
     },
     "modern/chant-control": {
       "mode": "approved-branches",
-      "source": "chant-final-color-names-review.json",
       "reason": "补齐历史已确认结构／用途；未登记组合不自动造类",
       "branches": {
         "WU": {
@@ -2078,7 +2123,7 @@
           "subtype_id": "azorius",
           "chinese": "蓝白吟颂",
           "english": "Azorius Chant Control",
-          "parent_chinese": "吟颂",
+          "parent_chinese": "吟颂控制",
           "parent_english": "Chant Control",
           "indicator": "WU"
         },
@@ -2087,7 +2132,7 @@
           "subtype_id": "jeskai",
           "chinese": "洁斯凯吟颂",
           "english": "Jeskai Chant Control",
-          "parent_chinese": "吟颂",
+          "parent_chinese": "吟颂控制",
           "parent_english": "Chant Control",
           "indicator": "WUR"
         },
@@ -2096,7 +2141,7 @@
           "subtype_id": "esper",
           "chinese": "艾斯波吟颂",
           "english": "Esper Chant Control",
-          "parent_chinese": "吟颂",
+          "parent_chinese": "吟颂控制",
           "parent_english": "Chant Control",
           "indicator": "WUB"
         },
@@ -2105,7 +2150,7 @@
           "subtype_id": "bant",
           "chinese": "班特吟颂",
           "english": "Bant Chant Control",
-          "parent_chinese": "吟颂",
+          "parent_chinese": "吟颂控制",
           "parent_english": "Chant Control",
           "indicator": "WUG"
         },
@@ -2114,7 +2159,7 @@
           "subtype_id": "four-color-non-black",
           "chinese": "四色吟颂（无黑）",
           "english": "4-Color Chant Control (Non-Black)",
-          "parent_chinese": "吟颂",
+          "parent_chinese": "吟颂控制",
           "parent_english": "Chant Control",
           "indicator": "WURG"
         },
@@ -2123,7 +2168,7 @@
           "subtype_id": "four-color-non-green",
           "chinese": "四色吟颂（无绿）",
           "english": "4-Color Chant Control (Non-Green)",
-          "parent_chinese": "吟颂",
+          "parent_chinese": "吟颂控制",
           "parent_english": "Chant Control",
           "indicator": "WUBR"
         }
@@ -2132,7 +2177,6 @@
     "modern/esper-persist": {
       "mode": "esper-persist-lessons",
       "reason": "R02已确认：红色课程工具箱内部计色，保留艾斯波留存；独立红色主体不适用",
-      "source": "R02 Owner 2026-12-02：这7组都同意你的建议，继续推进。",
       "branches": {
         "WUB": {
           "parent_id": "esper-persist",
@@ -2148,7 +2192,6 @@
     "modern/grixis-delirium": {
       "mode": "approved-branches",
       "reason": "沿W46已明确确认的家族结构与分支；未登记组合不自动命名",
-      "source": "W46 owner decisions",
       "branches": {
         "BR": {
           "parent_id": "rakdos-delirium",
@@ -2182,7 +2225,6 @@
     "modern/mardu-delirium": {
       "mode": "approved-branches",
       "reason": "沿W46已明确确认的家族结构与分支；未登记组合不自动命名",
-      "source": "W46 owner decisions",
       "branches": {
         "BR": {
           "parent_id": "rakdos-delirium",
@@ -2216,7 +2258,6 @@
     "modern/sewer-combo": {
       "mode": "approved-branches",
       "reason": "沿W46已明确确认的家族结构与分支；未登记组合不自动命名",
-      "source": "W46 owner decisions",
       "branches": {
         "UG": {
           "parent_id": "sewer-combo",
@@ -2286,7 +2327,6 @@
     "standard/sultai-reanimator": {
       "mode": "approved-branches",
       "reason": "沿W46已明确确认的家族结构与分支；未登记组合不自动命名",
-      "source": "W46 owner decisions",
       "branches": {
         "UBG": {
           "parent_id": "sultai-reanimator",
@@ -2314,7 +2354,6 @@
     "standard/selesnya-offense": {
       "mode": "approved-branches",
       "reason": "沿W46已明确确认的家族结构与分支；未登记组合不自动命名",
-      "source": "W46 owner decisions",
       "branches": {
         "WG": {
           "parent_id": "selesnya-offense",
@@ -2330,7 +2369,6 @@
     "pioneer/lotus-field": {
       "mode": "unsplit",
       "reason": "沿W46已明确确认的家族结构与分支；未登记组合不自动命名",
-      "source": "W46 owner decisions",
       "target": {
         "parent_id": "lotus-field",
         "subtype_id": null,
@@ -2344,7 +2382,6 @@
     "pauper/elves": {
       "mode": "approved-branches",
       "reason": "沿W46已明确确认的家族结构与分支；未登记组合不自动命名",
-      "source": "W46 owner decisions",
       "branches": {
         "G": {
           "parent_id": "elves",
@@ -2412,7 +2449,6 @@
     "legacy/elves": {
       "mode": "approved-branches",
       "reason": "沿W46已明确确认的家族结构与分支；未登记组合不自动命名",
-      "source": "W46 owner decisions",
       "branches": {
         "BG": {
           "parent_id": "elves",
@@ -2431,6 +2467,24 @@
           "indicator": "G",
           "parent_chinese": "妖精",
           "parent_english": "Elves"
+        },
+        "WG": {
+          "parent_id": "elves",
+          "subtype_id": "selesnya",
+          "chinese": "白绿妖精",
+          "english": "Selesnya Elves",
+          "indicator": "WG",
+          "parent_chinese": "妖精",
+          "parent_english": "Elves"
+        },
+        "RG": {
+          "parent_id": "elves",
+          "subtype_id": "gruul",
+          "chinese": "红绿妖精",
+          "english": "Gruul Elves",
+          "indicator": "RG",
+          "parent_chinese": "妖精",
+          "parent_english": "Elves"
         }
       },
       "branch_sources": {
@@ -2440,7 +2494,6 @@
     "legacy/affinity-stompy": {
       "mode": "approved-branches",
       "reason": "沿W46已明确确认的家族结构与分支；未登记组合不自动命名",
-      "source": "W46 owner decisions",
       "branches": {
         "U": {
           "parent_id": "affinity-stompy",
@@ -2508,7 +2561,6 @@
     "legacy/mono-red-prison": {
       "mode": "approved-branches",
       "reason": "沿W46已明确确认的家族结构与分支；未登记组合不自动命名",
-      "source": "W46 owner decisions",
       "branches": {
         "R": {
           "parent_id": "mono-red-prison",
@@ -2524,7 +2576,6 @@
     "legacy/eldrazi": {
       "mode": "unsplit",
       "reason": "沿W46已明确确认的家族结构与分支；未登记组合不自动命名",
-      "source": "W46 owner decisions",
       "target": {
         "parent_id": "eldrazi",
         "subtype_id": null,
@@ -2538,7 +2589,6 @@
     "legacy/saga-storm": {
       "mode": "unsplit",
       "reason": "沿W46已明确确认的家族结构与分支；未登记组合不自动命名",
-      "source": "W46 owner decisions",
       "target": {
         "parent_id": "saga-storm",
         "subtype_id": null,
@@ -2552,7 +2602,6 @@
     "legacy/stiflenought": {
       "mode": "approved-branches",
       "reason": "沿W46已明确确认的家族结构与分支；未登记组合不自动命名",
-      "source": "W46 owner decisions",
       "branches": {
         "WUB": {
           "parent_id": "stiflenought",
@@ -2616,6 +2665,15 @@
           "indicator": "WUBG",
           "parent_chinese": "龙战舰",
           "parent_english": "Stiflenought"
+        },
+        "U": {
+          "parent_id": "stiflenought",
+          "subtype_id": "mono-blue",
+          "chinese": "纯蓝龙战舰",
+          "english": "Mono-Blue Stiflenought",
+          "indicator": "U",
+          "parent_chinese": "龙战舰",
+          "parent_english": "Stiflenought"
         }
       },
       "branch_sources": {
@@ -2629,7 +2687,6 @@
     "legacy/teg": {
       "mode": "unsplit",
       "reason": "沿W46已明确确认的家族结构与分支；未登记组合不自动命名",
-      "source": "W46 owner decisions",
       "target": {
         "parent_id": "teg",
         "subtype_id": null,
@@ -2779,7 +2836,6 @@
     "modern/electro-living-end": {
       "mode": "approved-branches",
       "reason": "按历史已确认家族结构补齐；未登记颜色不自动造类",
-      "source": "electro-living-end-color-structure-review.json",
       "branches": {
         "BR": {
           "parent_id": "electro-living-end",
@@ -2804,7 +2860,6 @@
     "modern/neoform-oops": {
       "mode": "approved-branches",
       "reason": "按历史已确认家族结构补齐；未登记颜色不自动造类",
-      "source": "neoform-informer-color-structure-review.json",
       "branches": {
         "UG": {
           "parent_id": "neoform-oops",
@@ -2829,7 +2884,6 @@
     "modern/boros-land-destruction": {
       "mode": "approved-branches",
       "reason": "按历史已确认家族结构补齐；未登记颜色不自动造类",
-      "source": "ponza-family-structure-review.json",
       "branches": {
         "WR": {
           "parent_id": "boros-land-destruction",
@@ -2872,7 +2926,6 @@
     "modern/jeskai-ponza": {
       "mode": "approved-branches",
       "reason": "按历史已确认家族结构补齐；未登记颜色不自动造类",
-      "source": "ponza-family-structure-review.json",
       "branches": {
         "WR": {
           "parent_id": "boros-land-destruction",
@@ -2915,7 +2968,6 @@
     "modern/soultrader": {
       "mode": "approved-branches",
       "reason": "按历史已确认家族结构补齐；未登记颜色不自动造类",
-      "source": "soultrader-color-strategy-review.json",
       "branches": {
         "BG": {
           "parent_id": "soultrader",
@@ -2976,7 +3028,6 @@
     "pauper/ephemerate": {
       "mode": "approved-branches",
       "reason": "按历史已确认家族结构补齐；未登记颜色不自动造类",
-      "source": "ephemerate-family-colors-and-names-review.json",
       "branches": {
         "WUR": {
           "parent_id": "ephemerate",
@@ -3019,7 +3070,6 @@
     "modern/necrodominance": {
       "mode": "approved-branches",
       "reason": "按历史已确认家族结构补齐；未登记颜色不自动造类",
-      "source": "confirmed historical family boundaries",
       "branches": {
         "BG": {
           "parent_id": "necrodominance",
@@ -3090,7 +3140,6 @@
     "modern/hammer-time": {
       "mode": "approved-branches",
       "reason": "按历史已确认家族结构补齐；未登记颜色不自动造类",
-      "source": "confirmed historical family boundaries",
       "branches": {
         "WUB": {
           "parent_id": "hammer-time",
@@ -3160,7 +3209,6 @@
     "modern/eldrazi-tron": {
       "mode": "approved-branches",
       "reason": "按历史已确认家族结构补齐；未登记颜色不自动造类",
-      "source": "confirmed historical family boundaries",
       "branches": {
         "B": {
           "parent_id": "eldrazi-tron",
@@ -3262,7 +3310,6 @@
     "pauper/selesnya-gates": {
       "mode": "approved-branches",
       "reason": "按历史已确认家族结构补齐；未登记颜色不自动造类",
-      "source": "green-gates-color-structure-review.json",
       "branches": {
         "WG": {
           "parent_id": "selesnya-gates",
@@ -3332,7 +3379,6 @@
     "pauper/naya-gates": {
       "mode": "approved-branches",
       "reason": "按历史已确认家族结构补齐；未登记颜色不自动造类",
-      "source": "green-gates-color-structure-review.json",
       "branches": {
         "WG": {
           "parent_id": "selesnya-gates",
@@ -3402,7 +3448,6 @@
     "pauper/abzan-gates": {
       "mode": "approved-branches",
       "reason": "按历史已确认家族结构补齐；未登记颜色不自动造类",
-      "source": "green-gates-color-structure-review.json",
       "branches": {
         "WG": {
           "parent_id": "selesnya-gates",
@@ -3472,7 +3517,6 @@
     "pauper/bant-gates": {
       "mode": "approved-branches",
       "reason": "按历史已确认家族结构补齐；未登记颜色不自动造类",
-      "source": "green-gates-color-structure-review.json",
       "branches": {
         "WG": {
           "parent_id": "selesnya-gates",
@@ -3542,7 +3586,6 @@
     "pauper/four-color-gates-non-blue": {
       "mode": "approved-branches",
       "reason": "按历史已确认家族结构补齐；未登记颜色不自动造类",
-      "source": "green-gates-color-structure-review.json",
       "branches": {
         "WG": {
           "parent_id": "selesnya-gates",
@@ -3612,7 +3655,6 @@
     "pauper/four-color-gates-non-black": {
       "mode": "approved-branches",
       "reason": "按历史已确认家族结构补齐；未登记颜色不自动造类",
-      "source": "green-gates-color-structure-review.json",
       "branches": {
         "WG": {
           "parent_id": "selesnya-gates",
@@ -3682,7 +3724,6 @@
     "pauper/five-color-gates": {
       "mode": "approved-branches",
       "reason": "按历史已确认家族结构补齐；未登记颜色不自动造类",
-      "source": "green-gates-color-structure-review.json",
       "branches": {
         "WG": {
           "parent_id": "selesnya-gates",
@@ -3752,7 +3793,6 @@
     "pauper/gruul-hawkeye": {
       "mode": "approved-branches",
       "reason": "按历史已确认家族结构补齐；未登记颜色不自动造类",
-      "source": "hawkeye-colors-boundaries-review.json",
       "branches": {
         "RG": {
           "parent_id": "gruul-hawkeye",
@@ -3804,7 +3844,6 @@
     "pauper/naya-hawkeye": {
       "mode": "approved-branches",
       "reason": "按历史已确认家族结构补齐；未登记颜色不自动造类",
-      "source": "hawkeye-colors-boundaries-review.json",
       "branches": {
         "RG": {
           "parent_id": "gruul-hawkeye",
@@ -3856,7 +3895,6 @@
     "pauper/temur-hawkeye": {
       "mode": "approved-branches",
       "reason": "按历史已确认家族结构补齐；未登记颜色不自动造类",
-      "source": "hawkeye-colors-boundaries-review.json",
       "branches": {
         "RG": {
           "parent_id": "gruul-hawkeye",
@@ -3908,7 +3946,6 @@
     "pauper/jund-hawkeye": {
       "mode": "approved-branches",
       "reason": "按历史已确认家族结构补齐；未登记颜色不自动造类",
-      "source": "hawkeye-colors-boundaries-review.json",
       "branches": {
         "RG": {
           "parent_id": "gruul-hawkeye",
@@ -3960,7 +3997,6 @@
     "pauper/four-color-hawkeye-non-blue": {
       "mode": "approved-branches",
       "reason": "按历史已确认家族结构补齐；未登记颜色不自动造类",
-      "source": "hawkeye-colors-boundaries-review.json",
       "branches": {
         "RG": {
           "parent_id": "gruul-hawkeye",
@@ -4012,7 +4048,6 @@
     "pauper/jund-snacker": {
       "mode": "approved-branches",
       "reason": "按历史已确认家族结构补齐；未登记颜色不自动造类",
-      "source": "four-color-snacker-boundaries-review.json",
       "branches": {
         "BRG": {
           "parent_id": "jund-snacker",
@@ -4037,7 +4072,6 @@
     "pauper/four-color-snacker-non-white": {
       "mode": "approved-branches",
       "reason": "按历史已确认家族结构补齐；未登记颜色不自动造类",
-      "source": "four-color-snacker-boundaries-review.json",
       "branches": {
         "BRG": {
           "parent_id": "jund-snacker",
@@ -4062,7 +4096,6 @@
     "modern/boros-energy": {
       "mode": "approved-branches",
       "reason": "按历史已确认家族结构补齐；未登记颜色不自动造类",
-      "source": "boros-energy-outliers-review.json",
       "branches": {
         "W": {
           "parent_id": "mono-white-energy",
@@ -4105,7 +4138,6 @@
     "modern/orzhov-blink": {
       "mode": "approved-branches",
       "reason": "按历史已确认家族结构补齐；未登记颜色不自动造类",
-      "source": "orzhov-blink-color-boundaries-review.json",
       "branches": {
         "WB": {
           "parent_id": "orzhov-blink",
@@ -4118,7 +4150,7 @@
         },
         "WUB": {
           "parent_id": "esper-blink",
-          "subtype_id": null,
+          "subtype_id": "esper",
           "chinese": "艾斯波云移",
           "english": "Esper Blink",
           "parent_chinese": "艾斯波云移",
@@ -4139,7 +4171,6 @@
     "standard/golgari-demon": {
       "mode": "approved-branches",
       "reason": "按历史已确认家族结构补齐；未登记颜色不自动造类",
-      "source": "standard-demon-changeling-family-structure-review.json",
       "branches": {
         "BG": {
           "parent_id": "golgari-demon",
@@ -4173,7 +4204,6 @@
     "standard/changelings": {
       "mode": "approved-branches",
       "reason": "按历史已确认家族结构补齐；未登记颜色不自动造类",
-      "source": "standard-demon-changeling-family-structure-review.json",
       "branches": {
         "UBRG": {
           "parent_id": "changelings",
@@ -4198,7 +4228,6 @@
     "modern/rhinos": {
       "mode": "rhinos-engine",
       "reason": "按历史已确认家族结构补齐；未登记颜色不自动造类",
-      "source": "modern-rhinos-domain-four-color-review.json",
       "branches": {
         "URG": {
           "parent_id": "rhinos",
@@ -4231,7 +4260,6 @@
     },
     "modern/bant-chant": {
       "mode": "approved-branches",
-      "source": "chant-final-color-names-review.json",
       "reason": "补齐历史已确认结构／用途；未登记组合不自动造类",
       "branches": {
         "WU": {
@@ -4292,7 +4320,6 @@
     },
     "modern/erayo": {
       "mode": "approved-branches",
-      "source": "erayo-family-structure-review.json",
       "reason": "补齐历史已确认结构／用途；未登记组合不自动造类",
       "branches": {
         "U": {
@@ -4344,7 +4371,6 @@
     },
     "modern/mono-blue-erayo": {
       "mode": "approved-branches",
-      "source": "erayo-family-structure-review.json",
       "reason": "补齐历史已确认结构／用途；未登记组合不自动造类",
       "branches": {
         "U": {
@@ -4396,7 +4422,6 @@
     },
     "modern/jeskai-stoneforge": {
       "mode": "approved-branches",
-      "source": "stoneforge-blink-boundaries-review.json",
       "reason": "补齐历史已确认结构／用途；未登记组合不自动造类",
       "branches": {
         "WU": {
@@ -4421,7 +4446,6 @@
     },
     "modern/azorius-energy": {
       "mode": "approved-branches",
-      "source": "energy-blink-boundaries-review.json",
       "reason": "补齐历史已确认结构／用途；未登记组合不自动造类",
       "branches": {
         "WU": {
@@ -4464,7 +4488,6 @@
     },
     "modern/dimir-unearth": {
       "mode": "approved-branches",
-      "source": "unearth-color-boundaries-review.json",
       "reason": "补齐历史已确认结构／用途；未登记组合不自动造类",
       "branches": {
         "UB": {
@@ -4489,7 +4512,6 @@
     },
     "modern/domain-energy": {
       "mode": "unsplit",
-      "source": "domain-energy-scope-review.json",
       "reason": "领土与能量整体体系已确认独立；五色指示，不拆颜色子类",
       "target": {
         "parent_id": "domain-energy",
@@ -4499,6 +4521,61 @@
         "parent_chinese": "领土能量",
         "parent_english": "Domain Energy",
         "indicator": "WUBRG"
+      }
+    },
+    "modern/mono-blue-shape-anew": {
+      "mode": "approved-branches",
+      "reason": "沿此前已确认的本家族结构与颜色分支",
+      "branches": {
+        "UR": {
+          "parent_id": "shape-anew",
+          "subtype_id": "izzet",
+          "chinese": "红蓝重塑形体",
+          "english": "Izzet Shape Anew",
+          "indicator": "UR",
+          "parent_chinese": "重塑形体",
+          "parent_english": "Shape Anew"
+        },
+        "UBR": {
+          "parent_id": "shape-anew",
+          "subtype_id": "grixis",
+          "chinese": "格利极重塑形体",
+          "english": "Grixis Shape Anew",
+          "indicator": "UBR",
+          "parent_chinese": "重塑形体",
+          "parent_english": "Shape Anew"
+        },
+        "WURG": {
+          "parent_id": "shape-anew",
+          "subtype_id": "four-color-non-black",
+          "chinese": "四色重塑形体（无黑）",
+          "english": "4-Color Shape Anew (Non-Black)",
+          "indicator": "WURG",
+          "parent_chinese": "重塑形体",
+          "parent_english": "Shape Anew"
+        },
+        "WU": {
+          "parent_id": "shape-anew",
+          "subtype_id": "azorius",
+          "chinese": "蓝白重塑形体",
+          "english": "Azorius Shape Anew",
+          "indicator": "WU",
+          "parent_chinese": "重塑形体",
+          "parent_english": "Shape Anew"
+        },
+        "U": {
+          "parent_id": "shape-anew",
+          "subtype_id": "mono-blue",
+          "chinese": "纯蓝重塑形体",
+          "english": "Mono-Blue Shape Anew",
+          "indicator": "U",
+          "parent_chinese": "重塑形体",
+          "parent_english": "Shape Anew"
+        }
+      },
+      "parent_names": {
+        "parent_chinese": "重塑形体",
+        "parent_english": "Shape Anew"
       }
     }
   },
@@ -4556,13 +4633,25 @@
       "indicator": "UR",
       "parent_chinese": "烧",
       "parent_english": "Burn"
+    },
+    "legacy-dimir-hogaak": {
+      "parent_id": "dimir-tempo",
+      "subtype_id": "hogaak",
+      "chinese": "蓝黑霍佳葛",
+      "english": "Dimir Hogaak",
+      "indicator": "UB",
+      "parent_chinese": "蓝黑节奏",
+      "parent_english": "Dimir Tempo"
+    },
+    "legacy-azorius-stiflenought": {
+      "parent_id": "stiflenought",
+      "subtype_id": "azorius",
+      "chinese": "蓝白龙战舰",
+      "english": "Azorius Stiflenought",
+      "indicator": "WU",
+      "parent_chinese": "龙战舰",
+      "parent_english": "Stiflenought"
     }
-  },
-  "sources": {
-    "/workspace/scratch/classifier-colors-unified/policy-review-20261122/report.json": "2e8bbcef2d777939d7624f6cf4a4b3e6d2d7211457fcceaede2ae38d79f9a504",
-    "/workspace/scratch/classifier-colors-unified/weekly-trial-20261121/trial.json": "acfac39b23910c053c07598838c9fc11626e06cd5e8f3587acc1c5d0a0035e38",
-    "/workspace/scratch/classifier-colors-unified/weekly-trial-20261121/source/configs/archetype_mana_identities.yaml": "02a9e4412c8fff73e843ab8eca2fd9a734b99bae8180ad43162b938ce0467155",
-    "/workspace/scratch/classifier-colors-unified/r01-r07-confirmed-20261202.json": "9d229e9d6ad22fa9a969c668098d59bdf43404625f2af9bb6298ebd84459e3c0"
   },
   "name_cleanup": {
     "standard/boros-manufacturing/wubr": {
@@ -4745,7 +4834,7 @@
     },
     "modern/esper-blink": {
       "parent_id": "esper-blink",
-      "subtype_id": null,
+      "subtype_id": "esper",
       "chinese": "艾斯波云移",
       "english": "Esper Blink",
       "parent_chinese": "艾斯波云移",
@@ -5148,5 +5237,8 @@
     "legacy/dimir-tempo": "B066",
     "legacy/golgari-depths": "B067",
     "legacy/polymorph": "B068"
-  }
+  },
+  "parent_members": [
+    "legacy/elves"
+  ]
 }

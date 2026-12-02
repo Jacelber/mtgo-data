@@ -192,6 +192,20 @@
           "type": "array",
           "items": {"type": "string", "minLength": 1}
         },
+        "identity_review": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["colors", "internal_colors", "source_colors", "policy", "review_checks", "missing", "unresolved"],
+          "properties": {
+            "colors": {"type": "string", "pattern": "^(C|W?U?B?R?G?)$"},
+            "internal_colors": {"type": "string", "pattern": "^(C|W?U?B?R?G?)$"},
+            "source_colors": {"type": "string", "pattern": "^(C|W?U?B?R?G?)$"},
+            "policy": {"type": "string"},
+            "review_checks": {"type": "array", "items": {"type": "string"}},
+            "missing": {"type": "array", "items": {"type": "string"}},
+            "unresolved": {"type": "array", "items": {"type": "string"}}
+          }
+        },
         "color_diagnostics": {"$ref": "https://jacelber.github.io/mtgo-data/schemas/classifier-color-diagnostics.schema.json"},
         "unknown_deck": {"$ref": "#/$defs/unknown_deck"}
       },

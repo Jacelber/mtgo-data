@@ -14,12 +14,13 @@ ROOT = args.source_root.resolve()
 SANDBOX = ROOT
 OUT = args.output_dir.resolve()
 OUT.mkdir(parents=True, exist_ok=True)
+sys.path.insert(0, str(SANDBOX / 'src'))
 sys.path.insert(0, str(SANDBOX / 'tools'))
 import classifier_color_sandbox_observer as observer
 from classifier_color_sandbox_policy import propose, original_identity
 
 observer.configure(ROOT)
-registry = json.loads((SANDBOX / 'tools/classifier_color_family_policy.json').read_text())
+registry = json.loads((SANDBOX / 'src/mtgmeta/color_policy/families.json').read_text())
 current = yaml.safe_load((ROOT / 'configs/archetype_mana_identities.yaml').read_text())
 for fmt, entry in current['formats'].items():
     registry['indicators'][fmt].update({key: ''.join(c for c in 'WUBRG' if c.lower() in colors) or 'C' for key, colors in entry['approved'].items()})

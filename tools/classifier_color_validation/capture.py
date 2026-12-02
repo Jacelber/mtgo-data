@@ -18,7 +18,6 @@ sys.path.insert(0, str(ROOT / 'src'))
 from mtgmeta.weekly_review import build_mtgo_weekly_review, build_melee_review
 from mtgmeta.classifier_impact import _melee_decks
 from mtgmeta.deck import deck_to_counts
-from mtgmeta.classifier_cards import repository_card_facts
 
 def save(name, value):
     (OUT / name).write_text(json.dumps(value, ensure_ascii=False, indent=2))

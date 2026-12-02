@@ -525,7 +525,7 @@ def deck_colors(
             raise ValueError("unknown scoped color use mode")
         if (declared_override.support | declared_override.abilities | (declared_override.paid_colors or frozenset())) - COLOR_NAMES.keys():
             raise ValueError("unknown scoped payment color")
-    resolved_uses: dict[str, str] = {}
+    resolved_uses: dict[str, str] = {'Street Wraith': 'noncast', 'Haywire Mite': 'noncast'}
     for name, declared_use in (uses or {}).items():
         key = facts.names.get(normalize_card_name(name), normalize_card_name(name))
         if key in resolved_uses and resolved_uses[key] != declared_use:

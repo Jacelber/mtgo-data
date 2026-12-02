@@ -156,7 +156,7 @@ def _hierarchy_from_overview(
                     "subtype_id": subtype_id,
                 }
             )
-        if not subtype_ids:
+        if not subtype_ids or "direct_members" in row:
             leaf_order.append(parent_id)
             leaf_to_parent[parent_id] = parent_id
             leaves.append(

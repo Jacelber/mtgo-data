@@ -1,5 +1,6 @@
+color_policy: reviewed-colors-v1
 schema_version: 1.2.0
-card_facts_sha256: fe316ee04385fd38352d8bbc5040561a47c5ae1d6b9f3d80c4cc50455cad608c
+card_facts_sha256: bf5edbf35ccebb6af4a61894bbb7bef2fee9e3e7ab4dce34e49f11e00674360d
 format: legacy
 identity_policy: legacy-reviewed-v1
 archetypes:
@@ -3536,6 +3537,34 @@ archetypes:
       - {card: Faithless Looting, zone: main, max_count: 0}
       - {card: Altar of Dementia, zone: main, max_count: 0}
       - {card: Vengevine, zone: main, max_count: 0}
+  - id: reviewed-hogaak-tempo-mockingbird
+    priority: 120
+    subtype_id: null
+    conditions:
+      all:
+      - {card: 'Hogaak, Arisen Necropolis', zone: main, min_count: 3}
+      - {card: "Stitcher's Supplier", zone: main, min_count: 2}
+      - {card: Brainstorm, zone: main, min_count: 3}
+      - {card: Daze, zone: main, min_count: 3}
+      - {card: Altar of Dementia, zone: main, max_count: 0}
+      - {card: Bridge from Below, zone: main, max_count: 0}
+      - {card: Vengevine, zone: main, max_count: 0}
+      - {card: Faithless Looting, zone: main, max_count: 0}
+      - {card: Mockingbird, zone: main, min_count: 3}
+  - id: reviewed-hogaak-tempo-manipulator
+    priority: 120
+    subtype_id: null
+    conditions:
+      all:
+      - {card: 'Hogaak, Arisen Necropolis', zone: main, min_count: 3}
+      - {card: "Stitcher's Supplier", zone: main, min_count: 2}
+      - {card: Brainstorm, zone: main, min_count: 3}
+      - {card: Daze, zone: main, min_count: 3}
+      - {card: Altar of Dementia, zone: main, max_count: 0}
+      - {card: Bridge from Below, zone: main, max_count: 0}
+      - {card: Vengevine, zone: main, max_count: 0}
+      - {card: Faithless Looting, zone: main, max_count: 0}
+      - {card: Dark Matter Manipulator, zone: main, min_count: 3}
   - id: tail-dimir-oculus
     priority: 120
     subtype_id: null

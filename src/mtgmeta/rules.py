@@ -4,7 +4,7 @@ from __future__ import annotations
 
 import re
 from dataclasses import dataclass, field
-from typing import TYPE_CHECKING, Any, TypeGuard
+from typing import TYPE_CHECKING, Any, TypeGuard, cast
 
 if TYPE_CHECKING:
     from .classifier_cards import CardFacts
@@ -66,6 +66,7 @@ class ArchetypeDefinition:
     require_color_subtype: bool = False
     color_subtypes: tuple[tuple[str, tuple[str, ...]], ...] = ()
     card_uses: tuple[tuple[str, str], ...] = ()
+    allow_parent_members: bool = False
 
 
 @dataclass(frozen=True)
@@ -80,6 +81,8 @@ class RuleSet:
     facts: CardFacts | None = field(default=None, compare=False, repr=False)
     identity_policy: str | None = None
     recognition_archetypes: tuple[ArchetypeDefinition, ...] | None = None
+    color_policy: str | None = None
+    color_context: Any = field(default=None, compare=False, repr=False)
 
 
 def _is_nonempty_string(value: object) -> TypeGuard[str]:
@@ -104,7 +107,9 @@ def validate_rule_data(data: Any) -> list[RuleValidationFailure]:
     if not isinstance(data, dict):
         return [RuleValidationFailure("root", "must be a mapping")]
     schema_version = str(data.get("schema_version", ""))
-    allowed_root = {"schema_version", "format", "archetypes", "identity_policy"}
+    allowed_root = {"schema_version", "format", "archetypes", "identity_policy", "color_policy"}
+    if data.get("color_policy") not in {None, "reviewed-colors-v1"}:
+        failures.append(RuleValidationFailure("color_policy", "must be reviewed-colors-v1"))
     if "identity_policy" in data and (
         data["identity_policy"] != "legacy-reviewed-v1" or data.get("format") != "legacy"
         or schema_version not in {"1.1.0", RULE_SCHEMA_VERSION}
@@ -665,8 +670,9 @@ def build_rule_set(data: dict[str, Any]) -> RuleSet:
         semantic.get("manifest_sha256", "").lower() or None,
         card_facts_sha256=data.get("card_facts_sha256"),
         identity_policy=data.get("identity_policy"),
+        color_policy=data.get("color_policy"),
     )
     if result.identity_policy:
         from .legacy_policy import register_outputs
-        return register_outputs(result)
+        return cast(RuleSet, register_outputs(result))
     return result

@@ -26,7 +26,10 @@ COMMON = ["src/mtgmeta/" + name + ".py" for name in (
     "classifier", "rules", "legacy_rules", "config", "consumer", "public_contract",
     "classifier_features", "classifier_cards", "classifier_preparation", "deck", "reports", "card_names", "mtgo/__init__",
     "mtgo/classification", "mtgo/normalize")]
-COMMON += ["src/mtgmeta/data/*.json", "requirements.txt"]
+COMMON += ["src/mtgmeta/data/*.json", "requirements.txt",
+    "src/mtgmeta/color_policy/*.py", "src/mtgmeta/color_policy/*.json",
+    "src/mtgmeta/legacy_policy/*.py", "src/mtgmeta/legacy_policy/*.json",
+    "configs/archetype_mana_identities.yaml", "configs/mtgo_archetype_names.yaml"]
 
 
 def implementation(root, patterns):

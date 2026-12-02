@@ -9,7 +9,7 @@ sys.path.insert(0, str(ROOT / 'tools'))
 from classifier_color_sandbox_policy import propose, apply_registered_names
 import classifier_color_sandbox_observer as observer
 
-REGISTRY = json.loads((ROOT / 'tools/classifier_color_family_policy.json').read_text())
+REGISTRY = json.loads((ROOT / 'src/mtgmeta/color_policy/families.json').read_text())
 
 
 def row(parent, colors, main=None, subtype=None, fmt='modern'):

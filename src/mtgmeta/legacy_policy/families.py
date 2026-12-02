@@ -357,6 +357,14 @@ def classify_with_review(rules, main, side):
     # Resolve to that existing identity instead of an unregistered alias.
     if target == "orzhov-death-and-taxes":
         target = "death-and-taxes-yorion-black-white"
+    from . import identities
+    if (target, None) not in identities() and (pid, None) in identities():
+        # The shared policy keeps a recognized family when its color branch
+        # has not been approved. Do not turn an inferred splash into a new
+        # category or an Unknown; the unified observer retains review evidence.
+        info.update(path="retain-unregistered-color", proposed_parent=target)
+        known = identities()[pid, None]
+        return remap(base, pid, known['parent_name']), info
     info.update(path="full-color-parent", nameZh=zh, nameEn=en)
     return remap(base, target, en), info
 

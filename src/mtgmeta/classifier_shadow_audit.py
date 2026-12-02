@@ -78,7 +78,7 @@ def reordered_rule_set(rule_set: RuleSet) -> RuleSet:
 
 def diagnostic_flags(result: ClassificationResult, rule_set: RuleSet) -> dict[str, bool]:
     subtype_parents = {
-        archetype.id for archetype in rule_set.archetypes if archetype.subtypes
+        archetype.id for archetype in rule_set.archetypes if archetype.subtypes and not archetype.allow_parent_members
     }
     candidates: dict[str, set[str]] = {}
     for match in result.matched_rules:

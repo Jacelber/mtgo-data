@@ -141,7 +141,7 @@ def _classify_identity(
             for archetype in rule_set.archetypes
             if archetype.id == result.archetype_id
         )
-        if parent.subtypes and result.subtype_id is None:
+        if parent.subtypes and result.subtype_id is None and not parent.allow_parent_members:
             raise MTGOStatisticsError(
                 f"classified deck under subtype-defining parent "
                 f"{parent.id!r} has no selected subtype"
@@ -333,6 +333,8 @@ def aggregate(
     total_high = 0
     total_top8 = 0
 
+    direct_members = {}
+    direct_parents = {p.id for p in _as_rule_set(rules).archetypes if p.allow_parent_members} if rules is not None else set()
     subtype_stats: dict[tuple[str, str], dict[str, Any]] = {}
     for r in records:
         archetype_id = r["archetype_id"]
@@ -354,6 +356,11 @@ def aggregate(
             s["top8"] += 1
             total_top8 += 1
         subtype_id = r.get("subtype_id")
+        if subtype_id is None and archetype_id in direct_parents:
+            direct = direct_members.setdefault(archetype_id, dict(count=0, high_score_count=0, top8_count=0))
+            direct['count'] += 1
+            direct['high_score_count'] += int(bool(r['is_high_score']))
+            direct['top8_count'] += int(bool(r['is_top8']))
         if subtype_id is not None:
             key = (archetype_id, subtype_id)
             subtype = subtype_stats.setdefault(
@@ -426,6 +433,8 @@ def aggregate(
                 )
                 children.append(child)
             item["subtypes"] = children
+        if archetype_id in direct_parents:
+            item['direct_members'] = direct_members.get(archetype_id, dict(count=0, high_score_count=0, top8_count=0))
         archetypes.append(item)
 
     archetypes.sort(key=lambda a: a["count"], reverse=True)

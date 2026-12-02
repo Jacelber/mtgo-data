@@ -3,7 +3,7 @@
 from .colors import card_fact
 
 BRANCH = "w44-dimir-hogaak"
-BRANCHES = {BRANCH, "ew-dimir-hogaak-mockingbird"}
+BRANCHES = {BRANCH, "ew-dimir-hogaak-mockingbird", "reviewed-hogaak-tempo-mockingbird", "reviewed-hogaak-tempo-manipulator"}
 
 
 def applies(result):
