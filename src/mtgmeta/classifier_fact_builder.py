@@ -65,9 +65,16 @@ def build(source: Path, required: list[str] | None, source_uri: str, *, existing
         for card in choices:
             faces = card.get("card_faces", [])
             if spelling == card["name"] and len(faces) == 2:
-                pair = tuple(normalize_card_name(face["name"]) for face in faces)
+                pair = tuple(normalize_card_name(face["name"]).casefold() for face in faces)
                 pairs.setdefault(pair, set()).add(card["oracle_id"])
     pairs = {pair: frozenset(ids) for pair, ids in pairs.items()}
+    # Fold only the lookup index, after the existing identity/printing policy.
+    # Deduplicate aliases of one entity; never choose between distinct entities.
+    folded_index = {}
+    for spelling, choices in index.items():
+        bucket = folded_index.setdefault(spelling.strip().casefold(), {})
+        for card in choices:
+            bucket[card["oracle_id"]] = card
     selected = {}
     unresolved = []
     if required is None:
@@ -77,7 +84,7 @@ def build(source: Path, required: list[str] | None, source_uri: str, *, existing
                         c.get("legalities", {}).get(fmt) in {"legal", "restricted", "banned"}
                         for fmt in CONSTRUCTED_FORMATS)]
     for name in required:
-        choices = index.get(name.strip(), index.get(normalize_card_name(name), []))
+        choices = list(folded_index.get(name.strip().casefold(), {}).values())
         if not choices:
             choices = [by_oracle[oracle] for oracle in matching_face_entities(name, pairs)]
         if len(choices) != 1:

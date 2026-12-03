@@ -6,7 +6,7 @@ from collections.abc import Mapping
 from contextlib import contextmanager
 from contextvars import ContextVar
 from dataclasses import dataclass
-from functools import lru_cache
+from functools import cached_property, lru_cache
 from hashlib import sha256
 import json
 from pathlib import Path
@@ -17,7 +17,7 @@ from typing import Any, Callable, Iterator, ParamSpec, TypeVar, cast
 from .card_names import normalize_card_name
 
 FACTS_PATH = Path(__file__).with_name("data") / "classifier_card_facts.json"
-IDENTITY_CONTRACT_VERSION = "1.1.0"
+IDENTITY_CONTRACT_VERSION = "1.2.0"
 COLOR_NAMES = {"W": "white", "U": "blue", "B": "black", "R": "red", "G": "green"}
 _FACE_SEPARATOR = re.compile(r"(?<!/)/{1,2}(?!/)")
 
@@ -57,6 +57,25 @@ class CardFacts:
     names: Mapping[str, str]
     digest: str
     face_pairs: Mapping[tuple[str, str], frozenset[str]]
+
+    @cached_property
+    def folded_names(self) -> Mapping[str, str]:
+        """Comparison keys only; canonical names and source spellings stay intact."""
+        result: dict[str, str] = {}
+        for name, key in self.names.items():
+            folded = name.strip().casefold()
+            if folded in result and result[folded] != key:
+                raise ValueError(f"ambiguous case-insensitive classifier spelling: {name}")
+            result[folded] = key
+        return MappingProxyType(result)
+
+    @cached_property
+    def folded_face_pairs(self) -> Mapping[tuple[str, str], frozenset[str]]:
+        result: dict[tuple[str, str], set[str]] = {}
+        for pair, keys in self.face_pairs.items():
+            folded = (pair[0].casefold(), pair[1].casefold())
+            result.setdefault(folded, set()).update(keys)
+        return MappingProxyType({pair: frozenset(keys) for pair, keys in result.items()})
 
 
 def read_card_facts(path: Path) -> CardFacts:
@@ -105,10 +124,14 @@ def read_card_facts(path: Path) -> CardFacts:
             if name in names and names[name] != card.key:
                 raise ValueError(f"ambiguous classifier card spelling: {name}")
             names[name] = card.key
-    return CardFacts(
+    facts = CardFacts(
         MappingProxyType(cards), MappingProxyType(names), sha256(payload).hexdigest(),
         MappingProxyType({pair: frozenset(keys) for pair, keys in face_pairs.items()}),
     )
+
+    # Reject ambiguous snapshots even when queried with an exact spelling.
+    _ = facts.folded_names
+    return facts
 
 
 _active_facts: ContextVar[CardFacts | None] = ContextVar("classifier_facts", default=None)
@@ -195,28 +218,29 @@ def _resolved_card_name(name: str, facts: CardFacts) -> str:
 
 
 def resolve_card_name(name: str, facts: CardFacts) -> str:
-    """Resolve exact names first, then unambiguous complete two-face spellings.
+    """Resolve registered names case-insensitively, then complete face pairs.
 
     Only the separator between registered faces is flexible. Slashes inside a
     face name remain literal; unknown pairs, reversed faces and ambiguous pairs
     are retained rather than guessed from one recognized half.
     """
     normalized = normalize_card_name(name)
-    if normalized in facts.names:
-        return facts.names[normalized]
-    candidates = matching_face_entities(normalized, facts.face_pairs)
+    key = normalized.casefold()
+    if key in facts.folded_names:
+        return facts.folded_names[key]
+    candidates = matching_face_entities(normalized, facts.folded_face_pairs)
     return next(iter(candidates)) if len(candidates) == 1 else normalized
 
 
 def matching_face_entities(
     name: str, face_pairs: Mapping[tuple[str, str], frozenset[str]],
 ) -> set[str]:
-    """Match registered complete pairs for runtime and offline fact selection."""
+    """Match folded registered pairs for runtime and offline fact selection."""
     candidates: set[str] = set()
     for separator in _FACE_SEPARATOR.finditer(name):
         pair = (
-            normalize_card_name(name[:separator.start()]),
-            normalize_card_name(name[separator.end():]),
+            normalize_card_name(name[:separator.start()]).casefold(),
+            normalize_card_name(name[separator.end():]).casefold(),
         )
         candidates.update(face_pairs.get(pair, ()))
     return candidates
