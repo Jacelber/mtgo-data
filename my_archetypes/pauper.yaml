@@ -854,6 +854,32 @@ archetypes:
   name: Dimir Control
   priority: 9290
   rules:
+  - id: dimir-control-removal-and-mystic
+    priority: 9289
+    subtype_id: dimir
+    conditions:
+      all:
+      - {card: Counterspell, zone: main, min_count: 2}
+      - {card: Lórien Revealed, zone: main, min_count: 2}
+      - {card: Murmuring Mystic, zone: main, min_count: 2}
+      - {card: Thoughtcast, zone: main, exact_count: 0}
+      - {card: Ghostly Flicker, zone: main, exact_count: 0}
+      - {card: Spellstutter Sprite, zone: main, exact_count: 0}
+      - any:
+        - all:
+          - {card: Contaminated Aquifer, zone: main, min_count: 2}
+        - all:
+          - {card: Ice Tunnel, zone: main, min_count: 2}
+        - all:
+          - {card: Dimir Aqueduct, zone: main, min_count: 2}
+      - any:
+        - all:
+          - {card: Cast Down, zone: main, min_count: 2}
+        - all:
+          - {card: Snuff Out, zone: main, min_count: 2}
+    colors:
+    - blue
+    - black
   - id: dimir-control
     priority: 9290
     subtype_id: dimir
@@ -1122,6 +1148,18 @@ archetypes:
   name: "Izzet Control"
   priority: 9170
   rules:
+  - id: izzet-control-curve
+    priority: 9171
+    subtype_id: null
+    conditions:
+      all:
+      - {card: Counterspell, zone: main, min_count: 2}
+      - {card: Skred, zone: main, min_count: 2}
+      - {card: Pieces of the Puzzle, zone: main, min_count: 2}
+      - {card: Serpentine Curve, zone: main, min_count: 1}
+      - {card: Lórien Revealed, zone: main, min_count: 2}
+      - {card: Terminate, zone: main, exact_count: 0}
+      - {card: Ephemerate, zone: main, exact_count: 0}
   - id: izzet-control
     priority: 9170
     subtype_id: null
@@ -1712,6 +1750,23 @@ archetypes:
   name: "Dimir Affinity"
   priority: 8690
   rules:
+  - id: dimir-affinity-familiar-monitor
+    priority: 9300
+    subtype_id: null
+    conditions:
+      all:
+      - {card: Thoughtcast, zone: main, min_count: 2}
+      - {card: Utrom Monitor, zone: main, min_count: 2}
+      - {card: Refurbished Familiar, zone: main, min_count: 2}
+      - {card: Baleful Strix, zone: main, min_count: 2}
+      - {card: Mistvault Bridge, zone: main, min_count: 2}
+      - {card: Seat of the Synod, zone: main, min_count: 2}
+      - {card: Vault of Whispers, zone: main, min_count: 2}
+      - {card: Spellstutter Sprite, zone: main, exact_count: 0}
+      - {card: Steelfin Whale, zone: main, exact_count: 0}
+    colors:
+    - blue
+    - black
   - id: dimir-affinity
     priority: 8690
     subtype_id: null
@@ -1755,10 +1810,46 @@ archetypes:
       - card: "Krark-Clan Shaman"
         zone: main
         exact_count: 0
+  color_profile: default
 - id: four-color-affinity
   name: "Four-Color Affinity"
   priority: 8703
   rules:
+  - id: four-color-affinity-supported-red
+    priority: 8706
+    subtype_id: null
+    conditions:
+      all:
+      - {card: Thoughtcast, zone: main, min_count: 2}
+      - {card: Refurbished Familiar, zone: main, min_count: 2}
+      - {card: Glint Hawk, zone: main, min_count: 2}
+      - {card: Dispatch, zone: main, min_count: 2}
+      - any:
+        - all:
+          - {card: Great Furnace, zone: main, min_count: 2}
+        - all:
+          - {card: Mountain, zone: main, min_count: 2}
+        - all:
+          - {card: Rustvale Bridge, zone: main, min_count: 2}
+        - all:
+          - {card: Drossforge Bridge, zone: main, min_count: 2}
+        - all:
+          - {card: Silverbluff Bridge, zone: main, min_count: 2}
+        - all:
+          - {card: Drossforge Bridge, zone: main, min_count: 1}
+          - {card: Silverbluff Bridge, zone: main, min_count: 1}
+        - all:
+          - {card: Rustvale Bridge, zone: main, min_count: 1}
+          - {card: Silverbluff Bridge, zone: main, min_count: 1}
+        - all:
+          - {card: Rustvale Bridge, zone: main, min_count: 1}
+          - {card: Drossforge Bridge, zone: main, min_count: 1}
+      - any:
+        - all:
+          - {card: Krark-Clan Shaman, zone: main, min_count: 2}
+        - all:
+          - {card: Makeshift Munitions, zone: main, min_count: 1}
+          - {card: Krark-Clan Shaman, zone: side, min_count: 3}
   - id: four-color-affinity-spell-colors
     priority: 8703
     subtype_id: null
@@ -2013,6 +2104,18 @@ archetypes:
   name: "Esper Midrange"
   priority: 8575
   rules:
+  - id: esper-midrange-annex-value
+    priority: 8576
+    subtype_id: null
+    conditions:
+      all:
+      - {card: Kor Skyfisher, zone: main, min_count: 2}
+      - {card: Baleful Strix, zone: main, min_count: 2}
+      - {card: Mindseeker Oculus, zone: main, min_count: 2}
+      - {card: Theorix Annex, zone: main, min_count: 2}
+      - {card: Dispatch, zone: main, min_count: 2}
+      - {card: Myr Enforcer, zone: main, exact_count: 0}
+      - {card: Ephemerate, zone: main, exact_count: 0}
   - id: esper-midrange
     priority: 8575
     subtype_id: null
@@ -2064,6 +2167,17 @@ archetypes:
   name: Rakdos Madness
   priority: 8500
   rules:
+  - id: rakdos-madness-artifact-burn
+    priority: 8502
+    subtype_id: null
+    conditions:
+      all:
+      - {card: Kitchen Imp, zone: main, min_count: 2}
+      - {card: Faithless Looting, zone: main, min_count: 2}
+      - {card: Fiery Temper, zone: main, min_count: 2}
+      - {card: Sneaky Snacker, zone: main, min_count: 2}
+      - {card: Vampire's Kiss, zone: main, min_count: 2}
+      - {card: Jagged Barrens, zone: main, min_count: 2}
   - id: rakdos-madness
     priority: 8500
     subtype_id: null
@@ -2277,6 +2391,24 @@ archetypes:
   name: "Mono-Red Burn"
   priority: 8350
   rules:
+  - id: mono-red-burn-impulse
+    priority: 8351
+    subtype_id: null
+    conditions:
+      all:
+      - {card: Chain Lightning, zone: main, min_count: 2}
+      - {card: Lightning Bolt, zone: main, min_count: 2}
+      - {card: Galvanic Blast, zone: main, min_count: 2}
+      - any:
+        - all:
+          - {card: Kessig Flamebreather, zone: main, min_count: 2}
+        - all:
+          - {card: Thermo-Alchemist, zone: main, min_count: 2}
+      - any:
+        - all:
+          - {card: Reckless Impulse, zone: main, min_count: 2}
+        - all:
+          - {card: Wrenn's Resolve, zone: main, min_count: 2}
   - id: mono-red-burn
     priority: 8350
     subtype_id: null
@@ -2341,6 +2473,17 @@ archetypes:
   name: Esper Ephemerate
   priority: 8310
   rules:
+  - id: esper-ephemerate-artifact-value
+    priority: 8720
+    subtype_id: null
+    conditions:
+      all:
+      - {card: Ephemerate, zone: main, min_count: 2}
+      - {card: Archaeomancer, zone: main, min_count: 2}
+      - {card: Baleful Strix, zone: main, min_count: 2}
+      - {card: Dispatch, zone: main, min_count: 2}
+      - {card: Refurbished Familiar, zone: main, min_count: 2}
+      - {card: Sunscape Familiar, zone: main, exact_count: 0}
   - id: esper-ephemerate-snuff-out
     priority: 8310
     subtype_id: null
@@ -2629,6 +2772,31 @@ archetypes:
   - id: selesnya
     name: Selesnya Packbeast Swarm
   rules:
+  - id: mono-white-packbeast-combat
+    priority: 8019
+    subtype_id: mono-white
+    conditions:
+      all:
+      - {card: 'Leonardo, Big Brother', zone: main, min_count: 2}
+      - any:
+        - all:
+          - {card: Thraben Inspector, zone: main, min_count: 2}
+        - all:
+          - {card: Novice Inspector, zone: main, min_count: 2}
+      - any:
+        - all:
+          - {card: Ramosian Rally, zone: main, min_count: 2}
+        - all:
+          - {card: Guardians' Pledge, zone: main, min_count: 2}
+      - any:
+        - all:
+          - {card: Martyr's Soul, zone: main, min_count: 2}
+        - all:
+          - {card: Search Party Captain, zone: main, min_count: 2}
+        - all:
+          - {card: Halo Hopper, zone: main, min_count: 2}
+    colors:
+    - white
   - id: boros-packbeast-swarm
     priority: 8050
     subtype_id: null
@@ -3044,6 +3212,19 @@ archetypes:
   name: "Gruul Ponza"
   priority: 7600
   rules:
+  - id: gruul-ponza-stone-rain
+    priority: 7601
+    subtype_id: null
+    conditions:
+      all:
+      - {card: Stone Rain, zone: main, min_count: 2}
+      - {card: Mwonvuli Acid-Moss, zone: main, min_count: 2}
+      - {card: Utopia Sprawl, zone: main, min_count: 2}
+      - any:
+        - all:
+          - {card: Boarding Party, zone: main, min_count: 2}
+        - all:
+          - {card: Eldrazi Repurposer, zone: main, min_count: 2}
   - id: gruul-ponza
     priority: 7600
     subtype_id: null
@@ -3196,6 +3377,23 @@ archetypes:
   name: "Orzhov Midrange"
   priority: 7200
   rules:
+  - id: orzhov-midrange-artifact-value
+    priority: 7202
+    subtype_id: null
+    conditions:
+      all:
+      - {card: Kor Skyfisher, zone: main, min_count: 2}
+      - {card: Glint Hawk, zone: main, min_count: 2}
+      - {card: Refurbished Familiar, zone: main, min_count: 2}
+      - {card: Goldmire Bridge, zone: main, min_count: 2}
+      - {card: Lembas, zone: main, min_count: 2}
+      - any:
+        - all:
+          - {card: Tithing Blade, zone: main, min_count: 2}
+        - all:
+          - {card: Grim Bauble, zone: main, min_count: 2}
+      - {card: Thoughtcast, zone: main, exact_count: 0}
+      - {card: Cleansing Wildfire, zone: main, exact_count: 0}
   - id: orzhov-midrange
     priority: 7200
     subtype_id: null
@@ -3255,6 +3453,22 @@ archetypes:
   name: "Temur Control"
   priority: 7000
   rules:
+  - id: temur-control-snow
+    priority: 7001
+    subtype_id: null
+    conditions:
+      all:
+      - {card: Counterspell, zone: main, min_count: 2}
+      - {card: Skred, zone: main, min_count: 2}
+      - {card: Writhing Chrysalis, zone: main, min_count: 2}
+      - {card: Snow-Covered Island, zone: main, min_count: 2}
+      - {card: Snow-Covered Mountain, zone: main, min_count: 1}
+      - any:
+        - all:
+          - {card: Highland Forest, zone: main, min_count: 1}
+        - all:
+          - {card: Rimewood Falls, zone: main, min_count: 1}
+      - {card: Cleansing Wildfire, zone: main, exact_count: 0}
   - id: temur-control
     priority: 7000
     subtype_id: null
@@ -3459,6 +3673,22 @@ archetypes:
   priority: 7701
   color_profile: default
   rules:
+  - id: four-color-wildfire-temur-dispatch
+    priority: 7702
+    subtype_id: null
+    conditions:
+      all:
+      - {card: Cleansing Wildfire, zone: main, min_count: 2}
+      - {card: Silverbluff Bridge, zone: main, min_count: 2}
+      - {card: Dispatch, zone: main, min_count: 2}
+      - {card: Writhing Chrysalis, zone: main, min_count: 2}
+      - {card: Counterspell, zone: main, min_count: 2}
+      - {card: Slagwoods Bridge, zone: main, min_count: 1}
+    colors:
+    - white
+    - blue
+    - red
+    - green
   - id: four-color-wildfire-strix-hawk
     priority: 7701
     subtype_id: null
@@ -3470,3 +3700,328 @@ archetypes:
       - {card: Baleful Strix, zone: main, min_count: 1}
       - {card: Refurbished Familiar, zone: main, min_count: 1}
     colors: [white, blue, black, red]
+
+- id: twiddle-storm
+  name: Twiddle Storm
+  priority: 9750
+  rules:
+  - id: twiddle-storm
+    priority: 9750
+    subtype_id: null
+    conditions:
+      all:
+      - {card: Utopia Sprawl, zone: main, min_count: 2}
+      - {card: Wild Growth, zone: main, min_count: 2}
+      - any:
+        - all:
+          - {card: Fertile Ground, zone: main, min_count: 2}
+        - all:
+          - {card: Overgrowth, zone: main, min_count: 2}
+      - any:
+        - all:
+          - {card: Twitch, zone: main, min_count: 2}
+          - {card: Make It So, zone: main, min_count: 2}
+        - all:
+          - {card: Psychic Puppetry, zone: main, min_count: 2}
+          - {card: Emerald Charm, zone: main, min_count: 2}
+      - any:
+        - all:
+          - {card: Stream of Thought, zone: main, min_count: 1}
+        - all:
+          - {card: Ideas Unbound, zone: main, min_count: 2}
+          - {card: Petals of Insight, zone: main, min_count: 1}
+- id: izzet-affinity
+  name: Izzet Affinity
+  priority: 8697
+  rules:
+  - id: izzet-affinity
+    priority: 8697
+    subtype_id: null
+    conditions:
+      all:
+      - {card: Myr Enforcer, zone: main, min_count: 2}
+      - {card: Thoughtcast, zone: main, min_count: 2}
+      - {card: Steelfin Whale, zone: main, min_count: 2}
+      - {card: Experimental Synthesizer, zone: main, min_count: 2}
+      - {card: Great Furnace, zone: main, min_count: 2}
+      - {card: Seat of the Synod, zone: main, min_count: 2}
+      - {card: Refurbished Familiar, zone: main, exact_count: 0}
+- id: simic-control
+  name: Simic Control
+  priority: 9301
+  rules:
+  - id: simic-control
+    priority: 9301
+    subtype_id: null
+    conditions:
+      all:
+      - {card: Counterspell, zone: main, min_count: 2}
+      - {card: Murmuring Mystic, zone: main, min_count: 2}
+      - {card: Moment's Peace, zone: main, min_count: 2}
+      - {card: Sprout Swarm, zone: main, min_count: 1}
+      - {card: Tangled Islet, zone: main, min_count: 2}
+      - {card: Cast Down, zone: main, exact_count: 0}
+      - {card: Ghostly Flicker, zone: main, exact_count: 0}
+- id: altar-combo
+  name: Altar Combo
+  priority: 9985
+  rules:
+  - id: altar-combo
+    priority: 9985
+    subtype_id: null
+    conditions:
+      all:
+      - {card: Ashnod's Altar, zone: main, min_count: 2}
+      - {card: Myr Retriever, zone: main, min_count: 2}
+      - {card: Cauldron Familiar, zone: main, min_count: 2}
+      - {card: Lembas, zone: main, min_count: 2}
+      - {card: Nutrient Block, zone: main, min_count: 2}
+      - {card: Urza's Mine, zone: main, exact_count: 0}
+- id: golgari-reanimator
+  name: Golgari Reanimator
+  priority: 9708
+  rules:
+  - id: golgari-reanimator
+    priority: 9708
+    subtype_id: null
+    conditions:
+      all:
+      - {card: Exhume, zone: main, min_count: 2}
+      - {card: Generous Ent, zone: main, min_count: 2}
+      - {card: Troll of Khazad-dûm, zone: main, min_count: 2}
+      - any:
+        - all:
+          - {card: Rubblebelt Maverick, zone: main, min_count: 2}
+        - all:
+          - {card: Malevolent Rumble, zone: main, min_count: 2}
+      - {card: Dread Return, zone: main, exact_count: 0}
+- id: pizza-combo
+  name: Pizza Combo
+  priority: 9745
+  rules:
+  - id: pizza-combo
+    priority: 9745
+    subtype_id: null
+    conditions:
+      all:
+      - {card: Guac & Marshmallow Pizza, zone: main, min_count: 2}
+      - {card: Devoted Druid, zone: main, min_count: 2}
+      - any:
+        - all:
+          - {card: Retraction Helix, zone: main, min_count: 2}
+        - all:
+          - {card: Retraction Helix, zone: main, min_count: 1}
+          - {card: Banishing Knack, zone: main, min_count: 1}
+      - {card: Giant's Boulder, zone: main, min_count: 2}
+- id: impact-tremors-burn
+  name: Impact Tremors Burn
+  priority: 8460
+  rules:
+  - id: impact-tremors-burn
+    priority: 8460
+    subtype_id: null
+    conditions:
+      all:
+      - {card: Impact Tremors, zone: main, min_count: 2}
+      - {card: Molten Gatekeeper, zone: main, min_count: 2}
+      - {card: Glimpse the Impossible, zone: main, min_count: 2}
+      - any:
+        - all:
+          - {card: Nest Invader, zone: main, min_count: 2}
+        - all:
+          - {card: Eldrazi Repurposer, zone: main, min_count: 2}
+- id: orzhov-lifegain
+  name: Orzhov Lifegain
+  priority: 9694
+  rules:
+  - id: orzhov-lifegain
+    priority: 9694
+    subtype_id: null
+    conditions:
+      all:
+      - {card: Soul Warden, zone: main, min_count: 2}
+      - {card: Lunarch Veteran, zone: main, min_count: 2}
+      - {card: Trespasser's Curse, zone: main, min_count: 2}
+      - any:
+        - all:
+          - {card: Marauding Blight-Priest, zone: main, min_count: 2}
+        - all:
+          - {card: Unflinching Hortimancer, zone: main, min_count: 2}
+- id: orzhov-devour-flesh
+  name: Orzhov Devour Flesh
+  priority: 9742
+  rules:
+  - id: orzhov-devour-flesh
+    priority: 9742
+    subtype_id: null
+    conditions:
+      all:
+      - {card: Daru Spiritualist, zone: main, min_count: 2}
+      - {card: Nomads en-Kor, zone: main, min_count: 2}
+      - {card: Devour Flesh, zone: main, min_count: 2}
+      - {card: Crypt Rats, zone: main, min_count: 2}
+- id: golgari-sacrifice-aggro
+  name: Golgari Sacrifice Aggro
+  priority: 9646
+  rules:
+  - id: golgari-sacrifice-aggro
+    priority: 9646
+    subtype_id: null
+    conditions:
+      all:
+      - {card: Bayou Groff, zone: main, min_count: 2}
+      - {card: Brindle Shoat, zone: main, min_count: 2}
+      - {card: Village Rites, zone: main, min_count: 2}
+      - any:
+        - all:
+          - {card: Bone Picker, zone: main, min_count: 2}
+        - all:
+          - {card: Infestation Sage, zone: main, min_count: 2}
+- id: mono-red-goblins
+  name: Mono-Red Goblins
+  priority: 9591
+  rules:
+  - id: mono-red-goblins
+    priority: 9591
+    subtype_id: null
+    conditions:
+      all:
+      - {card: Goblin Grenade, zone: main, min_count: 2}
+      - {card: Goblin Bushwhacker, zone: main, min_count: 2}
+      - any:
+        - all:
+          - {card: Goblin War Strike, zone: main, min_count: 2}
+        - all:
+          - {card: Mogg Fanatic, zone: main, min_count: 2}
+      - {card: Putrid Goblin, zone: main, exact_count: 0}
+- id: izzet-tempo
+  name: Izzet Tempo
+  priority: 9279
+  rules:
+  - id: izzet-tempo
+    priority: 9279
+    subtype_id: null
+    conditions:
+      all:
+      - {card: Delver of Secrets, zone: main, min_count: 2}
+      - {card: Counterspell, zone: main, min_count: 2}
+      - {card: Fire // Ice, zone: main, min_count: 2}
+      - {card: Lightning Bolt, zone: main, min_count: 2}
+      - any:
+        - all:
+          - {card: Tandem Lookout, zone: main, min_count: 2}
+        - all:
+          - {card: Thermo-Alchemist, zone: main, min_count: 2}
+          - {card: Kessig Flamebreather, zone: main, min_count: 2}
+- id: mono-green-aggro
+  name: Mono-Green Aggro
+  priority: 6992
+  rules:
+  - id: mono-green-aggro
+    priority: 6992
+    subtype_id: null
+    conditions:
+      all:
+      - {card: Rancor, zone: main, min_count: 2}
+      - {card: Hunger of the Howlpack, zone: main, min_count: 2}
+      - {card: Nest Invader, zone: main, min_count: 2}
+      - any:
+        - all:
+          - {card: River Boa, zone: main, min_count: 2}
+        - all:
+          - {card: Skarrgan Pit-Skulk, zone: main, min_count: 2}
+      - {card: Forest, zone: main, min_count: 4}
+- id: izzet-fiend
+  name: Izzet Fiend
+  priority: 9581
+  rules:
+  - id: izzet-fiend
+    priority: 9581
+    subtype_id: null
+    conditions:
+      all:
+      - {card: Kiln Fiend, zone: main, min_count: 2}
+      - {card: Nivix Cyclops, zone: main, min_count: 2}
+      - any:
+        - all:
+          - {card: Manamorphose, zone: main, min_count: 2}
+        - all:
+          - {card: Temur Battle Rage, zone: main, min_count: 2}
+      - any:
+        - all:
+          - {card: Brainstorm, zone: main, min_count: 2}
+        - all:
+          - {card: Ponder, zone: main, min_count: 2}
+- id: mono-green-tokens
+  name: Mono-Green Tokens
+  priority: 6993
+  rules:
+  - id: mono-green-tokens
+    priority: 6993
+    subtype_id: null
+    conditions:
+      all:
+      - {card: Saproling Migration, zone: main, min_count: 2}
+      - {card: Scatter the Seeds, zone: main, min_count: 2}
+      - any:
+        - all:
+          - {card: Glimmer Bairn, zone: main, min_count: 2}
+        - all:
+          - {card: Cloakwood Swarmkeeper, zone: main, min_count: 2}
+      - any:
+        - all:
+          - {card: Fists of Ironwood, zone: main, min_count: 2}
+        - all:
+          - {card: Echoing Courage, zone: main, min_count: 2}
+- id: esper-familiar
+  name: Esper Familiar
+  priority: 8320
+  rules:
+  - id: esper-familiar
+    priority: 8320
+    subtype_id: null
+    conditions:
+      all:
+      - {card: Sunscape Familiar, zone: main, min_count: 2}
+      - {card: Nightscape Familiar, zone: main, min_count: 2}
+      - {card: God-Pharaoh's Faithful, zone: main, min_count: 2}
+      - {card: Snap, zone: main, min_count: 2}
+      - any:
+        - all:
+          - {card: Mnemonic Wall, zone: main, min_count: 1}
+        - all:
+          - {card: Archaeomancer, zone: main, min_count: 1}
+- id: mono-black-altar
+  name: Mono-Black Altar
+  priority: 9984
+  rules:
+  - id: mono-black-altar
+    priority: 9984
+    subtype_id: null
+    conditions:
+      all:
+      - {card: Ashnod's Altar, zone: main, min_count: 2}
+      - {card: Myr Retriever, zone: main, min_count: 2}
+      - {card: Dark Ritual, zone: main, min_count: 2}
+      - {card: Swamp, zone: main, min_count: 4}
+      - any:
+        - all:
+          - {card: Falkenrath Noble, zone: main, min_count: 1}
+        - all:
+          - {card: Rite of Consumption, zone: main, min_count: 2}
+      - {card: Urza's Mine, zone: main, exact_count: 0}
+- id: mono-black-affinity
+  name: Mono-Black Affinity
+  priority: 8696
+  rules:
+  - id: mono-black-affinity
+    priority: 8696
+    subtype_id: null
+    conditions:
+      all:
+      - {card: Myr Enforcer, zone: main, min_count: 2}
+      - {card: Glaze Fiend, zone: main, min_count: 2}
+      - {card: Refurbished Familiar, zone: main, min_count: 2}
+      - {card: Vault of Whispers, zone: main, min_count: 2}
+      - {card: Swamp, zone: main, min_count: 4}
+      - {card: Thoughtcast, zone: main, exact_count: 0}

@@ -52,12 +52,12 @@ def test_hogaak_tempo_boundary_does_not_steal_altar_bridge_graveyard_plan():
     case = next(
         c
         for c in fixture["cases"]
-        if c["decision"] == "S05" and c["expected"][0] == "dimir-tempo"
+        if c["decision"] == "S05" and c["expected"][0] == "dimir-hogaak"
     )
     rules = load_rule_set(ROOT / "my_archetypes/legacy.yaml")
     main, side = deck_to_counts(case["deck"])
     result = classify_counts(rules, main, side)
-    assert (result.archetype_id, result.subtype_id) == ("dimir-tempo", "hogaak")
+    assert (result.archetype_id, result.subtype_id) == ("dimir-hogaak", "dimir")
     control = classify_counts(
         rules, {**main, "Altar of Dementia": 4, "Bridge from Below": 4}, side
     )

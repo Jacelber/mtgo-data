@@ -1,0 +1,73 @@
+{
+  "schema_version": "1.0.0",
+  "document_type": "meta",
+  "source": "melee",
+  "product": "tabletop-major-events",
+  "event_id": "502629",
+  "format": "legacy",
+  "event_structure": "constructed_day2",
+  "event": {
+    "name": "Legacy Championship - Eternal Weekend 2026 EU",
+    "series": "eternal_weekend",
+    "date": {
+      "end": "2026-12-06",
+      "start": "2026-12-05"
+    },
+    "source_url": "https://melee.gg/Tournament/View/502629"
+  },
+  "input": {
+    "event_path": "data/legacy/melee/events/502629.json",
+    "event_sha256": "650c6a3ae82069af61f78f8691d7286e78e2e61c5f5cbe0d1047ace992f7c09e",
+    "event_schema_version": "2.2.0",
+    "classification_path": "data/legacy/melee/classifications/502629.json",
+    "classification_sha256": "9bcdfc491c6aebae88f1af271ba13faadba7f51038bbf96ad92954497a313886",
+    "classification_schema_version": "1.1.0",
+    "opportunity_path": "data/legacy/melee/opportunities/502629.json",
+    "opportunity_sha256": "2b9066d5d5ae56a4e3760ae40b0a3f3067ab46c52d9496af00d7f0e0a6413013",
+    "opportunity_schema_version": "1.1.0",
+    "taxonomy_path": "my_archetypes/legacy.yaml",
+    "taxonomy_sha256": "b64db7e5c04dbaeec38af4940e9185e6813a9b940a623f26c7ab065c37f8f65b",
+    "taxonomy_schema_version": "1.2.0"
+  },
+  "scope_order": [
+    "day1",
+    "day2",
+    "all_constructed"
+  ],
+  "default_scope": "all_constructed",
+  "quality": {
+    "status": "warning",
+    "blocking": false,
+    "issue_codes": [
+      "no_sideboard_unknown",
+      "unknown_classifications",
+      "missing_or_unavailable_decklists"
+    ]
+  },
+  "outputs": {
+    "overview": {
+      "path": "overview.json",
+      "schema_version": "1.2.0",
+      "bytes": 746530,
+      "sha256": "0a76db05db953c96096b325f9bd38f417c30528ae1f255af57d97f0d321791d4"
+    },
+    "decks": {
+      "path": "decks.json",
+      "schema_version": "1.1.0",
+      "bytes": 4726833,
+      "sha256": "92edef5b16e1c8e4877d53df5829d450e0ee5c822f7a7d82b6a10886cdd4f03f"
+    },
+    "matchup": {
+      "path": "matchup.json",
+      "schema_version": "1.1.0",
+      "bytes": 4275764,
+      "sha256": "ee44c7f0227ed20f9076c222dc5458c033aeda2589548b95b5d59b113f46a326"
+    },
+    "quality": {
+      "path": "quality.json",
+      "schema_version": "1.1.0",
+      "bytes": 2603,
+      "sha256": "b412eb8dfef322f5bbd9b2834152028e956eb45d0e5628dca7ec6e2529e8287d"
+    }
+  }
+}

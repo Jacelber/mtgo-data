@@ -1,9 +1,13 @@
 """Source protection follows provenance, not a special event or Pages contents."""
+from dataclasses import replace
 import json
 
 import pytest
 
 from mtgmeta.melee.integrity import MeleeSourceIntegrityError, retained_source_paths, validate_retained_source
+from mtgmeta.melee.assembler import MeleeAssemblyError, assemble_parsed_snapshot
+from mtgmeta.melee.normalize import normalize_parsed_snapshot
+from mtgmeta.melee.parser import ParsedSourcePage, SourceDecklistReference, parse_raw_snapshot
 from melee_synthetic import source_fixture, derived, write_json
 
 
@@ -58,3 +62,43 @@ def test_source_corruption_and_identity_mismatch_are_rejected(tmp_path, damage):
         write_json(path, document)
     with pytest.raises(MeleeSourceIntegrityError):
         validate_retained_source(tmp_path, event)
+
+
+def test_one_submitted_decklist_can_coexist_with_an_explicitly_empty_reference(tmp_path):
+    event, _, _, snapshot_path = source_fixture(tmp_path)
+    snapshot = parse_raw_snapshot(snapshot_path)
+    standings = next(page for page in snapshot.pages if page.standings)
+    submitted = next(page for page in snapshot.pages if page.artifact.source_participant_id == "1")
+    current = submitted.decklists[0].source_decklist_id
+    stale = "00000000-0000-0000-0000-000000000099"
+    stale_url = f"https://melee.gg/Decklist/GetDecklistDetails?id={stale}"
+    updated = replace(standings, decklist_references=(*standings.decklist_references,
+                      SourceDecklistReference(stale, "1", stale_url)))
+    pages = tuple(updated if page == standings else page for page in snapshot.pages)
+    with pytest.raises(MeleeAssemblyError, match="multiple decklist references"):
+        assemble_parsed_snapshot(replace(snapshot, pages=pages), event, normalized_at=snapshot.fetched_at)
+    empty = ParsedSourcePage(replace(submitted.artifact, source_decklist_id=stale, url=stale_url))
+    document = assemble_parsed_snapshot(replace(snapshot, pages=(*pages, empty)), event,
+                                        normalized_at=snapshot.fetched_at)
+    participant = next(row["id"] for row in document["participants"] if row["source_id"] == "1")
+    selected = next(row for row in document["decklists"] if row["participant_id"] == participant)
+    assert selected["status"] == "submitted"
+    assert current in selected["source_url"]
+    second = replace(empty, decklists=(replace(submitted.decklists[0], source_decklist_id=stale),))
+    with pytest.raises(MeleeAssemblyError, match="multiple decklist references"):
+        assemble_parsed_snapshot(replace(snapshot, pages=(*pages, second)), event,
+                                 normalized_at=snapshot.fetched_at)
+
+
+def test_only_ranked_unenrolled_participants_with_played_results_are_dropped(tmp_path):
+    event, _, _, snapshot_path = source_fixture(tmp_path)
+    snapshot = parse_raw_snapshot(snapshot_path)
+    pages = tuple(replace(page, standings=tuple(
+        replace(row, status_text="Unenrolled") if row.source_participant_id in {"1", "4"} else row
+        for row in page.standings)) for page in snapshot.pages)
+    document = normalize_parsed_snapshot(replace(snapshot, pages=pages), event,
+                                         normalized_at=snapshot.fetched_at)
+    statuses = {row["source_id"]: row["status"] for row in document["participants"]}
+    assert statuses["1"] == "dropped"
+    assert statuses["4"] == "unknown"
+    assert sum(issue["code"] == "unknown_participant_status" for issue in document["quality"]["issues"]) == 1

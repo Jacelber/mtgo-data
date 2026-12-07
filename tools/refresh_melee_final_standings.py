@@ -22,7 +22,9 @@ from mtgmeta.melee.publish import _descriptor
 def refresh(root, event_id, *, reviewed_semifinals=False, owner_final_440878=False):
     if owner_final_440878 and (event_id != "440878" or not reviewed_semifinals):
         raise ValueError("The Owner final result requires event 440878 and reviewed Semifinals")
-    if reviewed_semifinals and event_id not in {"405588", "471573", "470109", "405591", "480317", "414849", "440878", "471980"}:
+    if reviewed_semifinals and event_id not in {
+        "405588", "471573", "470109", "405591", "480317", "414849", "440878", "471980", "494986",
+    }:
         raise ValueError("The reviewed Semifinals supplement is not approved for this event")
     definition = load_melee_event_registry(root / "configs/melee_events.yaml").require_fetchable(event_id)
     event_path = root / "data" / definition.format / "melee/events" / f"{event_id}.json"

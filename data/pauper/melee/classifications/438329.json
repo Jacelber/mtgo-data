@@ -6,7 +6,7 @@
   "classifier": {
     "name": "shared-rule-classifier",
     "contract_version": "1.0.0",
-    "digest": "05969c43916f1e8597914c0463b15846892b71d0bc97c2a39398ca0942124e1c"
+    "digest": "7557e4c93cd20db8f788ab43b93bd9efa9de9f31ba8df466767de0054a2e07e7"
   },
   "input": {
     "event_path": "data/pauper/melee/events/438329.json",
@@ -18,11 +18,11 @@
   },
   "taxonomy": {
     "rule_path": "my_archetypes/pauper.yaml",
-    "rule_sha256": "b6e4c3b1f4e6a86ea7768b4be5a3162164cc8637b5b1caba86c27d30239247df",
+    "rule_sha256": "a30db618e6e88c66727da410fc2a563bd1fec563dae7d28b153d260765fedd0c",
     "rule_schema_version": "1.2.0",
-    "archetype_count": 105,
-    "rule_count": 166,
-    "subtype_count": 47
+    "archetype_count": 123,
+    "rule_count": 197,
+    "subtype_count": 48
   },
   "summary": {
     "total_records": 1070,
@@ -30,8 +30,8 @@
     "unknown": 2,
     "conflicts": 0,
     "invalid_decks": 0,
-    "multiple_matches": 392,
-    "overridden_matches": 392,
+    "multiple_matches": 418,
+    "overridden_matches": 418,
     "selected_subtypes": 242,
     "parent_only": 826,
     "same_parent_multiple_subtype_matches": 0,
@@ -3032,7 +3032,7 @@
         "archetype_id": "turbo-fog",
         "archetype_name": "Turbo Fog",
         "subtype_id": "simic",
-        "subtype_name": "Simic Turbo Fog",
+        "subtype_name": "Blue Turbo Fog",
         "rule_id": "turbo-fog",
         "priority": 9640
       },
@@ -3041,7 +3041,7 @@
           "archetype_id": "turbo-fog",
           "archetype_name": "Turbo Fog",
           "subtype_id": "simic",
-          "subtype_name": "Simic Turbo Fog",
+          "subtype_name": "Blue Turbo Fog",
           "rule_id": "turbo-fog",
           "priority": 9640,
           "evidence": [
@@ -3077,7 +3077,7 @@
           "archetype_id": "turbo-fog",
           "archetype_name": "Turbo Fog",
           "subtype_id": "simic",
-          "subtype_name": "Simic Turbo Fog",
+          "subtype_name": "Blue Turbo Fog",
           "rule_id": "turbo-fog",
           "priority": 9640,
           "evidence": [
@@ -4808,10 +4808,92 @@
         "archetype_name": "Orzhov Midrange",
         "subtype_id": null,
         "subtype_name": null,
-        "rule_id": "orzhov-midrange-nightmare",
-        "priority": 7195
+        "rule_id": "orzhov-midrange-artifact-value",
+        "priority": 7202
       },
       "matched_rules": [
+        {
+          "archetype_id": "orzhov-midrange",
+          "archetype_name": "Orzhov Midrange",
+          "subtype_id": null,
+          "subtype_name": null,
+          "rule_id": "orzhov-midrange-artifact-value",
+          "priority": 7202,
+          "evidence": [
+            {
+              "card": "Kor Skyfisher",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Glint Hawk",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Refurbished Familiar",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Goldmire Bridge",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Lembas",
+              "zone": "main",
+              "actual_count": 3,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Tithing Blade",
+              "zone": "main",
+              "actual_count": 3,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Grim Bauble",
+              "zone": "main",
+              "actual_count": 2,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Thoughtcast",
+              "zone": "main",
+              "actual_count": 0,
+              "min_count": null,
+              "max_count": null,
+              "exact_count": 0
+            },
+            {
+              "card": "Cleansing Wildfire",
+              "zone": "main",
+              "actual_count": 0,
+              "min_count": null,
+              "max_count": null,
+              "exact_count": 0
+            }
+          ]
+        },
         {
           "archetype_id": "orzhov-midrange",
           "archetype_name": "Orzhov Midrange",
@@ -4877,6 +4959,90 @@
           "archetype_name": "Orzhov Midrange",
           "subtype_id": null,
           "subtype_name": null,
+          "rule_id": "orzhov-midrange-artifact-value",
+          "priority": 7202,
+          "evidence": [
+            {
+              "card": "Kor Skyfisher",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Glint Hawk",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Refurbished Familiar",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Goldmire Bridge",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Lembas",
+              "zone": "main",
+              "actual_count": 3,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Tithing Blade",
+              "zone": "main",
+              "actual_count": 3,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Grim Bauble",
+              "zone": "main",
+              "actual_count": 2,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Thoughtcast",
+              "zone": "main",
+              "actual_count": 0,
+              "min_count": null,
+              "max_count": null,
+              "exact_count": 0
+            },
+            {
+              "card": "Cleansing Wildfire",
+              "zone": "main",
+              "actual_count": 0,
+              "min_count": null,
+              "max_count": null,
+              "exact_count": 0
+            }
+          ]
+        }
+      ],
+      "overridden_matches": [
+        {
+          "archetype_id": "orzhov-midrange",
+          "archetype_name": "Orzhov Midrange",
+          "subtype_id": null,
+          "subtype_name": null,
           "rule_id": "orzhov-midrange-nightmare",
           "priority": 7195,
           "evidence": [
@@ -4931,7 +5097,6 @@
           ]
         }
       ],
-      "overridden_matches": [],
       "conflict_matches": [],
       "conflict_kind": null,
       "priority_tie": false,
@@ -5405,7 +5570,7 @@
         "archetype_id": "turbo-fog",
         "archetype_name": "Turbo Fog",
         "subtype_id": "golgari",
-        "subtype_name": "Golgari Turbo Fog",
+        "subtype_name": "Black Turbo Fog",
         "rule_id": "turbo-fog",
         "priority": 9640
       },
@@ -5414,7 +5579,7 @@
           "archetype_id": "turbo-fog",
           "archetype_name": "Turbo Fog",
           "subtype_id": "golgari",
-          "subtype_name": "Golgari Turbo Fog",
+          "subtype_name": "Black Turbo Fog",
           "rule_id": "turbo-fog",
           "priority": 9640,
           "evidence": [
@@ -5495,7 +5660,7 @@
           "archetype_id": "turbo-fog",
           "archetype_name": "Turbo Fog",
           "subtype_id": "golgari",
-          "subtype_name": "Golgari Turbo Fog",
+          "subtype_name": "Black Turbo Fog",
           "rule_id": "turbo-fog",
           "priority": 9640,
           "evidence": [
@@ -7170,7 +7335,7 @@
         "archetype_id": "turbo-fog",
         "archetype_name": "Turbo Fog",
         "subtype_id": "simic",
-        "subtype_name": "Simic Turbo Fog",
+        "subtype_name": "Blue Turbo Fog",
         "rule_id": "turbo-fog",
         "priority": 9640
       },
@@ -7179,7 +7344,7 @@
           "archetype_id": "turbo-fog",
           "archetype_name": "Turbo Fog",
           "subtype_id": "simic",
-          "subtype_name": "Simic Turbo Fog",
+          "subtype_name": "Blue Turbo Fog",
           "rule_id": "turbo-fog",
           "priority": 9640,
           "evidence": [
@@ -7215,7 +7380,7 @@
           "archetype_id": "turbo-fog",
           "archetype_name": "Turbo Fog",
           "subtype_id": "simic",
-          "subtype_name": "Simic Turbo Fog",
+          "subtype_name": "Blue Turbo Fog",
           "rule_id": "turbo-fog",
           "priority": 9640,
           "evidence": [
@@ -7270,10 +7435,68 @@
         "archetype_name": "Rakdos Madness",
         "subtype_id": null,
         "subtype_name": null,
-        "rule_id": "rakdos-madness",
-        "priority": 8500
+        "rule_id": "rakdos-madness-artifact-burn",
+        "priority": 8502
       },
       "matched_rules": [
+        {
+          "archetype_id": "rakdos-madness",
+          "archetype_name": "Rakdos Madness",
+          "subtype_id": null,
+          "subtype_name": null,
+          "rule_id": "rakdos-madness-artifact-burn",
+          "priority": 8502,
+          "evidence": [
+            {
+              "card": "Kitchen Imp",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Faithless Looting",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Fiery Temper",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Sneaky Snacker",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Vampire's Kiss",
+              "zone": "main",
+              "actual_count": 3,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Jagged Barrens",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            }
+          ]
+        },
         {
           "archetype_id": "rakdos-madness",
           "archetype_name": "Rakdos Madness",
@@ -7307,6 +7530,66 @@
           "archetype_name": "Rakdos Madness",
           "subtype_id": null,
           "subtype_name": null,
+          "rule_id": "rakdos-madness-artifact-burn",
+          "priority": 8502,
+          "evidence": [
+            {
+              "card": "Kitchen Imp",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Faithless Looting",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Fiery Temper",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Sneaky Snacker",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Vampire's Kiss",
+              "zone": "main",
+              "actual_count": 3,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Jagged Barrens",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            }
+          ]
+        }
+      ],
+      "overridden_matches": [
+        {
+          "archetype_id": "rakdos-madness",
+          "archetype_name": "Rakdos Madness",
+          "subtype_id": null,
+          "subtype_name": null,
           "rule_id": "rakdos-madness",
           "priority": 8500,
           "evidence": [
@@ -7329,7 +7612,6 @@
           ]
         }
       ],
-      "overridden_matches": [],
       "conflict_matches": [],
       "conflict_kind": null,
       "priority_tie": false,
@@ -11883,10 +12165,68 @@
         "archetype_name": "Rakdos Madness",
         "subtype_id": null,
         "subtype_name": null,
-        "rule_id": "rakdos-madness",
-        "priority": 8500
+        "rule_id": "rakdos-madness-artifact-burn",
+        "priority": 8502
       },
       "matched_rules": [
+        {
+          "archetype_id": "rakdos-madness",
+          "archetype_name": "Rakdos Madness",
+          "subtype_id": null,
+          "subtype_name": null,
+          "rule_id": "rakdos-madness-artifact-burn",
+          "priority": 8502,
+          "evidence": [
+            {
+              "card": "Kitchen Imp",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Faithless Looting",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Fiery Temper",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Sneaky Snacker",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Vampire's Kiss",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Jagged Barrens",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            }
+          ]
+        },
         {
           "archetype_id": "rakdos-madness",
           "archetype_name": "Rakdos Madness",
@@ -11920,6 +12260,66 @@
           "archetype_name": "Rakdos Madness",
           "subtype_id": null,
           "subtype_name": null,
+          "rule_id": "rakdos-madness-artifact-burn",
+          "priority": 8502,
+          "evidence": [
+            {
+              "card": "Kitchen Imp",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Faithless Looting",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Fiery Temper",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Sneaky Snacker",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Vampire's Kiss",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Jagged Barrens",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            }
+          ]
+        }
+      ],
+      "overridden_matches": [
+        {
+          "archetype_id": "rakdos-madness",
+          "archetype_name": "Rakdos Madness",
+          "subtype_id": null,
+          "subtype_name": null,
           "rule_id": "rakdos-madness",
           "priority": 8500,
           "evidence": [
@@ -11942,7 +12342,6 @@
           ]
         }
       ],
-      "overridden_matches": [],
       "conflict_matches": [],
       "conflict_kind": null,
       "priority_tie": false,
@@ -12249,7 +12648,7 @@
         "archetype_id": "turbo-fog",
         "archetype_name": "Turbo Fog",
         "subtype_id": "simic",
-        "subtype_name": "Simic Turbo Fog",
+        "subtype_name": "Blue Turbo Fog",
         "rule_id": "turbo-fog",
         "priority": 9640
       },
@@ -12258,7 +12657,7 @@
           "archetype_id": "turbo-fog",
           "archetype_name": "Turbo Fog",
           "subtype_id": "simic",
-          "subtype_name": "Simic Turbo Fog",
+          "subtype_name": "Blue Turbo Fog",
           "rule_id": "turbo-fog",
           "priority": 9640,
           "evidence": [
@@ -12294,7 +12693,7 @@
           "archetype_id": "turbo-fog",
           "archetype_name": "Turbo Fog",
           "subtype_id": "simic",
-          "subtype_name": "Simic Turbo Fog",
+          "subtype_name": "Blue Turbo Fog",
           "rule_id": "turbo-fog",
           "priority": 9640,
           "evidence": [
@@ -17140,6 +17539,74 @@
               "exact_count": null
             }
           ]
+        },
+        {
+          "archetype_id": "packbeast-swarm",
+          "archetype_name": "Packbeast Swarm",
+          "subtype_id": "mono-white",
+          "subtype_name": "Mono-White Packbeast Swarm",
+          "rule_id": "mono-white-packbeast-combat",
+          "priority": 8019,
+          "evidence": [
+            {
+              "card": "Salt Road Packbeast",
+              "scope": "parent",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 3,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Leonardo, Big Brother",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Thraben Inspector",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Novice Inspector",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Ramosian Rally",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Search Party Captain",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "colors:white",
+              "scope": "color-profile",
+              "zone": "any",
+              "actual_count": 1,
+              "min_count": 1,
+              "max_count": null,
+              "exact_count": null
+            }
+          ]
         }
       ],
       "top_priority_matches": [
@@ -17236,7 +17703,76 @@
           ]
         }
       ],
-      "overridden_matches": [],
+      "overridden_matches": [
+        {
+          "archetype_id": "packbeast-swarm",
+          "archetype_name": "Packbeast Swarm",
+          "subtype_id": "mono-white",
+          "subtype_name": "Mono-White Packbeast Swarm",
+          "rule_id": "mono-white-packbeast-combat",
+          "priority": 8019,
+          "evidence": [
+            {
+              "card": "Salt Road Packbeast",
+              "scope": "parent",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 3,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Leonardo, Big Brother",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Thraben Inspector",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Novice Inspector",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Ramosian Rally",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Search Party Captain",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "colors:white",
+              "scope": "color-profile",
+              "zone": "any",
+              "actual_count": 1,
+              "min_count": 1,
+              "max_count": null,
+              "exact_count": null
+            }
+          ]
+        }
+      ],
       "conflict_matches": [],
       "conflict_kind": null,
       "priority_tie": false,
@@ -25042,10 +25578,76 @@
         "archetype_name": "Temur Control",
         "subtype_id": null,
         "subtype_name": null,
-        "rule_id": "temur-control",
-        "priority": 7000
+        "rule_id": "temur-control-snow",
+        "priority": 7001
       },
       "matched_rules": [
+        {
+          "archetype_id": "temur-control",
+          "archetype_name": "Temur Control",
+          "subtype_id": null,
+          "subtype_name": null,
+          "rule_id": "temur-control-snow",
+          "priority": 7001,
+          "evidence": [
+            {
+              "card": "Counterspell",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Skred",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Writhing Chrysalis",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Snow-Covered Island",
+              "zone": "main",
+              "actual_count": 6,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Snow-Covered Mountain",
+              "zone": "main",
+              "actual_count": 2,
+              "min_count": 1,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Rimewood Falls",
+              "zone": "main",
+              "actual_count": 2,
+              "min_count": 1,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Cleansing Wildfire",
+              "zone": "main",
+              "actual_count": 0,
+              "min_count": null,
+              "max_count": null,
+              "exact_count": 0
+            }
+          ]
+        },
         {
           "archetype_id": "temur-control",
           "archetype_name": "Temur Control",
@@ -25103,6 +25705,74 @@
           "archetype_name": "Temur Control",
           "subtype_id": null,
           "subtype_name": null,
+          "rule_id": "temur-control-snow",
+          "priority": 7001,
+          "evidence": [
+            {
+              "card": "Counterspell",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Skred",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Writhing Chrysalis",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Snow-Covered Island",
+              "zone": "main",
+              "actual_count": 6,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Snow-Covered Mountain",
+              "zone": "main",
+              "actual_count": 2,
+              "min_count": 1,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Rimewood Falls",
+              "zone": "main",
+              "actual_count": 2,
+              "min_count": 1,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Cleansing Wildfire",
+              "zone": "main",
+              "actual_count": 0,
+              "min_count": null,
+              "max_count": null,
+              "exact_count": 0
+            }
+          ]
+        }
+      ],
+      "overridden_matches": [
+        {
+          "archetype_id": "temur-control",
+          "archetype_name": "Temur Control",
+          "subtype_id": null,
+          "subtype_name": null,
           "rule_id": "temur-control",
           "priority": 7000,
           "evidence": [
@@ -25149,7 +25819,6 @@
           ]
         }
       ],
-      "overridden_matches": [],
       "conflict_matches": [],
       "conflict_kind": null,
       "priority_tie": false,
@@ -27995,10 +28664,92 @@
         "archetype_name": "Orzhov Midrange",
         "subtype_id": null,
         "subtype_name": null,
-        "rule_id": "orzhov-midrange",
-        "priority": 7200
+        "rule_id": "orzhov-midrange-artifact-value",
+        "priority": 7202
       },
       "matched_rules": [
+        {
+          "archetype_id": "orzhov-midrange",
+          "archetype_name": "Orzhov Midrange",
+          "subtype_id": null,
+          "subtype_name": null,
+          "rule_id": "orzhov-midrange-artifact-value",
+          "priority": 7202,
+          "evidence": [
+            {
+              "card": "Kor Skyfisher",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Glint Hawk",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Refurbished Familiar",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Goldmire Bridge",
+              "zone": "main",
+              "actual_count": 3,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Lembas",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Tithing Blade",
+              "zone": "main",
+              "actual_count": 3,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Grim Bauble",
+              "zone": "main",
+              "actual_count": 2,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Thoughtcast",
+              "zone": "main",
+              "actual_count": 0,
+              "min_count": null,
+              "max_count": null,
+              "exact_count": 0
+            },
+            {
+              "card": "Cleansing Wildfire",
+              "zone": "main",
+              "actual_count": 0,
+              "min_count": null,
+              "max_count": null,
+              "exact_count": 0
+            }
+          ]
+        },
         {
           "archetype_id": "orzhov-midrange",
           "archetype_name": "Orzhov Midrange",
@@ -28040,6 +28791,90 @@
           "archetype_name": "Orzhov Midrange",
           "subtype_id": null,
           "subtype_name": null,
+          "rule_id": "orzhov-midrange-artifact-value",
+          "priority": 7202,
+          "evidence": [
+            {
+              "card": "Kor Skyfisher",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Glint Hawk",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Refurbished Familiar",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Goldmire Bridge",
+              "zone": "main",
+              "actual_count": 3,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Lembas",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Tithing Blade",
+              "zone": "main",
+              "actual_count": 3,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Grim Bauble",
+              "zone": "main",
+              "actual_count": 2,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Thoughtcast",
+              "zone": "main",
+              "actual_count": 0,
+              "min_count": null,
+              "max_count": null,
+              "exact_count": 0
+            },
+            {
+              "card": "Cleansing Wildfire",
+              "zone": "main",
+              "actual_count": 0,
+              "min_count": null,
+              "max_count": null,
+              "exact_count": 0
+            }
+          ]
+        }
+      ],
+      "overridden_matches": [
+        {
+          "archetype_id": "orzhov-midrange",
+          "archetype_name": "Orzhov Midrange",
+          "subtype_id": null,
+          "subtype_name": null,
           "rule_id": "orzhov-midrange",
           "priority": 7200,
           "evidence": [
@@ -28070,7 +28905,6 @@
           ]
         }
       ],
-      "overridden_matches": [],
       "conflict_matches": [],
       "conflict_kind": null,
       "priority_tie": false,
@@ -35474,7 +36308,7 @@
         "archetype_id": "turbo-fog",
         "archetype_name": "Turbo Fog",
         "subtype_id": "simic",
-        "subtype_name": "Simic Turbo Fog",
+        "subtype_name": "Blue Turbo Fog",
         "rule_id": "turbo-fog",
         "priority": 9640
       },
@@ -35483,7 +36317,7 @@
           "archetype_id": "turbo-fog",
           "archetype_name": "Turbo Fog",
           "subtype_id": "simic",
-          "subtype_name": "Simic Turbo Fog",
+          "subtype_name": "Blue Turbo Fog",
           "rule_id": "turbo-fog",
           "priority": 9640,
           "evidence": [
@@ -35519,7 +36353,7 @@
           "archetype_id": "turbo-fog",
           "archetype_name": "Turbo Fog",
           "subtype_id": "simic",
-          "subtype_name": "Simic Turbo Fog",
+          "subtype_name": "Blue Turbo Fog",
           "rule_id": "turbo-fog",
           "priority": 9640,
           "evidence": [
@@ -42382,10 +43216,68 @@
         "archetype_name": "Rakdos Madness",
         "subtype_id": null,
         "subtype_name": null,
-        "rule_id": "rakdos-madness",
-        "priority": 8500
+        "rule_id": "rakdos-madness-artifact-burn",
+        "priority": 8502
       },
       "matched_rules": [
+        {
+          "archetype_id": "rakdos-madness",
+          "archetype_name": "Rakdos Madness",
+          "subtype_id": null,
+          "subtype_name": null,
+          "rule_id": "rakdos-madness-artifact-burn",
+          "priority": 8502,
+          "evidence": [
+            {
+              "card": "Kitchen Imp",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Faithless Looting",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Fiery Temper",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Sneaky Snacker",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Vampire's Kiss",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Jagged Barrens",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            }
+          ]
+        },
         {
           "archetype_id": "rakdos-madness",
           "archetype_name": "Rakdos Madness",
@@ -42419,6 +43311,66 @@
           "archetype_name": "Rakdos Madness",
           "subtype_id": null,
           "subtype_name": null,
+          "rule_id": "rakdos-madness-artifact-burn",
+          "priority": 8502,
+          "evidence": [
+            {
+              "card": "Kitchen Imp",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Faithless Looting",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Fiery Temper",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Sneaky Snacker",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Vampire's Kiss",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Jagged Barrens",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            }
+          ]
+        }
+      ],
+      "overridden_matches": [
+        {
+          "archetype_id": "rakdos-madness",
+          "archetype_name": "Rakdos Madness",
+          "subtype_id": null,
+          "subtype_name": null,
           "rule_id": "rakdos-madness",
           "priority": 8500,
           "evidence": [
@@ -42441,7 +43393,6 @@
           ]
         }
       ],
-      "overridden_matches": [],
       "conflict_matches": [],
       "conflict_kind": null,
       "priority_tie": false,
@@ -44200,6 +45151,105 @@
               "exact_count": null
             }
           ]
+        },
+        {
+          "archetype_id": "dimir-control",
+          "archetype_name": "Dimir Control",
+          "subtype_id": "dimir",
+          "subtype_name": "Dimir Control",
+          "rule_id": "dimir-control-removal-and-mystic",
+          "priority": 9289,
+          "evidence": [
+            {
+              "card": "Counterspell",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Lórien Revealed",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Murmuring Mystic",
+              "zone": "main",
+              "actual_count": 2,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Thoughtcast",
+              "zone": "main",
+              "actual_count": 0,
+              "min_count": null,
+              "max_count": null,
+              "exact_count": 0
+            },
+            {
+              "card": "Ghostly Flicker",
+              "zone": "main",
+              "actual_count": 0,
+              "min_count": null,
+              "max_count": null,
+              "exact_count": 0
+            },
+            {
+              "card": "Spellstutter Sprite",
+              "zone": "main",
+              "actual_count": 0,
+              "min_count": null,
+              "max_count": null,
+              "exact_count": 0
+            },
+            {
+              "card": "Contaminated Aquifer",
+              "zone": "main",
+              "actual_count": 2,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Ice Tunnel",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Cast Down",
+              "zone": "main",
+              "actual_count": 2,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Snuff Out",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "colors:black,blue",
+              "scope": "color-profile",
+              "zone": "any",
+              "actual_count": 1,
+              "min_count": 1,
+              "max_count": null,
+              "exact_count": null
+            }
+          ]
         }
       ],
       "top_priority_matches": [
@@ -44330,6 +45380,105 @@
               "exact_count": null
             }
           ]
+        },
+        {
+          "archetype_id": "dimir-control",
+          "archetype_name": "Dimir Control",
+          "subtype_id": "dimir",
+          "subtype_name": "Dimir Control",
+          "rule_id": "dimir-control-removal-and-mystic",
+          "priority": 9289,
+          "evidence": [
+            {
+              "card": "Counterspell",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Lórien Revealed",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Murmuring Mystic",
+              "zone": "main",
+              "actual_count": 2,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Thoughtcast",
+              "zone": "main",
+              "actual_count": 0,
+              "min_count": null,
+              "max_count": null,
+              "exact_count": 0
+            },
+            {
+              "card": "Ghostly Flicker",
+              "zone": "main",
+              "actual_count": 0,
+              "min_count": null,
+              "max_count": null,
+              "exact_count": 0
+            },
+            {
+              "card": "Spellstutter Sprite",
+              "zone": "main",
+              "actual_count": 0,
+              "min_count": null,
+              "max_count": null,
+              "exact_count": 0
+            },
+            {
+              "card": "Contaminated Aquifer",
+              "zone": "main",
+              "actual_count": 2,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Ice Tunnel",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Cast Down",
+              "zone": "main",
+              "actual_count": 2,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Snuff Out",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "colors:black,blue",
+              "scope": "color-profile",
+              "zone": "any",
+              "actual_count": 1,
+              "min_count": 1,
+              "max_count": null,
+              "exact_count": null
+            }
+          ]
         }
       ],
       "conflict_matches": [],
@@ -44355,10 +45504,68 @@
         "archetype_name": "Rakdos Madness",
         "subtype_id": null,
         "subtype_name": null,
-        "rule_id": "rakdos-madness",
-        "priority": 8500
+        "rule_id": "rakdos-madness-artifact-burn",
+        "priority": 8502
       },
       "matched_rules": [
+        {
+          "archetype_id": "rakdos-madness",
+          "archetype_name": "Rakdos Madness",
+          "subtype_id": null,
+          "subtype_name": null,
+          "rule_id": "rakdos-madness-artifact-burn",
+          "priority": 8502,
+          "evidence": [
+            {
+              "card": "Kitchen Imp",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Faithless Looting",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Fiery Temper",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Sneaky Snacker",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Vampire's Kiss",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Jagged Barrens",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            }
+          ]
+        },
         {
           "archetype_id": "rakdos-madness",
           "archetype_name": "Rakdos Madness",
@@ -44392,6 +45599,66 @@
           "archetype_name": "Rakdos Madness",
           "subtype_id": null,
           "subtype_name": null,
+          "rule_id": "rakdos-madness-artifact-burn",
+          "priority": 8502,
+          "evidence": [
+            {
+              "card": "Kitchen Imp",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Faithless Looting",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Fiery Temper",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Sneaky Snacker",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Vampire's Kiss",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Jagged Barrens",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            }
+          ]
+        }
+      ],
+      "overridden_matches": [
+        {
+          "archetype_id": "rakdos-madness",
+          "archetype_name": "Rakdos Madness",
+          "subtype_id": null,
+          "subtype_name": null,
           "rule_id": "rakdos-madness",
           "priority": 8500,
           "evidence": [
@@ -44414,7 +45681,6 @@
           ]
         }
       ],
-      "overridden_matches": [],
       "conflict_matches": [],
       "conflict_kind": null,
       "priority_tie": false,
@@ -47227,7 +48493,7 @@
         "archetype_id": "turbo-fog",
         "archetype_name": "Turbo Fog",
         "subtype_id": "simic",
-        "subtype_name": "Simic Turbo Fog",
+        "subtype_name": "Blue Turbo Fog",
         "rule_id": "turbo-fog",
         "priority": 9640
       },
@@ -47236,7 +48502,7 @@
           "archetype_id": "turbo-fog",
           "archetype_name": "Turbo Fog",
           "subtype_id": "simic",
-          "subtype_name": "Simic Turbo Fog",
+          "subtype_name": "Blue Turbo Fog",
           "rule_id": "turbo-fog",
           "priority": 9640,
           "evidence": [
@@ -47272,7 +48538,7 @@
           "archetype_id": "turbo-fog",
           "archetype_name": "Turbo Fog",
           "subtype_id": "simic",
-          "subtype_name": "Simic Turbo Fog",
+          "subtype_name": "Blue Turbo Fog",
           "rule_id": "turbo-fog",
           "priority": 9640,
           "evidence": [
@@ -52431,10 +53697,68 @@
         "archetype_name": "Rakdos Madness",
         "subtype_id": null,
         "subtype_name": null,
-        "rule_id": "rakdos-madness",
-        "priority": 8500
+        "rule_id": "rakdos-madness-artifact-burn",
+        "priority": 8502
       },
       "matched_rules": [
+        {
+          "archetype_id": "rakdos-madness",
+          "archetype_name": "Rakdos Madness",
+          "subtype_id": null,
+          "subtype_name": null,
+          "rule_id": "rakdos-madness-artifact-burn",
+          "priority": 8502,
+          "evidence": [
+            {
+              "card": "Kitchen Imp",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Faithless Looting",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Fiery Temper",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Sneaky Snacker",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Vampire's Kiss",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Jagged Barrens",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            }
+          ]
+        },
         {
           "archetype_id": "rakdos-madness",
           "archetype_name": "Rakdos Madness",
@@ -52468,6 +53792,66 @@
           "archetype_name": "Rakdos Madness",
           "subtype_id": null,
           "subtype_name": null,
+          "rule_id": "rakdos-madness-artifact-burn",
+          "priority": 8502,
+          "evidence": [
+            {
+              "card": "Kitchen Imp",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Faithless Looting",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Fiery Temper",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Sneaky Snacker",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Vampire's Kiss",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Jagged Barrens",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            }
+          ]
+        }
+      ],
+      "overridden_matches": [
+        {
+          "archetype_id": "rakdos-madness",
+          "archetype_name": "Rakdos Madness",
+          "subtype_id": null,
+          "subtype_name": null,
           "rule_id": "rakdos-madness",
           "priority": 8500,
           "evidence": [
@@ -52490,7 +53874,6 @@
           ]
         }
       ],
-      "overridden_matches": [],
       "conflict_matches": [],
       "conflict_kind": null,
       "priority_tie": false,
@@ -64491,10 +65874,68 @@
         "archetype_name": "Rakdos Madness",
         "subtype_id": null,
         "subtype_name": null,
-        "rule_id": "rakdos-madness",
-        "priority": 8500
+        "rule_id": "rakdos-madness-artifact-burn",
+        "priority": 8502
       },
       "matched_rules": [
+        {
+          "archetype_id": "rakdos-madness",
+          "archetype_name": "Rakdos Madness",
+          "subtype_id": null,
+          "subtype_name": null,
+          "rule_id": "rakdos-madness-artifact-burn",
+          "priority": 8502,
+          "evidence": [
+            {
+              "card": "Kitchen Imp",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Faithless Looting",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Fiery Temper",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Sneaky Snacker",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Vampire's Kiss",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Jagged Barrens",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            }
+          ]
+        },
         {
           "archetype_id": "rakdos-madness",
           "archetype_name": "Rakdos Madness",
@@ -64528,6 +65969,66 @@
           "archetype_name": "Rakdos Madness",
           "subtype_id": null,
           "subtype_name": null,
+          "rule_id": "rakdos-madness-artifact-burn",
+          "priority": 8502,
+          "evidence": [
+            {
+              "card": "Kitchen Imp",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Faithless Looting",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Fiery Temper",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Sneaky Snacker",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Vampire's Kiss",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Jagged Barrens",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            }
+          ]
+        }
+      ],
+      "overridden_matches": [
+        {
+          "archetype_id": "rakdos-madness",
+          "archetype_name": "Rakdos Madness",
+          "subtype_id": null,
+          "subtype_name": null,
           "rule_id": "rakdos-madness",
           "priority": 8500,
           "evidence": [
@@ -64550,7 +66051,6 @@
           ]
         }
       ],
-      "overridden_matches": [],
       "conflict_matches": [],
       "conflict_kind": null,
       "priority_tie": false,
@@ -65901,10 +67401,68 @@
         "archetype_name": "Mono-Red Burn",
         "subtype_id": null,
         "subtype_name": null,
-        "rule_id": "mono-red-burn",
-        "priority": 8350
+        "rule_id": "mono-red-burn-impulse",
+        "priority": 8351
       },
       "matched_rules": [
+        {
+          "archetype_id": "mono-red-burn",
+          "archetype_name": "Mono-Red Burn",
+          "subtype_id": null,
+          "subtype_name": null,
+          "rule_id": "mono-red-burn-impulse",
+          "priority": 8351,
+          "evidence": [
+            {
+              "card": "Chain Lightning",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Lightning Bolt",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Galvanic Blast",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Kessig Flamebreather",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Thermo-Alchemist",
+              "zone": "main",
+              "actual_count": 2,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Wrenn's Resolve",
+              "zone": "main",
+              "actual_count": 2,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            }
+          ]
+        },
         {
           "archetype_id": "mono-red-burn",
           "archetype_name": "Mono-Red Burn",
@@ -65970,6 +67528,66 @@
           "archetype_name": "Mono-Red Burn",
           "subtype_id": null,
           "subtype_name": null,
+          "rule_id": "mono-red-burn-impulse",
+          "priority": 8351,
+          "evidence": [
+            {
+              "card": "Chain Lightning",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Lightning Bolt",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Galvanic Blast",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Kessig Flamebreather",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Thermo-Alchemist",
+              "zone": "main",
+              "actual_count": 2,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Wrenn's Resolve",
+              "zone": "main",
+              "actual_count": 2,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            }
+          ]
+        }
+      ],
+      "overridden_matches": [
+        {
+          "archetype_id": "mono-red-burn",
+          "archetype_name": "Mono-Red Burn",
+          "subtype_id": null,
+          "subtype_name": null,
           "rule_id": "mono-red-burn",
           "priority": 8350,
           "evidence": [
@@ -66024,7 +67642,6 @@
           ]
         }
       ],
-      "overridden_matches": [],
       "conflict_matches": [],
       "conflict_kind": null,
       "priority_tie": false,
@@ -67793,7 +69410,7 @@
         "archetype_id": "turbo-fog",
         "archetype_name": "Turbo Fog",
         "subtype_id": "simic",
-        "subtype_name": "Simic Turbo Fog",
+        "subtype_name": "Blue Turbo Fog",
         "rule_id": "turbo-fog",
         "priority": 9640
       },
@@ -67802,7 +69419,7 @@
           "archetype_id": "turbo-fog",
           "archetype_name": "Turbo Fog",
           "subtype_id": "simic",
-          "subtype_name": "Simic Turbo Fog",
+          "subtype_name": "Blue Turbo Fog",
           "rule_id": "turbo-fog",
           "priority": 9640,
           "evidence": [
@@ -67838,7 +69455,7 @@
           "archetype_id": "turbo-fog",
           "archetype_name": "Turbo Fog",
           "subtype_id": "simic",
-          "subtype_name": "Simic Turbo Fog",
+          "subtype_name": "Blue Turbo Fog",
           "rule_id": "turbo-fog",
           "priority": 9640,
           "evidence": [
@@ -76139,7 +77756,7 @@
         "archetype_id": "turbo-fog",
         "archetype_name": "Turbo Fog",
         "subtype_id": "simic",
-        "subtype_name": "Simic Turbo Fog",
+        "subtype_name": "Blue Turbo Fog",
         "rule_id": "turbo-fog",
         "priority": 9640
       },
@@ -76148,7 +77765,7 @@
           "archetype_id": "turbo-fog",
           "archetype_name": "Turbo Fog",
           "subtype_id": "simic",
-          "subtype_name": "Simic Turbo Fog",
+          "subtype_name": "Blue Turbo Fog",
           "rule_id": "turbo-fog",
           "priority": 9640,
           "evidence": [
@@ -76184,7 +77801,7 @@
           "archetype_id": "turbo-fog",
           "archetype_name": "Turbo Fog",
           "subtype_id": "simic",
-          "subtype_name": "Simic Turbo Fog",
+          "subtype_name": "Blue Turbo Fog",
           "rule_id": "turbo-fog",
           "priority": 9640,
           "evidence": [
@@ -78352,10 +79969,92 @@
         "archetype_name": "Orzhov Midrange",
         "subtype_id": null,
         "subtype_name": null,
-        "rule_id": "orzhov-midrange",
-        "priority": 7200
+        "rule_id": "orzhov-midrange-artifact-value",
+        "priority": 7202
       },
       "matched_rules": [
+        {
+          "archetype_id": "orzhov-midrange",
+          "archetype_name": "Orzhov Midrange",
+          "subtype_id": null,
+          "subtype_name": null,
+          "rule_id": "orzhov-midrange-artifact-value",
+          "priority": 7202,
+          "evidence": [
+            {
+              "card": "Kor Skyfisher",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Glint Hawk",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Refurbished Familiar",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Goldmire Bridge",
+              "zone": "main",
+              "actual_count": 3,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Lembas",
+              "zone": "main",
+              "actual_count": 3,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Tithing Blade",
+              "zone": "main",
+              "actual_count": 3,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Grim Bauble",
+              "zone": "main",
+              "actual_count": 2,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Thoughtcast",
+              "zone": "main",
+              "actual_count": 0,
+              "min_count": null,
+              "max_count": null,
+              "exact_count": 0
+            },
+            {
+              "card": "Cleansing Wildfire",
+              "zone": "main",
+              "actual_count": 0,
+              "min_count": null,
+              "max_count": null,
+              "exact_count": 0
+            }
+          ]
+        },
         {
           "archetype_id": "orzhov-midrange",
           "archetype_name": "Orzhov Midrange",
@@ -78397,6 +80096,90 @@
           "archetype_name": "Orzhov Midrange",
           "subtype_id": null,
           "subtype_name": null,
+          "rule_id": "orzhov-midrange-artifact-value",
+          "priority": 7202,
+          "evidence": [
+            {
+              "card": "Kor Skyfisher",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Glint Hawk",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Refurbished Familiar",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Goldmire Bridge",
+              "zone": "main",
+              "actual_count": 3,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Lembas",
+              "zone": "main",
+              "actual_count": 3,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Tithing Blade",
+              "zone": "main",
+              "actual_count": 3,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Grim Bauble",
+              "zone": "main",
+              "actual_count": 2,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Thoughtcast",
+              "zone": "main",
+              "actual_count": 0,
+              "min_count": null,
+              "max_count": null,
+              "exact_count": 0
+            },
+            {
+              "card": "Cleansing Wildfire",
+              "zone": "main",
+              "actual_count": 0,
+              "min_count": null,
+              "max_count": null,
+              "exact_count": 0
+            }
+          ]
+        }
+      ],
+      "overridden_matches": [
+        {
+          "archetype_id": "orzhov-midrange",
+          "archetype_name": "Orzhov Midrange",
+          "subtype_id": null,
+          "subtype_name": null,
           "rule_id": "orzhov-midrange",
           "priority": 7200,
           "evidence": [
@@ -78427,7 +80210,6 @@
           ]
         }
       ],
-      "overridden_matches": [],
       "conflict_matches": [],
       "conflict_kind": null,
       "priority_tie": false,
@@ -82283,7 +84065,7 @@
         "archetype_id": "turbo-fog",
         "archetype_name": "Turbo Fog",
         "subtype_id": "simic",
-        "subtype_name": "Simic Turbo Fog",
+        "subtype_name": "Blue Turbo Fog",
         "rule_id": "turbo-fog",
         "priority": 9640
       },
@@ -82292,7 +84074,7 @@
           "archetype_id": "turbo-fog",
           "archetype_name": "Turbo Fog",
           "subtype_id": "simic",
-          "subtype_name": "Simic Turbo Fog",
+          "subtype_name": "Blue Turbo Fog",
           "rule_id": "turbo-fog",
           "priority": 9640,
           "evidence": [
@@ -82328,7 +84110,7 @@
           "archetype_id": "turbo-fog",
           "archetype_name": "Turbo Fog",
           "subtype_id": "simic",
-          "subtype_name": "Simic Turbo Fog",
+          "subtype_name": "Blue Turbo Fog",
           "rule_id": "turbo-fog",
           "priority": 9640,
           "evidence": [
@@ -85959,7 +87741,7 @@
         "archetype_id": "turbo-fog",
         "archetype_name": "Turbo Fog",
         "subtype_id": "simic",
-        "subtype_name": "Simic Turbo Fog",
+        "subtype_name": "Blue Turbo Fog",
         "rule_id": "turbo-fog",
         "priority": 9640
       },
@@ -85968,7 +87750,7 @@
           "archetype_id": "turbo-fog",
           "archetype_name": "Turbo Fog",
           "subtype_id": "simic",
-          "subtype_name": "Simic Turbo Fog",
+          "subtype_name": "Blue Turbo Fog",
           "rule_id": "turbo-fog",
           "priority": 9640,
           "evidence": [
@@ -86004,7 +87786,7 @@
           "archetype_id": "turbo-fog",
           "archetype_name": "Turbo Fog",
           "subtype_id": "simic",
-          "subtype_name": "Simic Turbo Fog",
+          "subtype_name": "Blue Turbo Fog",
           "rule_id": "turbo-fog",
           "priority": 9640,
           "evidence": [
@@ -91012,10 +92794,68 @@
         "archetype_name": "Rakdos Madness",
         "subtype_id": null,
         "subtype_name": null,
-        "rule_id": "rakdos-madness",
-        "priority": 8500
+        "rule_id": "rakdos-madness-artifact-burn",
+        "priority": 8502
       },
       "matched_rules": [
+        {
+          "archetype_id": "rakdos-madness",
+          "archetype_name": "Rakdos Madness",
+          "subtype_id": null,
+          "subtype_name": null,
+          "rule_id": "rakdos-madness-artifact-burn",
+          "priority": 8502,
+          "evidence": [
+            {
+              "card": "Kitchen Imp",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Faithless Looting",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Fiery Temper",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Sneaky Snacker",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Vampire's Kiss",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Jagged Barrens",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            }
+          ]
+        },
         {
           "archetype_id": "rakdos-madness",
           "archetype_name": "Rakdos Madness",
@@ -91049,6 +92889,66 @@
           "archetype_name": "Rakdos Madness",
           "subtype_id": null,
           "subtype_name": null,
+          "rule_id": "rakdos-madness-artifact-burn",
+          "priority": 8502,
+          "evidence": [
+            {
+              "card": "Kitchen Imp",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Faithless Looting",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Fiery Temper",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Sneaky Snacker",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Vampire's Kiss",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Jagged Barrens",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            }
+          ]
+        }
+      ],
+      "overridden_matches": [
+        {
+          "archetype_id": "rakdos-madness",
+          "archetype_name": "Rakdos Madness",
+          "subtype_id": null,
+          "subtype_name": null,
           "rule_id": "rakdos-madness",
           "priority": 8500,
           "evidence": [
@@ -91071,7 +92971,6 @@
           ]
         }
       ],
-      "overridden_matches": [],
       "conflict_matches": [],
       "conflict_kind": null,
       "priority_tie": false,
@@ -94165,7 +96064,7 @@
         "archetype_id": "turbo-fog",
         "archetype_name": "Turbo Fog",
         "subtype_id": "golgari",
-        "subtype_name": "Golgari Turbo Fog",
+        "subtype_name": "Black Turbo Fog",
         "rule_id": "turbo-fog",
         "priority": 9640
       },
@@ -94174,7 +96073,7 @@
           "archetype_id": "turbo-fog",
           "archetype_name": "Turbo Fog",
           "subtype_id": "golgari",
-          "subtype_name": "Golgari Turbo Fog",
+          "subtype_name": "Black Turbo Fog",
           "rule_id": "turbo-fog",
           "priority": 9640,
           "evidence": [
@@ -94255,7 +96154,7 @@
           "archetype_id": "turbo-fog",
           "archetype_name": "Turbo Fog",
           "subtype_id": "golgari",
-          "subtype_name": "Golgari Turbo Fog",
+          "subtype_name": "Black Turbo Fog",
           "rule_id": "turbo-fog",
           "priority": 9640,
           "evidence": [
@@ -100415,10 +102314,68 @@
         "archetype_name": "Rakdos Madness",
         "subtype_id": null,
         "subtype_name": null,
-        "rule_id": "rakdos-madness",
-        "priority": 8500
+        "rule_id": "rakdos-madness-artifact-burn",
+        "priority": 8502
       },
       "matched_rules": [
+        {
+          "archetype_id": "rakdos-madness",
+          "archetype_name": "Rakdos Madness",
+          "subtype_id": null,
+          "subtype_name": null,
+          "rule_id": "rakdos-madness-artifact-burn",
+          "priority": 8502,
+          "evidence": [
+            {
+              "card": "Kitchen Imp",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Faithless Looting",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Fiery Temper",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Sneaky Snacker",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Vampire's Kiss",
+              "zone": "main",
+              "actual_count": 3,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Jagged Barrens",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            }
+          ]
+        },
         {
           "archetype_id": "rakdos-madness",
           "archetype_name": "Rakdos Madness",
@@ -100452,6 +102409,66 @@
           "archetype_name": "Rakdos Madness",
           "subtype_id": null,
           "subtype_name": null,
+          "rule_id": "rakdos-madness-artifact-burn",
+          "priority": 8502,
+          "evidence": [
+            {
+              "card": "Kitchen Imp",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Faithless Looting",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Fiery Temper",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Sneaky Snacker",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Vampire's Kiss",
+              "zone": "main",
+              "actual_count": 3,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Jagged Barrens",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            }
+          ]
+        }
+      ],
+      "overridden_matches": [
+        {
+          "archetype_id": "rakdos-madness",
+          "archetype_name": "Rakdos Madness",
+          "subtype_id": null,
+          "subtype_name": null,
           "rule_id": "rakdos-madness",
           "priority": 8500,
           "evidence": [
@@ -100474,7 +102491,6 @@
           ]
         }
       ],
-      "overridden_matches": [],
       "conflict_matches": [],
       "conflict_kind": null,
       "priority_tie": false,
@@ -107324,7 +109340,7 @@
         "archetype_id": "turbo-fog",
         "archetype_name": "Turbo Fog",
         "subtype_id": "simic",
-        "subtype_name": "Simic Turbo Fog",
+        "subtype_name": "Blue Turbo Fog",
         "rule_id": "turbo-fog",
         "priority": 9640
       },
@@ -107333,7 +109349,7 @@
           "archetype_id": "turbo-fog",
           "archetype_name": "Turbo Fog",
           "subtype_id": "simic",
-          "subtype_name": "Simic Turbo Fog",
+          "subtype_name": "Blue Turbo Fog",
           "rule_id": "turbo-fog",
           "priority": 9640,
           "evidence": [
@@ -107369,7 +109385,7 @@
           "archetype_id": "turbo-fog",
           "archetype_name": "Turbo Fog",
           "subtype_id": "simic",
-          "subtype_name": "Simic Turbo Fog",
+          "subtype_name": "Blue Turbo Fog",
           "rule_id": "turbo-fog",
           "priority": 9640,
           "evidence": [
@@ -109237,10 +111253,68 @@
         "archetype_name": "Rakdos Madness",
         "subtype_id": null,
         "subtype_name": null,
-        "rule_id": "rakdos-madness-guttersnipe",
-        "priority": 8501
+        "rule_id": "rakdos-madness-artifact-burn",
+        "priority": 8502
       },
       "matched_rules": [
+        {
+          "archetype_id": "rakdos-madness",
+          "archetype_name": "Rakdos Madness",
+          "subtype_id": null,
+          "subtype_name": null,
+          "rule_id": "rakdos-madness-artifact-burn",
+          "priority": 8502,
+          "evidence": [
+            {
+              "card": "Kitchen Imp",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Faithless Looting",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Fiery Temper",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Sneaky Snacker",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Vampire's Kiss",
+              "zone": "main",
+              "actual_count": 3,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Jagged Barrens",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            }
+          ]
+        },
         {
           "archetype_id": "rakdos-madness",
           "archetype_name": "Rakdos Madness",
@@ -109324,6 +111398,66 @@
           "archetype_name": "Rakdos Madness",
           "subtype_id": null,
           "subtype_name": null,
+          "rule_id": "rakdos-madness-artifact-burn",
+          "priority": 8502,
+          "evidence": [
+            {
+              "card": "Kitchen Imp",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Faithless Looting",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Fiery Temper",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Sneaky Snacker",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Vampire's Kiss",
+              "zone": "main",
+              "actual_count": 3,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Jagged Barrens",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            }
+          ]
+        }
+      ],
+      "overridden_matches": [
+        {
+          "archetype_id": "rakdos-madness",
+          "archetype_name": "Rakdos Madness",
+          "subtype_id": null,
+          "subtype_name": null,
           "rule_id": "rakdos-madness-guttersnipe",
           "priority": 8501,
           "evidence": [
@@ -109368,9 +111502,7 @@
               "exact_count": null
             }
           ]
-        }
-      ],
-      "overridden_matches": [
+        },
         {
           "archetype_id": "rakdos-madness",
           "archetype_name": "Rakdos Madness",
@@ -109704,10 +111836,68 @@
         "archetype_name": "Rakdos Madness",
         "subtype_id": null,
         "subtype_name": null,
-        "rule_id": "rakdos-madness",
-        "priority": 8500
+        "rule_id": "rakdos-madness-artifact-burn",
+        "priority": 8502
       },
       "matched_rules": [
+        {
+          "archetype_id": "rakdos-madness",
+          "archetype_name": "Rakdos Madness",
+          "subtype_id": null,
+          "subtype_name": null,
+          "rule_id": "rakdos-madness-artifact-burn",
+          "priority": 8502,
+          "evidence": [
+            {
+              "card": "Kitchen Imp",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Faithless Looting",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Fiery Temper",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Sneaky Snacker",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Vampire's Kiss",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Jagged Barrens",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            }
+          ]
+        },
         {
           "archetype_id": "rakdos-madness",
           "archetype_name": "Rakdos Madness",
@@ -109741,6 +111931,66 @@
           "archetype_name": "Rakdos Madness",
           "subtype_id": null,
           "subtype_name": null,
+          "rule_id": "rakdos-madness-artifact-burn",
+          "priority": 8502,
+          "evidence": [
+            {
+              "card": "Kitchen Imp",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Faithless Looting",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Fiery Temper",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Sneaky Snacker",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Vampire's Kiss",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Jagged Barrens",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            }
+          ]
+        }
+      ],
+      "overridden_matches": [
+        {
+          "archetype_id": "rakdos-madness",
+          "archetype_name": "Rakdos Madness",
+          "subtype_id": null,
+          "subtype_name": null,
           "rule_id": "rakdos-madness",
           "priority": 8500,
           "evidence": [
@@ -109763,7 +112013,6 @@
           ]
         }
       ],
-      "overridden_matches": [],
       "conflict_matches": [],
       "conflict_kind": null,
       "priority_tie": false,
@@ -114946,10 +117195,68 @@
         "archetype_name": "Rakdos Madness",
         "subtype_id": null,
         "subtype_name": null,
-        "rule_id": "rakdos-madness",
-        "priority": 8500
+        "rule_id": "rakdos-madness-artifact-burn",
+        "priority": 8502
       },
       "matched_rules": [
+        {
+          "archetype_id": "rakdos-madness",
+          "archetype_name": "Rakdos Madness",
+          "subtype_id": null,
+          "subtype_name": null,
+          "rule_id": "rakdos-madness-artifact-burn",
+          "priority": 8502,
+          "evidence": [
+            {
+              "card": "Kitchen Imp",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Faithless Looting",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Fiery Temper",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Sneaky Snacker",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Vampire's Kiss",
+              "zone": "main",
+              "actual_count": 3,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Jagged Barrens",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            }
+          ]
+        },
         {
           "archetype_id": "rakdos-madness",
           "archetype_name": "Rakdos Madness",
@@ -114983,6 +117290,66 @@
           "archetype_name": "Rakdos Madness",
           "subtype_id": null,
           "subtype_name": null,
+          "rule_id": "rakdos-madness-artifact-burn",
+          "priority": 8502,
+          "evidence": [
+            {
+              "card": "Kitchen Imp",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Faithless Looting",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Fiery Temper",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Sneaky Snacker",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Vampire's Kiss",
+              "zone": "main",
+              "actual_count": 3,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Jagged Barrens",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            }
+          ]
+        }
+      ],
+      "overridden_matches": [
+        {
+          "archetype_id": "rakdos-madness",
+          "archetype_name": "Rakdos Madness",
+          "subtype_id": null,
+          "subtype_name": null,
           "rule_id": "rakdos-madness",
           "priority": 8500,
           "evidence": [
@@ -115005,7 +117372,6 @@
           ]
         }
       ],
-      "overridden_matches": [],
       "conflict_matches": [],
       "conflict_kind": null,
       "priority_tie": false,
@@ -117301,6 +119667,105 @@
               "exact_count": null
             }
           ]
+        },
+        {
+          "archetype_id": "dimir-control",
+          "archetype_name": "Dimir Control",
+          "subtype_id": "dimir",
+          "subtype_name": "Dimir Control",
+          "rule_id": "dimir-control-removal-and-mystic",
+          "priority": 9289,
+          "evidence": [
+            {
+              "card": "Counterspell",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Lórien Revealed",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Murmuring Mystic",
+              "zone": "main",
+              "actual_count": 2,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Thoughtcast",
+              "zone": "main",
+              "actual_count": 0,
+              "min_count": null,
+              "max_count": null,
+              "exact_count": 0
+            },
+            {
+              "card": "Ghostly Flicker",
+              "zone": "main",
+              "actual_count": 0,
+              "min_count": null,
+              "max_count": null,
+              "exact_count": 0
+            },
+            {
+              "card": "Spellstutter Sprite",
+              "zone": "main",
+              "actual_count": 0,
+              "min_count": null,
+              "max_count": null,
+              "exact_count": 0
+            },
+            {
+              "card": "Contaminated Aquifer",
+              "zone": "main",
+              "actual_count": 2,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Ice Tunnel",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Cast Down",
+              "zone": "main",
+              "actual_count": 2,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Snuff Out",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "colors:black,blue",
+              "scope": "color-profile",
+              "zone": "any",
+              "actual_count": 1,
+              "min_count": 1,
+              "max_count": null,
+              "exact_count": null
+            }
+          ]
         }
       ],
       "top_priority_matches": [
@@ -117427,6 +119892,105 @@
               "zone": "main",
               "actual_count": 4,
               "min_count": 3,
+              "max_count": null,
+              "exact_count": null
+            }
+          ]
+        },
+        {
+          "archetype_id": "dimir-control",
+          "archetype_name": "Dimir Control",
+          "subtype_id": "dimir",
+          "subtype_name": "Dimir Control",
+          "rule_id": "dimir-control-removal-and-mystic",
+          "priority": 9289,
+          "evidence": [
+            {
+              "card": "Counterspell",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Lórien Revealed",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Murmuring Mystic",
+              "zone": "main",
+              "actual_count": 2,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Thoughtcast",
+              "zone": "main",
+              "actual_count": 0,
+              "min_count": null,
+              "max_count": null,
+              "exact_count": 0
+            },
+            {
+              "card": "Ghostly Flicker",
+              "zone": "main",
+              "actual_count": 0,
+              "min_count": null,
+              "max_count": null,
+              "exact_count": 0
+            },
+            {
+              "card": "Spellstutter Sprite",
+              "zone": "main",
+              "actual_count": 0,
+              "min_count": null,
+              "max_count": null,
+              "exact_count": 0
+            },
+            {
+              "card": "Contaminated Aquifer",
+              "zone": "main",
+              "actual_count": 2,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Ice Tunnel",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Cast Down",
+              "zone": "main",
+              "actual_count": 2,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Snuff Out",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "colors:black,blue",
+              "scope": "color-profile",
+              "zone": "any",
+              "actual_count": 1,
+              "min_count": 1,
               "max_count": null,
               "exact_count": null
             }
@@ -121828,10 +124392,76 @@
         "archetype_name": "Mono-Red Burn",
         "subtype_id": null,
         "subtype_name": null,
-        "rule_id": "mono-red-burn",
-        "priority": 8350
+        "rule_id": "mono-red-burn-impulse",
+        "priority": 8351
       },
       "matched_rules": [
+        {
+          "archetype_id": "mono-red-burn",
+          "archetype_name": "Mono-Red Burn",
+          "subtype_id": null,
+          "subtype_name": null,
+          "rule_id": "mono-red-burn-impulse",
+          "priority": 8351,
+          "evidence": [
+            {
+              "card": "Chain Lightning",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Lightning Bolt",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Galvanic Blast",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Kessig Flamebreather",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Thermo-Alchemist",
+              "zone": "main",
+              "actual_count": 2,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Reckless Impulse",
+              "zone": "main",
+              "actual_count": 2,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Wrenn's Resolve",
+              "zone": "main",
+              "actual_count": 2,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            }
+          ]
+        },
         {
           "archetype_id": "mono-red-burn",
           "archetype_name": "Mono-Red Burn",
@@ -121897,6 +124527,74 @@
           "archetype_name": "Mono-Red Burn",
           "subtype_id": null,
           "subtype_name": null,
+          "rule_id": "mono-red-burn-impulse",
+          "priority": 8351,
+          "evidence": [
+            {
+              "card": "Chain Lightning",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Lightning Bolt",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Galvanic Blast",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Kessig Flamebreather",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Thermo-Alchemist",
+              "zone": "main",
+              "actual_count": 2,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Reckless Impulse",
+              "zone": "main",
+              "actual_count": 2,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Wrenn's Resolve",
+              "zone": "main",
+              "actual_count": 2,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            }
+          ]
+        }
+      ],
+      "overridden_matches": [
+        {
+          "archetype_id": "mono-red-burn",
+          "archetype_name": "Mono-Red Burn",
+          "subtype_id": null,
+          "subtype_name": null,
           "rule_id": "mono-red-burn",
           "priority": 8350,
           "evidence": [
@@ -121951,7 +124649,6 @@
           ]
         }
       ],
-      "overridden_matches": [],
       "conflict_matches": [],
       "conflict_kind": null,
       "priority_tie": false,
@@ -125427,10 +128124,68 @@
         "archetype_name": "Rakdos Madness",
         "subtype_id": null,
         "subtype_name": null,
-        "rule_id": "rakdos-madness",
-        "priority": 8500
+        "rule_id": "rakdos-madness-artifact-burn",
+        "priority": 8502
       },
       "matched_rules": [
+        {
+          "archetype_id": "rakdos-madness",
+          "archetype_name": "Rakdos Madness",
+          "subtype_id": null,
+          "subtype_name": null,
+          "rule_id": "rakdos-madness-artifact-burn",
+          "priority": 8502,
+          "evidence": [
+            {
+              "card": "Kitchen Imp",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Faithless Looting",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Fiery Temper",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Sneaky Snacker",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Vampire's Kiss",
+              "zone": "main",
+              "actual_count": 3,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Jagged Barrens",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            }
+          ]
+        },
         {
           "archetype_id": "rakdos-madness",
           "archetype_name": "Rakdos Madness",
@@ -125464,6 +128219,66 @@
           "archetype_name": "Rakdos Madness",
           "subtype_id": null,
           "subtype_name": null,
+          "rule_id": "rakdos-madness-artifact-burn",
+          "priority": 8502,
+          "evidence": [
+            {
+              "card": "Kitchen Imp",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Faithless Looting",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Fiery Temper",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Sneaky Snacker",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Vampire's Kiss",
+              "zone": "main",
+              "actual_count": 3,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Jagged Barrens",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            }
+          ]
+        }
+      ],
+      "overridden_matches": [
+        {
+          "archetype_id": "rakdos-madness",
+          "archetype_name": "Rakdos Madness",
+          "subtype_id": null,
+          "subtype_name": null,
           "rule_id": "rakdos-madness",
           "priority": 8500,
           "evidence": [
@@ -125486,7 +128301,6 @@
           ]
         }
       ],
-      "overridden_matches": [],
       "conflict_matches": [],
       "conflict_kind": null,
       "priority_tie": false,
@@ -127776,7 +130590,7 @@
         "archetype_id": "turbo-fog",
         "archetype_name": "Turbo Fog",
         "subtype_id": "simic",
-        "subtype_name": "Simic Turbo Fog",
+        "subtype_name": "Blue Turbo Fog",
         "rule_id": "turbo-fog",
         "priority": 9640
       },
@@ -127785,7 +130599,7 @@
           "archetype_id": "turbo-fog",
           "archetype_name": "Turbo Fog",
           "subtype_id": "simic",
-          "subtype_name": "Simic Turbo Fog",
+          "subtype_name": "Blue Turbo Fog",
           "rule_id": "turbo-fog",
           "priority": 9640,
           "evidence": [
@@ -127821,7 +130635,7 @@
           "archetype_id": "turbo-fog",
           "archetype_name": "Turbo Fog",
           "subtype_id": "simic",
-          "subtype_name": "Simic Turbo Fog",
+          "subtype_name": "Blue Turbo Fog",
           "rule_id": "turbo-fog",
           "priority": 9640,
           "evidence": [
@@ -129096,10 +131910,68 @@
         "archetype_name": "Rakdos Madness",
         "subtype_id": null,
         "subtype_name": null,
-        "rule_id": "rakdos-madness",
-        "priority": 8500
+        "rule_id": "rakdos-madness-artifact-burn",
+        "priority": 8502
       },
       "matched_rules": [
+        {
+          "archetype_id": "rakdos-madness",
+          "archetype_name": "Rakdos Madness",
+          "subtype_id": null,
+          "subtype_name": null,
+          "rule_id": "rakdos-madness-artifact-burn",
+          "priority": 8502,
+          "evidence": [
+            {
+              "card": "Kitchen Imp",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Faithless Looting",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Fiery Temper",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Sneaky Snacker",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Vampire's Kiss",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Jagged Barrens",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            }
+          ]
+        },
         {
           "archetype_id": "rakdos-madness",
           "archetype_name": "Rakdos Madness",
@@ -129133,6 +132005,66 @@
           "archetype_name": "Rakdos Madness",
           "subtype_id": null,
           "subtype_name": null,
+          "rule_id": "rakdos-madness-artifact-burn",
+          "priority": 8502,
+          "evidence": [
+            {
+              "card": "Kitchen Imp",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Faithless Looting",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Fiery Temper",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Sneaky Snacker",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Vampire's Kiss",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Jagged Barrens",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            }
+          ]
+        }
+      ],
+      "overridden_matches": [
+        {
+          "archetype_id": "rakdos-madness",
+          "archetype_name": "Rakdos Madness",
+          "subtype_id": null,
+          "subtype_name": null,
           "rule_id": "rakdos-madness",
           "priority": 8500,
           "evidence": [
@@ -129155,7 +132087,6 @@
           ]
         }
       ],
-      "overridden_matches": [],
       "conflict_matches": [],
       "conflict_kind": null,
       "priority_tie": false,
@@ -129179,10 +132110,60 @@
         "archetype_name": "Gruul Ponza",
         "subtype_id": null,
         "subtype_name": null,
-        "rule_id": "gruul-ponza",
-        "priority": 7600
+        "rule_id": "gruul-ponza-stone-rain",
+        "priority": 7601
       },
       "matched_rules": [
+        {
+          "archetype_id": "gruul-ponza",
+          "archetype_name": "Gruul Ponza",
+          "subtype_id": null,
+          "subtype_name": null,
+          "rule_id": "gruul-ponza-stone-rain",
+          "priority": 7601,
+          "evidence": [
+            {
+              "card": "Stone Rain",
+              "zone": "main",
+              "actual_count": 2,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Mwonvuli Acid-Moss",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Utopia Sprawl",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Boarding Party",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Eldrazi Repurposer",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            }
+          ]
+        },
         {
           "archetype_id": "gruul-ponza",
           "archetype_name": "Gruul Ponza",
@@ -129266,6 +132247,58 @@
           "archetype_name": "Gruul Ponza",
           "subtype_id": null,
           "subtype_name": null,
+          "rule_id": "gruul-ponza-stone-rain",
+          "priority": 7601,
+          "evidence": [
+            {
+              "card": "Stone Rain",
+              "zone": "main",
+              "actual_count": 2,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Mwonvuli Acid-Moss",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Utopia Sprawl",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Boarding Party",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Eldrazi Repurposer",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            }
+          ]
+        }
+      ],
+      "overridden_matches": [
+        {
+          "archetype_id": "gruul-ponza",
+          "archetype_name": "Gruul Ponza",
+          "subtype_id": null,
+          "subtype_name": null,
           "rule_id": "gruul-ponza",
           "priority": 7600,
           "evidence": [
@@ -129294,9 +132327,7 @@
               "exact_count": null
             }
           ]
-        }
-      ],
-      "overridden_matches": [
+        },
         {
           "archetype_id": "gruul-ramp",
           "archetype_name": "Gruul Ramp",
@@ -129363,10 +132394,92 @@
         "archetype_name": "Orzhov Midrange",
         "subtype_id": null,
         "subtype_name": null,
-        "rule_id": "orzhov-midrange",
-        "priority": 7200
+        "rule_id": "orzhov-midrange-artifact-value",
+        "priority": 7202
       },
       "matched_rules": [
+        {
+          "archetype_id": "orzhov-midrange",
+          "archetype_name": "Orzhov Midrange",
+          "subtype_id": null,
+          "subtype_name": null,
+          "rule_id": "orzhov-midrange-artifact-value",
+          "priority": 7202,
+          "evidence": [
+            {
+              "card": "Kor Skyfisher",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Glint Hawk",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Refurbished Familiar",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Goldmire Bridge",
+              "zone": "main",
+              "actual_count": 2,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Lembas",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Tithing Blade",
+              "zone": "main",
+              "actual_count": 3,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Grim Bauble",
+              "zone": "main",
+              "actual_count": 2,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Thoughtcast",
+              "zone": "main",
+              "actual_count": 0,
+              "min_count": null,
+              "max_count": null,
+              "exact_count": 0
+            },
+            {
+              "card": "Cleansing Wildfire",
+              "zone": "main",
+              "actual_count": 0,
+              "min_count": null,
+              "max_count": null,
+              "exact_count": 0
+            }
+          ]
+        },
         {
           "archetype_id": "orzhov-midrange",
           "archetype_name": "Orzhov Midrange",
@@ -129408,6 +132521,90 @@
           "archetype_name": "Orzhov Midrange",
           "subtype_id": null,
           "subtype_name": null,
+          "rule_id": "orzhov-midrange-artifact-value",
+          "priority": 7202,
+          "evidence": [
+            {
+              "card": "Kor Skyfisher",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Glint Hawk",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Refurbished Familiar",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Goldmire Bridge",
+              "zone": "main",
+              "actual_count": 2,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Lembas",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Tithing Blade",
+              "zone": "main",
+              "actual_count": 3,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Grim Bauble",
+              "zone": "main",
+              "actual_count": 2,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Thoughtcast",
+              "zone": "main",
+              "actual_count": 0,
+              "min_count": null,
+              "max_count": null,
+              "exact_count": 0
+            },
+            {
+              "card": "Cleansing Wildfire",
+              "zone": "main",
+              "actual_count": 0,
+              "min_count": null,
+              "max_count": null,
+              "exact_count": 0
+            }
+          ]
+        }
+      ],
+      "overridden_matches": [
+        {
+          "archetype_id": "orzhov-midrange",
+          "archetype_name": "Orzhov Midrange",
+          "subtype_id": null,
+          "subtype_name": null,
           "rule_id": "orzhov-midrange",
           "priority": 7200,
           "evidence": [
@@ -129438,7 +132635,6 @@
           ]
         }
       ],
-      "overridden_matches": [],
       "conflict_matches": [],
       "conflict_kind": null,
       "priority_tie": false,
@@ -131952,10 +135148,68 @@
         "archetype_name": "Rakdos Madness",
         "subtype_id": null,
         "subtype_name": null,
-        "rule_id": "rakdos-madness",
-        "priority": 8500
+        "rule_id": "rakdos-madness-artifact-burn",
+        "priority": 8502
       },
       "matched_rules": [
+        {
+          "archetype_id": "rakdos-madness",
+          "archetype_name": "Rakdos Madness",
+          "subtype_id": null,
+          "subtype_name": null,
+          "rule_id": "rakdos-madness-artifact-burn",
+          "priority": 8502,
+          "evidence": [
+            {
+              "card": "Kitchen Imp",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Faithless Looting",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Fiery Temper",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Sneaky Snacker",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Vampire's Kiss",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Jagged Barrens",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            }
+          ]
+        },
         {
           "archetype_id": "rakdos-madness",
           "archetype_name": "Rakdos Madness",
@@ -131989,6 +135243,66 @@
           "archetype_name": "Rakdos Madness",
           "subtype_id": null,
           "subtype_name": null,
+          "rule_id": "rakdos-madness-artifact-burn",
+          "priority": 8502,
+          "evidence": [
+            {
+              "card": "Kitchen Imp",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Faithless Looting",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Fiery Temper",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Sneaky Snacker",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Vampire's Kiss",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Jagged Barrens",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            }
+          ]
+        }
+      ],
+      "overridden_matches": [
+        {
+          "archetype_id": "rakdos-madness",
+          "archetype_name": "Rakdos Madness",
+          "subtype_id": null,
+          "subtype_name": null,
           "rule_id": "rakdos-madness",
           "priority": 8500,
           "evidence": [
@@ -132011,7 +135325,6 @@
           ]
         }
       ],
-      "overridden_matches": [],
       "conflict_matches": [],
       "conflict_kind": null,
       "priority_tie": false,
@@ -135195,10 +138508,68 @@
         "archetype_name": "Rakdos Madness",
         "subtype_id": null,
         "subtype_name": null,
-        "rule_id": "rakdos-madness",
-        "priority": 8500
+        "rule_id": "rakdos-madness-artifact-burn",
+        "priority": 8502
       },
       "matched_rules": [
+        {
+          "archetype_id": "rakdos-madness",
+          "archetype_name": "Rakdos Madness",
+          "subtype_id": null,
+          "subtype_name": null,
+          "rule_id": "rakdos-madness-artifact-burn",
+          "priority": 8502,
+          "evidence": [
+            {
+              "card": "Kitchen Imp",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Faithless Looting",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Fiery Temper",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Sneaky Snacker",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Vampire's Kiss",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Jagged Barrens",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            }
+          ]
+        },
         {
           "archetype_id": "rakdos-madness",
           "archetype_name": "Rakdos Madness",
@@ -135232,6 +138603,66 @@
           "archetype_name": "Rakdos Madness",
           "subtype_id": null,
           "subtype_name": null,
+          "rule_id": "rakdos-madness-artifact-burn",
+          "priority": 8502,
+          "evidence": [
+            {
+              "card": "Kitchen Imp",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Faithless Looting",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Fiery Temper",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Sneaky Snacker",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Vampire's Kiss",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Jagged Barrens",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            }
+          ]
+        }
+      ],
+      "overridden_matches": [
+        {
+          "archetype_id": "rakdos-madness",
+          "archetype_name": "Rakdos Madness",
+          "subtype_id": null,
+          "subtype_name": null,
           "rule_id": "rakdos-madness",
           "priority": 8500,
           "evidence": [
@@ -135254,7 +138685,6 @@
           ]
         }
       ],
-      "overridden_matches": [],
       "conflict_matches": [],
       "conflict_kind": null,
       "priority_tie": false,
@@ -138446,10 +141876,68 @@
         "archetype_name": "Rakdos Madness",
         "subtype_id": null,
         "subtype_name": null,
-        "rule_id": "rakdos-madness",
-        "priority": 8500
+        "rule_id": "rakdos-madness-artifact-burn",
+        "priority": 8502
       },
       "matched_rules": [
+        {
+          "archetype_id": "rakdos-madness",
+          "archetype_name": "Rakdos Madness",
+          "subtype_id": null,
+          "subtype_name": null,
+          "rule_id": "rakdos-madness-artifact-burn",
+          "priority": 8502,
+          "evidence": [
+            {
+              "card": "Kitchen Imp",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Faithless Looting",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Fiery Temper",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Sneaky Snacker",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Vampire's Kiss",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Jagged Barrens",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            }
+          ]
+        },
         {
           "archetype_id": "rakdos-madness",
           "archetype_name": "Rakdos Madness",
@@ -138483,6 +141971,66 @@
           "archetype_name": "Rakdos Madness",
           "subtype_id": null,
           "subtype_name": null,
+          "rule_id": "rakdos-madness-artifact-burn",
+          "priority": 8502,
+          "evidence": [
+            {
+              "card": "Kitchen Imp",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Faithless Looting",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Fiery Temper",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Sneaky Snacker",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Vampire's Kiss",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Jagged Barrens",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            }
+          ]
+        }
+      ],
+      "overridden_matches": [
+        {
+          "archetype_id": "rakdos-madness",
+          "archetype_name": "Rakdos Madness",
+          "subtype_id": null,
+          "subtype_name": null,
           "rule_id": "rakdos-madness",
           "priority": 8500,
           "evidence": [
@@ -138505,7 +142053,6 @@
           ]
         }
       ],
-      "overridden_matches": [],
       "conflict_matches": [],
       "conflict_kind": null,
       "priority_tie": false,
@@ -141161,7 +144708,7 @@
         "archetype_id": "turbo-fog",
         "archetype_name": "Turbo Fog",
         "subtype_id": "simic",
-        "subtype_name": "Simic Turbo Fog",
+        "subtype_name": "Blue Turbo Fog",
         "rule_id": "turbo-fog",
         "priority": 9640
       },
@@ -141170,7 +144717,7 @@
           "archetype_id": "turbo-fog",
           "archetype_name": "Turbo Fog",
           "subtype_id": "simic",
-          "subtype_name": "Simic Turbo Fog",
+          "subtype_name": "Blue Turbo Fog",
           "rule_id": "turbo-fog",
           "priority": 9640,
           "evidence": [
@@ -141206,7 +144753,7 @@
           "archetype_id": "turbo-fog",
           "archetype_name": "Turbo Fog",
           "subtype_id": "simic",
-          "subtype_name": "Simic Turbo Fog",
+          "subtype_name": "Blue Turbo Fog",
           "rule_id": "turbo-fog",
           "priority": 9640,
           "evidence": [
@@ -144480,10 +148027,68 @@
         "archetype_name": "Rakdos Madness",
         "subtype_id": null,
         "subtype_name": null,
-        "rule_id": "rakdos-madness",
-        "priority": 8500
+        "rule_id": "rakdos-madness-artifact-burn",
+        "priority": 8502
       },
       "matched_rules": [
+        {
+          "archetype_id": "rakdos-madness",
+          "archetype_name": "Rakdos Madness",
+          "subtype_id": null,
+          "subtype_name": null,
+          "rule_id": "rakdos-madness-artifact-burn",
+          "priority": 8502,
+          "evidence": [
+            {
+              "card": "Kitchen Imp",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Faithless Looting",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Fiery Temper",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Sneaky Snacker",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Vampire's Kiss",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Jagged Barrens",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            }
+          ]
+        },
         {
           "archetype_id": "rakdos-madness",
           "archetype_name": "Rakdos Madness",
@@ -144517,6 +148122,66 @@
           "archetype_name": "Rakdos Madness",
           "subtype_id": null,
           "subtype_name": null,
+          "rule_id": "rakdos-madness-artifact-burn",
+          "priority": 8502,
+          "evidence": [
+            {
+              "card": "Kitchen Imp",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Faithless Looting",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Fiery Temper",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Sneaky Snacker",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Vampire's Kiss",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Jagged Barrens",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            }
+          ]
+        }
+      ],
+      "overridden_matches": [
+        {
+          "archetype_id": "rakdos-madness",
+          "archetype_name": "Rakdos Madness",
+          "subtype_id": null,
+          "subtype_name": null,
           "rule_id": "rakdos-madness",
           "priority": 8500,
           "evidence": [
@@ -144539,7 +148204,6 @@
           ]
         }
       ],
-      "overridden_matches": [],
       "conflict_matches": [],
       "conflict_kind": null,
       "priority_tie": false,
@@ -144779,10 +148443,68 @@
         "archetype_name": "Rakdos Madness",
         "subtype_id": null,
         "subtype_name": null,
-        "rule_id": "rakdos-madness",
-        "priority": 8500
+        "rule_id": "rakdos-madness-artifact-burn",
+        "priority": 8502
       },
       "matched_rules": [
+        {
+          "archetype_id": "rakdos-madness",
+          "archetype_name": "Rakdos Madness",
+          "subtype_id": null,
+          "subtype_name": null,
+          "rule_id": "rakdos-madness-artifact-burn",
+          "priority": 8502,
+          "evidence": [
+            {
+              "card": "Kitchen Imp",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Faithless Looting",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Fiery Temper",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Sneaky Snacker",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Vampire's Kiss",
+              "zone": "main",
+              "actual_count": 3,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Jagged Barrens",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            }
+          ]
+        },
         {
           "archetype_id": "rakdos-madness",
           "archetype_name": "Rakdos Madness",
@@ -144816,6 +148538,66 @@
           "archetype_name": "Rakdos Madness",
           "subtype_id": null,
           "subtype_name": null,
+          "rule_id": "rakdos-madness-artifact-burn",
+          "priority": 8502,
+          "evidence": [
+            {
+              "card": "Kitchen Imp",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Faithless Looting",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Fiery Temper",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Sneaky Snacker",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Vampire's Kiss",
+              "zone": "main",
+              "actual_count": 3,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Jagged Barrens",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            }
+          ]
+        }
+      ],
+      "overridden_matches": [
+        {
+          "archetype_id": "rakdos-madness",
+          "archetype_name": "Rakdos Madness",
+          "subtype_id": null,
+          "subtype_name": null,
           "rule_id": "rakdos-madness",
           "priority": 8500,
           "evidence": [
@@ -144838,7 +148620,6 @@
           ]
         }
       ],
-      "overridden_matches": [],
       "conflict_matches": [],
       "conflict_kind": null,
       "priority_tie": false,
@@ -150856,10 +154637,68 @@
         "archetype_name": "Rakdos Madness",
         "subtype_id": null,
         "subtype_name": null,
-        "rule_id": "rakdos-madness",
-        "priority": 8500
+        "rule_id": "rakdos-madness-artifact-burn",
+        "priority": 8502
       },
       "matched_rules": [
+        {
+          "archetype_id": "rakdos-madness",
+          "archetype_name": "Rakdos Madness",
+          "subtype_id": null,
+          "subtype_name": null,
+          "rule_id": "rakdos-madness-artifact-burn",
+          "priority": 8502,
+          "evidence": [
+            {
+              "card": "Kitchen Imp",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Faithless Looting",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Fiery Temper",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Sneaky Snacker",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Vampire's Kiss",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Jagged Barrens",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            }
+          ]
+        },
         {
           "archetype_id": "rakdos-madness",
           "archetype_name": "Rakdos Madness",
@@ -150893,6 +154732,66 @@
           "archetype_name": "Rakdos Madness",
           "subtype_id": null,
           "subtype_name": null,
+          "rule_id": "rakdos-madness-artifact-burn",
+          "priority": 8502,
+          "evidence": [
+            {
+              "card": "Kitchen Imp",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Faithless Looting",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Fiery Temper",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Sneaky Snacker",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Vampire's Kiss",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Jagged Barrens",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            }
+          ]
+        }
+      ],
+      "overridden_matches": [
+        {
+          "archetype_id": "rakdos-madness",
+          "archetype_name": "Rakdos Madness",
+          "subtype_id": null,
+          "subtype_name": null,
           "rule_id": "rakdos-madness",
           "priority": 8500,
           "evidence": [
@@ -150915,7 +154814,6 @@
           ]
         }
       ],
-      "overridden_matches": [],
       "conflict_matches": [],
       "conflict_kind": null,
       "priority_tie": false,
@@ -152541,7 +156439,7 @@
         "archetype_id": "turbo-fog",
         "archetype_name": "Turbo Fog",
         "subtype_id": "simic",
-        "subtype_name": "Simic Turbo Fog",
+        "subtype_name": "Blue Turbo Fog",
         "rule_id": "turbo-fog",
         "priority": 9640
       },
@@ -152550,7 +156448,7 @@
           "archetype_id": "turbo-fog",
           "archetype_name": "Turbo Fog",
           "subtype_id": "simic",
-          "subtype_name": "Simic Turbo Fog",
+          "subtype_name": "Blue Turbo Fog",
           "rule_id": "turbo-fog",
           "priority": 9640,
           "evidence": [
@@ -152586,7 +156484,7 @@
           "archetype_id": "turbo-fog",
           "archetype_name": "Turbo Fog",
           "subtype_id": "simic",
-          "subtype_name": "Simic Turbo Fog",
+          "subtype_name": "Blue Turbo Fog",
           "rule_id": "turbo-fog",
           "priority": 9640,
           "evidence": [

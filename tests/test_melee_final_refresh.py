@@ -84,8 +84,9 @@ def test_unranked_dq_statistics_and_bound_final_ranks(tmp_path):
             apply_final_standings(deepcopy(before), path, tmp_path)
 
 
-def test_reviewed_wc32_supplement_fetches_only_missing_playoff_context(tmp_path, monkeypatch):
-    path = tmp_path / 'data/standard/melee/events/471980.json'
+@pytest.mark.parametrize(('event_id', 'format_id'), [('471980', 'standard'), ('494986', 'pauper')])
+def test_reviewed_supplement_fetches_only_missing_playoff_context(tmp_path, monkeypatch, event_id, format_id):
+    path = tmp_path / f'data/{format_id}/melee/events/{event_id}.json'
     path.parent.mkdir(parents=True)
     event = {'participants': [{'source_id': str(i), 'id': f'p{i}', 'status': 'active'} for i in range(1, 9)]
              + [{'source_id': '9', 'id': 'dq', 'status': 'disqualified'}],
@@ -94,7 +95,7 @@ def test_reviewed_wc32_supplement_fetches_only_missing_playoff_context(tmp_path,
              'rounds': [{'id': '14', 'source_label': 'Round 14', 'stage': 'day2'}],
              'matches': [], 'decklists': ['preserved']}
     path.write_text(json.dumps(event)); original = path.read_bytes()
-    definition = SimpleNamespace(format='standard', url='https://melee.gg/Tournament/View/471980')
+    definition = SimpleNamespace(format=format_id, url=f'https://melee.gg/Tournament/View/{event_id}')
     monkeypatch.setattr(refresh, 'load_melee_event_registry', lambda p: SimpleNamespace(require_fetchable=lambda e: definition))
     calls = []
     def team(i):return {'Players': [{'ID': i, 'DisplayName': f'Player {i}'}]}
@@ -114,7 +115,7 @@ def test_reviewed_wc32_supplement_fetches_only_missing_playoff_context(tmp_path,
         pairs = {'15': [(1, 5), (2, 6), (3, 7), (4, 8)], '16': [(1, 3), (2, 4)], '17': [(2, 1)]}[rid]
         return BytesIO(json.dumps({'recordsTotal': len(pairs), 'data': [match(rid, *pair) for pair in pairs]}).encode())
     monkeypatch.setattr(refresh.urllib.request, 'urlopen', send)
-    result = refresh.refresh(tmp_path, '471980', reviewed_semifinals=True)
+    result = refresh.refresh(tmp_path, event_id, reviewed_semifinals=True)
     final = json.load(open(result['path']))
     assert final['ranks'] == {f'p{i}': (2 if i == 1 else 1 if i == 2 else i) for i in range(1, 9)}
     assert final['base_ranks']['p1'] == 1 and final['decisive_match_id'] == '17-2'

@@ -153,6 +153,17 @@ def audit_subtype(rules, parent, main, side):
         excluded["Firespout"] = (
             "Owner: Blue Tron board wipe alone does not expand colors"
         )
+    if (
+        parent == "tron"
+        and main.get("Crop Rotation")
+        and main.get("Swords to Plowshares")
+        and side.get("Hexing Squelcher")
+        and not main.get("Hexing Squelcher")
+        and not fixed["R"]
+    ):
+        excluded["Hexing Squelcher"] = (
+            "reviewed Selesnya Tron sideboard tool without dedicated red support"
+        )
     from ..classifier_cards import deck_colors, ColorUse, COLOR_NAMES
     from .color_uses import scoped_uses
     overrides, _ = scoped_uses(parent, main, side)
