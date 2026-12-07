@@ -3,7 +3,7 @@
 from dataclasses import replace
 
 from .branches import classify_branches as prior_classify
-from .hogaak_colors import applies as is_hogaak_tempo, audit_color as old_hogaak_color
+from .hogaak_colors import applies as is_dimir_hogaak, audit_color as audit_hogaak_color
 from .colors import audit
 
 COLORS = {
@@ -171,11 +171,11 @@ def classify_with_review(rules, main, side):
         return remap(
             base, tron_pid, "Blue Tron" if tron_pid == "blue-tron" else "Tron", tron_sid
         ), info
-    if is_hogaak_tempo(base):
+    if is_dimir_hogaak(base):
         # Mite is neutral even when another retained color table contains it.
         m = {n: q for n, q in main.items() if n != "Haywire Mite"}
         s = {n: q for n, q in side.items() if n != "Haywire Mite"}
-        a = old_hogaak_color(rules, m, s)
+        a = audit_hogaak_color(rules, m, s)
         colors = set(a["colors"])
         # Latest Owner decision explicitly counts Silence + Forest support for
         # this Hogaak subtype, superseding the old free-Silence classification.
@@ -192,40 +192,19 @@ def classify_with_review(rules, main, side):
         if side.get("Reverent Silence", 0) and forest:
             colors.add("green")
         extra = colors - {"blue", "black"}
-        suffix = "".join(
-            c for c, k in [("w", "white"), ("r", "red"), ("g", "green")] if k in extra
-        )
-        label = "蓝黑霍佳葛" + (
-            "（混"
-            + "".join(
-                t
-                for t, k in [("白", "white"), ("红", "red"), ("绿", "green")]
-                if k in extra
-            )
-            + "）"
-            if extra
-            else ""
-        )
-        sid = "hogaak" + ("-" + suffix if suffix else "")
+        sid = {frozenset(): "dimir", frozenset({"green"}): "green-splash"}.get(frozenset(extra))
+        from . import identities
+
+        identity = identities().get(("dimir-hogaak", sid), {})
+        issues = a["issues"] if sid else [*a["issues"], "unreviewed Dimir Hogaak splash"]
         info.update(
             path="dimir-hogaak-subtype",
             colors=sorted(colors),
-            issues=a["issues"],
-            nameZh=label,
-            nameEn="Dimir Hogaak"
-            + (
-                " ("
-                + " and ".join(
-                    t
-                    for t, k in [("White", "white"), ("Red", "red"), ("Green", "green")]
-                    if k in extra
-                )
-                + " Splash)"
-                if extra
-                else ""
-            ),
+            issues=issues,
+            nameZh=identity.get("chinese"),
+            nameEn=identity.get("english"),
         )
-        return remap(base, "dimir-tempo", "Dimir Tempo", sid, label), info
+        return remap(base, "dimir-hogaak", "Dimir Hogaak", sid, identity.get("english")), info
     if pid == "dimir-tempo" and base.subtype_id == "dimir":
         info.update(
             path="ordinary-dimir-tempo", nameZh="蓝黑节奏", nameEn="Dimir Tempo"

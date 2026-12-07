@@ -980,7 +980,6 @@
       "blue-tron/non-red": "WUBG",
       "dimir-tempo": "UB",
       "multicolor-beanstalk-control": "WUBRG",
-      "dimir-tempo/hogaak": "UB",
       "eldrazi": "C",
       "lands": "G",
       "sneak-and-show": "UR",
@@ -1013,7 +1012,6 @@
       "azorius-energy": "WU",
       "colorless-painter": "C",
       "dimir-aggro": "UB",
-      "dimir-tempo/hogaak-g": "UBG",
       "esper-tempo": "WUB",
       "golgari-depths": "BG",
       "grixis-tempo": "UBR",
@@ -1206,7 +1204,31 @@
       "mono-blue-mission": "U",
       "esper-humans": "WUB",
       "jeskai-surveillance": "WUR",
-      "non-red-depths": "WUBG"
+      "non-red-depths": "WUBG",
+      "dimir-hogaak": "UB",
+      "dimir-hogaak/dimir": "UB",
+      "dimir-hogaak/green-splash": "UBG",
+      "sultai-aluren": "UBG",
+      "orzhov-energy": "WB",
+      "mono-blue-control": "U",
+      "dimir-echo": "UB",
+      "rhinos": "URG",
+      "beseech-mission": "UBG",
+      "mono-black-deaths-shadow": "B",
+      "mono-blue-merfolk": "U",
+      "four-color-landfall": "WUBG",
+      "azorius-mission": "WU",
+      "azorius-miracles": "WU",
+      "bant-vial": "WUG",
+      "colorless-post": "C",
+      "blue-moon": "UR",
+      "sudden-substitution": "WUR",
+      "mono-black-depths": "B",
+      "boros-armageddon": "WR",
+      "azorius-helm": "WU",
+      "stiflenought/abzan": "WBG",
+      "stiflenought/bant": "WUG",
+      "stiflenought/izzet": "UR"
     }
   },
   "families": {
@@ -2715,6 +2737,33 @@
           "chinese": "纯蓝龙战舰",
           "english": "Mono-Blue Stiflenought",
           "indicator": "U",
+          "parent_chinese": "龙战舰",
+          "parent_english": "Stiflenought"
+        },
+        "WBG": {
+          "parent_id": "stiflenought",
+          "subtype_id": "abzan",
+          "chinese": "阿布赞龙战舰",
+          "english": "Abzan Stiflenought",
+          "indicator": "WBG",
+          "parent_chinese": "龙战舰",
+          "parent_english": "Stiflenought"
+        },
+        "WUG": {
+          "parent_id": "stiflenought",
+          "subtype_id": "bant",
+          "chinese": "班特龙战舰",
+          "english": "Bant Stiflenought",
+          "indicator": "WUG",
+          "parent_chinese": "龙战舰",
+          "parent_english": "Stiflenought"
+        },
+        "UR": {
+          "parent_id": "stiflenought",
+          "subtype_id": "izzet",
+          "chinese": "红蓝龙战舰",
+          "english": "Izzet Stiflenought",
+          "indicator": "UR",
           "parent_chinese": "龙战舰",
           "parent_english": "Stiflenought"
         }
@@ -5283,6 +5332,7 @@
   },
   "parent_members": [
     "legacy/elves",
-    "pauper/four-color-wildfire"
+    "pauper/four-color-wildfire",
+    "legacy/mono-red-prison"
   ]
 }

@@ -2,15 +2,10 @@
 
 from .colors import card_fact
 
-BRANCH = "w44-dimir-hogaak"
-BRANCHES = {BRANCH, "ew-dimir-hogaak-mockingbird", "reviewed-hogaak-tempo-mockingbird", "reviewed-hogaak-tempo-manipulator"}
-
-
 def applies(result):
     return (
         result.status == "classified"
-        and result.archetype_id == "dimir-tempo"
-        and any(m.rule_id in BRANCHES for m in result.top_priority_matches)
+        and result.archetype_id == "dimir-hogaak"
     )
 
 
@@ -34,7 +29,7 @@ def audit_color(rules, main, side):
     )
     from ..classifier_cards import deck_colors, ColorUse
     from .color_uses import scoped_uses
-    overrides, _ = scoped_uses('dimir-tempo', main, side)
+    overrides, _ = scoped_uses('dimir-hogaak', main, side)
     for zone, counts in [('main', main), ('side', side)]:
         if counts.get('Hogaak, Arisen Necropolis'):
             overrides[zone, 'Hogaak, Arisen Necropolis'] = ColorUse(

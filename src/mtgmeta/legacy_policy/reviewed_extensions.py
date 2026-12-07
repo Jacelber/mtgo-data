@@ -68,7 +68,8 @@ def resolve_unclassified(main, side, result, rules=None):
                 and color["sources"]["R"]
             ):
                 cs.add("R")
-            if color["issues"] or cs != set(rule["colors"]):
+            expected_colors = set(rule["colors"].replace("C", ""))
+            if color["issues"] or cs != expected_colors:
                 continue
         from .tron import route_identity
 

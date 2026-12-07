@@ -86,11 +86,11 @@ def test_artifact_tempo_requires_the_spell_engine(rules):
 def test_hogaak_branch_remains_open_to_green_but_mite_is_neutral(rules):
     c = next(c for c in CASES if c["case"] == "hogaak-blue-black")
     r = classify_counts(rules, c["main"], {**c["side"], "Haywire Mite": 1})
-    assert r.subtype_id == "hogaak"
+    assert (r.archetype_id, r.subtype_id) == ("dimir-hogaak", "dimir")
     r = classify_counts(
         rules, {**c["main"], "Bayou": 1}, {**c["side"], "Reverent Silence": 1}
     )
-    assert r.subtype_id == "hogaak-g"
+    assert (r.archetype_id, r.subtype_id) == ("dimir-hogaak", "green-splash")
 
 
 def test_chaos_exception_does_not_escape_painter():
