@@ -1,6 +1,114 @@
 schema_version: "3.2.0"
 
 events:
+  - id: '494986'
+    url: https://melee.gg/Tournament/View/494986
+    name: 'Paupergeddon Winter 2026 @Eternal Weekend EU'
+    date:
+      start: '2026-12-04'
+      end: '2026-12-05'
+    format: pauper
+    series: paupergeddon
+    structure: constructed_day2
+    enabled: true
+    review_status: verified
+    tabletop: true
+    team_event: false
+    mixed_format: false
+    raw_requests:
+    - id: tournament
+      resource_type: tournament
+      url: https://melee.gg/Tournament/View/494986
+      content_type: html
+    include:
+      swiss: true
+      playoffs: true
+    phases:
+    - id: day1_pauper
+      stage: day1
+      round_phase: constructed
+      game_format: pauper
+      swiss: true
+      rounds: [1, 2, 3, 4, 5, 6, 7, 8]
+    - id: day2_pauper
+      stage: day2
+      round_phase: constructed
+      game_format: pauper
+      swiss: true
+      rounds: [9, 10, 11, 12, 13, 14]
+    - id: top8_pauper
+      stage: playoff
+      round_phase: playoff
+      game_format: pauper
+      swiss: false
+      source_labels: [Quarterfinals, Semifinals, Finals]
+    advancement:
+      day2_after_round: 8
+      day2_minimum_match_points: 18
+    statistics:
+      default_match_scope: all_constructed_swiss
+      constructed_game_format: pauper
+      include_playoffs: false
+    source_evidence:
+    - https://melee.gg/Tournament/View/494986
+    - https://paupergeddon.com/#main-event
+    special_handling:
+    - Top 8 rounds are retained for context and excluded from primary Pauper Swiss statistics.
+    notes: Melee lists Dungeon Street as the organizer at Lucca Polo Fiere. The event ended and all seventeen round selectors are complete. The Finals standings endpoint returned zero rows on 2026-12-07.
+  - id: '502629'
+    url: https://melee.gg/Tournament/View/502629
+    name: 'Legacy Championship - Eternal Weekend 2026 EU'
+    date:
+      start: '2026-12-05'
+      end: '2026-12-06'
+    format: legacy
+    series: eternal_weekend
+    structure: constructed_day2
+    enabled: true
+    review_status: verified
+    tabletop: true
+    team_event: false
+    mixed_format: false
+    raw_requests:
+    - id: tournament
+      resource_type: tournament
+      url: https://melee.gg/Tournament/View/502629
+      content_type: html
+    include:
+      swiss: true
+      playoffs: true
+    phases:
+    - id: day1_legacy
+      stage: day1
+      round_phase: constructed
+      game_format: legacy
+      swiss: true
+      rounds: [1, 2, 3, 4, 5, 6, 7, 8]
+    - id: day2_legacy
+      stage: day2
+      round_phase: constructed
+      game_format: legacy
+      swiss: true
+      rounds: [9, 10, 11, 12, 13, 14]
+    - id: top8_legacy
+      stage: playoff
+      round_phase: playoff
+      game_format: legacy
+      swiss: false
+      source_labels: [Quarterfinals, Semifinals, Finals]
+    advancement:
+      day2_after_round: 8
+      day2_minimum_match_points: 18
+    statistics:
+      default_match_scope: all_constructed_swiss
+      constructed_game_format: legacy
+      include_playoffs: false
+    source_evidence:
+    - https://melee.gg/Tournament/View/502629
+    - https://eternalweekendeu.4seasonstournaments.com/schedule/01a0e818-83e9-74b0-8541-3c726810ead4
+    special_handling:
+    - Top 8 rounds are retained for context and excluded from primary Legacy Swiss statistics.
+    notes: Organized by 4Seasons Tournaments at Lucca Polo Fiere. The event ended and all seventeen round selectors are complete. The Finals standings endpoint reported 1247 rows on 2026-12-07.
   - id: '484136'
     url: https://melee.gg/Tournament/View/484136
     name: '2026 ASIA LEGACY CHAMPIONSHIP'
