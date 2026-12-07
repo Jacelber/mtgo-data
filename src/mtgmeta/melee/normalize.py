@@ -347,20 +347,6 @@ def normalize_parsed_snapshot(
             "no_show" if source_id in reviewed_absent else _participant_status(source)
         )
         participant_documents[source_id]["status"] = status
-        if status == "unknown":
-            issues.append(
-                _issue(
-                    "unknown_participant_status",
-                    "participant",
-                    participant_documents[source_id]["id"],
-                    "Participant status is not covered by the reviewed status mapping.",
-                    [
-                        f"source_participant_id={source_id}",
-                        f"status_text={source.status_text}",
-                    ],
-                )
-            )
-
     if event.reviewed_unplayed_rounds:
         reviewed = []
         occupied = {
@@ -418,6 +404,7 @@ def normalize_parsed_snapshot(
     participant_ids = {
         item["source_id"]: item["id"] for item in document["participants"]
     }
+    played_source_ids: set[str] = set()
     for source_id, source in sorted(source_matches.items()):
         target = match_documents[source_id]
         override = overrides.get(source_id)
@@ -442,6 +429,8 @@ def normalize_parsed_snapshot(
             )
             continue
         played, results = resolved
+        if played:
+            played_source_ids.update(item["source_participant_id"] for item in results)
         target["played"] = played
         target["competitors"] = [
             {
@@ -480,6 +469,25 @@ def normalize_parsed_snapshot(
             item["source_participant_id"] in disqualified_source_ids for item in results
         ):
             target["evidence"].append("statistical_exclusion=disqualified_participant")
+
+    for source_id, source in sorted(source_standings.items()):
+        participant = participant_documents[source_id]
+        if participant["status"] != "unknown":
+            continue
+        # A ranked player with a played result withdrew after participating.
+        if (_normalized_text(source.status_text) == "unenrolled" and source.rank is not None
+                and source_id in played_source_ids):
+            participant["status"] = "dropped"
+            continue
+        issues.append(
+            _issue(
+                "unknown_participant_status",
+                "participant",
+                participant["id"],
+                "Participant status is not covered by the reviewed status mapping.",
+                [f"source_participant_id={source_id}", f"status_text={source.status_text}"],
+            )
+        )
 
     if not any(round_["phase_id"] == "unresolved" for round_ in document["rounds"]):
         document["phases"] = [

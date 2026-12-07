@@ -8,6 +8,7 @@ non-publishable document.
 
 from __future__ import annotations
 
+from collections import defaultdict
 from dataclasses import asdict
 from datetime import datetime
 from hashlib import sha256
@@ -225,18 +226,32 @@ def assemble_parsed_snapshot(
                 f"match {match.source_match_id!r} references unknown participants {missing!r}"
             )
 
-    references_by_participant: dict[str, SourceDecklistReference] = {}
+    participant_references: dict[str, list[SourceDecklistReference]] = defaultdict(list)
     for reference in references.values():
         if reference.source_participant_id not in participant_ids:
             raise MeleeAssemblyError(
                 f"decklist reference {reference.source_decklist_id!r} has an unknown participant"
             )
-        previous = references_by_participant.get(reference.source_participant_id)
-        if previous is not None and previous != reference:
+        participant_references[reference.source_participant_id].append(reference)
+
+    empty_decklists = {
+        (page.artifact.source_participant_id, page.artifact.source_decklist_id)
+        for page in snapshot.pages
+        if page.artifact.resource_type == "decklist" and not page.decklists
+    }
+    references_by_participant: dict[str, SourceDecklistReference] = {}
+    for source_id, candidates in participant_references.items():
+        if len(candidates) == 1:
+            references_by_participant[source_id] = candidates[0]
+            continue
+        # Standings can retain a stale reference with an explicitly empty response.
+        nonempty = [reference for reference in candidates
+                    if (source_id, reference.source_decklist_id) not in empty_decklists]
+        if len(nonempty) != 1 or nonempty[0].source_decklist_id not in decklists:
             raise MeleeAssemblyError(
-                f"multiple decklist references for participant {reference.source_participant_id!r}"
+                f"multiple decklist references for participant {source_id!r}"
             )
-        references_by_participant[reference.source_participant_id] = reference
+        references_by_participant[source_id] = nonempty[0]
 
     decklists_by_participant: dict[str, SourceDecklist] = {}
     for decklist in decklists.values():
