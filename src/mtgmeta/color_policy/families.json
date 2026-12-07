@@ -752,7 +752,26 @@
       "azorius-familiars/azorius": "WU",
       "golgari-gardens/golgari": "BG",
       "golgari-gardens/sultai": "UBG",
-      "four-color-wildfire": "WUBR"
+      "four-color-wildfire": "WUBR",
+      "twiddle-storm": "UG",
+      "izzet-affinity": "UR",
+      "simic-control": "UG",
+      "altar-combo": "BRG",
+      "golgari-reanimator": "BG",
+      "pizza-combo": "URG",
+      "impact-tremors-burn": "RG",
+      "orzhov-lifegain": "WB",
+      "orzhov-devour-flesh": "WB",
+      "golgari-sacrifice-aggro": "BG",
+      "mono-red-goblins": "R",
+      "izzet-tempo": "UR",
+      "mono-green-aggro": "G",
+      "izzet-fiend": "UR",
+      "mono-green-tokens": "G",
+      "esper-familiar": "WUB",
+      "mono-black-altar": "B",
+      "mono-black-affinity": "B",
+      "four-color-wildfire/non-black": "WURG"
     },
     "pioneer": {
       "lotus-scapeshift/bant": "WUG",
@@ -1191,6 +1210,30 @@
     }
   },
   "families": {
+    "pauper/four-color-wildfire": {
+      "mode": "approved-branches",
+      "reason": "四色野火保持同一父类别，分别显示实际四色组合",
+      "branches": {
+        "WUBR": {
+          "parent_id": "four-color-wildfire",
+          "subtype_id": null,
+          "chinese": "四色野火",
+          "english": "4-Color Wildfire",
+          "indicator": "WUBR",
+          "parent_chinese": "四色野火",
+          "parent_english": "4-Color Wildfire"
+        },
+        "WURG": {
+          "parent_id": "four-color-wildfire",
+          "subtype_id": "non-black",
+          "chinese": "四色野火",
+          "english": "4-Color Wildfire",
+          "indicator": "WURG",
+          "parent_chinese": "四色野火",
+          "parent_english": "4-Color Wildfire"
+        }
+      }
+    },
     "modern/affinity": {
       "mode": "approved-branches",
       "reason": "沿此前已确认的本家族结构与颜色分支",
@@ -5239,6 +5282,7 @@
     "legacy/polymorph": "B068"
   },
   "parent_members": [
-    "legacy/elves"
+    "legacy/elves",
+    "pauper/four-color-wildfire"
   ]
 }
