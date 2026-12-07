@@ -199,17 +199,6 @@ def propose(row: dict, registry: dict) -> dict:
                     and "B" in obs["ordinary_colors"]
                     else "UG"
                 )
-                if (
-                    branch == "BG"
-                    and colors == "UBG"
-                    and _side.get("Hydroblast", 0) >= 4
-                    and sum(main.get(card, 0) for card in (
-                        "Black Dragon Gate", "Citadel Gate", "Cliffgate",
-                        "Heap Gate", "Manor Gate", "Sea Gate",
-                    )) >= 10
-                ):
-                    branch = "UBG"
-                    reason.append("备牌满编 Hydroblast，且主牌至少十张可供蓝的五色门，归苏勒台 TurboFog")
             elif mode == "rhinos-engine":
                 # Leyline Binding alone is not the Domain build. Preserve the
                 # reviewed Scion + Guildpact plan versus ordinary four-color.

@@ -101,26 +101,6 @@ def test_ephemerate_artifact_exception_is_not_a_shared_source_rule():
     assert observer.observe(r)['colors'] == 'C'
 
 
-def test_turbo_fog_needs_a_full_blue_sideboard_package_and_ten_gate_sources():
-    main = {'Tangle': 3, 'Crypt Rats': 3, 'Heap Gate': 4, 'Black Dragon Gate': 3, 'Manor Gate': 3}
-    deck = row('turbo-fog', 'UBG', main, fmt='pauper')
-    deck['observed']['ordinary_colors'] = 'BG'
-    deck['counts'][1]['Hydroblast'] = 4
-    resolved = propose(deck, REGISTRY)['candidate']
-    assert (resolved['subtype_id'], resolved['indicator']) == ('sultai', 'UBG')
-
-    for zone, card, count in [(0, 'Heap Gate', 3), (1, 'Hydroblast', 3)]:
-        limited = copy.deepcopy(deck)
-        limited['counts'][zone][card] = count
-        assert propose(limited, REGISTRY)['candidate']['subtype_id'] == 'golgari'
-
-    deck['observed']['ordinary_colors'] = 'UG'
-    assert propose(deck, REGISTRY)['candidate']['subtype_id'] == 'simic'
-    deck['identity']['parent_id'] = 'mono-blue-terror'
-    assert propose(deck, REGISTRY)['candidate']['parent_id'] == 'mono-blue-terror'
-    assert propose(deck, REGISTRY)['candidate']['subtype_id'] is None
-
-
 def test_delirium_engine_has_one_boundary_across_weeks_and_preserves_shadow():
     core = {'Nethergoyf': 4, 'Moonshadow': 4, 'Dark Matter Manipulator': 4,
             "Detective's Phoenix": 4, 'Psychic Frog': 3}
