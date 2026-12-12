@@ -5739,13 +5739,12 @@ archetypes:
     - white
     - blue
   color_profile: default
-- id: naya-midrange
-  name: Naya Midrange
+- id: 4-color-midrange
+  name: 4-Color Midrange
   priority: 39950
-  # Gwen Stacy's transform can add blue to payment diagnostics while the
-  # reviewed exile-value shell retains the Naya identity.
+  color_profile: default
   rules:
-  - id: naya-midrange-exile-value
+  - id: 4-color-midrange-exile-value
     priority: 39950
     subtype_id: null
     conditions:
@@ -5760,6 +5759,7 @@ archetypes:
         - Chandra, Torch of Defiance
         zone: main
         min_count: 3
+    colors: [white, blue, red, green]
 - id: naya-tablet
   name: Naya Tablet
   priority: 78105

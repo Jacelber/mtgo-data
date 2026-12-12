@@ -2,7 +2,7 @@
 
 const manaIdentities = Object.freeze({
   standard: Object.freeze({
-    "naya-midrange": Object.freeze(["w", "r", "g"]),
+    "4-color-midrange": Object.freeze(["w", "u", "r", "g"]),
     "izzet-kobayashi-maru": Object.freeze(["u", "r"]),
     "dark-jeskai-control/non-white": Object.freeze(["u", "b", "r", "g"]),
     "dark-jeskai-control/non-green": Object.freeze(["w", "u", "b", "r"]),
