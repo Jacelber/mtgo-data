@@ -1067,6 +1067,7 @@ const manaIdentities = Object.freeze({
     "discover-combo": Object.freeze(["w", "r", "g"]),
   }),
   legacy: Object.freeze({
+    "temur-mission": Object.freeze(["u", "r", "g"]),
     "goblin-belcher": Object.freeze(["r", "g"]),
     "thought-lash-oracles": Object.freeze(["u"]),
     "azorius-paradigm-shift-oracles": Object.freeze(["w", "u"]),
@@ -1174,7 +1175,7 @@ const manaIdentities = Object.freeze({
     "sewers/wur": Object.freeze(["w", "u", "r"]),
     "jund-hogaak": Object.freeze(["b", "r", "g"]),
     "maverick": Object.freeze(["w", "b", "g"]),
-    "mono-black-reanimator": Object.freeze(["b"]),
+    "mono-black-reanimator": Object.freeze(["u", "b", "g"]),
     "mono-black-saga-storm": Object.freeze(["b"]),
     "mono-red-prison": Object.freeze(["r"]),
     "naya-energy": Object.freeze(["w", "r", "g"]),
