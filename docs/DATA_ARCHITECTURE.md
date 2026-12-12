@@ -580,8 +580,10 @@ subject produces `completed`, and the deduplicated weekly Issue remains closed.
 `configs/mtgo_intentional_unknowns.yaml` is the maintained non-public registry
 for the only permitted unresolved-classification exception. Each record binds
 format, event ID, stable deck ID and source file to an Owner acceptance date and
-evidence pointer. The sole allowed reason code is `random_card_pile`; event age,
-singleton status, sparse evidence, or a missing rule are invalid reasons. A
+evidence pointer. Only individually confirmed random piles (`random_card_pile`)
+and placeholder decks submitted from another format (`other_format_placeholder`)
+qualify. Resemblance to another format never grants an automatic exception.
+Event age, singleton status, sparse evidence, or a missing rule are invalid reasons. A
 registry match is reported separately and never deleted from the underlying
 diagnostic report.
 

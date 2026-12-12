@@ -188,8 +188,10 @@ Codex 在续作或切换赛制时，先从当前指令和有效记录恢复赛�
 ### 分类决定与规则维护
 
 Owner 决定类别、子类、名称和允许的 intentional Unknown；Codex 负责查明牌表和
-实现决定。`configs/mtgo_intentional_unknowns.yaml` 的既定业务含义不变：仅接受
-明确记录的 random_card_pile，不以陈旧、单例、证据少或缺规则作为豁免原因。
+实现决定。`configs/mtgo_intentional_unknowns.yaml` 只接受 Owner 逐副确认的随机牌堆
+（`random_card_pile`）或其他赛制凑数牌表（`other_format_placeholder`）。
+每条记录绑定赛制、赛事、牌表 ID 和源文件，附确认日期和依据。保留原始 Unknown，
+不向同类构筑扩展，不以陈旧、单例、证据少或缺规则作为豁免原因。
 
 规则维护优先简化已有条件。确需新父类或替代分支时，说明现有身份或单个分支为何
 不能表达已确认构筑；数量条件取能成立的较低阈值。要求四张而非较低数量时，须有

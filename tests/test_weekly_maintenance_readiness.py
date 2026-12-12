@@ -890,10 +890,28 @@ def test_stale_public_classifier_binding_fails_closed(tmp_path):
         _build(tmp_path)
 
 
-def test_only_random_card_piles_may_be_registered_as_intentional_unknown(tmp_path):
+def test_other_format_placeholder_requires_an_exact_owner_record(tmp_path):
+    from mtgmeta.mtgo.publication import intentional_unknowns
+
+    _write_intentional_unknowns(tmp_path, reason_code="other_format_placeholder")
+    result = intentional_unknowns(tmp_path, ("standard", "modern"))
+    key = ("98", "standard-random", "data/standard/random.json")
+    assert list(result["standard"]) == [key]
+    assert result["standard"][key]["reason_code"] == "other_format_placeholder"
+    assert not result["modern"]
+
+    path = tmp_path / "configs/mtgo_intentional_unknowns.yaml"
+    document = yaml.safe_load(path.read_text())
+    document["records"][0]["evidence"] = None
+    path.write_text(yaml.safe_dump(document))
+    with pytest.raises(ValueError, match="acceptance evidence"):
+        intentional_unknowns(tmp_path)
+
+
+def test_singleton_cannot_be_registered_as_intentional_unknown(tmp_path):
     for format_name in ("standard", "modern"):
         _write_format(tmp_path, format_name)
     _write_intentional_unknowns(tmp_path, reason_code="singleton")
 
-    with pytest.raises(ValueError, match="Only Owner-accepted random card piles"):
+    with pytest.raises(ValueError, match="Only Owner-accepted random card piles or other-format placeholders"):
         _build(tmp_path)
