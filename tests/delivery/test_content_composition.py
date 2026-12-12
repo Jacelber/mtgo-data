@@ -61,6 +61,8 @@ def test_current_data_and_four_acceptances_survive_interrupted_composition(tmp_p
     for fmt in formats:
         workflow.write(root / f'stats/{fmt}/mtgo/landing/features/index.json', {'weeks': [
             {'week':'2026-W40'}, {'week':'2026-W42'}]})
+    facts = 'src/mtgmeta/data/classifier_card_facts.json'
+    workflow.write(root / facts, {'fixture': 'retained'})
     shutil.copytree(root, preview)
     for fmt in formats:
         workflow.write(preview / f'stats/{fmt}/mtgo/range_1w.json', {'value': 'stale preview data'})
@@ -116,6 +118,8 @@ def test_current_data_and_four_acceptances_survive_interrupted_composition(tmp_p
     assert result['composition']['executed'] == ['site']
     assert len(generated) == 4 and built == [1] and files(root, ['**/*']) == originals
     site = Path(result['composition']['site'])
+    assert (Path(result['composition']['root']) / facts).read_bytes() == (root / facts).read_bytes()
+    assert not (site / facts).exists()
     assert not (Path(result['composition']['root']) / 'assets/card-cache/v1').exists()
     assert (root / 'assets/card-cache/v1/manifest.json').is_file()
     for fmt in formats:
