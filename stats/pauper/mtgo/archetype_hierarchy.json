@@ -2,11 +2,11 @@
   "schema_version": "1.1.0",
   "format": "pauper",
   "source": "mtgo",
-  "classifier_digest": "4d05bc6688721bdcb22ac07ebea97ee21ffb4856c001a24a48f5fb299b8c81d6",
-  "rules_updated": "2026-12-02T04:57:35Z",
+  "classifier_digest": "bb653ce7c72c2097667ccc599d85df2e919459f98c13d41cde57c9746993d22c",
+  "rules_updated": "2026-12-12T22:48:57+09:00",
   "summary": {
-    "parents": 105,
-    "leaves": 141,
+    "parents": 123,
+    "leaves": 160,
     "expandable_parents": 11
   },
   "parents": [
@@ -19,6 +19,12 @@
     {
       "id": "affinity-combo",
       "name": "Affinity Combo",
+      "expandable": false,
+      "subtype_ids": []
+    },
+    {
+      "id": "altar-combo",
+      "name": "Altar Combo",
       "expandable": false,
       "subtype_ids": []
     },
@@ -204,6 +210,12 @@
       "subtype_ids": []
     },
     {
+      "id": "esper-familiar",
+      "name": "Esper Familiar",
+      "expandable": false,
+      "subtype_ids": []
+    },
+    {
       "id": "esper-midrange",
       "name": "Esper Midrange",
       "expandable": false,
@@ -267,7 +279,9 @@
       "id": "four-color-wildfire",
       "name": "4-Color Wildfire",
       "expandable": false,
-      "subtype_ids": []
+      "subtype_ids": [
+        "four-color-wildfire/non-black"
+      ]
     },
     {
       "id": "goblins",
@@ -284,6 +298,18 @@
         "golgari-gardens/jund",
         "golgari-gardens/sultai"
       ]
+    },
+    {
+      "id": "golgari-reanimator",
+      "name": "Golgari Reanimator",
+      "expandable": false,
+      "subtype_ids": []
+    },
+    {
+      "id": "golgari-sacrifice-aggro",
+      "name": "Golgari Sacrifice Aggro",
+      "expandable": false,
+      "subtype_ids": []
     },
     {
       "id": "green-tron",
@@ -346,6 +372,12 @@
       "subtype_ids": []
     },
     {
+      "id": "impact-tremors-burn",
+      "name": "Impact Tremors Burn",
+      "expandable": false,
+      "subtype_ids": []
+    },
+    {
       "id": "infect",
       "name": "Infect",
       "expandable": false,
@@ -363,6 +395,12 @@
       ]
     },
     {
+      "id": "izzet-affinity",
+      "name": "Izzet Affinity",
+      "expandable": false,
+      "subtype_ids": []
+    },
+    {
       "id": "izzet-control",
       "name": "Izzet Control",
       "expandable": false,
@@ -375,8 +413,20 @@
       "subtype_ids": []
     },
     {
+      "id": "izzet-fiend",
+      "name": "Izzet Fiend",
+      "expandable": false,
+      "subtype_ids": []
+    },
+    {
       "id": "izzet-madness",
       "name": "Izzet Madness",
+      "expandable": false,
+      "subtype_ids": []
+    },
+    {
+      "id": "izzet-tempo",
+      "name": "Izzet Tempo",
       "expandable": false,
       "subtype_ids": []
     },
@@ -473,6 +523,18 @@
       "subtype_ids": []
     },
     {
+      "id": "mono-black-affinity",
+      "name": "Mono-Black Affinity",
+      "expandable": false,
+      "subtype_ids": []
+    },
+    {
+      "id": "mono-black-altar",
+      "name": "Mono-Black Altar",
+      "expandable": false,
+      "subtype_ids": []
+    },
+    {
       "id": "mono-black-burn",
       "name": "Mono-Black Burn",
       "expandable": false,
@@ -503,8 +565,20 @@
       "subtype_ids": []
     },
     {
+      "id": "mono-green-aggro",
+      "name": "Mono-Green Aggro",
+      "expandable": false,
+      "subtype_ids": []
+    },
+    {
       "id": "mono-green-freed-combo",
       "name": "Freed Combo",
+      "expandable": false,
+      "subtype_ids": []
+    },
+    {
+      "id": "mono-green-tokens",
+      "name": "Mono-Green Tokens",
       "expandable": false,
       "subtype_ids": []
     },
@@ -523,6 +597,12 @@
     {
       "id": "mono-red-fiend",
       "name": "Mono-Red Fiend",
+      "expandable": false,
+      "subtype_ids": []
+    },
+    {
+      "id": "mono-red-goblins",
+      "name": "Mono-Red Goblins",
       "expandable": false,
       "subtype_ids": []
     },
@@ -569,6 +649,18 @@
       "subtype_ids": []
     },
     {
+      "id": "orzhov-devour-flesh",
+      "name": "Orzhov Devour Flesh",
+      "expandable": false,
+      "subtype_ids": []
+    },
+    {
+      "id": "orzhov-lifegain",
+      "name": "Orzhov Lifegain",
+      "expandable": false,
+      "subtype_ids": []
+    },
+    {
       "id": "orzhov-midrange",
       "name": "Orzhov Midrange",
       "expandable": false,
@@ -590,6 +682,12 @@
     {
       "id": "persistent-petitioners",
       "name": "Petitioners Mill",
+      "expandable": false,
+      "subtype_ids": []
+    },
+    {
+      "id": "pizza-combo",
+      "name": "Pizza Combo",
       "expandable": false,
       "subtype_ids": []
     },
@@ -626,6 +724,12 @@
     {
       "id": "selesnya-gates",
       "name": "Selesnya Gates",
+      "expandable": false,
+      "subtype_ids": []
+    },
+    {
+      "id": "simic-control",
+      "name": "Simic Control",
       "expandable": false,
       "subtype_ids": []
     },
@@ -687,6 +791,12 @@
       ]
     },
     {
+      "id": "twiddle-storm",
+      "name": "Twiddle Storm",
+      "expandable": false,
+      "subtype_ids": []
+    },
+    {
       "id": "walls-combo",
       "name": "Walls Combo",
       "expandable": false,
@@ -714,6 +824,14 @@
       "name": "Affinity Combo",
       "display_name": "Affinity Combo",
       "parent_id": "affinity-combo",
+      "subtype_id": null
+    },
+    {
+      "id": "altar-combo",
+      "kind": "archetype",
+      "name": "Altar Combo",
+      "display_name": "Altar Combo",
+      "parent_id": "altar-combo",
       "subtype_id": null
     },
     {
@@ -1045,6 +1163,14 @@
       "subtype_id": null
     },
     {
+      "id": "esper-familiar",
+      "kind": "archetype",
+      "name": "Esper Familiar",
+      "display_name": "Esper Familiar",
+      "parent_id": "esper-familiar",
+      "subtype_id": null
+    },
+    {
       "id": "esper-midrange",
       "kind": "archetype",
       "name": "Esper Midrange",
@@ -1125,6 +1251,14 @@
       "subtype_id": null
     },
     {
+      "id": "four-color-wildfire/non-black",
+      "kind": "subtype",
+      "name": "4-Color Wildfire",
+      "display_name": "4-Color Wildfire",
+      "parent_id": "four-color-wildfire",
+      "subtype_id": "non-black"
+    },
+    {
       "id": "four-color-wildfire",
       "kind": "archetype",
       "name": "4-Color Wildfire",
@@ -1163,6 +1297,22 @@
       "display_name": "Sultai Gardens",
       "parent_id": "golgari-gardens",
       "subtype_id": "sultai"
+    },
+    {
+      "id": "golgari-reanimator",
+      "kind": "archetype",
+      "name": "Golgari Reanimator",
+      "display_name": "Golgari Reanimator",
+      "parent_id": "golgari-reanimator",
+      "subtype_id": null
+    },
+    {
+      "id": "golgari-sacrifice-aggro",
+      "kind": "archetype",
+      "name": "Golgari Sacrifice Aggro",
+      "display_name": "Golgari Sacrifice Aggro",
+      "parent_id": "golgari-sacrifice-aggro",
+      "subtype_id": null
     },
     {
       "id": "green-tron",
@@ -1245,6 +1395,14 @@
       "subtype_id": null
     },
     {
+      "id": "impact-tremors-burn",
+      "kind": "archetype",
+      "name": "Impact Tremors Burn",
+      "display_name": "Impact Tremors Burn",
+      "parent_id": "impact-tremors-burn",
+      "subtype_id": null
+    },
+    {
       "id": "infect",
       "kind": "archetype",
       "name": "Infect",
@@ -1285,6 +1443,14 @@
       "subtype_id": "jeskai"
     },
     {
+      "id": "izzet-affinity",
+      "kind": "archetype",
+      "name": "Izzet Affinity",
+      "display_name": "Izzet Affinity",
+      "parent_id": "izzet-affinity",
+      "subtype_id": null
+    },
+    {
       "id": "izzet-control",
       "kind": "archetype",
       "name": "Izzet Control",
@@ -1301,11 +1467,27 @@
       "subtype_id": null
     },
     {
+      "id": "izzet-fiend",
+      "kind": "archetype",
+      "name": "Izzet Fiend",
+      "display_name": "Izzet Fiend",
+      "parent_id": "izzet-fiend",
+      "subtype_id": null
+    },
+    {
       "id": "izzet-madness",
       "kind": "archetype",
       "name": "Izzet Madness",
       "display_name": "Izzet Madness",
       "parent_id": "izzet-madness",
+      "subtype_id": null
+    },
+    {
+      "id": "izzet-tempo",
+      "kind": "archetype",
+      "name": "Izzet Tempo",
+      "display_name": "Izzet Tempo",
+      "parent_id": "izzet-tempo",
       "subtype_id": null
     },
     {
@@ -1469,6 +1651,22 @@
       "subtype_id": null
     },
     {
+      "id": "mono-black-affinity",
+      "kind": "archetype",
+      "name": "Mono-Black Affinity",
+      "display_name": "Mono-Black Affinity",
+      "parent_id": "mono-black-affinity",
+      "subtype_id": null
+    },
+    {
+      "id": "mono-black-altar",
+      "kind": "archetype",
+      "name": "Mono-Black Altar",
+      "display_name": "Mono-Black Altar",
+      "parent_id": "mono-black-altar",
+      "subtype_id": null
+    },
+    {
       "id": "mono-black-burn",
       "kind": "archetype",
       "name": "Mono-Black Burn",
@@ -1509,11 +1707,27 @@
       "subtype_id": null
     },
     {
+      "id": "mono-green-aggro",
+      "kind": "archetype",
+      "name": "Mono-Green Aggro",
+      "display_name": "Mono-Green Aggro",
+      "parent_id": "mono-green-aggro",
+      "subtype_id": null
+    },
+    {
       "id": "mono-green-freed-combo",
       "kind": "archetype",
       "name": "Freed Combo",
       "display_name": "Freed Combo",
       "parent_id": "mono-green-freed-combo",
+      "subtype_id": null
+    },
+    {
+      "id": "mono-green-tokens",
+      "kind": "archetype",
+      "name": "Mono-Green Tokens",
+      "display_name": "Mono-Green Tokens",
+      "parent_id": "mono-green-tokens",
       "subtype_id": null
     },
     {
@@ -1538,6 +1752,14 @@
       "name": "Mono-Red Fiend",
       "display_name": "Mono-Red Fiend",
       "parent_id": "mono-red-fiend",
+      "subtype_id": null
+    },
+    {
+      "id": "mono-red-goblins",
+      "kind": "archetype",
+      "name": "Mono-Red Goblins",
+      "display_name": "Mono-Red Goblins",
+      "parent_id": "mono-red-goblins",
       "subtype_id": null
     },
     {
@@ -1594,6 +1816,22 @@
       "name": "Naya Wildfire",
       "display_name": "Naya Wildfire",
       "parent_id": "naya-wildfire",
+      "subtype_id": null
+    },
+    {
+      "id": "orzhov-devour-flesh",
+      "kind": "archetype",
+      "name": "Orzhov Devour Flesh",
+      "display_name": "Orzhov Devour Flesh",
+      "parent_id": "orzhov-devour-flesh",
+      "subtype_id": null
+    },
+    {
+      "id": "orzhov-lifegain",
+      "kind": "archetype",
+      "name": "Orzhov Lifegain",
+      "display_name": "Orzhov Lifegain",
+      "parent_id": "orzhov-lifegain",
       "subtype_id": null
     },
     {
@@ -1661,6 +1899,14 @@
       "subtype_id": null
     },
     {
+      "id": "pizza-combo",
+      "kind": "archetype",
+      "name": "Pizza Combo",
+      "display_name": "Pizza Combo",
+      "parent_id": "pizza-combo",
+      "subtype_id": null
+    },
+    {
       "id": "proliferate-storm",
       "kind": "archetype",
       "name": "Poison Storm",
@@ -1706,6 +1952,14 @@
       "name": "Selesnya Gates",
       "display_name": "Selesnya Gates",
       "parent_id": "selesnya-gates",
+      "subtype_id": null
+    },
+    {
+      "id": "simic-control",
+      "kind": "archetype",
+      "name": "Simic Control",
+      "display_name": "Simic Control",
+      "parent_id": "simic-control",
       "subtype_id": null
     },
     {
@@ -1799,18 +2053,26 @@
     {
       "id": "turbo-fog/golgari",
       "kind": "subtype",
-      "name": "Golgari Turbo Fog",
-      "display_name": "Golgari Turbo Fog",
+      "name": "Black Turbo Fog",
+      "display_name": "Black Turbo Fog",
       "parent_id": "turbo-fog",
       "subtype_id": "golgari"
     },
     {
       "id": "turbo-fog/simic",
       "kind": "subtype",
-      "name": "Simic Turbo Fog",
-      "display_name": "Simic Turbo Fog",
+      "name": "Blue Turbo Fog",
+      "display_name": "Blue Turbo Fog",
       "parent_id": "turbo-fog",
       "subtype_id": "simic"
+    },
+    {
+      "id": "twiddle-storm",
+      "kind": "archetype",
+      "name": "Twiddle Storm",
+      "display_name": "Twiddle Storm",
+      "parent_id": "twiddle-storm",
+      "subtype_id": null
     },
     {
       "id": "walls-combo",

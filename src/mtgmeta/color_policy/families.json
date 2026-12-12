@@ -1961,6 +1961,15 @@
           "indicator": "UBR",
           "parent_chinese": "躁狂",
           "parent_english": "Delirium"
+        },
+        "BRG": {
+          "parent_id": "rakdos-delirium",
+          "subtype_id": "jund",
+          "chinese": "勇得躁狂",
+          "english": "Jund Delirium",
+          "indicator": "BRG",
+          "parent_chinese": "躁狂",
+          "parent_english": "Delirium"
         }
       }
     },
@@ -2284,6 +2293,15 @@
           "indicator": "UBR",
           "parent_chinese": "躁狂",
           "parent_english": "Delirium"
+        },
+        "BRG": {
+          "parent_id": "rakdos-delirium",
+          "subtype_id": "jund",
+          "chinese": "勇得躁狂",
+          "english": "Jund Delirium",
+          "indicator": "BRG",
+          "parent_chinese": "躁狂",
+          "parent_english": "Delirium"
         }
       }
     },
@@ -2315,6 +2333,15 @@
           "chinese": "格利极躁狂",
           "english": "Grixis Delirium",
           "indicator": "UBR",
+          "parent_chinese": "躁狂",
+          "parent_english": "Delirium"
+        },
+        "BRG": {
+          "parent_id": "rakdos-delirium",
+          "subtype_id": "jund",
+          "chinese": "勇得躁狂",
+          "english": "Jund Delirium",
+          "indicator": "BRG",
           "parent_chinese": "躁狂",
           "parent_english": "Delirium"
         }
@@ -2625,16 +2652,25 @@
     },
     "legacy/mono-red-prison": {
       "mode": "approved-branches",
-      "reason": "沿W46已明确确认的家族结构与分支；未登记组合不自动命名",
+      "reason": "W49 确认纯红锁和红黑锁各为独立父类。红锁构筑按主备牌实际用色分流，其他颜色继续审阅。",
       "branches": {
         "R": {
           "parent_id": "mono-red-prison",
-          "subtype_id": "mono-red",
+          "subtype_id": null,
           "chinese": "纯红锁",
           "english": "Mono-Red Prison",
           "indicator": "R",
-          "parent_chinese": "红色锁",
-          "parent_english": "Red Prison"
+          "parent_chinese": "纯红锁",
+          "parent_english": "Mono-Red Prison"
+        },
+        "BR": {
+          "parent_id": "rakdos-stompy",
+          "subtype_id": null,
+          "chinese": "红黑锁",
+          "english": "Rakdos Stompy",
+          "indicator": "BR",
+          "parent_chinese": "红黑锁",
+          "parent_english": "Rakdos Stompy"
         }
       }
     },
@@ -4816,6 +4852,15 @@
     }
   },
   "catalog": {
+    "modern/thopter-sword/jeskai": {
+      "parent_id": "thopter-sword",
+      "subtype_id": "jeskai",
+      "chinese": "洁斯凯锻炉剑",
+      "english": "Jeskai Thopter-Sword",
+      "parent_chinese": "锻炉剑",
+      "parent_english": "Thopter Sword",
+      "indicator": "WUR"
+    },
     "modern/elves": {
       "parent_id": "elves",
       "subtype_id": null,
@@ -5332,7 +5377,6 @@
   },
   "parent_members": [
     "legacy/elves",
-    "pauper/four-color-wildfire",
-    "legacy/mono-red-prison"
+    "pauper/four-color-wildfire"
   ]
 }

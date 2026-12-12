@@ -13773,18 +13773,15 @@ archetypes:
       - card: City of Traitors
         zone: main
         min_count: 3
-      - card: Blood Moon
-        zone: main
-        min_count: 3
-      - card: Magus of the Moon
-        zone: main
-        min_count: 3
-      - card: Trinisphere
-        zone: main
-        min_count: 3
-      - card: Once Upon a Time
-        zone: main
-        min_count: 3
+      - any:
+        - all:
+          - {card: Blood Moon, zone: main, min_count: 3}
+          - {card: Magus of the Moon, zone: main, min_count: 3}
+          - {card: Trinisphere, zone: main, min_count: 3}
+          - {card: Once Upon a Time, zone: main, min_count: 3}
+        - all:
+          - {card: Chalice of the Void, zone: main, min_count: 2}
+          - {card: 'Minsc & Boo, Timeless Heroes', zone: main, min_count: 2}
       - card: Seasoned Dungeoneer
         zone: main
         max_count: 0

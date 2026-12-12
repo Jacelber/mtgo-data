@@ -1087,6 +1087,16 @@ archetypes:
     colors:
     - white
     - red
+  - id: boros-token-anim-pakal
+    priority: 54000
+    subtype_id: null
+    conditions:
+      all:
+      - {card: Political Triumph, zone: main, min_count: 2}
+      - {card: Frontline Rush, zone: main, min_count: 1}
+      - {card: 'Anim Pakal, Thousandth Moon', zone: main, min_count: 2}
+      - {card: Voice of Victory, zone: main, min_count: 2}
+    colors: [white, red]
   - id: boros-token-primary
     priority: 54000
     subtype_id: null
@@ -2603,6 +2613,17 @@ archetypes:
       zone: main
       max_count: 7
   rules:
+  - id: izzet-aggro-headliner
+    priority: 22000
+    subtype_id: null
+    conditions:
+      all:
+      - {card: Hired Claw, zone: main, min_count: 2}
+      - {card: Stadium Headliner, zone: main, min_count: 2}
+      - {card: Master of Barbs, zone: main, min_count: 2}
+      - {card: Burst Lightning, zone: main, min_count: 2}
+      - {card: Quantum Riddler, zone: main, min_count: 2}
+    colors: [blue, red]
   - id: izzet-aggro-primary
     priority: 22000
     subtype_id: null
@@ -5571,9 +5592,12 @@ archetypes:
       - card: Ashling, Rekindled
         zone: main
         min_count: 3
-      - card: Seasoned Cryomancer
-        zone: main
-        min_count: 3
+      - any:
+        - all:
+          - {card: Seasoned Cryomancer, zone: main, min_count: 3}
+        - all:
+          - {card: Ajani Unrelenting, zone: main, min_count: 2}
+          - {card: 'The Theorist, Jace Beleren', zone: main, min_count: 2}
     colors:
     - blue
     - black
@@ -5715,6 +5739,27 @@ archetypes:
     - white
     - blue
   color_profile: default
+- id: 4-color-midrange
+  name: 4-Color Midrange
+  priority: 39950
+  color_profile: default
+  rules:
+  - id: 4-color-midrange-exile-value
+    priority: 39950
+    subtype_id: null
+    conditions:
+      all:
+      - {card: Heartwood Crafter, zone: main, min_count: 2}
+      - {card: Spider Manifestation, zone: main, min_count: 2}
+      - {card: Interdimensional Web Watch, zone: main, min_count: 2}
+      - {card: Temple Garden, zone: main, min_count: 2}
+      - {card: Stomping Ground, zone: main, min_count: 2}
+      - total_count:
+        - Thor, God of Thunder
+        - Chandra, Torch of Defiance
+        zone: main
+        min_count: 3
+    colors: [white, blue, red, green]
 - id: naya-tablet
   name: Naya Tablet
   priority: 78105

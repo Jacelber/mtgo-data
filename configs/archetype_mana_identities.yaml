@@ -2,6 +2,11 @@ schema_version: '1.0'
 formats:
   standard:
     approved:
+      4-color-midrange:
+      - w
+      - u
+      - r
+      - g
       izzet-kobayashi-maru:
       - u
       - r
@@ -858,7 +863,65 @@ formats:
       - g
     candidates: {}
   modern:
+    review_alternatives:
+      ruby-storm:
+      - [w, r]
+      - [u, r]
+      - [b, r]
+      - [r, g]
+      - [w, u, r]
+      - [w, b, r]
+      - [w, r, g]
+      - [u, b, r]
+      - [u, r, g]
+      - [b, r, g]
+      - [w, u, b, r]
+      - [w, u, r, g]
+      - [w, b, r, g]
+      - [u, b, r, g]
+      - [w, u, b, r, g]
+      amulet-titan:
+      - [w, g]
+      - [u, g]
+      - [b, g]
+      - [r, g]
+      - [w, u, g]
+      - [w, b, g]
+      - [w, r, g]
+      - [u, b, g]
+      - [u, r, g]
+      - [b, r, g]
+      - [w, u, b, g]
+      - [w, u, r, g]
+      - [w, b, r, g]
+      - [u, b, r, g]
+      - [w, u, b, r, g]
+      domain-zoo:
+      - [w, u, b, r]
+      - [w, u, b, g]
+      - [w, u, r, g]
+      - [w, b, r, g]
+      - [u, b, r, g]
     approved:
+      thopter-sword/jeskai:
+      - w
+      - u
+      - r
+      bant-reliquary-combo:
+      - w
+      - u
+      - g
+      rakdos-delirium/jund:
+      - b
+      - r
+      - g
+      badgermole-combo/bant:
+      - w
+      - u
+      - g
+      badgermole-combo/simic:
+      - u
+      - g
       simic-mission:
       - u
       - g
@@ -2421,6 +2484,45 @@ formats:
       - r
     candidates: {}
   pauper:
+    # These six strategies accept all complete observations, including colorless.
+    # Each registered display indicator is already accepted by default.
+    review_alternatives:
+      altar-tron: [
+        [w], [u], [b], [r], [g], [w, u], [w, b], [w, r], [w, g], [u, b], [u, r], [u, g], [b, r],
+        [r, g], [w, u, b], [w, u, r], [w, u, g], [w, b, r], [w, b, g], [w, r, g], [u, b, r],
+        [u, b, g], [u, r, g], [b, r, g], [w, u, b, r], [w, u, b, g], [w, u, r, g], [w, b, r, g],
+        [u, b, r, g], [w, u, b, r, g], [c]
+      ]
+      eggs-tron: [
+        [w], [u], [b], [r], [g], [w, u], [w, b], [w, r], [w, g], [u, b], [u, r], [u, g], [b, r],
+        [b, g], [r, g], [w, u, b], [w, u, r], [w, b, r], [w, b, g], [w, r, g], [u, b, r],
+        [u, b, g], [u, r, g], [b, r, g], [w, u, b, r], [w, u, b, g], [w, u, r, g], [w, b, r, g],
+        [u, b, r, g], [w, u, b, r, g], [c]
+      ]
+      ephemerate-tron: [
+        [w], [u], [b], [r], [g], [w, u], [w, b], [w, r], [w, g], [u, b], [u, r], [u, g], [b, r],
+        [b, g], [r, g], [w, u, b], [w, u, r], [w, u, g], [w, b, r], [w, b, g], [w, r, g],
+        [u, b, r], [u, b, g], [u, r, g], [b, r, g], [w, u, b, r], [w, u, b, g], [w, u, r, g],
+        [w, b, r, g], [u, b, r, g], [c]
+      ]
+      green-tron: [
+        [w], [u], [b], [r], [g], [w, u], [w, b], [w, r], [w, g], [u, b], [u, r], [u, g], [b, r],
+        [b, g], [r, g], [w, u, b], [w, u, r], [w, u, g], [w, b, r], [w, b, g], [w, r, g],
+        [u, b, r], [u, b, g], [b, r, g], [w, u, b, r], [w, u, b, g], [w, u, r, g], [w, b, r, g],
+        [u, b, r, g], [w, u, b, r, g], [c]
+      ]
+      turbo-fog/golgari: [
+        [w], [u], [b], [r], [g], [w, u], [w, b], [w, r], [w, g], [u, b], [u, r], [u, g], [b, r],
+        [r, g], [w, u, b], [w, u, r], [w, u, g], [w, b, r], [w, b, g], [w, r, g], [u, b, r],
+        [u, b, g], [u, r, g], [b, r, g], [w, u, b, r], [w, u, b, g], [w, u, r, g], [w, b, r, g],
+        [u, b, r, g], [w, u, b, r, g], [c]
+      ]
+      turbo-fog/simic: [
+        [w], [u], [b], [r], [g], [w, u], [w, b], [w, r], [w, g], [u, b], [u, r], [b, r], [b, g],
+        [r, g], [w, u, b], [w, u, r], [w, u, g], [w, b, r], [w, b, g], [w, r, g], [u, b, r],
+        [u, b, g], [u, r, g], [b, r, g], [w, u, b, r], [w, u, b, g], [w, u, r, g], [w, b, r, g],
+        [u, b, r, g], [w, u, b, r, g], [c]
+      ]
     approved:
       dimir-self-bounce:
       - u
@@ -3010,7 +3112,29 @@ formats:
       - g
     candidates: {}
   pioneer:
+    review_alternatives:
+      four-color-elementals:
+      - [w, u, r, g]
     approved:
+      izzet-self-bounce:
+      - u
+      - r
+      mardu-darklight-phoenix:
+      - w
+      - b
+      - r
+      sultai-reanimator:
+      - u
+      - b
+      - g
+      orzhov-humans:
+      - w
+      - b
+      lotus-scapeshift/wurg:
+      - w
+      - u
+      - r
+      - g
       nine-lives-combo:
       - w
       - u
@@ -3282,6 +3406,7 @@ formats:
       four-color-elementals:
       - w
       - u
+      - b
       - r
       - g
       four-color-legends:
@@ -3551,7 +3676,32 @@ formats:
       - g
     candidates: {}
   legacy:
+    review_alternatives:
+      blue-tron/multicolor: [
+        [w], [u], [b], [r], [g], [w, u], [w, b], [w, r], [w, g], [u, b], [u, r], [u, g], [b, r],
+        [b, g], [r, g], [w, u, b], [w, u, r], [w, u, g], [w, b, r], [w, b, g], [w, r, g],
+        [u, b, r], [u, b, g], [u, r, g], [b, r, g], [w, u, b, r], [w, u, b, g], [w, u, r, g],
+        [w, b, r, g], [u, b, r, g], [c]
+      ]
+      tron/multicolor: [
+        [w], [u], [b], [r], [g], [w, u], [w, b], [w, r], [w, g], [u, b], [u, r], [u, g], [b, r],
+        [b, g], [r, g], [w, u, b], [w, u, r], [w, u, g], [w, b, r], [w, b, g], [w, r, g],
+        [u, b, r], [u, b, g], [u, r, g], [b, r, g], [w, u, b, r], [w, u, b, g], [w, u, r, g],
+        [w, b, r, g], [u, b, r, g], [c]
+      ]
+      mono-black-reanimator: [
+        [b], [w, b], [u, b], [b, r], [b, g], [w, u, b], [w, b, r], [w, b, g], [u, b, r],
+        [b, r, g], [w, u, b, r], [w, u, b, g], [w, b, r, g], [u, b, r, g], [w, u, b, r, g]
+      ]
+      aluren-tell: [
+        [w, u, g], [u, b, g], [u, r, g], [w, u, b, g], [w, u, r, g], [u, b, r, g],
+        [w, u, b, r, g]
+      ]
     approved:
+      temur-mission:
+      - u
+      - r
+      - g
       goblin-belcher:
       - r
       - g
@@ -3915,7 +4065,9 @@ formats:
       - b
       - g
       mono-black-reanimator:
+      - u
       - b
+      - g
       mono-black-saga-storm:
       - b
       mono-red-prison:
@@ -4464,8 +4616,6 @@ formats:
       - u
       - r
       - g
-      mono-red-prison/mono-red:
-      - r
       stiflenought/esper:
       - w
       - u

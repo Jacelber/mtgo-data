@@ -2,6 +2,7 @@
 
 const manaIdentities = Object.freeze({
   standard: Object.freeze({
+    "4-color-midrange": Object.freeze(["w", "u", "r", "g"]),
     "izzet-kobayashi-maru": Object.freeze(["u", "r"]),
     "dark-jeskai-control/non-white": Object.freeze(["u", "b", "r", "g"]),
     "dark-jeskai-control/non-green": Object.freeze(["w", "u", "b", "r"]),
@@ -259,6 +260,11 @@ const manaIdentities = Object.freeze({
     "changelings/five-color": Object.freeze(["w", "u", "b", "r", "g"]),
   }),
   modern: Object.freeze({
+    "thopter-sword/jeskai": Object.freeze(["w", "u", "r"]),
+    "bant-reliquary-combo": Object.freeze(["w", "u", "g"]),
+    "rakdos-delirium/jund": Object.freeze(["b", "r", "g"]),
+    "badgermole-combo/bant": Object.freeze(["w", "u", "g"]),
+    "badgermole-combo/simic": Object.freeze(["u", "g"]),
     "simic-mission": Object.freeze(["u", "g"]),
     "burn/rakdos-cutter": Object.freeze(["b", "r"]),
     "burn/naya": Object.freeze(["w", "r", "g"]),
@@ -895,6 +901,11 @@ const manaIdentities = Object.freeze({
     "four-color-wildfire/non-black": Object.freeze(["w", "u", "r", "g"]),
   }),
   pioneer: Object.freeze({
+    "izzet-self-bounce": Object.freeze(["u", "r"]),
+    "mardu-darklight-phoenix": Object.freeze(["w", "b", "r"]),
+    "sultai-reanimator": Object.freeze(["u", "b", "g"]),
+    "orzhov-humans": Object.freeze(["w", "b"]),
+    "lotus-scapeshift/wurg": Object.freeze(["w", "u", "r", "g"]),
     "nine-lives-combo": Object.freeze(["w", "u"]),
     "izzet-mission": Object.freeze(["u", "r"]),
     "dimir-mission": Object.freeze(["u", "b"]),
@@ -973,7 +984,7 @@ const manaIdentities = Object.freeze({
     "five-color-legends": Object.freeze(["w", "u", "b", "r", "g"]),
     "five-color-ramp": Object.freeze(["w", "u", "b", "r", "g"]),
     "four-color-demons": Object.freeze(["w", "u", "b", "r"]),
-    "four-color-elementals": Object.freeze(["w", "u", "r", "g"]),
+    "four-color-elementals": Object.freeze(["w", "u", "b", "r", "g"]),
     "four-color-legends": Object.freeze(["w", "u", "b", "r"]),
     "four-color-tablet": Object.freeze(["w", "u", "b", "r"]),
     "golgari-company": Object.freeze(["b", "g"]),
@@ -1056,6 +1067,7 @@ const manaIdentities = Object.freeze({
     "discover-combo": Object.freeze(["w", "r", "g"]),
   }),
   legacy: Object.freeze({
+    "temur-mission": Object.freeze(["u", "r", "g"]),
     "goblin-belcher": Object.freeze(["r", "g"]),
     "thought-lash-oracles": Object.freeze(["u"]),
     "azorius-paradigm-shift-oracles": Object.freeze(["w", "u"]),
@@ -1163,7 +1175,7 @@ const manaIdentities = Object.freeze({
     "sewers/wur": Object.freeze(["w", "u", "r"]),
     "jund-hogaak": Object.freeze(["b", "r", "g"]),
     "maverick": Object.freeze(["w", "b", "g"]),
-    "mono-black-reanimator": Object.freeze(["b"]),
+    "mono-black-reanimator": Object.freeze(["u", "b", "g"]),
     "mono-black-saga-storm": Object.freeze(["b"]),
     "mono-red-prison": Object.freeze(["r"]),
     "naya-energy": Object.freeze(["w", "r", "g"]),
@@ -1335,7 +1347,6 @@ const manaIdentities = Object.freeze({
     "affinity-stompy/esper": Object.freeze(["w", "u", "b"]),
     "affinity-stompy/jeskai": Object.freeze(["w", "u", "r"]),
     "affinity-stompy/temur": Object.freeze(["u", "r", "g"]),
-    "mono-red-prison/mono-red": Object.freeze(["r"]),
     "stiflenought/esper": Object.freeze(["w", "u", "b"]),
     "stiflenought/azorius": Object.freeze(["w", "u"]),
     "stiflenought/dimir": Object.freeze(["u", "b"]),
@@ -1520,6 +1531,14 @@ const representativeCards = Object.freeze({
       Object.freeze({"name": "The Naked Time", "image": "../images/representative-cards/standard/the-naked-time.jpg"}),
       Object.freeze({"name": "Captain James T. Kirk", "image": "../images/representative-cards/standard/captain-james-t-kirk.jpg"}),
     ]),
+    "kona-omniscience": Object.freeze([
+      Object.freeze({"name": "Kona, Rescue Beastie", "image": "../images/representative-cards/standard/kona-rescue-beastie.jpg"}),
+      Object.freeze({"name": "Omniscience", "image": "../images/representative-cards/standard/omniscience.jpg"}),
+    ]),
+    "gruul-fling": Object.freeze([
+      Object.freeze({"name": "Callous Sell-Sword", "image": "../images/representative-cards/standard/callous-sell-sword.jpg"}),
+      Object.freeze({"name": "Blossoming Defense", "image": "../images/representative-cards/standard/blossoming-defense.jpg"}),
+    ]),
   }),
   modern: Object.freeze({
     "affinity": Object.freeze([
@@ -1633,6 +1652,10 @@ const representativeCards = Object.freeze({
     "esper-persist": Object.freeze([
       Object.freeze({"name": "Persist", "image": "../images/representative-cards/modern/persist.jpg"}),
       Object.freeze({"name": "Ephemerate", "image": "../images/representative-cards/modern/ephemerate.jpg"}),
+    ]),
+    "invigorator-scapeshift": Object.freeze([
+      Object.freeze({"name": "Hexhaven Invigorator", "image": "../images/representative-cards/modern/hexhaven-invigorator.jpg"}),
+      Object.freeze({"name": "Valakut, the Molten Pinnacle", "image": "../images/representative-cards/modern/valakut-the-molten-pinnacle.jpg"}),
     ]),
   }),
   pauper: Object.freeze({
@@ -1894,6 +1917,10 @@ const representativeCards = Object.freeze({
       Object.freeze({"name": "Anthropological Mission", "image": "../images/representative-cards/pioneer/anthropological-mission.jpg"}),
       Object.freeze({"name": "Vivi Ornitier", "image": "../images/representative-cards/pioneer/vivi-ornitier.jpg"}),
     ]),
+    "izzet-self-bounce": Object.freeze([
+      Object.freeze({"name": "The Naked Time", "image": "../images/representative-cards/pioneer/the-naked-time.jpg"}),
+      Object.freeze({"name": "Boomerang Basics", "image": "../images/representative-cards/pioneer/boomerang-basics.jpg"}),
+    ]),
   }),
   legacy: Object.freeze({
     "dimir-tempo": Object.freeze([
@@ -1979,6 +2006,26 @@ const representativeCards = Object.freeze({
     "tron": Object.freeze([
       Object.freeze({"name": "Urza's Tower", "image": "../images/representative-cards/legacy/urzas-tower.jpg"}),
       Object.freeze({"name": "Planar Nexus", "image": "../images/representative-cards/legacy/planar-nexus.jpg"}),
+    ]),
+    "dimir-hogaak": Object.freeze([
+      Object.freeze({"name": "Hogaak, Arisen Necropolis", "image": "../images/representative-cards/legacy/hogaak-arisen-necropolis.jpg"}),
+      Object.freeze({"name": "Force of Will", "image": "../images/representative-cards/legacy/force-of-will.jpg"}),
+    ]),
+    "tes": Object.freeze([
+      Object.freeze({"name": "Lion's Eye Diamond", "image": "../images/representative-cards/legacy/lions-eye-diamond.jpg"}),
+      Object.freeze({"name": "Echo of Eons", "image": "../images/representative-cards/legacy/echo-of-eons.jpg"}),
+    ]),
+    "mardu-energy": Object.freeze([
+      Object.freeze({"name": "Guide of Souls", "image": "../images/representative-cards/legacy/guide-of-souls.jpg"}),
+      Object.freeze({"name": "Orcish Bowmasters", "image": "../images/representative-cards/legacy/orcish-bowmasters.jpg"}),
+    ]),
+    "naya-initiative": Object.freeze([
+      Object.freeze({"name": "Seasoned Dungeoneer", "image": "../images/representative-cards/legacy/seasoned-dungeoneer.jpg"}),
+      Object.freeze({"name": "Undermountain Adventurer", "image": "../images/representative-cards/legacy/undermountain-adventurer.jpg"}),
+    ]),
+    "mono-red-prison": Object.freeze([
+      Object.freeze({"name": "Blood Moon", "image": "../images/representative-cards/legacy/blood-moon.jpg"}),
+      Object.freeze({"name": "Chalice of the Void", "image": "../images/representative-cards/legacy/chalice-of-the-void.jpg"}),
     ]),
   }),
 });

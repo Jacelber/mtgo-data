@@ -799,7 +799,10 @@ def build_public_name_contract(
             f"bilingual name catalog has no approved identities for {format_id}"
         )
     retained = retained_landing_names(root, format_id, {item["identity_id"] for item in names})
-    names.extend(retained)
+    # Bind the approval in the projection digest, keeping the public row schema
+    # identical for current and retained bilingual display names.
+    names.extend({key: row[key] for key in ("identity_id", "parent_id", "subtype_id", "display")}
+                 for row in retained)
     if retained:
         projection_subject_digest = document_digest({
             "current_projection": projection_subject_digest, "retained_landing_names": retained,
