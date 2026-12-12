@@ -41,79 +41,6 @@ def test_fixed_part_of_optional_five_color_sources_remains_normal_support():
     assert result.colors == {"red"}
 
 
-def test_approved_gates_grudge_source_uses_only_the_reviewed_flashback_exception():
-    import json
-    from pathlib import Path
-    from mtgmeta.classifier import classify_counts, classify_deck
-    from mtgmeta.config import load_rule_set
-    from mtgmeta.deck import deck_to_counts
-
-    root = Path(__file__).resolve().parents[1]
-    case = json.loads((root / "tests/fixtures/classifier_round1_pauper_gates_grudge.json").read_text())["cases"][0]
-    rules = load_rule_set(root / "my_archetypes/pauper.yaml")
-    result = classify_deck(rules, case)
-    assert (result.status, result.archetype_id, result.subtype_id) == ("classified", "battle-screech", "naya")
-    main, side = deck_to_counts(case)
-    # The default remains unchanged for other families and formats.
-    colors = deck_colors(main, side)
-    assert colors.colors == {"white", "red"}
-    assert colors.mana_support == {"white", "red"}
-    assert not colors.missing
-    # This is not a global exclusion of Ancient Grudge's flashback color.
-    assert deck_colors(main, side | {"Forest": 1}).colors == {"white", "red", "green"}
-    # Fixed green land without a green use does not establish a splash either.
-    without_grudge = {k: v for k, v in side.items() if k != "Ancient Grudge"}
-    assert deck_colors(main, without_grudge | {"Forest": 1}).colors == {"white", "red"}
-    profile = "pauper-battle-screech"
-    colors = deck_colors(main, side, profile=profile)
-    assert colors.colors == {"white", "red", "green"}
-    grudge = next(c for c in colors.contributions if c.card == "Ancient Grudge")
-    assert set(grudge.colors) == {"red", "green"}
-    assert grudge.reason == "pauper-battle-screech:gates-grudge-flashback-support"
-    assert classify_counts(rules, main, without_grudge).subtype_id == "boros"
-    assert classify_counts(rules, main, without_grudge | {"Forest": 1, "Nature's Claim": 1}).subtype_id == "naya"
-    assert classify_counts(rules, main | {"Ancient Grudge": 1}, without_grudge).subtype_id == "naya"
-    # Do not freeze the source deck's quantities or grant green to other cards.
-    assert classify_counts(rules, main | {"Citadel Gate": 2, "Cliffgate": 3}, without_grudge | {"Ancient Grudge": 1}).subtype_id == "naya"
-    with_claim = deck_colors(main, side | {"Nature's Claim": 1}, profile=profile)
-    claim = next(c for c in with_claim.contributions if c.card == "Nature's Claim")
-    assert not claim.colors
-    assert deck_colors(main, without_grudge | {"Nature's Claim": 1}, profile=profile).colors == {"white", "red"}
-    for gate in ("Citadel Gate", "Cliffgate"):
-        without_gate = {k: v for k, v in main.items() if k != gate}
-        assert deck_colors(without_gate, side, profile=profile).colors == {"white", "red"}
-        assert deck_colors(without_gate, side | {gate: 4}, profile=profile).colors == {"white", "red"}
-    assert deck_colors(main, side, profile=profile, uses={"Ancient Grudge": "noncast"}).colors == {"white", "red"}
-    without_core = {k: v for k, v in main.items() if k != "Battle Screech"}
-    assert not any(m.archetype_id == "battle-screech" for m in classify_counts(rules, without_core, side).matched_rules)
-
-
-def test_naya_screech_names_and_mana():
-    from pathlib import Path
-    import yaml
-    from mtgmeta.mana_identity import rendered_mana_identities, require_complete_mana_identities
-
-    root = Path(__file__).resolve().parents[1]
-    names = yaml.safe_load((root / "configs/mtgo_archetype_names.yaml").read_text())["names"]
-    row = next(n for n in names if n["identity_key"] == "pauper|battle-screech|naya")
-    assert (row["english"], row["chinese"]) == ("Naya Battle Screech", "纳雅战呼")
-    require_complete_mana_identities(root, "pauper")
-    assert rendered_mana_identities(root, "pauper")["battle-screech/naya"] == ("w", "r", "g")
-
-
-def test_screech_profile_is_pauper_only():
-    from pathlib import Path
-    import yaml
-    from mtgmeta.rules import validate_rule_data
-
-    root = Path(__file__).resolve().parents[1]
-    data = yaml.safe_load((root / "my_archetypes/pauper.yaml").read_text())
-    data["archetypes"] = [a for a in data["archetypes"] if a["id"] == "battle-screech"]
-    assert not validate_rule_data(data)
-    for fmt in ("standard", "modern", "pioneer"):
-        assert any(f.message == "profile is Pauper-only" for f in validate_rule_data(data | {"format": fmt}))
-
-
 def test_reviewed_normal_cast_override_remains_explicit_and_per_card():
     main = {"Island": 8, "Opt": 4, "Starting Town": 4, "Kenrith, the Returned King": 1}
     result = deck_colors(main, {"Thoughtseize": 1}, uses={"Kenrith, the Returned King": "normal_cast"})
@@ -139,17 +66,6 @@ def test_packbeast_burn_exception_is_red_only_and_requires_the_main_route():
         reduced = {k: v for k, v in main.items() if k != card}
         assert deck_colors(reduced, {card: 1}, profile=profile).colors == {"white"}
     assert deck_colors(main | {"Swamp": 1}, {"Duress": 1}, profile=profile).colors == {"white", "red", "black"}
-
-
-def test_packbeast_profile_is_not_portable_to_other_formats():
-    from pathlib import Path
-    import yaml
-    from mtgmeta.rules import validate_rule_data
-
-    root = Path(__file__).resolve().parents[1]
-    data = yaml.safe_load((root / "my_archetypes/pauper.yaml").read_text())
-    for fmt in ("modern", "standard", "pioneer"):
-        assert any(f.message == "profile is Pauper-only" for f in validate_rule_data(data | {"format": fmt}))
 
 
 def test_packbeast_main_winding_way_exception_keeps_other_colors_scoped():
@@ -211,55 +127,3 @@ def test_packbeast_devotee_drum_package_supports_normal_black_red_only():
         reduced = main | {name: 1}
         assert deck_colors(reduced, {"Duress": 1, "Fling": 1}, profile=profile).colors == {"white"}
     assert deck_colors(main | {"Forest": 1}, {"Nature's Claim": 1}, profile=profile).colors == {"white", "green"}
-
-
-def test_approved_mardu_source_keeps_identity_without_named_payoff_or_encampment():
-    import json
-    from pathlib import Path
-    from mtgmeta.classifier import classify_counts, classify_deck
-    from mtgmeta.config import load_rule_set
-    from mtgmeta.deck import deck_to_counts
-
-    root = Path(__file__).resolve().parents[1]
-    cases = json.loads((root / "tests/fixtures/classifier_round1_other_formats.json").read_text())["cases"]
-    case = next(c for c in cases if c["record_id"] == "mtgo:pauper:12843381:30")
-    rules = load_rule_set(root / "my_archetypes/pauper.yaml")
-    result = classify_deck(rules, case)
-    assert (result.archetype_id, result.subtype_id) == ("packbeast-swarm", "mardu")
-    main, side = deck_to_counts(case)
-    main["Plains"] += main.pop("Survivors' Encampment")
-    del main["Refurbished Familiar"]
-    assert classify_counts(rules, main, side).subtype_id == "mardu"
-    del main["Salt Road Packbeast"]
-    assert not any(m.archetype_id == "packbeast-swarm" for m in classify_counts(rules, main, side).matched_rules)
-
-
-def test_retained_source_decks_follow_reviewed_support_not_old_labels():
-    import json
-    from pathlib import Path
-    from mtgmeta.classifier import classify_counts, classify_deck
-    from mtgmeta.config import load_rule_set
-    from mtgmeta.deck import deck_to_counts
-
-    root = Path(__file__).resolve().parents[1]
-    cases = json.loads((root / "tests/fixtures/classifier_round1_rainbow_support.json").read_text())["cases"]
-    rules = {fmt: load_rule_set(root / "my_archetypes" / f"{fmt}.yaml") for fmt in ("modern", "pioneer", "pauper")}
-    for case in cases:
-        result = classify_deck(rules[case["format"]], case)
-        assert (result.status, result.archetype_id, result.subtype_id) == tuple(case["expected"]), case["record_id"]
-        colors = dict(result.color_diagnostics)[case["color_parent"]]
-        assert colors.colors == set(case["expected_colors"]), case["record_id"]
-        assert not colors.missing
-        if case["format"] == "pauper":
-            main, side = deck_to_counts(case)
-            if case["record_id"] == "mtgo:pauper:12843392:18":
-                assert result.selected_rule_id == "boros-learn-packbeast-swarm"
-                without_pain = {k: v for k, v in side.items() if k != "Flaring Pain"}
-                pure = classify_counts(rules["pauper"], main, without_pain)
-                assert (pure.archetype_id, pure.subtype_id) == ("packbeast-swarm", "mono-white-learn")
-                family = next(a for a in rules["pauper"].archetypes if a.id == "packbeast-swarm")
-                routes = {r.id: r for r in family.rules}
-                assert routes["mono-white-learn-packbeast-swarm"].conditions == routes["boros-learn-packbeast-swarm"].conditions
-            del main["Salt Road Packbeast"]
-            without_core = classify_counts(rules["pauper"], main, side)
-            assert not any(m.archetype_id == "packbeast-swarm" for m in without_core.matched_rules)

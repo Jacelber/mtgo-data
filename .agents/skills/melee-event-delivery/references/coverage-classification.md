@@ -10,12 +10,12 @@ python tools/melee_event_delivery.py audit --root ISOLATED_ROOT --format FORMAT 
 
 面向用户区分已提交且可用、未分类、冲突／无效和来源无牌表；Unknown 提供名次、选手、原链接及完整主备牌入口。非阻断 Unknown 是否暂时接受属于用户决定。审阅保留不等于已形成可发布产品。
 
-用户给出分类意见后，先检查现有完整牌表规则，落实必要条件、父／子类及中英名称／颜色，避免选手或赛事 ID 特判。规则内容变化且缺少有效既有证明时，对同一保留输入进行一次 accepted 到最终 candidate 比较；纯名称／颜色修改只核对名称、颜色及受影响消费者：
+用户给出分类意见后，先检查现有完整牌表规则，落实必要条件、父／子类及中英名称／颜色，避免选手或赛事 ID 特判。规则内容变化且缺少有效既有证明时，固定本批开始时已正式确认的 accepted，对同赛制完整保留的 MTGO 和 Melee 牌表进行 accepted 到最终 candidate 的累计比较；纯名称／颜色修改只核对名称、颜色及受影响消费者：
 
 ```powershell
 python tools/compare_classifier_impact.py --repository-root ISOLATED_ROOT --format FORMAT --accepted-rules ACCEPTED_RULES --candidate-rules CANDIDATE_RULES --expected-changes EXPECTED_JSON --output NEW_IMPACT_JSON
 ```
 
-expected 来自用户决定与独立输入，没有预期变化清单时省略该参数。分别解释身份迁移、仅命中记录／优先级变化、Unknown 和冲突；有效既有证明直接复用。accepted 规则放在加载器支持的规则路径，保持其配套依赖可解析。
+expected 来自用户决定与独立输入，没有预期变化清单时省略该参数。原分类默认正确，核对旧规则遗漏及候选范围过宽两种可能。按[分类修改汇报](../../weekly-maintenance/references/3-rules.md#分类修改汇报)呈现差异，有效既有证明直接复用。历史牌表固定分类预期不得用于比较、判断、审阅、汇报或阻塞发布。accepted 规则放在加载器支持的规则路径，保持其配套依赖可解析。
 
 先明确派生范围：无共享规则变化只生成本场确缺步骤；共享规则改变同步同赛制当前 Melee 消费者与受影响 MTGO。来源事实、公开范围、周报编辑内容及完成记录分别保留。当前赛事成员由实际目录决定，不冻结事故中的赛事数量。完成后进入完整候选。

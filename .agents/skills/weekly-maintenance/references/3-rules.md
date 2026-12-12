@@ -1,7 +1,17 @@
 # 3 分类意见
 
-输入：固定材料、用户业务决定、本批原accepted分类器。先查现有分支，调整必要条件；确实不能表达才加分支。门槛须有业务理由，不按样本四张写四张，不合并既有独立分支或加ID特判。
-顺序：局部诊断→稳定候选→身份／名称／颜色自动补齐→原accepted到最终candidate完整retained MTGO/Melee累计比较→按既有依赖确定产品范围。比较入口 `python tools/compare_classifier_impact.py --repository-root ROOT --format FORMAT --accepted-rules ACCEPTED_RULES --candidate-rules FINAL_RULES --expected-changes EXPECTED_JSON --output NEW_RESULT`。两个规则作用于同一已保留输入，不重新采集。expected只能来自独立用户决定及输入，不能抄diff；无需预期变化表时省略该参数。
+输入：固定材料、用户业务决定、本批维护开始时固定的已正式确认分类器（accepted），分轮修改不移动基准。先查现有分支，调整必要条件；确实不能表达才加分支。门槛须有业务理由，不按样本四张写四张，不合并既有独立分支或加ID特判。
+顺序：局部诊断→稳定候选→身份／名称／颜色自动补齐→原accepted到最终candidate完整retained MTGO/Melee累计比较→按既有依赖确定产品范围。比较入口 `python tools/compare_classifier_impact.py --repository-root ROOT --format FORMAT --accepted-rules ACCEPTED_RULES --candidate-rules FINAL_RULES --expected-changes EXPECTED_JSON --output NEW_RESULT`。双方对同一批完整保留牌表重新计算，不限于前端可见范围、本周或 Unknown，不重新采集。原正式分类默认正确。逐项判断变化源于旧规则遗漏还是候选范围过宽，收窄后再核对最终累计差异。expected只能来自独立用户决定及输入，不能抄diff；无需预期变化表时省略该参数。
 无规则变化且证明有效不造candidate／不跑drift；纯名称只查消费者。已纳入同赛制当前产品的全部赛事（含434455）随最新已确认分类同步，无逐场迁移审批；来源事实、统计方法、公开范围、已确认编辑内容和历史归档分别保护，见docs/DATA_ARCHITECTURE §11.12。
+按 [QUALITY](../../../../docs/QUALITY.md) 区分分类内容与执行机制。普通分类维护禁止新增或运行历史牌表固定分类预期测试，其结果不得进入比较、正确性判断、人工审阅、汇报或发布阻塞。仅在执行机制改变时，用独立构造的输入检查对应机制。
 禁止：重采、每个临时写法完整检查、无关引擎开发、提前生产暴露规则、内容制作。
 输出：按[审阅介质](review-presentation.md)呈现业务足够的表达摘要、变化与其他差异解释、完整确认覆盖、产品同步范围和发布阻塞。新边界仅问差异，旧决定复用；全批齐备直接4。
+
+## 分类修改汇报
+
+周维护和独立实体赛事共用以下口径，按赛制汇总，区分本周或本场与历史范围。
+
+- 人工意见总数、已落实数，本周或本场 Unknown 修改前后数量和剩余原因。
+- 全量比较分别列出 MTGO、Melee 覆盖牌表数。列明历史父类或子类实际改变的牌表、原分类和新分类，提供赛事及牌表定位。
+- 区分符合已确认意见的其他牌表、需收窄规则或进一步判断的非预期变化。列明新增 Unknown、冲突和分类丢失。
+- 仅将确需用户决定的业务边界列为待确认事项。仅命中规则编号、优先级或证据变化时由 Codex 自查，确认无业务影响后无需逐项汇报。

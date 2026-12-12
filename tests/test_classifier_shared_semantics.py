@@ -1,6 +1,8 @@
-"""Owner-confirmed boundaries; expected identities do not come from replay output."""
+"""Shared rule, card identity and color mechanics."""
 
 from dataclasses import replace
+
+import pytest
 
 from mtgmeta.classifier import classify_counts, classifier_digest
 from mtgmeta.classifier_cards import card_facts, classifier_card_name, deck_colors
@@ -95,23 +97,6 @@ def test_incidental_sources_do_not_establish_a_sideboard_splash():
     for source in ["Springleaf Drum", "Mox Opal", "The Mycosynth Gardens", "Gemstone Caverns", "Cavern of Souls", "Reflecting Pool"]:
         assert deck_colors(main | {source: 1}, {"Wailing Ghoul": 2}).colors == {"green"}
     assert deck_colors(main | {"Overgrown Tomb": 1}, {"Wailing Ghoul": 2}).colors == {"green", "black"}
-
-
-def test_complete_decks_follow_confirmed_incidental_sideboard_policy():
-    import json
-    from pathlib import Path
-    from mtgmeta.classifier import classify_deck
-    from mtgmeta.config import load_rule_set
-
-    root = Path(__file__).resolve().parents[1]
-    rules = load_rule_set(root / "my_archetypes/modern.yaml")
-    cases = json.loads((root / "tests/fixtures/modern/classifier_round1_incidental_sideboard.json").read_text())["cases"]
-    for case in cases:
-        colors = deck_colors(*deck_to_counts(case))
-        assert colors.colors == set(case["expected_colors"]), case["source_locator"]
-        if "expected" in case:
-            result = classify_deck(rules, case)
-            assert (result.archetype_id, result.subtype_id) == tuple(case["expected"])
 
 
 def test_goryos_exception_does_not_delete_other_green_contributions():
@@ -287,55 +272,6 @@ def test_digest_ignores_parent_rule_order_but_includes_semantics():
     )
 
 
-def test_complete_reviewed_decks_survive_confirmed_one_card_variants():
-    import json
-    from pathlib import Path
-    from mtgmeta.config import load_rule_set
-
-    root = Path(__file__).resolve().parents[1]
-    rules = load_rule_set(root / "my_archetypes/modern.yaml")
-    cases = json.loads(
-        (root / "tests/fixtures/modern/classifier_round1_boundaries.json").read_text()
-    )["cases"]
-    for case in cases:
-        main = case["main"]
-        changed = dict(main)
-        removed, added = case["replace"]
-        changed[removed] -= 1
-        changed[added] = changed.get(added, 0) + 1
-        for counts in (main, changed):
-            result = classify_counts(rules, counts, case["side"])
-            assert (result.status, result.archetype_id, result.subtype_id) == (
-                "classified",
-                *case["expected"],
-            ), case["case"]
-
-
-def test_sewer_shared_route_selects_color_without_requiring_rumble():
-    from pathlib import Path
-    from mtgmeta.config import load_rule_set
-
-    rules = load_rule_set(
-        Path(__file__).resolve().parents[1] / "my_archetypes/modern.yaml"
-    )
-    main = {
-        "Mox Opal": 4,
-        "Urza's Saga": 4,
-        "Mishra's Bauble": 4,
-        "Sewer-veillance Cam": 3,
-        "Grinding Station": 3,
-        "Loki, God of Mischief": 4,
-        "Breeding Pool": 1,
-        "Haywire Mite": 1,
-    }
-    for side, expected in [({}, "mono-blue"), ({"Nature's Claim": 1}, "simic")]:
-        result = classify_counts(rules, main, side)
-        assert (result.archetype_id, result.subtype_id) == ("sewer-combo", expected)
-    for core in ["Sewer-veillance Cam", "Grinding Station"]:
-        result = classify_counts(rules, main | {core: 0}, {"Nature's Claim": 1})
-        assert result.archetype_id != "sewer-combo"
-
-
 def test_creativity_domain_convention_is_scoped_and_does_not_change_spell_facts():
     rules = family(
         core=(CardCondition("Indomitable Creativity"),),
@@ -508,26 +444,6 @@ def test_unknown_color_reports_preserve_reason_and_lower_matches_and_validate():
     assert validate_instance(unknown, schemas["classification-report.schema.json"], registry)
 
 
-def test_approved_color_subtypes_on_complete_source_decks():
-    import json
-    from pathlib import Path
-    from mtgmeta.classifier import classify_deck
-    from mtgmeta.config import load_rule_set
-
-    root = Path(__file__).resolve().parents[1]
-    rules = load_rule_set(root / "my_archetypes/modern.yaml")
-    cases = json.loads((root / "tests/fixtures/modern/classifier_round1_color_decisions.json").read_text())["cases"]
-    for case in cases:
-        result = classify_deck(rules, case)
-        assert (result.status, result.archetype_id, result.subtype_id) == (
-            "classified", *case["expected"],
-        ), case["source_locator"]
-        if "expected_normal_colors" in case:
-            # Family naming must not manufacture a black spell contribution.
-            colors = deck_colors(*deck_to_counts(case), profile="modern-creativity")
-            assert colors.colors == set(case["expected_normal_colors"])
-
-
 def test_firespout_counts_supported_effect_color_without_counting_all_hybrid_options():
     main = {"Counterspell": 4, "Lightning Bolt": 4, "Steam Vents": 2}
     assert deck_colors(main, {"Firespout": 1}).colors == {"blue", "red"}
@@ -541,3 +457,34 @@ def test_explicit_reviewed_subtype_name_is_not_duplicated_by_hyphenated_parent()
     assert _display_english("Izzet Steel-Cutter", "Temur Steel Cutter") == "Temur Steel Cutter"
     assert _display_english("Izzet Steel-Cutter", "Jeskai") == "Jeskai Steel-Cutter"
     assert _display_english("Esper Goryo's", "WUBG") == "WUBG Goryo's"
+
+
+@pytest.mark.parametrize("profile, allowed, uses", [
+    ("standard-spider-man", {"standard"}, {}),
+    ("standard-fling", {"standard"}, {}),
+    ("pauper-battle-screech", {"pauper"}, {}),
+    ("pauper-packbeast", {"pauper"}, {}),
+    ("default", {"standard", "pioneer"}, {"Elusive Otter": "fling_secondary"}),
+])
+def test_format_restrictions_on_color_profiles_and_card_uses(profile, allowed, uses):
+    from mtgmeta.rules import validate_rule_data
+
+    data = {
+        "schema_version": "1.2.0",
+        "card_facts_sha256": card_facts().digest,
+        "semantic_features": {"manifest_path": "configs/features.yaml", "manifest_sha256": "b" * 64},
+        "archetypes": [{
+            "id": "example", "name": "Example", "priority": 1,
+            "color_profile": profile,
+            **({"card_uses": uses} if uses else {}),
+            "rules": [{"id": "route", "priority": 1,
+                       "conditions": {"all": [{"card": "Elusive Otter"}]}}],
+        }],
+    }
+    for fmt in ("standard", "modern", "pauper", "pioneer", "legacy"):
+        failures = validate_rule_data(data | {"format": fmt})
+        if fmt in allowed:
+            assert not failures
+        else:
+            reason = "fling_secondary is limited" if uses else "profile is "
+            assert any(f.message.startswith(reason) for f in failures)

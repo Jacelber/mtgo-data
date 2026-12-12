@@ -52,11 +52,11 @@ W48范围仍是40场1,263份；最新大赛是11月28–29日亚洲薪传冠军�
 
 - `capture_full.py --source-root BASELINE --output-dir OUT/baseline --format FORMAT`
 - `capture_full.py --source-root CANDIDATE --output-dir OUT/runtime --format FORMAT`
-- `verify_full.py --source-root CANDIDATE --output-dir OUT`
+- `verify_full.py --output-dir OUT`
 
 这些脚本位于`tools/classifier_color_validation/`，不写赛事或接纳数据。
-验证器核对输入、状态、完整成员与独立历史判断。专项样本在
-`tests/fixtures/classifier_color_s_confirmed.json`；记录编号只绑定测试证据，分类器不读取它们。
+验证器仅比较两次采集的输入、状态、成员和分类变化。原专项历史分类断言已移除。
+日常分类维护按 [QUALITY](../../QUALITY.md#分类内容与执行机制) 执行同输入全量比较。
 
 ## 审阅材料
 

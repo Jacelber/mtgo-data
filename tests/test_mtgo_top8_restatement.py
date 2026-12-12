@@ -2,12 +2,9 @@ from __future__ import annotations
 
 from datetime import date
 import json
-from pathlib import Path
 
 import pytest
 
-from mtgmeta.classifier import classify_counts
-from mtgmeta.config import load_rule_set
 from mtgmeta.mtgo import top8
 from mtgmeta.rules import (
     ArchetypeDefinition,
@@ -18,7 +15,6 @@ from mtgmeta.rules import (
 )
 
 
-ROOT = Path(__file__).resolve().parents[1]
 MONDAY = date(2026, 1, 5)
 SEALED_TODAY = date(2026, 1, 20)
 
@@ -234,20 +230,3 @@ def test_subtype_parent_rejects_a_rule_without_a_selected_subtype():
             "must select a subtype when the parent defines subtypes",
         )
     ]
-
-
-def test_unsupported_eldrazi_ramp_shell_is_unknown():
-    rules = load_rule_set(ROOT / "my_archetypes" / "modern.yaml")
-
-    result = classify_counts(
-        rules,
-        {
-            "Sowing Mycospawn": 3,
-            "Ugin's Labyrinth": 3,
-            "Eldrazi Temple": 3,
-        },
-        {},
-    )
-
-    assert result.status == "unknown"
-    assert result.matched_rules == ()
