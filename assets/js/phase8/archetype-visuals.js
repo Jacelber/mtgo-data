@@ -979,7 +979,7 @@ const manaIdentities = Object.freeze({
     "five-color-legends": Object.freeze(["w", "u", "b", "r", "g"]),
     "five-color-ramp": Object.freeze(["w", "u", "b", "r", "g"]),
     "four-color-demons": Object.freeze(["w", "u", "b", "r"]),
-    "four-color-elementals": Object.freeze(["w", "u", "r", "g"]),
+    "four-color-elementals": Object.freeze(["w", "u", "b", "r", "g"]),
     "four-color-legends": Object.freeze(["w", "u", "b", "r"]),
     "four-color-tablet": Object.freeze(["w", "u", "b", "r"]),
     "golgari-company": Object.freeze(["b", "g"]),
