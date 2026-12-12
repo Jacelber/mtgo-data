@@ -6,7 +6,7 @@
   "classifier": {
     "name": "shared-rule-classifier",
     "contract_version": "1.0.0",
-    "digest": "87e45a57052a947ea9fa8b1892408542c7f2776f28df1ab4cdb438891e765f12"
+    "digest": "9363f7dbedab38d5bbee4d2b65ea88fb0415bc64fdeb12fe048a169a69e6722d"
   },
   "input": {
     "event_path": "data/modern/melee/events/405590.json",
@@ -18,11 +18,11 @@
   },
   "taxonomy": {
     "rule_path": "my_archetypes/modern.yaml",
-    "rule_sha256": "26d24695dd3e8fbec393d7fc2c7ad3f0815f513fa268394048df73141eaf96d6",
+    "rule_sha256": "c1d78a6c5e35db72ac0c12d41eadf869faca7f0b26ad676ead38b0d4c2b079ec",
     "rule_schema_version": "1.2.0",
     "archetype_count": 256,
     "rule_count": 462,
-    "subtype_count": 201
+    "subtype_count": 204
   },
   "summary": {
     "total_records": 928,
@@ -30,7 +30,7 @@
     "unknown": 5,
     "conflicts": 0,
     "invalid_decks": 0,
-    "multiple_matches": 228,
+    "multiple_matches": 230,
     "overridden_matches": 228,
     "selected_subtypes": 634,
     "parent_only": 289,
@@ -11636,6 +11636,81 @@
               "exact_count": 0
             }
           ]
+        },
+        {
+          "archetype_id": "tron",
+          "archetype_name": "Tron",
+          "subtype_id": "mono-green",
+          "subtype_name": "Mono-Green Tron",
+          "rule_id": "tron-mono-green-scrying",
+          "priority": 690870,
+          "evidence": [
+            {
+              "card": "Urza's Mine",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 3,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Urza's Power Plant",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 3,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Urza's Tower",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 3,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Expedition Map",
+              "zone": "main",
+              "actual_count": 2,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Sylvan Scrying",
+              "zone": "main",
+              "actual_count": 3,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Karn, the Great Creator",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Eldrazi Temple",
+              "zone": "main",
+              "actual_count": 0,
+              "min_count": null,
+              "max_count": null,
+              "exact_count": 0
+            },
+            {
+              "card": "colors:green",
+              "scope": "color-profile",
+              "zone": "any",
+              "actual_count": 1,
+              "min_count": 1,
+              "max_count": null,
+              "exact_count": null
+            }
+          ]
         }
       ],
       "top_priority_matches": [
@@ -11696,12 +11771,87 @@
               "exact_count": 0
             }
           ]
+        },
+        {
+          "archetype_id": "tron",
+          "archetype_name": "Tron",
+          "subtype_id": "mono-green",
+          "subtype_name": "Mono-Green Tron",
+          "rule_id": "tron-mono-green-scrying",
+          "priority": 690870,
+          "evidence": [
+            {
+              "card": "Urza's Mine",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 3,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Urza's Power Plant",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 3,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Urza's Tower",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 3,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Expedition Map",
+              "zone": "main",
+              "actual_count": 2,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Sylvan Scrying",
+              "zone": "main",
+              "actual_count": 3,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Karn, the Great Creator",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Eldrazi Temple",
+              "zone": "main",
+              "actual_count": 0,
+              "min_count": null,
+              "max_count": null,
+              "exact_count": 0
+            },
+            {
+              "card": "colors:green",
+              "scope": "color-profile",
+              "zone": "any",
+              "actual_count": 1,
+              "min_count": 1,
+              "max_count": null,
+              "exact_count": null
+            }
+          ]
         }
       ],
       "overridden_matches": [],
       "conflict_matches": [],
       "conflict_kind": null,
-      "priority_tie": false,
+      "priority_tie": true,
       "errors": [],
       "unknown_deck": null,
       "identity_review": {
@@ -25381,6 +25531,22 @@
               "exact_count": null
             },
             {
+              "card": "Phelia, Exuberant Shepherd",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Ketramose, the New Dawn",
+              "zone": "main",
+              "actual_count": 1,
+              "min_count": 1,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
               "card": "Wrath of the Skies",
               "zone": "main",
               "actual_count": 0,
@@ -25580,6 +25746,22 @@
               "zone": "main",
               "actual_count": 3,
               "min_count": 3,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Phelia, Exuberant Shepherd",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Ketramose, the New Dawn",
+              "zone": "main",
+              "actual_count": 1,
+              "min_count": 1,
               "max_count": null,
               "exact_count": null
             },
@@ -42578,55 +42760,51 @@
       "classification_status": "classified",
       "selected": {
         "archetype_id": "badgermole-combo",
-        "archetype_name": "Badgermole Combo",
+        "archetype_name": "Landfall",
         "subtype_id": "mono-green",
-        "subtype_name": "Mono-Green Badgermole Combo",
-        "rule_id": "badgermole-combo-mono-green",
-        "priority": 624700
+        "subtype_name": "Mono-Green Landfall",
+        "rule_id": "landfall-nantuko-ashaya",
+        "priority": 624800
       },
       "matched_rules": [
         {
           "archetype_id": "badgermole-combo",
-          "archetype_name": "Badgermole Combo",
+          "archetype_name": "Landfall",
           "subtype_id": "mono-green",
-          "subtype_name": "Mono-Green Badgermole Combo",
-          "rule_id": "badgermole-combo-mono-green",
-          "priority": 624700,
+          "subtype_name": "Mono-Green Landfall",
+          "rule_id": "landfall-nantuko-ashaya",
+          "priority": 624800,
           "evidence": [
             {
               "card": "Badgermole Cub",
+              "scope": "parent",
               "zone": "main",
               "actual_count": 4,
-              "min_count": 3,
+              "min_count": 2,
               "max_count": null,
               "exact_count": null
             },
             {
-              "card": "Leyline of Abundance",
+              "card": "Ashaya, Soul of the Wild",
+              "scope": "parent",
               "zone": "main",
-              "actual_count": 4,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Green Sun's Zenith",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 3,
+              "actual_count": 1,
+              "min_count": 1,
               "max_count": null,
               "exact_count": null
             },
             {
               "card": "Quirion Ranger",
+              "scope": "parent",
               "zone": "main",
               "actual_count": 4,
-              "min_count": 3,
+              "min_count": 1,
               "max_count": null,
               "exact_count": null
             },
             {
               "card": "Vizier of Remedies",
+              "scope": "parent",
               "zone": "main",
               "actual_count": 0,
               "min_count": null,
@@ -42634,28 +42812,39 @@
               "exact_count": 0
             },
             {
-              "card": "__classifier-semantic-main-blue-source__",
+              "card": "Springheart Nantuko",
+              "scope": "parent",
               "zone": "main",
-              "actual_count": 0,
-              "min_count": null,
+              "actual_count": 4,
+              "min_count": 2,
               "max_count": null,
-              "exact_count": 0
+              "exact_count": null
             },
             {
-              "card": "__classifier-semantic-main-red-source__",
+              "card": "Springheart Nantuko",
+              "scope": "parent",
               "zone": "main",
-              "actual_count": 0,
-              "min_count": null,
+              "actual_count": 4,
+              "min_count": 1,
               "max_count": null,
-              "exact_count": 0
+              "exact_count": null
             },
             {
-              "card": "__classifier-semantic-main-black-source__",
+              "card": "Green Sun's Zenith",
+              "scope": "parent",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Shape Anew",
               "zone": "main",
               "actual_count": 0,
               "min_count": null,
-              "max_count": null,
-              "exact_count": 0
+              "max_count": 2,
+              "exact_count": null
             },
             {
               "card": "colors:green",
@@ -42672,46 +42861,42 @@
       "top_priority_matches": [
         {
           "archetype_id": "badgermole-combo",
-          "archetype_name": "Badgermole Combo",
+          "archetype_name": "Landfall",
           "subtype_id": "mono-green",
-          "subtype_name": "Mono-Green Badgermole Combo",
-          "rule_id": "badgermole-combo-mono-green",
-          "priority": 624700,
+          "subtype_name": "Mono-Green Landfall",
+          "rule_id": "landfall-nantuko-ashaya",
+          "priority": 624800,
           "evidence": [
             {
               "card": "Badgermole Cub",
+              "scope": "parent",
               "zone": "main",
               "actual_count": 4,
-              "min_count": 3,
+              "min_count": 2,
               "max_count": null,
               "exact_count": null
             },
             {
-              "card": "Leyline of Abundance",
+              "card": "Ashaya, Soul of the Wild",
+              "scope": "parent",
               "zone": "main",
-              "actual_count": 4,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Green Sun's Zenith",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 3,
+              "actual_count": 1,
+              "min_count": 1,
               "max_count": null,
               "exact_count": null
             },
             {
               "card": "Quirion Ranger",
+              "scope": "parent",
               "zone": "main",
               "actual_count": 4,
-              "min_count": 3,
+              "min_count": 1,
               "max_count": null,
               "exact_count": null
             },
             {
               "card": "Vizier of Remedies",
+              "scope": "parent",
               "zone": "main",
               "actual_count": 0,
               "min_count": null,
@@ -42719,28 +42904,39 @@
               "exact_count": 0
             },
             {
-              "card": "__classifier-semantic-main-blue-source__",
+              "card": "Springheart Nantuko",
+              "scope": "parent",
               "zone": "main",
-              "actual_count": 0,
-              "min_count": null,
+              "actual_count": 4,
+              "min_count": 2,
               "max_count": null,
-              "exact_count": 0
+              "exact_count": null
             },
             {
-              "card": "__classifier-semantic-main-red-source__",
+              "card": "Springheart Nantuko",
+              "scope": "parent",
               "zone": "main",
-              "actual_count": 0,
-              "min_count": null,
+              "actual_count": 4,
+              "min_count": 1,
               "max_count": null,
-              "exact_count": 0
+              "exact_count": null
             },
             {
-              "card": "__classifier-semantic-main-black-source__",
+              "card": "Green Sun's Zenith",
+              "scope": "parent",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Shape Anew",
               "zone": "main",
               "actual_count": 0,
               "min_count": null,
-              "max_count": null,
-              "exact_count": 0
+              "max_count": 2,
+              "exact_count": null
             },
             {
               "card": "colors:green",
@@ -71035,6 +71231,22 @@
               "exact_count": null
             },
             {
+              "card": "Phelia, Exuberant Shepherd",
+              "zone": "main",
+              "actual_count": 3,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Ketramose, the New Dawn",
+              "zone": "main",
+              "actual_count": 3,
+              "min_count": 1,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
               "card": "Wrath of the Skies",
               "zone": "main",
               "actual_count": 0,
@@ -71250,6 +71462,22 @@
               "zone": "main",
               "actual_count": 4,
               "min_count": 3,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Phelia, Exuberant Shepherd",
+              "zone": "main",
+              "actual_count": 3,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Ketramose, the New Dawn",
+              "zone": "main",
+              "actual_count": 3,
+              "min_count": 1,
               "max_count": null,
               "exact_count": null
             },
@@ -73511,55 +73739,51 @@
       "classification_status": "classified",
       "selected": {
         "archetype_id": "badgermole-combo",
-        "archetype_name": "Badgermole Combo",
+        "archetype_name": "Landfall",
         "subtype_id": "mono-green",
-        "subtype_name": "Mono-Green Badgermole Combo",
-        "rule_id": "badgermole-combo-mono-green",
-        "priority": 624700
+        "subtype_name": "Mono-Green Landfall",
+        "rule_id": "landfall-nantuko-ashaya",
+        "priority": 624800
       },
       "matched_rules": [
         {
           "archetype_id": "badgermole-combo",
-          "archetype_name": "Badgermole Combo",
+          "archetype_name": "Landfall",
           "subtype_id": "mono-green",
-          "subtype_name": "Mono-Green Badgermole Combo",
-          "rule_id": "badgermole-combo-mono-green",
-          "priority": 624700,
+          "subtype_name": "Mono-Green Landfall",
+          "rule_id": "landfall-nantuko-ashaya",
+          "priority": 624800,
           "evidence": [
             {
               "card": "Badgermole Cub",
+              "scope": "parent",
               "zone": "main",
               "actual_count": 4,
-              "min_count": 3,
+              "min_count": 2,
               "max_count": null,
               "exact_count": null
             },
             {
-              "card": "Leyline of Abundance",
+              "card": "Ashaya, Soul of the Wild",
+              "scope": "parent",
               "zone": "main",
-              "actual_count": 4,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Green Sun's Zenith",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 3,
+              "actual_count": 1,
+              "min_count": 1,
               "max_count": null,
               "exact_count": null
             },
             {
               "card": "Quirion Ranger",
+              "scope": "parent",
               "zone": "main",
               "actual_count": 4,
-              "min_count": 3,
+              "min_count": 1,
               "max_count": null,
               "exact_count": null
             },
             {
               "card": "Vizier of Remedies",
+              "scope": "parent",
               "zone": "main",
               "actual_count": 0,
               "min_count": null,
@@ -73567,28 +73791,39 @@
               "exact_count": 0
             },
             {
-              "card": "__classifier-semantic-main-blue-source__",
+              "card": "Springheart Nantuko",
+              "scope": "parent",
               "zone": "main",
-              "actual_count": 0,
-              "min_count": null,
+              "actual_count": 4,
+              "min_count": 2,
               "max_count": null,
-              "exact_count": 0
+              "exact_count": null
             },
             {
-              "card": "__classifier-semantic-main-red-source__",
+              "card": "Springheart Nantuko",
+              "scope": "parent",
               "zone": "main",
-              "actual_count": 0,
-              "min_count": null,
+              "actual_count": 4,
+              "min_count": 1,
               "max_count": null,
-              "exact_count": 0
+              "exact_count": null
             },
             {
-              "card": "__classifier-semantic-main-black-source__",
+              "card": "Green Sun's Zenith",
+              "scope": "parent",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Shape Anew",
               "zone": "main",
               "actual_count": 0,
               "min_count": null,
-              "max_count": null,
-              "exact_count": 0
+              "max_count": 2,
+              "exact_count": null
             },
             {
               "card": "colors:green",
@@ -73605,46 +73840,42 @@
       "top_priority_matches": [
         {
           "archetype_id": "badgermole-combo",
-          "archetype_name": "Badgermole Combo",
+          "archetype_name": "Landfall",
           "subtype_id": "mono-green",
-          "subtype_name": "Mono-Green Badgermole Combo",
-          "rule_id": "badgermole-combo-mono-green",
-          "priority": 624700,
+          "subtype_name": "Mono-Green Landfall",
+          "rule_id": "landfall-nantuko-ashaya",
+          "priority": 624800,
           "evidence": [
             {
               "card": "Badgermole Cub",
+              "scope": "parent",
               "zone": "main",
               "actual_count": 4,
-              "min_count": 3,
+              "min_count": 2,
               "max_count": null,
               "exact_count": null
             },
             {
-              "card": "Leyline of Abundance",
+              "card": "Ashaya, Soul of the Wild",
+              "scope": "parent",
               "zone": "main",
-              "actual_count": 4,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Green Sun's Zenith",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 3,
+              "actual_count": 1,
+              "min_count": 1,
               "max_count": null,
               "exact_count": null
             },
             {
               "card": "Quirion Ranger",
+              "scope": "parent",
               "zone": "main",
               "actual_count": 4,
-              "min_count": 3,
+              "min_count": 1,
               "max_count": null,
               "exact_count": null
             },
             {
               "card": "Vizier of Remedies",
+              "scope": "parent",
               "zone": "main",
               "actual_count": 0,
               "min_count": null,
@@ -73652,28 +73883,39 @@
               "exact_count": 0
             },
             {
-              "card": "__classifier-semantic-main-blue-source__",
+              "card": "Springheart Nantuko",
+              "scope": "parent",
               "zone": "main",
-              "actual_count": 0,
-              "min_count": null,
+              "actual_count": 4,
+              "min_count": 2,
               "max_count": null,
-              "exact_count": 0
+              "exact_count": null
             },
             {
-              "card": "__classifier-semantic-main-red-source__",
+              "card": "Springheart Nantuko",
+              "scope": "parent",
               "zone": "main",
-              "actual_count": 0,
-              "min_count": null,
+              "actual_count": 4,
+              "min_count": 1,
               "max_count": null,
-              "exact_count": 0
+              "exact_count": null
             },
             {
-              "card": "__classifier-semantic-main-black-source__",
+              "card": "Green Sun's Zenith",
+              "scope": "parent",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Shape Anew",
               "zone": "main",
               "actual_count": 0,
               "min_count": null,
-              "max_count": null,
-              "exact_count": 0
+              "max_count": 2,
+              "exact_count": null
             },
             {
               "card": "colors:green",
@@ -102436,6 +102678,22 @@
               "exact_count": null
             },
             {
+              "card": "Phelia, Exuberant Shepherd",
+              "zone": "main",
+              "actual_count": 2,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Ketramose, the New Dawn",
+              "zone": "main",
+              "actual_count": 3,
+              "min_count": 1,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
               "card": "Wrath of the Skies",
               "zone": "main",
               "actual_count": 1,
@@ -102651,6 +102909,22 @@
               "zone": "main",
               "actual_count": 4,
               "min_count": 3,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Phelia, Exuberant Shepherd",
+              "zone": "main",
+              "actual_count": 2,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Ketramose, the New Dawn",
+              "zone": "main",
+              "actual_count": 3,
+              "min_count": 1,
               "max_count": null,
               "exact_count": null
             },
@@ -122133,6 +122407,22 @@
               "exact_count": null
             },
             {
+              "card": "Phelia, Exuberant Shepherd",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Ketramose, the New Dawn",
+              "zone": "main",
+              "actual_count": 3,
+              "min_count": 1,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
               "card": "Wrath of the Skies",
               "zone": "main",
               "actual_count": 0,
@@ -122398,6 +122688,22 @@
               "zone": "main",
               "actual_count": 4,
               "min_count": 3,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Phelia, Exuberant Shepherd",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Ketramose, the New Dawn",
+              "zone": "main",
+              "actual_count": 3,
+              "min_count": 1,
               "max_count": null,
               "exact_count": null
             },
@@ -128447,6 +128753,81 @@
               "exact_count": 0
             }
           ]
+        },
+        {
+          "archetype_id": "tron",
+          "archetype_name": "Tron",
+          "subtype_id": "mono-green",
+          "subtype_name": "Mono-Green Tron",
+          "rule_id": "tron-mono-green-scrying",
+          "priority": 690870,
+          "evidence": [
+            {
+              "card": "Urza's Mine",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 3,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Urza's Power Plant",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 3,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Urza's Tower",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 3,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Expedition Map",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Sylvan Scrying",
+              "zone": "main",
+              "actual_count": 3,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Karn, the Great Creator",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Eldrazi Temple",
+              "zone": "main",
+              "actual_count": 0,
+              "min_count": null,
+              "max_count": null,
+              "exact_count": 0
+            },
+            {
+              "card": "colors:green",
+              "scope": "color-profile",
+              "zone": "any",
+              "actual_count": 1,
+              "min_count": 1,
+              "max_count": null,
+              "exact_count": null
+            }
+          ]
         }
       ],
       "top_priority_matches": [
@@ -128507,12 +128888,87 @@
               "exact_count": 0
             }
           ]
+        },
+        {
+          "archetype_id": "tron",
+          "archetype_name": "Tron",
+          "subtype_id": "mono-green",
+          "subtype_name": "Mono-Green Tron",
+          "rule_id": "tron-mono-green-scrying",
+          "priority": 690870,
+          "evidence": [
+            {
+              "card": "Urza's Mine",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 3,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Urza's Power Plant",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 3,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Urza's Tower",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 3,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Expedition Map",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Sylvan Scrying",
+              "zone": "main",
+              "actual_count": 3,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Karn, the Great Creator",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Eldrazi Temple",
+              "zone": "main",
+              "actual_count": 0,
+              "min_count": null,
+              "max_count": null,
+              "exact_count": 0
+            },
+            {
+              "card": "colors:green",
+              "scope": "color-profile",
+              "zone": "any",
+              "actual_count": 1,
+              "min_count": 1,
+              "max_count": null,
+              "exact_count": null
+            }
+          ]
         }
       ],
       "overridden_matches": [],
       "conflict_matches": [],
       "conflict_kind": null,
-      "priority_tie": false,
+      "priority_tie": true,
       "errors": [],
       "unknown_deck": null,
       "identity_review": {
@@ -139438,55 +139894,51 @@
       "classification_status": "classified",
       "selected": {
         "archetype_id": "badgermole-combo",
-        "archetype_name": "Badgermole Combo",
+        "archetype_name": "Landfall",
         "subtype_id": "mono-green",
-        "subtype_name": "Mono-Green Badgermole Combo",
-        "rule_id": "badgermole-combo-mono-green",
-        "priority": 624700
+        "subtype_name": "Mono-Green Landfall",
+        "rule_id": "landfall-nantuko-ashaya",
+        "priority": 624800
       },
       "matched_rules": [
         {
           "archetype_id": "badgermole-combo",
-          "archetype_name": "Badgermole Combo",
+          "archetype_name": "Landfall",
           "subtype_id": "mono-green",
-          "subtype_name": "Mono-Green Badgermole Combo",
-          "rule_id": "badgermole-combo-mono-green",
-          "priority": 624700,
+          "subtype_name": "Mono-Green Landfall",
+          "rule_id": "landfall-nantuko-ashaya",
+          "priority": 624800,
           "evidence": [
             {
               "card": "Badgermole Cub",
+              "scope": "parent",
               "zone": "main",
               "actual_count": 4,
-              "min_count": 3,
+              "min_count": 2,
               "max_count": null,
               "exact_count": null
             },
             {
-              "card": "Leyline of Abundance",
+              "card": "Ashaya, Soul of the Wild",
+              "scope": "parent",
               "zone": "main",
-              "actual_count": 4,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Green Sun's Zenith",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 3,
+              "actual_count": 1,
+              "min_count": 1,
               "max_count": null,
               "exact_count": null
             },
             {
               "card": "Quirion Ranger",
+              "scope": "parent",
               "zone": "main",
               "actual_count": 4,
-              "min_count": 3,
+              "min_count": 1,
               "max_count": null,
               "exact_count": null
             },
             {
               "card": "Vizier of Remedies",
+              "scope": "parent",
               "zone": "main",
               "actual_count": 0,
               "min_count": null,
@@ -139494,28 +139946,39 @@
               "exact_count": 0
             },
             {
-              "card": "__classifier-semantic-main-blue-source__",
+              "card": "Springheart Nantuko",
+              "scope": "parent",
               "zone": "main",
-              "actual_count": 0,
-              "min_count": null,
+              "actual_count": 4,
+              "min_count": 2,
               "max_count": null,
-              "exact_count": 0
+              "exact_count": null
             },
             {
-              "card": "__classifier-semantic-main-red-source__",
+              "card": "Springheart Nantuko",
+              "scope": "parent",
               "zone": "main",
-              "actual_count": 0,
-              "min_count": null,
+              "actual_count": 4,
+              "min_count": 1,
               "max_count": null,
-              "exact_count": 0
+              "exact_count": null
             },
             {
-              "card": "__classifier-semantic-main-black-source__",
+              "card": "Green Sun's Zenith",
+              "scope": "parent",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Shape Anew",
               "zone": "main",
               "actual_count": 0,
               "min_count": null,
-              "max_count": null,
-              "exact_count": 0
+              "max_count": 2,
+              "exact_count": null
             },
             {
               "card": "colors:green",
@@ -139532,46 +139995,42 @@
       "top_priority_matches": [
         {
           "archetype_id": "badgermole-combo",
-          "archetype_name": "Badgermole Combo",
+          "archetype_name": "Landfall",
           "subtype_id": "mono-green",
-          "subtype_name": "Mono-Green Badgermole Combo",
-          "rule_id": "badgermole-combo-mono-green",
-          "priority": 624700,
+          "subtype_name": "Mono-Green Landfall",
+          "rule_id": "landfall-nantuko-ashaya",
+          "priority": 624800,
           "evidence": [
             {
               "card": "Badgermole Cub",
+              "scope": "parent",
               "zone": "main",
               "actual_count": 4,
-              "min_count": 3,
+              "min_count": 2,
               "max_count": null,
               "exact_count": null
             },
             {
-              "card": "Leyline of Abundance",
+              "card": "Ashaya, Soul of the Wild",
+              "scope": "parent",
               "zone": "main",
-              "actual_count": 4,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Green Sun's Zenith",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 3,
+              "actual_count": 1,
+              "min_count": 1,
               "max_count": null,
               "exact_count": null
             },
             {
               "card": "Quirion Ranger",
+              "scope": "parent",
               "zone": "main",
               "actual_count": 4,
-              "min_count": 3,
+              "min_count": 1,
               "max_count": null,
               "exact_count": null
             },
             {
               "card": "Vizier of Remedies",
+              "scope": "parent",
               "zone": "main",
               "actual_count": 0,
               "min_count": null,
@@ -139579,28 +140038,39 @@
               "exact_count": 0
             },
             {
-              "card": "__classifier-semantic-main-blue-source__",
+              "card": "Springheart Nantuko",
+              "scope": "parent",
               "zone": "main",
-              "actual_count": 0,
-              "min_count": null,
+              "actual_count": 4,
+              "min_count": 2,
               "max_count": null,
-              "exact_count": 0
+              "exact_count": null
             },
             {
-              "card": "__classifier-semantic-main-red-source__",
+              "card": "Springheart Nantuko",
+              "scope": "parent",
               "zone": "main",
-              "actual_count": 0,
-              "min_count": null,
+              "actual_count": 4,
+              "min_count": 1,
               "max_count": null,
-              "exact_count": 0
+              "exact_count": null
             },
             {
-              "card": "__classifier-semantic-main-black-source__",
+              "card": "Green Sun's Zenith",
+              "scope": "parent",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Shape Anew",
               "zone": "main",
               "actual_count": 0,
               "min_count": null,
-              "max_count": null,
-              "exact_count": 0
+              "max_count": 2,
+              "exact_count": null
             },
             {
               "card": "colors:green",
@@ -143183,7 +143653,7 @@
       "classification_status": "classified",
       "selected": {
         "archetype_id": "eight-rack",
-        "archetype_name": "8-Rack",
+        "archetype_name": "Mono-Black Rack",
         "subtype_id": null,
         "subtype_name": null,
         "rule_id": "eight-rack-primary",
@@ -143192,7 +143662,7 @@
       "matched_rules": [
         {
           "archetype_id": "eight-rack",
-          "archetype_name": "8-Rack",
+          "archetype_name": "Mono-Black Rack",
           "subtype_id": null,
           "subtype_name": null,
           "rule_id": "eight-rack-primary",
@@ -143211,6 +143681,31 @@
               "zone": "main",
               "actual_count": 3,
               "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Bandit's Talent",
+              "zone": "main",
+              "actual_count": 2,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "total_count:Thoughtseize|Inquisition of Kozilek|Blackmail|Wrench Mind",
+              "zone": "main",
+              "actual_count": 9,
+              "min_count": 6,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "colors:black",
+              "scope": "color-profile",
+              "zone": "any",
+              "actual_count": 1,
+              "min_count": 1,
               "max_count": null,
               "exact_count": null
             }
@@ -143220,7 +143715,7 @@
       "top_priority_matches": [
         {
           "archetype_id": "eight-rack",
-          "archetype_name": "8-Rack",
+          "archetype_name": "Mono-Black Rack",
           "subtype_id": null,
           "subtype_name": null,
           "rule_id": "eight-rack-primary",
@@ -143239,6 +143734,31 @@
               "zone": "main",
               "actual_count": 3,
               "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Bandit's Talent",
+              "zone": "main",
+              "actual_count": 2,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "total_count:Thoughtseize|Inquisition of Kozilek|Blackmail|Wrench Mind",
+              "zone": "main",
+              "actual_count": 9,
+              "min_count": 6,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "colors:black",
+              "scope": "color-profile",
+              "zone": "any",
+              "actual_count": 1,
+              "min_count": 1,
               "max_count": null,
               "exact_count": null
             }

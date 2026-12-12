@@ -6,7 +6,7 @@
   "classifier": {
     "name": "shared-rule-classifier",
     "contract_version": "1.0.0",
-    "digest": "fbdca65e5b0b994147cce3d4b888e6d96055012d8a45c57be5fad8faa7962dba"
+    "digest": "552d2db6d4a8992b89fb15162669db466ce48a7ac2c51296ee8c5dfe43a2551c"
   },
   "input": {
     "event_path": "data/legacy/melee/events/502629.json",
@@ -18,11 +18,11 @@
   },
   "taxonomy": {
     "rule_path": "my_archetypes/legacy.yaml",
-    "rule_sha256": "b64db7e5c04dbaeec38af4940e9185e6813a9b940a623f26c7ab065c37f8f65b",
+    "rule_sha256": "189b4d90117ec12aa9466e529f816d4c2f8bb522a9fe2ce55e534e6f05417759",
     "rule_schema_version": "1.2.0",
-    "archetype_count": 233,
+    "archetype_count": 234,
     "rule_count": 314,
-    "subtype_count": 71
+    "subtype_count": 70
   },
   "summary": {
     "total_records": 1230,
@@ -32,8 +32,8 @@
     "invalid_decks": 0,
     "multiple_matches": 620,
     "overridden_matches": 404,
-    "selected_subtypes": 529,
-    "parent_only": 700,
+    "selected_subtypes": 511,
+    "parent_only": 718,
     "same_parent_multiple_subtype_matches": 0,
     "residual_subtype_violations": 0,
     "selected_by_parent": {
@@ -114,7 +114,7 @@
       "mono-blue-control": 1,
       "mono-blue-merfolk": 1,
       "mono-blue-mission": 3,
-      "mono-red-prison": 20,
+      "mono-red-prison": 18,
       "mono-white-initiative": 1,
       "monolith-jewel": 1,
       "multicolor-beanstalk-control": 27,
@@ -133,6 +133,7 @@
       "painter-combo": 10,
       "rakdos-aggro": 2,
       "rakdos-reanimator": 1,
+      "rakdos-stompy": 2,
       "rhinos": 1,
       "ruby-storm": 2,
       "saga-storm": 8,
@@ -171,7 +172,6 @@
       "green-post/mono-green": 1,
       "gwx-depths/selesnya": 2,
       "izzet-tempo/izzet": 47,
-      "mono-red-prison/mono-red": 18,
       "multicolor-beanstalk-control/ubg": 1,
       "multicolor-beanstalk-control/wubg": 2,
       "multicolor-beanstalk-control/wubrg": 1,
@@ -4722,9 +4722,7 @@
         "internal_colors": "UBG",
         "source_colors": "UBG",
         "policy": "retain",
-        "review_checks": [
-          "内部用色与登记指示不同：核对家族边界，不据此自动改类"
-        ],
+        "review_checks": [],
         "missing": [],
         "unresolved": []
       }
@@ -5020,7 +5018,9 @@
         "internal_colors": "B",
         "source_colors": "B",
         "policy": "retain",
-        "review_checks": [],
+        "review_checks": [
+          "内部用色与登记指示不同：核对家族边界，不据此自动改类"
+        ],
         "missing": [],
         "unresolved": []
       }
@@ -18382,18 +18382,18 @@
       "classification_status": "classified",
       "selected": {
         "archetype_id": "mono-red-prison",
-        "archetype_name": "Red Prison",
-        "subtype_id": "mono-red",
-        "subtype_name": "Mono-Red Prison",
+        "archetype_name": "Mono-Red Prison",
+        "subtype_id": null,
+        "subtype_name": null,
         "rule_id": "mono-red-prison-builtin",
         "priority": 100
       },
       "matched_rules": [
         {
           "archetype_id": "mono-red-prison",
-          "archetype_name": "Red Prison",
-          "subtype_id": "mono-red",
-          "subtype_name": "Mono-Red Prison",
+          "archetype_name": "Mono-Red Prison",
+          "subtype_id": null,
+          "subtype_name": null,
           "rule_id": "mono-red-prison-builtin",
           "priority": 100,
           "evidence": [
@@ -18427,9 +18427,9 @@
       "top_priority_matches": [
         {
           "archetype_id": "mono-red-prison",
-          "archetype_name": "Red Prison",
-          "subtype_id": "mono-red",
-          "subtype_name": "Mono-Red Prison",
+          "archetype_name": "Mono-Red Prison",
+          "subtype_id": null,
+          "subtype_name": null,
           "rule_id": "mono-red-prison-builtin",
           "priority": 100,
           "evidence": [
@@ -34754,18 +34754,18 @@
       "classification_status": "classified",
       "selected": {
         "archetype_id": "mono-red-prison",
-        "archetype_name": "Red Prison",
-        "subtype_id": "mono-red",
-        "subtype_name": "Mono-Red Prison",
+        "archetype_name": "Mono-Red Prison",
+        "subtype_id": null,
+        "subtype_name": null,
         "rule_id": "mono-red-prison-builtin",
         "priority": 100
       },
       "matched_rules": [
         {
           "archetype_id": "mono-red-prison",
-          "archetype_name": "Red Prison",
-          "subtype_id": "mono-red",
-          "subtype_name": "Mono-Red Prison",
+          "archetype_name": "Mono-Red Prison",
+          "subtype_id": null,
+          "subtype_name": null,
           "rule_id": "mono-red-prison-builtin",
           "priority": 100,
           "evidence": [
@@ -34799,9 +34799,9 @@
       "top_priority_matches": [
         {
           "archetype_id": "mono-red-prison",
-          "archetype_name": "Red Prison",
-          "subtype_id": "mono-red",
-          "subtype_name": "Mono-Red Prison",
+          "archetype_name": "Mono-Red Prison",
+          "subtype_id": null,
+          "subtype_name": null,
           "rule_id": "mono-red-prison-builtin",
           "priority": 100,
           "evidence": [
@@ -52214,9 +52214,7 @@
         "internal_colors": "UBG",
         "source_colors": "UBG",
         "policy": "retain",
-        "review_checks": [
-          "内部用色与登记指示不同：核对家族边界，不据此自动改类"
-        ],
+        "review_checks": [],
         "missing": [],
         "unresolved": []
       }
@@ -78997,8 +78995,8 @@
       "participant_id": "participant-2bd033fc38f37a67909aafbad27baf577588a3373e630afe3acaadaaeb01a70c",
       "classification_status": "classified",
       "selected": {
-        "archetype_id": "mono-red-prison",
-        "archetype_name": "Red Prison",
+        "archetype_id": "rakdos-stompy",
+        "archetype_name": "Rakdos Stompy",
         "subtype_id": null,
         "subtype_name": null,
         "rule_id": "mono-red-prison-builtin",
@@ -79006,8 +79004,8 @@
       },
       "matched_rules": [
         {
-          "archetype_id": "mono-red-prison",
-          "archetype_name": "Red Prison",
+          "archetype_id": "rakdos-stompy",
+          "archetype_name": "Rakdos Stompy",
           "subtype_id": null,
           "subtype_name": null,
           "rule_id": "mono-red-prison-builtin",
@@ -79042,8 +79040,8 @@
       ],
       "top_priority_matches": [
         {
-          "archetype_id": "mono-red-prison",
-          "archetype_name": "Red Prison",
+          "archetype_id": "rakdos-stompy",
+          "archetype_name": "Rakdos Stompy",
           "subtype_id": null,
           "subtype_name": null,
           "rule_id": "mono-red-prison-builtin",
@@ -79087,9 +79085,7 @@
         "internal_colors": "BR",
         "source_colors": "BR",
         "policy": "approved-branches",
-        "review_checks": [
-          "已明确分支的家族出现未覆盖构筑；保持现有作为对照，待审去向，不自动新增颜色子类"
-        ],
+        "review_checks": [],
         "missing": [],
         "unresolved": []
       }
@@ -84049,18 +84045,18 @@
       "classification_status": "classified",
       "selected": {
         "archetype_id": "mono-red-prison",
-        "archetype_name": "Red Prison",
-        "subtype_id": "mono-red",
-        "subtype_name": "Mono-Red Prison",
+        "archetype_name": "Mono-Red Prison",
+        "subtype_id": null,
+        "subtype_name": null,
         "rule_id": "mono-red-prison-builtin",
         "priority": 100
       },
       "matched_rules": [
         {
           "archetype_id": "mono-red-prison",
-          "archetype_name": "Red Prison",
-          "subtype_id": "mono-red",
-          "subtype_name": "Mono-Red Prison",
+          "archetype_name": "Mono-Red Prison",
+          "subtype_id": null,
+          "subtype_name": null,
           "rule_id": "mono-red-prison-builtin",
           "priority": 100,
           "evidence": [
@@ -84094,9 +84090,9 @@
       "top_priority_matches": [
         {
           "archetype_id": "mono-red-prison",
-          "archetype_name": "Red Prison",
-          "subtype_id": "mono-red",
-          "subtype_name": "Mono-Red Prison",
+          "archetype_name": "Mono-Red Prison",
+          "subtype_id": null,
+          "subtype_name": null,
           "rule_id": "mono-red-prison-builtin",
           "priority": 100,
           "evidence": [
@@ -105418,18 +105414,18 @@
       "classification_status": "classified",
       "selected": {
         "archetype_id": "mono-red-prison",
-        "archetype_name": "Red Prison",
-        "subtype_id": "mono-red",
-        "subtype_name": "Mono-Red Prison",
+        "archetype_name": "Mono-Red Prison",
+        "subtype_id": null,
+        "subtype_name": null,
         "rule_id": "mono-red-prison-builtin",
         "priority": 100
       },
       "matched_rules": [
         {
           "archetype_id": "mono-red-prison",
-          "archetype_name": "Red Prison",
-          "subtype_id": "mono-red",
-          "subtype_name": "Mono-Red Prison",
+          "archetype_name": "Mono-Red Prison",
+          "subtype_id": null,
+          "subtype_name": null,
           "rule_id": "mono-red-prison-builtin",
           "priority": 100,
           "evidence": [
@@ -105463,9 +105459,9 @@
       "top_priority_matches": [
         {
           "archetype_id": "mono-red-prison",
-          "archetype_name": "Red Prison",
-          "subtype_id": "mono-red",
-          "subtype_name": "Mono-Red Prison",
+          "archetype_name": "Mono-Red Prison",
+          "subtype_id": null,
+          "subtype_name": null,
           "rule_id": "mono-red-prison-builtin",
           "priority": 100,
           "evidence": [
@@ -107417,18 +107413,18 @@
       "classification_status": "classified",
       "selected": {
         "archetype_id": "mono-red-prison",
-        "archetype_name": "Red Prison",
-        "subtype_id": "mono-red",
-        "subtype_name": "Mono-Red Prison",
+        "archetype_name": "Mono-Red Prison",
+        "subtype_id": null,
+        "subtype_name": null,
         "rule_id": "mono-red-prison-builtin",
         "priority": 100
       },
       "matched_rules": [
         {
           "archetype_id": "mono-red-prison",
-          "archetype_name": "Red Prison",
-          "subtype_id": "mono-red",
-          "subtype_name": "Mono-Red Prison",
+          "archetype_name": "Mono-Red Prison",
+          "subtype_id": null,
+          "subtype_name": null,
           "rule_id": "mono-red-prison-builtin",
           "priority": 100,
           "evidence": [
@@ -107462,9 +107458,9 @@
       "top_priority_matches": [
         {
           "archetype_id": "mono-red-prison",
-          "archetype_name": "Red Prison",
-          "subtype_id": "mono-red",
-          "subtype_name": "Mono-Red Prison",
+          "archetype_name": "Mono-Red Prison",
+          "subtype_id": null,
+          "subtype_name": null,
           "rule_id": "mono-red-prison-builtin",
           "priority": 100,
           "evidence": [
@@ -121515,18 +121511,18 @@
       "classification_status": "classified",
       "selected": {
         "archetype_id": "mono-red-prison",
-        "archetype_name": "Red Prison",
-        "subtype_id": "mono-red",
-        "subtype_name": "Mono-Red Prison",
+        "archetype_name": "Mono-Red Prison",
+        "subtype_id": null,
+        "subtype_name": null,
         "rule_id": "mono-red-prison-builtin",
         "priority": 100
       },
       "matched_rules": [
         {
           "archetype_id": "mono-red-prison",
-          "archetype_name": "Red Prison",
-          "subtype_id": "mono-red",
-          "subtype_name": "Mono-Red Prison",
+          "archetype_name": "Mono-Red Prison",
+          "subtype_id": null,
+          "subtype_name": null,
           "rule_id": "mono-red-prison-builtin",
           "priority": 100,
           "evidence": [
@@ -121560,9 +121556,9 @@
       "top_priority_matches": [
         {
           "archetype_id": "mono-red-prison",
-          "archetype_name": "Red Prison",
-          "subtype_id": "mono-red",
-          "subtype_name": "Mono-Red Prison",
+          "archetype_name": "Mono-Red Prison",
+          "subtype_id": null,
+          "subtype_name": null,
           "rule_id": "mono-red-prison-builtin",
           "priority": 100,
           "evidence": [
@@ -151929,9 +151925,7 @@
         "internal_colors": "UBG",
         "source_colors": "UBG",
         "policy": "retain",
-        "review_checks": [
-          "内部用色与登记指示不同：核对家族边界，不据此自动改类"
-        ],
+        "review_checks": [],
         "missing": [],
         "unresolved": []
       }
@@ -177791,18 +177785,18 @@
       "classification_status": "classified",
       "selected": {
         "archetype_id": "mono-red-prison",
-        "archetype_name": "Red Prison",
-        "subtype_id": "mono-red",
-        "subtype_name": "Mono-Red Prison",
+        "archetype_name": "Mono-Red Prison",
+        "subtype_id": null,
+        "subtype_name": null,
         "rule_id": "mono-red-prison-builtin",
         "priority": 100
       },
       "matched_rules": [
         {
           "archetype_id": "mono-red-prison",
-          "archetype_name": "Red Prison",
-          "subtype_id": "mono-red",
-          "subtype_name": "Mono-Red Prison",
+          "archetype_name": "Mono-Red Prison",
+          "subtype_id": null,
+          "subtype_name": null,
           "rule_id": "mono-red-prison-builtin",
           "priority": 100,
           "evidence": [
@@ -177836,9 +177830,9 @@
       "top_priority_matches": [
         {
           "archetype_id": "mono-red-prison",
-          "archetype_name": "Red Prison",
-          "subtype_id": "mono-red",
-          "subtype_name": "Mono-Red Prison",
+          "archetype_name": "Mono-Red Prison",
+          "subtype_id": null,
+          "subtype_name": null,
           "rule_id": "mono-red-prison-builtin",
           "priority": 100,
           "evidence": [
@@ -202524,18 +202518,18 @@
       "classification_status": "classified",
       "selected": {
         "archetype_id": "mono-red-prison",
-        "archetype_name": "Red Prison",
-        "subtype_id": "mono-red",
-        "subtype_name": "Mono-Red Prison",
+        "archetype_name": "Mono-Red Prison",
+        "subtype_id": null,
+        "subtype_name": null,
         "rule_id": "mono-red-prison-builtin",
         "priority": 100
       },
       "matched_rules": [
         {
           "archetype_id": "mono-red-prison",
-          "archetype_name": "Red Prison",
-          "subtype_id": "mono-red",
-          "subtype_name": "Mono-Red Prison",
+          "archetype_name": "Mono-Red Prison",
+          "subtype_id": null,
+          "subtype_name": null,
           "rule_id": "mono-red-prison-builtin",
           "priority": 100,
           "evidence": [
@@ -202569,9 +202563,9 @@
       "top_priority_matches": [
         {
           "archetype_id": "mono-red-prison",
-          "archetype_name": "Red Prison",
-          "subtype_id": "mono-red",
-          "subtype_name": "Mono-Red Prison",
+          "archetype_name": "Mono-Red Prison",
+          "subtype_id": null,
+          "subtype_name": null,
           "rule_id": "mono-red-prison-builtin",
           "priority": 100,
           "evidence": [
@@ -241791,18 +241785,18 @@
       "classification_status": "classified",
       "selected": {
         "archetype_id": "mono-red-prison",
-        "archetype_name": "Red Prison",
-        "subtype_id": "mono-red",
-        "subtype_name": "Mono-Red Prison",
+        "archetype_name": "Mono-Red Prison",
+        "subtype_id": null,
+        "subtype_name": null,
         "rule_id": "mono-red-prison-builtin",
         "priority": 100
       },
       "matched_rules": [
         {
           "archetype_id": "mono-red-prison",
-          "archetype_name": "Red Prison",
-          "subtype_id": "mono-red",
-          "subtype_name": "Mono-Red Prison",
+          "archetype_name": "Mono-Red Prison",
+          "subtype_id": null,
+          "subtype_name": null,
           "rule_id": "mono-red-prison-builtin",
           "priority": 100,
           "evidence": [
@@ -241836,9 +241830,9 @@
       "top_priority_matches": [
         {
           "archetype_id": "mono-red-prison",
-          "archetype_name": "Red Prison",
-          "subtype_id": "mono-red",
-          "subtype_name": "Mono-Red Prison",
+          "archetype_name": "Mono-Red Prison",
+          "subtype_id": null,
+          "subtype_name": null,
           "rule_id": "mono-red-prison-builtin",
           "priority": 100,
           "evidence": [
@@ -245462,18 +245456,18 @@
       "classification_status": "classified",
       "selected": {
         "archetype_id": "mono-red-prison",
-        "archetype_name": "Red Prison",
-        "subtype_id": "mono-red",
-        "subtype_name": "Mono-Red Prison",
+        "archetype_name": "Mono-Red Prison",
+        "subtype_id": null,
+        "subtype_name": null,
         "rule_id": "mono-red-prison-builtin",
         "priority": 100
       },
       "matched_rules": [
         {
           "archetype_id": "mono-red-prison",
-          "archetype_name": "Red Prison",
-          "subtype_id": "mono-red",
-          "subtype_name": "Mono-Red Prison",
+          "archetype_name": "Mono-Red Prison",
+          "subtype_id": null,
+          "subtype_name": null,
           "rule_id": "mono-red-prison-builtin",
           "priority": 100,
           "evidence": [
@@ -245507,9 +245501,9 @@
       "top_priority_matches": [
         {
           "archetype_id": "mono-red-prison",
-          "archetype_name": "Red Prison",
-          "subtype_id": "mono-red",
-          "subtype_name": "Mono-Red Prison",
+          "archetype_name": "Mono-Red Prison",
+          "subtype_id": null,
+          "subtype_name": null,
           "rule_id": "mono-red-prison-builtin",
           "priority": 100,
           "evidence": [
@@ -289692,18 +289686,18 @@
       "classification_status": "classified",
       "selected": {
         "archetype_id": "mono-red-prison",
-        "archetype_name": "Red Prison",
-        "subtype_id": "mono-red",
-        "subtype_name": "Mono-Red Prison",
+        "archetype_name": "Mono-Red Prison",
+        "subtype_id": null,
+        "subtype_name": null,
         "rule_id": "mono-red-prison-builtin",
         "priority": 100
       },
       "matched_rules": [
         {
           "archetype_id": "mono-red-prison",
-          "archetype_name": "Red Prison",
-          "subtype_id": "mono-red",
-          "subtype_name": "Mono-Red Prison",
+          "archetype_name": "Mono-Red Prison",
+          "subtype_id": null,
+          "subtype_name": null,
           "rule_id": "mono-red-prison-builtin",
           "priority": 100,
           "evidence": [
@@ -289737,9 +289731,9 @@
       "top_priority_matches": [
         {
           "archetype_id": "mono-red-prison",
-          "archetype_name": "Red Prison",
-          "subtype_id": "mono-red",
-          "subtype_name": "Mono-Red Prison",
+          "archetype_name": "Mono-Red Prison",
+          "subtype_id": null,
+          "subtype_name": null,
           "rule_id": "mono-red-prison-builtin",
           "priority": 100,
           "evidence": [
@@ -304892,18 +304886,18 @@
       "classification_status": "classified",
       "selected": {
         "archetype_id": "mono-red-prison",
-        "archetype_name": "Red Prison",
-        "subtype_id": "mono-red",
-        "subtype_name": "Mono-Red Prison",
+        "archetype_name": "Mono-Red Prison",
+        "subtype_id": null,
+        "subtype_name": null,
         "rule_id": "mono-red-prison-builtin",
         "priority": 100
       },
       "matched_rules": [
         {
           "archetype_id": "mono-red-prison",
-          "archetype_name": "Red Prison",
-          "subtype_id": "mono-red",
-          "subtype_name": "Mono-Red Prison",
+          "archetype_name": "Mono-Red Prison",
+          "subtype_id": null,
+          "subtype_name": null,
           "rule_id": "mono-red-prison-builtin",
           "priority": 100,
           "evidence": [
@@ -304937,9 +304931,9 @@
       "top_priority_matches": [
         {
           "archetype_id": "mono-red-prison",
-          "archetype_name": "Red Prison",
-          "subtype_id": "mono-red",
-          "subtype_name": "Mono-Red Prison",
+          "archetype_name": "Mono-Red Prison",
+          "subtype_id": null,
+          "subtype_name": null,
           "rule_id": "mono-red-prison-builtin",
           "priority": 100,
           "evidence": [
@@ -308363,18 +308357,18 @@
       "classification_status": "classified",
       "selected": {
         "archetype_id": "mono-red-prison",
-        "archetype_name": "Red Prison",
-        "subtype_id": "mono-red",
-        "subtype_name": "Mono-Red Prison",
+        "archetype_name": "Mono-Red Prison",
+        "subtype_id": null,
+        "subtype_name": null,
         "rule_id": "mono-red-prison-builtin",
         "priority": 100
       },
       "matched_rules": [
         {
           "archetype_id": "mono-red-prison",
-          "archetype_name": "Red Prison",
-          "subtype_id": "mono-red",
-          "subtype_name": "Mono-Red Prison",
+          "archetype_name": "Mono-Red Prison",
+          "subtype_id": null,
+          "subtype_name": null,
           "rule_id": "mono-red-prison-builtin",
           "priority": 100,
           "evidence": [
@@ -308408,9 +308402,9 @@
       "top_priority_matches": [
         {
           "archetype_id": "mono-red-prison",
-          "archetype_name": "Red Prison",
-          "subtype_id": "mono-red",
-          "subtype_name": "Mono-Red Prison",
+          "archetype_name": "Mono-Red Prison",
+          "subtype_id": null,
+          "subtype_name": null,
           "rule_id": "mono-red-prison-builtin",
           "priority": 100,
           "evidence": [
@@ -341129,18 +341123,18 @@
       "classification_status": "classified",
       "selected": {
         "archetype_id": "mono-red-prison",
-        "archetype_name": "Red Prison",
-        "subtype_id": "mono-red",
-        "subtype_name": "Mono-Red Prison",
+        "archetype_name": "Mono-Red Prison",
+        "subtype_id": null,
+        "subtype_name": null,
         "rule_id": "mono-red-prison-builtin",
         "priority": 100
       },
       "matched_rules": [
         {
           "archetype_id": "mono-red-prison",
-          "archetype_name": "Red Prison",
-          "subtype_id": "mono-red",
-          "subtype_name": "Mono-Red Prison",
+          "archetype_name": "Mono-Red Prison",
+          "subtype_id": null,
+          "subtype_name": null,
           "rule_id": "mono-red-prison-builtin",
           "priority": 100,
           "evidence": [
@@ -341174,9 +341168,9 @@
       "top_priority_matches": [
         {
           "archetype_id": "mono-red-prison",
-          "archetype_name": "Red Prison",
-          "subtype_id": "mono-red",
-          "subtype_name": "Mono-Red Prison",
+          "archetype_name": "Mono-Red Prison",
+          "subtype_id": null,
+          "subtype_name": null,
           "rule_id": "mono-red-prison-builtin",
           "priority": 100,
           "evidence": [
@@ -362102,18 +362096,18 @@
       "classification_status": "classified",
       "selected": {
         "archetype_id": "mono-red-prison",
-        "archetype_name": "Red Prison",
-        "subtype_id": "mono-red",
-        "subtype_name": "Mono-Red Prison",
+        "archetype_name": "Mono-Red Prison",
+        "subtype_id": null,
+        "subtype_name": null,
         "rule_id": "mono-red-prison-builtin",
         "priority": 100
       },
       "matched_rules": [
         {
           "archetype_id": "mono-red-prison",
-          "archetype_name": "Red Prison",
-          "subtype_id": "mono-red",
-          "subtype_name": "Mono-Red Prison",
+          "archetype_name": "Mono-Red Prison",
+          "subtype_id": null,
+          "subtype_name": null,
           "rule_id": "mono-red-prison-builtin",
           "priority": 100,
           "evidence": [
@@ -362147,9 +362141,9 @@
       "top_priority_matches": [
         {
           "archetype_id": "mono-red-prison",
-          "archetype_name": "Red Prison",
-          "subtype_id": "mono-red",
-          "subtype_name": "Mono-Red Prison",
+          "archetype_name": "Mono-Red Prison",
+          "subtype_id": null,
+          "subtype_name": null,
           "rule_id": "mono-red-prison-builtin",
           "priority": 100,
           "evidence": [
@@ -390659,8 +390653,8 @@
       "participant_id": "participant-de30982b31b87ca9d203d80f4a2dd9a4abf56a0a33ebf22e91621a20679381b4",
       "classification_status": "classified",
       "selected": {
-        "archetype_id": "mono-red-prison",
-        "archetype_name": "Red Prison",
+        "archetype_id": "rakdos-stompy",
+        "archetype_name": "Rakdos Stompy",
         "subtype_id": null,
         "subtype_name": null,
         "rule_id": "mono-red-prison-builtin",
@@ -390668,8 +390662,8 @@
       },
       "matched_rules": [
         {
-          "archetype_id": "mono-red-prison",
-          "archetype_name": "Red Prison",
+          "archetype_id": "rakdos-stompy",
+          "archetype_name": "Rakdos Stompy",
           "subtype_id": null,
           "subtype_name": null,
           "rule_id": "mono-red-prison-builtin",
@@ -390704,8 +390698,8 @@
       ],
       "top_priority_matches": [
         {
-          "archetype_id": "mono-red-prison",
-          "archetype_name": "Red Prison",
+          "archetype_id": "rakdos-stompy",
+          "archetype_name": "Rakdos Stompy",
           "subtype_id": null,
           "subtype_name": null,
           "rule_id": "mono-red-prison-builtin",
@@ -390749,9 +390743,7 @@
         "internal_colors": "BR",
         "source_colors": "BR",
         "policy": "approved-branches",
-        "review_checks": [
-          "已明确分支的家族出现未覆盖构筑；保持现有作为对照，待审去向，不自动新增颜色子类"
-        ],
+        "review_checks": [],
         "missing": [],
         "unresolved": []
       }
@@ -413263,18 +413255,18 @@
       "classification_status": "classified",
       "selected": {
         "archetype_id": "mono-red-prison",
-        "archetype_name": "Red Prison",
-        "subtype_id": "mono-red",
-        "subtype_name": "Mono-Red Prison",
+        "archetype_name": "Mono-Red Prison",
+        "subtype_id": null,
+        "subtype_name": null,
         "rule_id": "mono-red-prison-builtin",
         "priority": 100
       },
       "matched_rules": [
         {
           "archetype_id": "mono-red-prison",
-          "archetype_name": "Red Prison",
-          "subtype_id": "mono-red",
-          "subtype_name": "Mono-Red Prison",
+          "archetype_name": "Mono-Red Prison",
+          "subtype_id": null,
+          "subtype_name": null,
           "rule_id": "mono-red-prison-builtin",
           "priority": 100,
           "evidence": [
@@ -413308,9 +413300,9 @@
       "top_priority_matches": [
         {
           "archetype_id": "mono-red-prison",
-          "archetype_name": "Red Prison",
-          "subtype_id": "mono-red",
-          "subtype_name": "Mono-Red Prison",
+          "archetype_name": "Mono-Red Prison",
+          "subtype_id": null,
+          "subtype_name": null,
           "rule_id": "mono-red-prison-builtin",
           "priority": 100,
           "evidence": [
@@ -431337,18 +431329,18 @@
       "classification_status": "classified",
       "selected": {
         "archetype_id": "mono-red-prison",
-        "archetype_name": "Red Prison",
-        "subtype_id": "mono-red",
-        "subtype_name": "Mono-Red Prison",
+        "archetype_name": "Mono-Red Prison",
+        "subtype_id": null,
+        "subtype_name": null,
         "rule_id": "mono-red-prison-builtin",
         "priority": 100
       },
       "matched_rules": [
         {
           "archetype_id": "mono-red-prison",
-          "archetype_name": "Red Prison",
-          "subtype_id": "mono-red",
-          "subtype_name": "Mono-Red Prison",
+          "archetype_name": "Mono-Red Prison",
+          "subtype_id": null,
+          "subtype_name": null,
           "rule_id": "mono-red-prison-builtin",
           "priority": 100,
           "evidence": [
@@ -431382,9 +431374,9 @@
       "top_priority_matches": [
         {
           "archetype_id": "mono-red-prison",
-          "archetype_name": "Red Prison",
-          "subtype_id": "mono-red",
-          "subtype_name": "Mono-Red Prison",
+          "archetype_name": "Mono-Red Prison",
+          "subtype_id": null,
+          "subtype_name": null,
           "rule_id": "mono-red-prison-builtin",
           "priority": 100,
           "evidence": [
@@ -444975,18 +444967,18 @@
       "classification_status": "classified",
       "selected": {
         "archetype_id": "mono-red-prison",
-        "archetype_name": "Red Prison",
-        "subtype_id": "mono-red",
-        "subtype_name": "Mono-Red Prison",
+        "archetype_name": "Mono-Red Prison",
+        "subtype_id": null,
+        "subtype_name": null,
         "rule_id": "mono-red-prison-builtin",
         "priority": 100
       },
       "matched_rules": [
         {
           "archetype_id": "mono-red-prison",
-          "archetype_name": "Red Prison",
-          "subtype_id": "mono-red",
-          "subtype_name": "Mono-Red Prison",
+          "archetype_name": "Mono-Red Prison",
+          "subtype_id": null,
+          "subtype_name": null,
           "rule_id": "mono-red-prison-builtin",
           "priority": 100,
           "evidence": [
@@ -445020,9 +445012,9 @@
       "top_priority_matches": [
         {
           "archetype_id": "mono-red-prison",
-          "archetype_name": "Red Prison",
-          "subtype_id": "mono-red",
-          "subtype_name": "Mono-Red Prison",
+          "archetype_name": "Mono-Red Prison",
+          "subtype_id": null,
+          "subtype_name": null,
           "rule_id": "mono-red-prison-builtin",
           "priority": 100,
           "evidence": [

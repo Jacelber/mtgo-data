@@ -6,7 +6,7 @@
   "classifier": {
     "name": "shared-rule-classifier",
     "contract_version": "1.0.0",
-    "digest": "fbdca65e5b0b994147cce3d4b888e6d96055012d8a45c57be5fad8faa7962dba"
+    "digest": "552d2db6d4a8992b89fb15162669db466ce48a7ac2c51296ee8c5dfe43a2551c"
   },
   "input": {
     "event_path": "data/legacy/melee/events/484136.json",
@@ -18,11 +18,11 @@
   },
   "taxonomy": {
     "rule_path": "my_archetypes/legacy.yaml",
-    "rule_sha256": "b64db7e5c04dbaeec38af4940e9185e6813a9b940a623f26c7ab065c37f8f65b",
+    "rule_sha256": "189b4d90117ec12aa9466e529f816d4c2f8bb522a9fe2ce55e534e6f05417759",
     "rule_schema_version": "1.2.0",
-    "archetype_count": 233,
+    "archetype_count": 234,
     "rule_count": 314,
-    "subtype_count": 71
+    "subtype_count": 70
   },
   "summary": {
     "total_records": 694,
@@ -30,10 +30,10 @@
     "unknown": 1,
     "conflicts": 0,
     "invalid_decks": 0,
-    "multiple_matches": 335,
+    "multiple_matches": 336,
     "overridden_matches": 188,
-    "selected_subtypes": 293,
-    "parent_only": 400,
+    "selected_subtypes": 283,
+    "parent_only": 410,
     "same_parent_multiple_subtype_matches": 0,
     "residual_subtype_violations": 0,
     "selected_by_parent": {
@@ -155,7 +155,6 @@
       "green-post/mono-green": 1,
       "gwx-depths/selesnya": 7,
       "izzet-tempo/izzet": 26,
-      "mono-red-prison/mono-red": 10,
       "multicolor-beanstalk-control/ubg": 1,
       "multicolor-beanstalk-control/wubg": 5,
       "multicolor-beanstalk-control/wubrg": 1,
@@ -1084,7 +1083,9 @@
         "internal_colors": "B",
         "source_colors": "B",
         "policy": "retain",
-        "review_checks": [],
+        "review_checks": [
+          "内部用色与登记指示不同：核对家族边界，不据此自动改类"
+        ],
         "missing": [],
         "unresolved": []
       }
@@ -34960,18 +34961,18 @@
       "classification_status": "classified",
       "selected": {
         "archetype_id": "mono-red-prison",
-        "archetype_name": "Red Prison",
-        "subtype_id": "mono-red",
-        "subtype_name": "Mono-Red Prison",
+        "archetype_name": "Mono-Red Prison",
+        "subtype_id": null,
+        "subtype_name": null,
         "rule_id": "mono-red-prison-builtin",
         "priority": 100
       },
       "matched_rules": [
         {
           "archetype_id": "mono-red-prison",
-          "archetype_name": "Red Prison",
-          "subtype_id": "mono-red",
-          "subtype_name": "Mono-Red Prison",
+          "archetype_name": "Mono-Red Prison",
+          "subtype_id": null,
+          "subtype_name": null,
           "rule_id": "mono-red-prison-builtin",
           "priority": 100,
           "evidence": [
@@ -35005,9 +35006,9 @@
       "top_priority_matches": [
         {
           "archetype_id": "mono-red-prison",
-          "archetype_name": "Red Prison",
-          "subtype_id": "mono-red",
-          "subtype_name": "Mono-Red Prison",
+          "archetype_name": "Mono-Red Prison",
+          "subtype_id": null,
+          "subtype_name": null,
           "rule_id": "mono-red-prison-builtin",
           "priority": 100,
           "evidence": [
@@ -38871,18 +38872,18 @@
       "classification_status": "classified",
       "selected": {
         "archetype_id": "mono-red-prison",
-        "archetype_name": "Red Prison",
-        "subtype_id": "mono-red",
-        "subtype_name": "Mono-Red Prison",
+        "archetype_name": "Mono-Red Prison",
+        "subtype_id": null,
+        "subtype_name": null,
         "rule_id": "mono-red-prison-builtin",
         "priority": 100
       },
       "matched_rules": [
         {
           "archetype_id": "mono-red-prison",
-          "archetype_name": "Red Prison",
-          "subtype_id": "mono-red",
-          "subtype_name": "Mono-Red Prison",
+          "archetype_name": "Mono-Red Prison",
+          "subtype_id": null,
+          "subtype_name": null,
           "rule_id": "mono-red-prison-builtin",
           "priority": 100,
           "evidence": [
@@ -38916,9 +38917,9 @@
       "top_priority_matches": [
         {
           "archetype_id": "mono-red-prison",
-          "archetype_name": "Red Prison",
-          "subtype_id": "mono-red",
-          "subtype_name": "Mono-Red Prison",
+          "archetype_name": "Mono-Red Prison",
+          "subtype_id": null,
+          "subtype_name": null,
           "rule_id": "mono-red-prison-builtin",
           "priority": 100,
           "evidence": [
@@ -56547,18 +56548,18 @@
       "classification_status": "classified",
       "selected": {
         "archetype_id": "mono-red-prison",
-        "archetype_name": "Red Prison",
-        "subtype_id": "mono-red",
-        "subtype_name": "Mono-Red Prison",
+        "archetype_name": "Mono-Red Prison",
+        "subtype_id": null,
+        "subtype_name": null,
         "rule_id": "mono-red-prison-builtin",
         "priority": 100
       },
       "matched_rules": [
         {
           "archetype_id": "mono-red-prison",
-          "archetype_name": "Red Prison",
-          "subtype_id": "mono-red",
-          "subtype_name": "Mono-Red Prison",
+          "archetype_name": "Mono-Red Prison",
+          "subtype_id": null,
+          "subtype_name": null,
           "rule_id": "mono-red-prison-builtin",
           "priority": 100,
           "evidence": [
@@ -56592,9 +56593,9 @@
       "top_priority_matches": [
         {
           "archetype_id": "mono-red-prison",
-          "archetype_name": "Red Prison",
-          "subtype_id": "mono-red",
-          "subtype_name": "Mono-Red Prison",
+          "archetype_name": "Mono-Red Prison",
+          "subtype_id": null,
+          "subtype_name": null,
           "rule_id": "mono-red-prison-builtin",
           "priority": 100,
           "evidence": [
@@ -110674,18 +110675,18 @@
       "classification_status": "classified",
       "selected": {
         "archetype_id": "mono-red-prison",
-        "archetype_name": "Red Prison",
-        "subtype_id": "mono-red",
-        "subtype_name": "Mono-Red Prison",
+        "archetype_name": "Mono-Red Prison",
+        "subtype_id": null,
+        "subtype_name": null,
         "rule_id": "mono-red-prison-builtin",
         "priority": 100
       },
       "matched_rules": [
         {
           "archetype_id": "mono-red-prison",
-          "archetype_name": "Red Prison",
-          "subtype_id": "mono-red",
-          "subtype_name": "Mono-Red Prison",
+          "archetype_name": "Mono-Red Prison",
+          "subtype_id": null,
+          "subtype_name": null,
           "rule_id": "mono-red-prison-builtin",
           "priority": 100,
           "evidence": [
@@ -110719,9 +110720,9 @@
       "top_priority_matches": [
         {
           "archetype_id": "mono-red-prison",
-          "archetype_name": "Red Prison",
-          "subtype_id": "mono-red",
-          "subtype_name": "Mono-Red Prison",
+          "archetype_name": "Mono-Red Prison",
+          "subtype_id": null,
+          "subtype_name": null,
           "rule_id": "mono-red-prison-builtin",
           "priority": 100,
           "evidence": [
@@ -126176,18 +126177,18 @@
       "classification_status": "classified",
       "selected": {
         "archetype_id": "mono-red-prison",
-        "archetype_name": "Red Prison",
-        "subtype_id": "mono-red",
-        "subtype_name": "Mono-Red Prison",
+        "archetype_name": "Mono-Red Prison",
+        "subtype_id": null,
+        "subtype_name": null,
         "rule_id": "ew26-mono-red-prison-moon-saga",
         "priority": 0
       },
       "matched_rules": [
         {
           "archetype_id": "mono-red-prison",
-          "archetype_name": "Red Prison",
-          "subtype_id": "mono-red",
-          "subtype_name": "Mono-Red Prison",
+          "archetype_name": "Mono-Red Prison",
+          "subtype_id": null,
+          "subtype_name": null,
           "rule_id": "ew26-mono-red-prison-moon-saga",
           "priority": 0,
           "evidence": [
@@ -126269,9 +126270,9 @@
       "top_priority_matches": [
         {
           "archetype_id": "mono-red-prison",
-          "archetype_name": "Red Prison",
-          "subtype_id": "mono-red",
-          "subtype_name": "Mono-Red Prison",
+          "archetype_name": "Mono-Red Prison",
+          "subtype_id": null,
+          "subtype_name": null,
           "rule_id": "ew26-mono-red-prison-moon-saga",
           "priority": 0,
           "evidence": [
@@ -141429,9 +141430,7 @@
         "internal_colors": "UBG",
         "source_colors": "UBG",
         "policy": "retain",
-        "review_checks": [
-          "内部用色与登记指示不同：核对家族边界，不据此自动改类"
-        ],
+        "review_checks": [],
         "missing": [],
         "unresolved": []
       }
@@ -166099,18 +166098,18 @@
       "classification_status": "classified",
       "selected": {
         "archetype_id": "mono-red-prison",
-        "archetype_name": "Red Prison",
-        "subtype_id": "mono-red",
-        "subtype_name": "Mono-Red Prison",
+        "archetype_name": "Mono-Red Prison",
+        "subtype_id": null,
+        "subtype_name": null,
         "rule_id": "mono-red-prison-builtin",
         "priority": 100
       },
       "matched_rules": [
         {
           "archetype_id": "mono-red-prison",
-          "archetype_name": "Red Prison",
-          "subtype_id": "mono-red",
-          "subtype_name": "Mono-Red Prison",
+          "archetype_name": "Mono-Red Prison",
+          "subtype_id": null,
+          "subtype_name": null,
           "rule_id": "mono-red-prison-builtin",
           "priority": 100,
           "evidence": [
@@ -166144,9 +166143,9 @@
       "top_priority_matches": [
         {
           "archetype_id": "mono-red-prison",
-          "archetype_name": "Red Prison",
-          "subtype_id": "mono-red",
-          "subtype_name": "Mono-Red Prison",
+          "archetype_name": "Mono-Red Prison",
+          "subtype_id": null,
+          "subtype_name": null,
           "rule_id": "mono-red-prison-builtin",
           "priority": 100,
           "evidence": [
@@ -186227,18 +186226,18 @@
       "classification_status": "classified",
       "selected": {
         "archetype_id": "mono-red-prison",
-        "archetype_name": "Red Prison",
-        "subtype_id": "mono-red",
-        "subtype_name": "Mono-Red Prison",
+        "archetype_name": "Mono-Red Prison",
+        "subtype_id": null,
+        "subtype_name": null,
         "rule_id": "mono-red-prison-builtin",
         "priority": 100
       },
       "matched_rules": [
         {
           "archetype_id": "mono-red-prison",
-          "archetype_name": "Red Prison",
-          "subtype_id": "mono-red",
-          "subtype_name": "Mono-Red Prison",
+          "archetype_name": "Mono-Red Prison",
+          "subtype_id": null,
+          "subtype_name": null,
           "rule_id": "mono-red-prison-builtin",
           "priority": 100,
           "evidence": [
@@ -186272,9 +186271,9 @@
       "top_priority_matches": [
         {
           "archetype_id": "mono-red-prison",
-          "archetype_name": "Red Prison",
-          "subtype_id": "mono-red",
-          "subtype_name": "Mono-Red Prison",
+          "archetype_name": "Mono-Red Prison",
+          "subtype_id": null,
+          "subtype_name": null,
           "rule_id": "mono-red-prison-builtin",
           "priority": 100,
           "evidence": [
@@ -191007,18 +191006,18 @@
       "classification_status": "classified",
       "selected": {
         "archetype_id": "mono-red-prison",
-        "archetype_name": "Red Prison",
-        "subtype_id": "mono-red",
-        "subtype_name": "Mono-Red Prison",
+        "archetype_name": "Mono-Red Prison",
+        "subtype_id": null,
+        "subtype_name": null,
         "rule_id": "mono-red-prison-builtin",
         "priority": 100
       },
       "matched_rules": [
         {
           "archetype_id": "mono-red-prison",
-          "archetype_name": "Red Prison",
-          "subtype_id": "mono-red",
-          "subtype_name": "Mono-Red Prison",
+          "archetype_name": "Mono-Red Prison",
+          "subtype_id": null,
+          "subtype_name": null,
           "rule_id": "mono-red-prison-builtin",
           "priority": 100,
           "evidence": [
@@ -191052,9 +191051,9 @@
       "top_priority_matches": [
         {
           "archetype_id": "mono-red-prison",
-          "archetype_name": "Red Prison",
-          "subtype_id": "mono-red",
-          "subtype_name": "Mono-Red Prison",
+          "archetype_name": "Mono-Red Prison",
+          "subtype_id": null,
+          "subtype_name": null,
           "rule_id": "mono-red-prison-builtin",
           "priority": 100,
           "evidence": [
@@ -200933,18 +200932,18 @@
       "classification_status": "classified",
       "selected": {
         "archetype_id": "mono-red-prison",
-        "archetype_name": "Red Prison",
-        "subtype_id": "mono-red",
-        "subtype_name": "Mono-Red Prison",
+        "archetype_name": "Mono-Red Prison",
+        "subtype_id": null,
+        "subtype_name": null,
         "rule_id": "mono-red-prison-builtin",
         "priority": 100
       },
       "matched_rules": [
         {
           "archetype_id": "mono-red-prison",
-          "archetype_name": "Red Prison",
-          "subtype_id": "mono-red",
-          "subtype_name": "Mono-Red Prison",
+          "archetype_name": "Mono-Red Prison",
+          "subtype_id": null,
+          "subtype_name": null,
           "rule_id": "mono-red-prison-builtin",
           "priority": 100,
           "evidence": [
@@ -200978,9 +200977,9 @@
       "top_priority_matches": [
         {
           "archetype_id": "mono-red-prison",
-          "archetype_name": "Red Prison",
-          "subtype_id": "mono-red",
-          "subtype_name": "Mono-Red Prison",
+          "archetype_name": "Mono-Red Prison",
+          "subtype_id": null,
+          "subtype_name": null,
           "rule_id": "mono-red-prison-builtin",
           "priority": 100,
           "evidence": [
@@ -217700,18 +217699,18 @@
       "classification_status": "classified",
       "selected": {
         "archetype_id": "mono-red-prison",
-        "archetype_name": "Red Prison",
-        "subtype_id": "mono-red",
-        "subtype_name": "Mono-Red Prison",
+        "archetype_name": "Mono-Red Prison",
+        "subtype_id": null,
+        "subtype_name": null,
         "rule_id": "mono-red-prison-builtin",
         "priority": 100
       },
       "matched_rules": [
         {
           "archetype_id": "mono-red-prison",
-          "archetype_name": "Red Prison",
-          "subtype_id": "mono-red",
-          "subtype_name": "Mono-Red Prison",
+          "archetype_name": "Mono-Red Prison",
+          "subtype_id": null,
+          "subtype_name": null,
           "rule_id": "mono-red-prison-builtin",
           "priority": 100,
           "evidence": [
@@ -217745,9 +217744,9 @@
       "top_priority_matches": [
         {
           "archetype_id": "mono-red-prison",
-          "archetype_name": "Red Prison",
-          "subtype_id": "mono-red",
-          "subtype_name": "Mono-Red Prison",
+          "archetype_name": "Mono-Red Prison",
+          "subtype_id": null,
+          "subtype_name": null,
           "rule_id": "mono-red-prison-builtin",
           "priority": 100,
           "evidence": [
@@ -225070,6 +225069,64 @@
               "exact_count": null
             }
           ]
+        },
+        {
+          "archetype_id": "izzet-tempo",
+          "archetype_name": "Izzet Tempo",
+          "subtype_id": "izzet",
+          "subtype_name": "Izzet Tempo",
+          "rule_id": "w49-izzet-tempo-cutter-channeler",
+          "priority": 0,
+          "evidence": [
+            {
+              "card": "Force of Will",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Daze",
+              "zone": "main",
+              "actual_count": 3,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Wasteland",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Cori-Steel Cutter",
+              "zone": "main",
+              "actual_count": 3,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Dragon's Rage Channeler",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Lightning Bolt",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            }
+          ]
         }
       ],
       "top_priority_matches": [
@@ -225150,6 +225207,64 @@
               "zone": "side",
               "actual_count": 3,
               "min_count": 1,
+              "max_count": null,
+              "exact_count": null
+            }
+          ]
+        },
+        {
+          "archetype_id": "izzet-tempo",
+          "archetype_name": "Izzet Tempo",
+          "subtype_id": "izzet",
+          "subtype_name": "Izzet Tempo",
+          "rule_id": "w49-izzet-tempo-cutter-channeler",
+          "priority": 0,
+          "evidence": [
+            {
+              "card": "Force of Will",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Daze",
+              "zone": "main",
+              "actual_count": 3,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Wasteland",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Cori-Steel Cutter",
+              "zone": "main",
+              "actual_count": 3,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Dragon's Rage Channeler",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Lightning Bolt",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
               "max_count": null,
               "exact_count": null
             }

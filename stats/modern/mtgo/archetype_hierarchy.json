@@ -2,12 +2,12 @@
   "schema_version": "1.1.0",
   "format": "modern",
   "source": "mtgo",
-  "classifier_digest": "dc200f3b3cfe9b40f650f88c0ebd44a49f06ca8e8bf8bfeeba9ed7dcdced6d8b",
-  "rules_updated": "2026-12-02T04:57:35Z",
+  "classifier_digest": "9363f7dbedab38d5bbee4d2b65ea88fb0415bc64fdeb12fe048a169a69e6722d",
+  "rules_updated": "2026-12-12T22:48:57+09:00",
   "summary": {
     "parents": 256,
-    "leaves": 408,
-    "expandable_parents": 48
+    "leaves": 411,
+    "expandable_parents": 49
   },
   "parents": [
     {
@@ -146,13 +146,14 @@
     },
     {
       "id": "badgermole-combo",
-      "name": "Badgermole Combo",
+      "name": "Landfall",
       "expandable": true,
       "subtype_ids": [
+        "badgermole-combo/bant",
         "badgermole-combo/golgari",
-        "badgermole-combo/landfall",
         "badgermole-combo/mono-green",
-        "badgermole-combo/selesnya"
+        "badgermole-combo/selesnya",
+        "badgermole-combo/simic"
       ]
     },
     {
@@ -180,14 +181,14 @@
       "subtype_ids": []
     },
     {
-      "id": "bant-landfall",
-      "name": "Bant Landfall",
+      "id": "bant-reclamation",
+      "name": "Bant Reclamation",
       "expandable": false,
       "subtype_ids": []
     },
     {
-      "id": "bant-reclamation",
-      "name": "Bant Reclamation",
+      "id": "bant-reliquary-combo",
+      "name": "Bant Reliquary Combo",
       "expandable": false,
       "subtype_ids": []
     },
@@ -505,7 +506,7 @@
     },
     {
       "id": "eight-rack",
-      "name": "8-Rack",
+      "name": "Mono-Black Rack",
       "expandable": false,
       "subtype_ids": []
     },
@@ -1502,6 +1503,7 @@
       "expandable": true,
       "subtype_ids": [
         "rakdos-delirium/grixis",
+        "rakdos-delirium/jund",
         "rakdos-delirium/mardu",
         "rakdos-delirium/rakdos"
       ]
@@ -1759,9 +1761,10 @@
     {
       "id": "thopter-sword",
       "name": "Thopter Sword",
-      "expandable": false,
+      "expandable": true,
       "subtype_ids": [
-        "thopter-sword/bant"
+        "thopter-sword/bant",
+        "thopter-sword/jeskai"
       ]
     },
     {
@@ -2023,36 +2026,44 @@
       "subtype_id": "four-color-non-black"
     },
     {
+      "id": "badgermole-combo/bant",
+      "kind": "subtype",
+      "name": "Bant Landfall",
+      "display_name": "Bant Landfall",
+      "parent_id": "badgermole-combo",
+      "subtype_id": "bant"
+    },
+    {
       "id": "badgermole-combo/golgari",
       "kind": "subtype",
-      "name": "Golgari Badgermole Combo",
-      "display_name": "Golgari Badgermole Combo",
+      "name": "Golgari Landfall",
+      "display_name": "Golgari Landfall",
       "parent_id": "badgermole-combo",
       "subtype_id": "golgari"
     },
     {
-      "id": "badgermole-combo/landfall",
-      "kind": "subtype",
-      "name": "Landfall Badgermole Combo",
-      "display_name": "Landfall Badgermole Combo",
-      "parent_id": "badgermole-combo",
-      "subtype_id": "landfall"
-    },
-    {
       "id": "badgermole-combo/mono-green",
       "kind": "subtype",
-      "name": "Mono-Green Badgermole Combo",
-      "display_name": "Mono-Green Badgermole Combo",
+      "name": "Mono-Green Landfall",
+      "display_name": "Mono-Green Landfall",
       "parent_id": "badgermole-combo",
       "subtype_id": "mono-green"
     },
     {
       "id": "badgermole-combo/selesnya",
       "kind": "subtype",
-      "name": "Selesnya Badgermole Combo",
-      "display_name": "Selesnya Badgermole Combo",
+      "name": "Selesnya Landfall",
+      "display_name": "Selesnya Landfall",
       "parent_id": "badgermole-combo",
       "subtype_id": "selesnya"
+    },
+    {
+      "id": "badgermole-combo/simic",
+      "kind": "subtype",
+      "name": "Simic Landfall",
+      "display_name": "Simic Landfall",
+      "parent_id": "badgermole-combo",
+      "subtype_id": "simic"
     },
     {
       "id": "bant-aggro",
@@ -2087,19 +2098,19 @@
       "subtype_id": null
     },
     {
-      "id": "bant-landfall",
-      "kind": "archetype",
-      "name": "Bant Landfall",
-      "display_name": "Bant Landfall",
-      "parent_id": "bant-landfall",
-      "subtype_id": null
-    },
-    {
       "id": "bant-reclamation",
       "kind": "archetype",
       "name": "Bant Reclamation",
       "display_name": "Bant Reclamation",
       "parent_id": "bant-reclamation",
+      "subtype_id": null
+    },
+    {
+      "id": "bant-reliquary-combo",
+      "kind": "archetype",
+      "name": "Bant Reliquary Combo",
+      "display_name": "Bant Reliquary Combo",
+      "parent_id": "bant-reliquary-combo",
       "subtype_id": null
     },
     {
@@ -2729,8 +2740,8 @@
     {
       "id": "eight-rack",
       "kind": "archetype",
-      "name": "8-Rack",
-      "display_name": "8-Rack",
+      "name": "Mono-Black Rack",
+      "display_name": "Mono-Black Rack",
       "parent_id": "eight-rack",
       "subtype_id": null
     },
@@ -4503,6 +4514,14 @@
       "subtype_id": "grixis"
     },
     {
+      "id": "rakdos-delirium/jund",
+      "kind": "subtype",
+      "name": "Jund Delirium",
+      "display_name": "Jund Delirium",
+      "parent_id": "rakdos-delirium",
+      "subtype_id": "jund"
+    },
+    {
       "id": "rakdos-delirium/mardu",
       "kind": "subtype",
       "name": "Mardu Delirium",
@@ -4997,6 +5016,14 @@
       "display_name": "Bant Thopter Sword",
       "parent_id": "thopter-sword",
       "subtype_id": "bant"
+    },
+    {
+      "id": "thopter-sword/jeskai",
+      "kind": "subtype",
+      "name": "Jeskai Thopter-Sword",
+      "display_name": "Jeskai Thopter-Sword",
+      "parent_id": "thopter-sword",
+      "subtype_id": "jeskai"
     },
     {
       "id": "titan-breach",

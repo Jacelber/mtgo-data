@@ -2,11 +2,11 @@
   "schema_version": "1.1.0",
   "format": "pioneer",
   "source": "mtgo",
-  "classifier_digest": "1a8e96236b088e09bdd49853f0d16756e264d7b7c7ce82dfa945588805c4579e",
-  "rules_updated": "2026-12-02T04:57:35Z",
+  "classifier_digest": "57b9f2fd49d83f60e74b7bc00b959dc34530df0f3a6c243b883ce48bc0174223",
+  "rules_updated": "2026-12-12T22:48:57+09:00",
   "summary": {
-    "parents": 149,
-    "leaves": 155,
+    "parents": 153,
+    "leaves": 160,
     "expandable_parents": 3
   },
   "parents": [
@@ -321,7 +321,7 @@
     },
     {
       "id": "four-color-elementals",
-      "name": "4-Color Elementals",
+      "name": "Multi-Color Elementals",
       "expandable": false,
       "subtype_ids": []
     },
@@ -494,6 +494,12 @@
       "subtype_ids": []
     },
     {
+      "id": "izzet-self-bounce",
+      "name": "Izzet Self-Bounce",
+      "expandable": false,
+      "subtype_ids": []
+    },
+    {
       "id": "izzet-synthesizer",
       "name": "Izzet Synthesizer",
       "expandable": false,
@@ -579,8 +585,15 @@
         "lotus-scapeshift/bant",
         "lotus-scapeshift/simic",
         "lotus-scapeshift/sultai",
-        "lotus-scapeshift/wubg"
+        "lotus-scapeshift/wubg",
+        "lotus-scapeshift/wurg"
       ]
+    },
+    {
+      "id": "mardu-darklight-phoenix",
+      "name": "Mardu Darklight Phoenix",
+      "expandable": false,
+      "subtype_ids": []
     },
     {
       "id": "mardu-doom",
@@ -709,6 +722,12 @@
     {
       "id": "orzhov-greasefang-monument",
       "name": "Orzhov Greasefang Monument",
+      "expandable": false,
+      "subtype_ids": []
+    },
+    {
+      "id": "orzhov-humans",
+      "name": "Orzhov Humans",
       "expandable": false,
       "subtype_ids": []
     },
@@ -883,6 +902,12 @@
     {
       "id": "sultai-neoform",
       "name": "Sultai Neoform",
+      "expandable": false,
+      "subtype_ids": []
+    },
+    {
+      "id": "sultai-reanimator",
+      "name": "Sultai Reanimator",
       "expandable": false,
       "subtype_ids": []
     },
@@ -1337,8 +1362,8 @@
     {
       "id": "four-color-elementals",
       "kind": "archetype",
-      "name": "4-Color Elementals",
-      "display_name": "4-Color Elementals",
+      "name": "Multi-Color Elementals",
+      "display_name": "Multi-Color Elementals",
       "parent_id": "four-color-elementals",
       "subtype_id": null
     },
@@ -1567,6 +1592,14 @@
       "subtype_id": null
     },
     {
+      "id": "izzet-self-bounce",
+      "kind": "archetype",
+      "name": "Izzet Self-Bounce",
+      "display_name": "Izzet Self-Bounce",
+      "parent_id": "izzet-self-bounce",
+      "subtype_id": null
+    },
+    {
       "id": "izzet-synthesizer",
       "kind": "archetype",
       "name": "Izzet Synthesizer",
@@ -1701,6 +1734,22 @@
       "display_name": "WUBG Scapeshift Lotus Scapeshift",
       "parent_id": "lotus-scapeshift",
       "subtype_id": "wubg"
+    },
+    {
+      "id": "lotus-scapeshift/wurg",
+      "kind": "subtype",
+      "name": "WURG Scapeshift",
+      "display_name": "WURG Scapeshift Lotus Scapeshift",
+      "parent_id": "lotus-scapeshift",
+      "subtype_id": "wurg"
+    },
+    {
+      "id": "mardu-darklight-phoenix",
+      "kind": "archetype",
+      "name": "Mardu Darklight Phoenix",
+      "display_name": "Mardu Darklight Phoenix",
+      "parent_id": "mardu-darklight-phoenix",
+      "subtype_id": null
     },
     {
       "id": "mardu-doom",
@@ -1884,6 +1933,14 @@
       "name": "Orzhov Greasefang Monument",
       "display_name": "Orzhov Greasefang Monument",
       "parent_id": "orzhov-greasefang-monument",
+      "subtype_id": null
+    },
+    {
+      "id": "orzhov-humans",
+      "kind": "archetype",
+      "name": "Orzhov Humans",
+      "display_name": "Orzhov Humans",
+      "parent_id": "orzhov-humans",
       "subtype_id": null
     },
     {
@@ -2116,6 +2173,14 @@
       "name": "Sultai Neoform",
       "display_name": "Sultai Neoform",
       "parent_id": "sultai-neoform",
+      "subtype_id": null
+    },
+    {
+      "id": "sultai-reanimator",
+      "kind": "archetype",
+      "name": "Sultai Reanimator",
+      "display_name": "Sultai Reanimator",
+      "parent_id": "sultai-reanimator",
       "subtype_id": null
     },
     {
