@@ -2484,6 +2484,45 @@ formats:
       - r
     candidates: {}
   pauper:
+    # These six strategies accept all complete observations, including colorless.
+    # Each registered display indicator is already accepted by default.
+    review_alternatives:
+      altar-tron: [
+        [w], [u], [b], [r], [g], [w, u], [w, b], [w, r], [w, g], [u, b], [u, r], [u, g], [b, r],
+        [r, g], [w, u, b], [w, u, r], [w, u, g], [w, b, r], [w, b, g], [w, r, g], [u, b, r],
+        [u, b, g], [u, r, g], [b, r, g], [w, u, b, r], [w, u, b, g], [w, u, r, g], [w, b, r, g],
+        [u, b, r, g], [w, u, b, r, g], [c]
+      ]
+      eggs-tron: [
+        [w], [u], [b], [r], [g], [w, u], [w, b], [w, r], [w, g], [u, b], [u, r], [u, g], [b, r],
+        [b, g], [r, g], [w, u, b], [w, u, r], [w, b, r], [w, b, g], [w, r, g], [u, b, r],
+        [u, b, g], [u, r, g], [b, r, g], [w, u, b, r], [w, u, b, g], [w, u, r, g], [w, b, r, g],
+        [u, b, r, g], [w, u, b, r, g], [c]
+      ]
+      ephemerate-tron: [
+        [w], [u], [b], [r], [g], [w, u], [w, b], [w, r], [w, g], [u, b], [u, r], [u, g], [b, r],
+        [b, g], [r, g], [w, u, b], [w, u, r], [w, u, g], [w, b, r], [w, b, g], [w, r, g],
+        [u, b, r], [u, b, g], [u, r, g], [b, r, g], [w, u, b, r], [w, u, b, g], [w, u, r, g],
+        [w, b, r, g], [u, b, r, g], [c]
+      ]
+      green-tron: [
+        [w], [u], [b], [r], [g], [w, u], [w, b], [w, r], [w, g], [u, b], [u, r], [u, g], [b, r],
+        [b, g], [r, g], [w, u, b], [w, u, r], [w, u, g], [w, b, r], [w, b, g], [w, r, g],
+        [u, b, r], [u, b, g], [b, r, g], [w, u, b, r], [w, u, b, g], [w, u, r, g], [w, b, r, g],
+        [u, b, r, g], [w, u, b, r, g], [c]
+      ]
+      turbo-fog/golgari: [
+        [w], [u], [b], [r], [g], [w, u], [w, b], [w, r], [w, g], [u, b], [u, r], [u, g], [b, r],
+        [r, g], [w, u, b], [w, u, r], [w, u, g], [w, b, r], [w, b, g], [w, r, g], [u, b, r],
+        [u, b, g], [u, r, g], [b, r, g], [w, u, b, r], [w, u, b, g], [w, u, r, g], [w, b, r, g],
+        [u, b, r, g], [w, u, b, r, g], [c]
+      ]
+      turbo-fog/simic: [
+        [w], [u], [b], [r], [g], [w, u], [w, b], [w, r], [w, g], [u, b], [u, r], [b, r], [b, g],
+        [r, g], [w, u, b], [w, u, r], [w, u, g], [w, b, r], [w, b, g], [w, r, g], [u, b, r],
+        [u, b, g], [u, r, g], [b, r, g], [w, u, b, r], [w, u, b, g], [w, u, r, g], [w, b, r, g],
+        [u, b, r, g], [w, u, b, r, g], [c]
+      ]
     approved:
       dimir-self-bounce:
       - u

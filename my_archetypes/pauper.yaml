@@ -2322,9 +2322,13 @@ archetypes:
       - card: "Guttersnipe"
         zone: main
         min_count: 2
-      - card: "Fiery Temper"
-        zone: main
-        min_count: 3
+      - any:
+        - all:
+          - {card: Fiery Temper, zone: main, min_count: 3}
+        - all:
+          - {card: Fiery Temper, zone: main, min_count: 2}
+          - {card: Sneaky Snacker, zone: main, min_count: 2}
+          - {card: Grab the Prize, zone: main, min_count: 2}
       - card: "Lava Dart"
         zone: main
         min_count: 3
