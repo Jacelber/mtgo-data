@@ -15,6 +15,7 @@ from mtgmeta.config import load_rule_set
 from mtgmeta.deck import deck_to_counts
 from mtgmeta.melee.classification import build_classification_overlay
 from mtgmeta.reports import build_classification_reports
+from mtgmeta.rules import ArchetypeDefinition, CardCondition, ClassificationRule, RuleSet
 
 ROOT = Path(__file__).resolve().parents[1]
 VARIANTS = [str, str.lower, str.upper, str.swapcase]
@@ -23,6 +24,11 @@ VARIANTS = [str, str.lower, str.upper, str.swapcase]
 def deck(main, side=()):
     return {'main_deck': [{'name': n, 'qty': q} for n, q in main],
             'sideboard': [{'name': n, 'qty': q} for n, q in side]}
+
+
+def single_rule(fmt, condition):
+    rule = ClassificationRule('threshold', 1, None, (condition,))
+    return RuleSet('1.1.0', fmt, (ArchetypeDefinition('example', 'Example', 1, (), (rule,)),))
 
 
 def source_results(rules, value):
@@ -44,34 +50,34 @@ def source_results(rules, value):
 
 @pytest.mark.parametrize('variant', VARIANTS)
 def test_standard_main_threshold_and_source_entrypoints(variant):
-    rules = load_rule_set(ROOT / 'my_archetypes/standard.yaml')
-    core = [('Unholy Annex // Ritual Chamber', 3), ('Jeskai Revelation', 2), ('Inevitable Defeat', 2)]
+    rules = single_rule('standard', CardCondition('Tablet of Discovery', 'main', min_count=2))
+    core = [('Island', 1)]
     canonical = deck(core + [('Tablet of Discovery', 2)])
     mixed = deck([(variant(n), q) for n, q in core] +
                  [('Tablet of Discovery', 1), (variant('tablet of discovery'), 1)])
     result = classify_deck(rules, mixed)
-    assert result.archetype_id == '4-color-demons'
+    assert result.archetype_id == 'example'
     assert asdict(result) == asdict(classify_deck(rules, canonical))
     assert source_results(rules, mixed) == source_results(rules, canonical)
     assert deck_to_counts(mixed)[0]['Tablet of Discovery'] == 2
     for failed in [deck(core + [(variant('Tablet of Discovery'), 1)]),
                    deck(core + [('Tablet of Discovery', 1)], [(variant('Tablet of Discovery'), 1)]),
                    deck(core + [('Tablet of Discovery', 1), ('Tablet of the Guilds', 1)])]:
-        assert '4-color-demons-primary' not in {m.rule_id for m in classify_deck(rules, failed).matched_rules}
+        assert 'threshold' not in {m.rule_id for m in classify_deck(rules, failed).matched_rules}
 
 
 @pytest.mark.parametrize('variant', VARIANTS)
 def test_legacy_exclusion_keeps_zone_and_other_rules_separate(variant):
-    rules = load_rule_set(ROOT / 'my_archetypes/legacy.yaml')
-    core = [('Broadside Bombardiers', 4), ('Chalice of the Void', 3)]
+    rules = single_rule('legacy', CardCondition('Seasoned Dungeoneer', 'main', min_count=None, exact_count=0))
+    core = [('Island', 1)]
     blocked = deck(core + [(variant('Seasoned Dungeoneer'), 1)])
     canonical = deck(core + [('Seasoned Dungeoneer', 1)])
     result = classify_deck(rules, blocked)
-    assert 'mono-red-prison-builtin' not in {m.rule_id for m in result.matched_rules}
+    assert 'threshold' not in {m.rule_id for m in result.matched_rules}
     assert asdict(result) == asdict(classify_deck(rules, canonical))
     assert source_results(rules, blocked) == source_results(rules, canonical)
     side_only = classify_deck(rules, deck(core, [(variant('Seasoned Dungeoneer'), 1)]))
-    assert 'mono-red-prison-builtin' in {m.rule_id for m in side_only.matched_rules}
+    assert 'threshold' in {m.rule_id for m in side_only.matched_rules}
 
 
 @pytest.mark.parametrize('variant', VARIANTS)
@@ -136,7 +142,6 @@ def test_case_contract_invalidates_classifier_digest(monkeypatch):
 
 def test_rule_spelling_and_combined_conditions_use_same_identity():
     from mtgmeta.classifier import classify_counts
-    from mtgmeta.rules import CardCondition
     from test_classifier_shared_semantics import family
     rules = family(colors=(), core=(CardCondition('TABLET OF DISCOVERY', 'main', min_count=2),))
     assert classify_counts(rules, {'Tablet of Discovery': 1, 'tablet of discovery': 1}, {}).status == 'classified'
