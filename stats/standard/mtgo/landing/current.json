@@ -1,931 +1,57 @@
 {
+  "schema_version": "1.2.0",
+  "product": "mtgo-landing",
+  "format": "standard",
+  "source": "mtgo",
+  "week": {
+    "id": "2026-W49",
+    "start": "2026-11-30",
+    "end": "2026-12-06"
+  },
+  "state": "ready",
+  "source_event_ids": [
+    "12859893",
+    "12860508",
+    "12860510",
+    "12860518",
+    "12860523",
+    "12860538",
+    "12860546"
+  ],
   "classifier": {
-    "digest": "ea66d5399a24ae2785fe5366dd9e52960594836e9144997ebbef6d3f55073025"
+    "digest": "b92b7f93121618dfe340687b683b3ad56d24bc88dd886a7d5b8508bbd931d565"
   },
   "comparison": {
     "available": true,
     "unavailable_reason": null
   },
-  "data_files": {
-    "completeness": "weeks/2026-W48/completeness.json",
-    "environment_decks": "weeks/2026-W48/environment_decks.json",
-    "feature_decks": "weeks/2026-W48/feature_decks.json",
-    "range": "weeks/2026-W48/range.json"
+  "thresholds": {
+    "environment_share": 0.03,
+    "share_move_pp": 5.0,
+    "exit_reference_share": 0.05,
+    "build_shift": 20,
+    "build_reference_minimum": 8
   },
-  "environment": {
-    "other_classified": {
-      "current": {
-        "count": 30,
-        "denominator": 133,
-        "share": 0.2256
-      },
-      "current_top8": {
-        "count": 12,
-        "denominator": 72,
-        "share": 0.1667
-      },
-      "previous_four_weeks": {
-        "count": 214,
-        "denominator": 586,
-        "share": 0.3652
-      },
-      "previous_week": {
-        "count": 33,
-        "denominator": 120,
-        "share": 0.275
-      }
-    },
-    "rows": [
-      {
-        "archetype_id": "azorius-momo",
-        "current": {
-          "count": 18,
-          "denominator": 133,
-          "share": 0.1353
-        },
-        "current_top8": {
-          "count": 11,
-          "denominator": 72,
-          "share": 0.1528
-        },
-        "display_name": "Azorius Momo",
-        "key_cards": [
-          {
-            "name": "Momo, Friendly Flier"
-          },
-          {
-            "name": "Quantum Riddler"
-          }
-        ],
-        "previous_four_weeks": {
-          "count": 37,
-          "denominator": 586,
-          "share": 0.0631
-        },
-        "previous_week": {
-          "count": 10,
-          "denominator": 120,
-          "share": 0.0833
-        }
-      },
-      {
-        "archetype_id": "4-color-tablet",
-        "current": {
-          "count": 15,
-          "denominator": 133,
-          "share": 0.1128
-        },
-        "current_top8": {
-          "count": 12,
-          "denominator": 72,
-          "share": 0.1667
-        },
-        "display_name": "4-Color Tablet",
-        "key_cards": [
-          {
-            "name": "Inevitable Defeat"
-          },
-          {
-            "name": "Tablet of Discovery"
-          }
-        ],
-        "previous_four_weeks": {
-          "count": 19,
-          "denominator": 586,
-          "share": 0.0324
-        },
-        "previous_week": {
-          "count": 10,
-          "denominator": 120,
-          "share": 0.0833
-        }
-      },
-      {
-        "archetype_id": "jund-artifact-sacrifice",
-        "current": {
-          "count": 15,
-          "denominator": 133,
-          "share": 0.1128
-        },
-        "current_top8": {
-          "count": 6,
-          "denominator": 72,
-          "share": 0.0833
-        },
-        "display_name": "Jund Artifact Sacrifice",
-        "key_cards": [
-          {
-            "name": "Biotech Specialist"
-          },
-          {
-            "name": "The Sackville-Bagginses"
-          }
-        ],
-        "previous_four_weeks": {
-          "count": 70,
-          "denominator": 586,
-          "share": 0.1195
-        },
-        "previous_week": {
-          "count": 8,
-          "denominator": 120,
-          "share": 0.0667
-        }
-      },
-      {
-        "archetype_id": "selesnya-offense",
-        "current": {
-          "count": 10,
-          "denominator": 133,
-          "share": 0.0752
-        },
-        "current_top8": {
-          "count": 5,
-          "denominator": 72,
-          "share": 0.0694
-        },
-        "display_name": "Selesnya Offense",
-        "key_cards": [
-          {
-            "name": "Practiced Offense"
-          },
-          {
-            "name": "Leatherhead, Swamp Stalker"
-          }
-        ],
-        "previous_four_weeks": {
-          "count": 27,
-          "denominator": 586,
-          "share": 0.0461
-        },
-        "previous_week": {
-          "count": 11,
-          "denominator": 120,
-          "share": 0.0917
-        }
-      },
-      {
-        "archetype_id": "dimir-spider-man",
-        "current": {
-          "count": 9,
-          "denominator": 133,
-          "share": 0.0677
-        },
-        "current_top8": {
-          "count": 5,
-          "denominator": 72,
-          "share": 0.0694
-        },
-        "display_name": "Dimir Spider-Man",
-        "key_cards": [
-          {
-            "name": "Superior Spider-Man"
-          },
-          {
-            "name": "Deceit"
-          }
-        ],
-        "previous_four_weeks": {
-          "count": 39,
-          "denominator": 586,
-          "share": 0.0666
-        },
-        "previous_week": {
-          "count": 11,
-          "denominator": 120,
-          "share": 0.0917
-        }
-      },
-      {
-        "archetype_id": "mono-green-landfall",
-        "current": {
-          "count": 9,
-          "denominator": 133,
-          "share": 0.0677
-        },
-        "current_top8": {
-          "count": 6,
-          "denominator": 72,
-          "share": 0.0833
-        },
-        "display_name": "Mono-Green Landfall",
-        "key_cards": [
-          {
-            "name": "Earthbender Ascension"
-          },
-          {
-            "name": "Icetill Explorer"
-          }
-        ],
-        "previous_four_weeks": {
-          "count": 43,
-          "denominator": 586,
-          "share": 0.0734
-        },
-        "previous_week": {
-          "count": 3,
-          "denominator": 120,
-          "share": 0.025
-        }
-      },
-      {
-        "archetype_id": "azorius-control",
-        "current": {
-          "count": 6,
-          "denominator": 133,
-          "share": 0.0451
-        },
-        "current_top8": {
-          "count": 1,
-          "denominator": 72,
-          "share": 0.0139
-        },
-        "display_name": "Azorius Control",
-        "key_cards": [
-          {
-            "name": "The Theorist, Jace Beleren"
-          },
-          {
-            "name": "Countersculpt"
-          }
-        ],
-        "previous_four_weeks": {
-          "count": 28,
-          "denominator": 586,
-          "share": 0.0478
-        },
-        "previous_week": {
-          "count": 12,
-          "denominator": 120,
-          "share": 0.1
-        }
-      },
-      {
-        "archetype_id": "lifegain",
-        "current": {
-          "count": 5,
-          "denominator": 133,
-          "share": 0.0376
-        },
-        "current_top8": {
-          "count": 2,
-          "denominator": 72,
-          "share": 0.0278
-        },
-        "display_name": "Lifegain",
-        "key_cards": [
-          {
-            "name": "Liliana the Faultless"
-          },
-          {
-            "name": "Ajani Resolute"
-          }
-        ],
-        "previous_four_weeks": {
-          "count": 43,
-          "denominator": 586,
-          "share": 0.0734
-        },
-        "previous_week": {
-          "count": 4,
-          "denominator": 120,
-          "share": 0.0333
-        }
-      },
-      {
-        "archetype_id": "dimir-midrange",
-        "current": {
-          "count": 4,
-          "denominator": 133,
-          "share": 0.0301
-        },
-        "current_top8": {
-          "count": 3,
-          "denominator": 72,
-          "share": 0.0417
-        },
-        "display_name": "Dimir Midrange",
-        "key_cards": [
-          {
-            "name": "Kaito, Bane of Nightmares"
-          },
-          {
-            "name": "Enduring Curiosity"
-          }
-        ],
-        "previous_four_weeks": {
-          "count": 48,
-          "denominator": 586,
-          "share": 0.0819
-        },
-        "previous_week": {
-          "count": 7,
-          "denominator": 120,
-          "share": 0.0583
-        }
-      },
-      {
-        "archetype_id": "izzet-spellementals",
-        "current": {
-          "count": 4,
-          "denominator": 133,
-          "share": 0.0301
-        },
-        "current_top8": {
-          "count": 2,
-          "denominator": 72,
-          "share": 0.0278
-        },
-        "display_name": "Izzet Spellementals",
-        "key_cards": [
-          {
-            "name": "Sunderflock"
-          },
-          {
-            "name": "Hearth Elemental"
-          }
-        ],
-        "previous_four_weeks": {
-          "count": 13,
-          "denominator": 586,
-          "share": 0.0222
-        },
-        "previous_week": {
-          "count": 8,
-          "denominator": 120,
-          "share": 0.0667
-        }
-      },
-      {
-        "archetype_id": "mono-red-aggro",
-        "current": {
-          "count": 4,
-          "denominator": 133,
-          "share": 0.0301
-        },
-        "current_top8": {
-          "count": 4,
-          "denominator": 72,
-          "share": 0.0556
-        },
-        "display_name": "Mono-Red Aggro",
-        "key_cards": [
-          {
-            "name": "The Naked Time"
-          },
-          {
-            "name": "Captain James T. Kirk"
-          }
-        ],
-        "previous_four_weeks": {
-          "count": 2,
-          "denominator": 586,
-          "share": 0.0034
-        },
-        "previous_week": {
-          "count": 2,
-          "denominator": 120,
-          "share": 0.0167
-        }
-      },
-      {
-        "archetype_id": "sultai-reanimator",
-        "current": {
-          "count": 4,
-          "denominator": 133,
-          "share": 0.0301
-        },
-        "current_top8": {
-          "count": 3,
-          "denominator": 72,
-          "share": 0.0417
-        },
-        "display_name": "Sultai Reanimator",
-        "key_cards": [
-          {
-            "name": "Bringer of the Last Gift"
-          },
-          {
-            "name": "Superior Spider-Man"
-          }
-        ],
-        "previous_four_weeks": {
-          "count": 3,
-          "denominator": 586,
-          "share": 0.0051
-        },
-        "previous_week": {
-          "count": 1,
-          "denominator": 120,
-          "share": 0.0083
-        }
-      }
-    ],
-    "threshold": 0.03,
-    "unknown": {
-      "current": {
-        "count": 0,
-        "denominator": 133,
-        "share": 0.0
-      },
-      "current_top8": {
-        "count": 0,
-        "denominator": 72,
-        "share": 0.0
-      },
-      "previous_four_weeks": {
-        "count": 0,
-        "denominator": 586,
-        "share": 0.0
-      },
-      "previous_week": {
-        "count": 0,
-        "denominator": 120,
-        "share": 0.0
-      }
-    }
-  },
-  "features": {
-    "items": [
-      {
-        "archetype_id": "mono-red-aggro",
-        "category": "new_technology",
-        "deck": {
-          "deck_fingerprint_sha256": "f0059b99d827b41bd903f06cbb5c12b7503375f08ffdbbe162419d7e8178ee32",
-          "deck_id": "29369c27f0c6b78a21b6",
-          "event_id": "12859886",
-          "final_rank": 1,
-          "main_deck": [
-            {
-              "name": "Burst Lightning",
-              "qty": 4
-            },
-            {
-              "name": "Captain James T. Kirk",
-              "qty": 4
-            },
-            {
-              "name": "Emberheart Challenger",
-              "qty": 2
-            },
-            {
-              "name": "Hired Claw",
-              "qty": 4
-            },
-            {
-              "name": "Master of Barbs",
-              "qty": 4
-            },
-            {
-              "name": "Mountain",
-              "qty": 14
-            },
-            {
-              "name": "Nova Hellkite",
-              "qty": 4
-            },
-            {
-              "name": "Quark's Bar",
-              "qty": 4
-            },
-            {
-              "name": "Rockface Village",
-              "qty": 3
-            },
-            {
-              "name": "Samut, Hazoret's Champion",
-              "qty": 2
-            },
-            {
-              "name": "Soulstone Sanctuary",
-              "qty": 3
-            },
-            {
-              "name": "Stadium Headliner",
-              "qty": 4
-            },
-            {
-              "name": "Sunspine Lynx",
-              "qty": 4
-            },
-            {
-              "name": "The Naked Time",
-              "qty": 4
-            }
-          ],
-          "player": "optivial",
-          "player_count": 37,
-          "side_deck": [
-            {
-              "name": "Ghost Vacuum",
-              "qty": 1
-            },
-            {
-              "name": "Giant Cindermaw",
-              "qty": 2
-            },
-            {
-              "name": "Hexing Squelcher",
-              "qty": 2
-            },
-            {
-              "name": "Magebane Lizard",
-              "qty": 2
-            },
-            {
-              "name": "Sear",
-              "qty": 1
-            },
-            {
-              "name": "The Legend of Roku",
-              "qty": 2
-            },
-            {
-              "name": "Torch the Tower",
-              "qty": 3
-            },
-            {
-              "name": "Vengeful Tracker",
-              "qty": 2
-            }
-          ],
-          "starttime": "2026-11-29 23:00:00.0"
-        },
-        "destination_id": "deck:29369c27f0c6b78a21b6",
-        "display_name": "Mono-Red Aggro",
-        "featured_cards": [
-          {
-            "name": "The Naked Time"
-          },
-          {
-            "name": "Captain James T. Kirk"
-          },
-          {
-            "name": "Quark's Bar"
-          },
-          {
-            "name": "Sunspine Lynx"
-          }
-        ],
-        "headline": {
-          "en": "Mono-Red Aggro",
-          "zh": "纯红快攻"
-        },
-        "order": 1,
-        "positioning": {
-          "en": "Mono-Red Aggro with four copies each of The Naked Time and Captain James T. Kirk.",
-          "zh": "满编赤裸时刻与詹姆斯·T·柯克舰长的纯红快攻。"
-        },
-        "subtype_id": null,
-        "supporting_facts": []
-      },
-      {
-        "archetype_id": "boros-manufacturing",
-        "category": "new_technology",
-        "deck": {
-          "deck_fingerprint_sha256": "7eb19e4b71de40b4fae05a35a05347e260fed1a073d7abcbe276954dd3890e0d",
-          "deck_id": "50472eeb73df916aa915",
-          "event_id": "12859858",
-          "final_rank": 4,
-          "main_deck": [
-            {
-              "name": "Aang's Iceberg",
-              "qty": 4
-            },
-            {
-              "name": "Anthropological Mission",
-              "qty": 4
-            },
-            {
-              "name": "Boomerang Basics",
-              "qty": 3
-            },
-            {
-              "name": "Candy Trail",
-              "qty": 1
-            },
-            {
-              "name": "Castle Doom",
-              "qty": 1
-            },
-            {
-              "name": "Cori Mountain Monastery",
-              "qty": 1
-            },
-            {
-              "name": "Cryogen Relic",
-              "qty": 3
-            },
-            {
-              "name": "Deserted Beach",
-              "qty": 2
-            },
-            {
-              "name": "Dusk Rose Reliquary",
-              "qty": 1
-            },
-            {
-              "name": "Engineered Explosives",
-              "qty": 4
-            },
-            {
-              "name": "Floodfarm Verge",
-              "qty": 1
-            },
-            {
-              "name": "Giant's Boulder",
-              "qty": 1
-            },
-            {
-              "name": "Hallowed Fountain",
-              "qty": 3
-            },
-            {
-              "name": "Island",
-              "qty": 1
-            },
-            {
-              "name": "Mountain",
-              "qty": 1
-            },
-            {
-              "name": "Pinnacle Starcage",
-              "qty": 3
-            },
-            {
-              "name": "Plains",
-              "qty": 1
-            },
-            {
-              "name": "Sacred Foundry",
-              "qty": 4
-            },
-            {
-              "name": "Solitary Cell",
-              "qty": 3
-            },
-            {
-              "name": "Starting Town",
-              "qty": 4
-            },
-            {
-              "name": "Steam Vents",
-              "qty": 1
-            },
-            {
-              "name": "Stormcarved Coast",
-              "qty": 2
-            },
-            {
-              "name": "Sundown Pass",
-              "qty": 2
-            },
-            {
-              "name": "The Mind Stone",
-              "qty": 1
-            },
-            {
-              "name": "United Battlefront",
-              "qty": 4
-            },
-            {
-              "name": "Weapons Manufacturing",
-              "qty": 4
-            }
-          ],
-          "player": "CuteChandra19",
-          "player_count": 44,
-          "side_deck": [
-            {
-              "name": "Authority of the Consuls",
-              "qty": 1
-            },
-            {
-              "name": "Day of Judgment",
-              "qty": 2
-            },
-            {
-              "name": "Rest in Peace",
-              "qty": 2
-            },
-            {
-              "name": "Tezzeret, Cruel Captain",
-              "qty": 1
-            },
-            {
-              "name": "Torch the Tower",
-              "qty": 3
-            },
-            {
-              "name": "Torpor Orb",
-              "qty": 3
-            },
-            {
-              "name": "Voice of Victory",
-              "qty": 3
-            }
-          ],
-          "starttime": "2026-11-27 01:00:00.0"
-        },
-        "destination_id": "deck:50472eeb73df916aa915",
-        "display_name": "Jeskai Manufacturing",
-        "featured_cards": [
-          {
-            "name": "Anthropological Mission"
-          },
-          {
-            "name": "Weapons Manufacturing"
-          },
-          {
-            "name": "Engineered Explosives"
-          },
-          {
-            "name": "United Battlefront"
-          }
-        ],
-        "headline": {
-          "en": "Jeskai Manufacturing",
-          "zh": "洁斯凯武器"
-        },
-        "order": 2,
-        "positioning": {
-          "en": "Four Anthropological Mission make cheap artifacts work for both the Mission and Weapons Manufacturing.",
-          "zh": "满编人类学任务，以低费神器兼顾任务探索与武器洪流。"
-        },
-        "subtype_id": "jeskai",
-        "supporting_facts": []
-      },
-      {
-        "archetype_id": "mardu-darklight-phoenix",
-        "category": "new_technology",
-        "deck": {
-          "deck_fingerprint_sha256": "9746db2720ae9b2cb34bf28718a45d99e435ee8a99fd6e37f62d7f814fa025fc",
-          "deck_id": "c0713259c03ffc51114d",
-          "event_id": "12858960",
-          "final_rank": 6,
-          "main_deck": [
-            {
-              "name": "Blazemire Verge",
-              "qty": 3
-            },
-            {
-              "name": "Bleachbone Verge",
-              "qty": 3
-            },
-            {
-              "name": "Blood Crypt",
-              "qty": 4
-            },
-            {
-              "name": "Bloodghast",
-              "qty": 4
-            },
-            {
-              "name": "Bloodthorn Flail",
-              "qty": 3
-            },
-            {
-              "name": "Cool but Rude",
-              "qty": 4
-            },
-            {
-              "name": "Dark Matter Manipulator",
-              "qty": 4
-            },
-            {
-              "name": "Darklight Phoenix",
-              "qty": 4
-            },
-            {
-              "name": "Desecrex, Gift of Servitude",
-              "qty": 4
-            },
-            {
-              "name": "Fanatical Firebrand",
-              "qty": 3
-            },
-            {
-              "name": "Iron-Shield Elf",
-              "qty": 1
-            },
-            {
-              "name": "Moonshadow",
-              "qty": 4
-            },
-            {
-              "name": "Mountain",
-              "qty": 1
-            },
-            {
-              "name": "Multiversal Passage",
-              "qty": 2
-            },
-            {
-              "name": "Practiced Offense",
-              "qty": 4
-            },
-            {
-              "name": "Sacred Foundry",
-              "qty": 3
-            },
-            {
-              "name": "Skittering Kitten",
-              "qty": 4
-            },
-            {
-              "name": "Starting Town",
-              "qty": 4
-            },
-            {
-              "name": "Swamp",
-              "qty": 1
-            }
-          ],
-          "player": "YungDingo",
-          "player_count": 66,
-          "side_deck": [
-            {
-              "name": "Captain James T. Kirk",
-              "qty": 1
-            },
-            {
-              "name": "Deathmark",
-              "qty": 2
-            },
-            {
-              "name": "Duress",
-              "qty": 2
-            },
-            {
-              "name": "Ghost Vacuum",
-              "qty": 2
-            },
-            {
-              "name": "Karn, Argent Defender",
-              "qty": 2
-            },
-            {
-              "name": "Molten Collapse",
-              "qty": 2
-            },
-            {
-              "name": "Q, Stacking the Deck",
-              "qty": 1
-            },
-            {
-              "name": "Seam Rip",
-              "qty": 2
-            },
-            {
-              "name": "Viggo, Enforcer of Ig's Crossing",
-              "qty": 1
-            }
-          ],
-          "starttime": "2026-11-23 21:00:00.0"
-        },
-        "destination_id": "deck:c0713259c03ffc51114d",
-        "display_name": "Mardu Darklight Phoenix",
-        "featured_cards": [
-          {
-            "name": "Practiced Offense"
-          },
-          {
-            "name": "Darklight Phoenix"
-          },
-          {
-            "name": "Dark Matter Manipulator"
-          },
-          {
-            "name": "Cool but Rude"
-          }
-        ],
-        "headline": {
-          "en": "Mardu Darklight Phoenix",
-          "zh": "玛尔都暗光凤凰"
-        },
-        "order": 3,
-        "positioning": {
-          "en": "Rakdos Phoenix splashes white for Practiced Offense.",
-          "zh": "红黑凤凰混白加入划一攻势。"
-        },
-        "subtype_id": null,
-        "supporting_facts": [
-          {
-            "type": "new_archetype",
-            "values": {
-              "prior_record_count_under_current_classifier": 0
-            }
-          }
-        ]
-      }
-    ],
-    "week": "2026-W48"
-  },
-  "format": "standard",
   "populations": {
     "current": {
+      "start": "2026-11-30",
+      "end": "2026-12-06",
+      "event_ids": [
+        "12859893",
+        "12860508",
+        "12860510",
+        "12860518",
+        "12860523",
+        "12860538",
+        "12860546"
+      ],
+      "event_count": 7,
+      "high_score_count": 98,
+      "top8_count": 56
+    },
+    "previous_week": {
+      "start": "2026-11-23",
       "end": "2026-11-29",
-      "event_count": 9,
       "event_ids": [
         "12858960",
         "12858969",
@@ -937,25 +63,17 @@
         "12859870",
         "12859886"
       ],
+      "event_count": 9,
       "high_score_count": 133,
-      "start": "2026-11-23",
       "top8_count": 72
     },
     "previous_four_weeks": {
-      "end": "2026-11-22",
-      "event_count": 34,
+      "start": "2026-11-02",
+      "end": "2026-11-29",
       "event_ids": [
-        "12857003",
-        "12857012",
-        "12857016",
-        "12857371",
-        "12857373",
-        "12857386",
-        "12857409",
         "12857416",
         "12857425",
         "12857429",
-        "12857432",
         "12857664",
         "12857666",
         "12857674",
@@ -978,166 +96,451 @@
         "12858917",
         "12858925",
         "12858930",
-        "12858953"
+        "12858953",
+        "12858960",
+        "12858969",
+        "12858973",
+        "12859848",
+        "12859850",
+        "12859858",
+        "12859863",
+        "12859870",
+        "12859886"
       ],
-      "high_score_count": 586,
-      "start": "2026-10-26",
-      "top8_count": 272
-    },
-    "previous_week": {
-      "end": "2026-11-22",
-      "event_count": 7,
-      "event_ids": [
-        "12858130",
-        "12858912",
-        "12858915",
-        "12858917",
-        "12858925",
-        "12858930",
-        "12858953"
-      ],
-      "high_score_count": 120,
-      "start": "2026-11-16",
-      "top8_count": 56
+      "event_count": 35,
+      "high_score_count": 573,
+      "top8_count": 280
     }
   },
-  "product": "mtgo-landing",
-  "review_binding": {
-    "classifier_digest": "ea66d5399a24ae2785fe5366dd9e52960594836e9144997ebbef6d3f55073025",
-    "machine_fact_digest": "96207dfc693368c275ce53a49a9003660aac86d0547acd9e7798664c98c513e8",
-    "pickup_document_digest": "e8b7d3fdd6a3a56d768630d6fcf345efdf98516380e65bf2cb1fec69a923721f",
-    "source_event_ids": [
-      "12858960",
-      "12858969",
-      "12858973",
-      "12859848",
-      "12859850",
-      "12859858",
-      "12859863",
-      "12859870",
-      "12859886"
-    ],
-    "summary_fact_digest": "9d29d90c1193a5d636191ac0d96540168c1fac74b0604d51f6f7c45628da4a53",
-    "visual_metadata_digest": "7c8919720b74685480ab8449499f297a388383d91d40e1c1dfea8347ff703dc2"
-  },
-  "schema_version": "1.2.0",
-  "source": "mtgo",
-  "source_event_ids": [
-    "12858960",
-    "12858969",
-    "12858973",
-    "12859848",
-    "12859850",
-    "12859858",
-    "12859863",
-    "12859870",
-    "12859886"
-  ],
-  "state": "ready",
-  "thresholds": {
-    "build_reference_minimum": 8,
-    "build_shift": 20,
-    "environment_share": 0.03,
-    "exit_reference_share": 0.05,
-    "share_move_pp": 5.0
-  },
-  "week": {
-    "end": "2026-11-29",
-    "id": "2026-W48",
-    "start": "2026-11-23"
-  },
-  "weekly_summary": {
-    "items": [
+  "environment": {
+    "threshold": 0.03,
+    "rows": [
       {
-        "deck_links": [],
-        "order": 1,
-        "text": {
-          "en": "Nine Standard events fired on MTGO this week. Azorius Momo led with 13.5% of high-scoring finishes, eleven Top 8s, and three wins. Four-Color Tablet accounted for 11.3%, with twelve Top 8s and two wins, and remains one of the most consistent decks in the format.",
-          "zh": "本周MO标准九场比赛，蓝白模模以13.5%的高分占比排在首位，拿下十一个八强、三个冠军。四色石板的高分占比为11.3%，十二个八强、两个冠军，也仍然是成绩最稳定的套牌之一。"
+        "archetype_id": "4-color-tablet",
+        "display_name": "4-Color Tablet",
+        "key_cards": [
+          {
+            "name": "Inevitable Defeat"
+          },
+          {
+            "name": "Tablet of Discovery"
+          }
+        ],
+        "current": {
+          "count": 13,
+          "denominator": 98,
+          "share": 0.1327
+        },
+        "previous_week": {
+          "count": 15,
+          "denominator": 133,
+          "share": 0.1128
+        },
+        "previous_four_weeks": {
+          "count": 32,
+          "denominator": 573,
+          "share": 0.0558
+        },
+        "current_top8": {
+          "count": 8,
+          "denominator": 56,
+          "share": 0.1429
         }
       },
       {
-        "deck_links": [
+        "archetype_id": "jund-artifact-sacrifice",
+        "display_name": "Jund Artifact Sacrifice",
+        "key_cards": [
           {
-            "deck": {
-              "archetype_id": "mono-red-aggro",
-              "deck_fingerprint_sha256": "f0059b99d827b41bd903f06cbb5c12b7503375f08ffdbbe162419d7e8178ee32",
-              "deck_id": "29369c27f0c6b78a21b6",
-              "display_name": "Mono-Red Aggro",
-              "event_id": "12859886",
-              "final_rank": 1,
-              "player": "optivial",
-              "starttime": "2026-11-29 23:00:00.0"
-            },
-            "label": {
-              "en": "Mono-Red Aggro · optivial · Rank 1",
-              "zh": "纯红快攻 · optivial · 第1名"
-            },
-            "order": 1,
-            "token": "deck:29369c27f0c6b78a21b6"
+            "name": "Biotech Specialist"
+          },
+          {
+            "name": "The Sackville-Bagginses"
           }
         ],
-        "order": 2,
-        "text": {
-          "en": "Mono-Red Aggro broke through this week with four copies each of [[card:The Naked Time|The Naked Time]] and [[card:Captain James T. Kirk|Captain James T. Kirk]] in the main deck. Boros Momo plays the same package and may have a higher ceiling and more angles of attack, but mono-red has a higher floor and is more consistent. A mono-red mana base can support four [[card:Sunspine Lynx|Sunspine Lynx]] to punish multicolor decks and four [[card:Quark's Bar|Quark's Bar]] for extra damage or surveil. The deck made four Top 8s and won an event. See the winning decklistdeck:29369c27f0c6b78a21b6.",
-          "zh": "本周的新势力是纯红快攻，主牌满编[[card:The Naked Time|赤裸时刻]]与[[card:Captain James T. Kirk|詹姆斯·T·柯克舰长]]。同样是这两个组件的套牌，纯红上限和维度可能不如红白模模，但下限更高也更稳定。纯色地基满编[[card:Sunspine Lynx|山猫]]对多色套牌的杀伤力更大，也可以满编[[card:Quark's Bar|夸克酒吧]]，补伤害或者刺探。这一路线本周拿下四个八强和一冠。查看冠军牌表deck:29369c27f0c6b78a21b6。"
+        "current": {
+          "count": 13,
+          "denominator": 98,
+          "share": 0.1327
+        },
+        "previous_week": {
+          "count": 15,
+          "denominator": 133,
+          "share": 0.1128
+        },
+        "previous_four_weeks": {
+          "count": 64,
+          "denominator": 573,
+          "share": 0.1117
+        },
+        "current_top8": {
+          "count": 7,
+          "denominator": 56,
+          "share": 0.125
         }
       },
       {
-        "deck_links": [
+        "archetype_id": "dimir-spider-man",
+        "display_name": "Dimir Spider-Man",
+        "key_cards": [
           {
-            "deck": {
-              "archetype_id": "boros-manufacturing",
-              "deck_fingerprint_sha256": "7eb19e4b71de40b4fae05a35a05347e260fed1a073d7abcbe276954dd3890e0d",
-              "deck_id": "50472eeb73df916aa915",
-              "display_name": "Jeskai Manufacturing",
-              "event_id": "12859858",
-              "final_rank": 4,
-              "player": "CuteChandra19",
-              "starttime": "2026-11-27 01:00:00.0"
-            },
-            "label": {
-              "en": "Jeskai Manufacturing · CuteChandra19 · Rank 4",
-              "zh": "洁斯凯武器 · CuteChandra19 · 第4名"
-            },
-            "order": 1,
-            "token": "deck:50472eeb73df916aa915"
+            "name": "Superior Spider-Man"
+          },
+          {
+            "name": "Deceit"
           }
         ],
-        "order": 3,
-        "text": {
-          "en": "Jeskai Manufacturing has started playing four [[card:Anthropological Mission|Anthropological Mission]]. See the decklistdeck:50472eeb73df916aa915. Cheap artifacts advance the Mission and make ammunition for [[card:Weapons Manufacturing|Weapons Manufacturing]]. [[card:United Battlefront|United Battlefront]] can find the Mission directly, giving a deck already packed with noncreature spells another source of resources. Plays like bouncing [[card:Quantum Riddler|Quantum Riddler]] with [[card:Boomerang Basics|Boomerang Basics]] also work with both engines.",
-          "zh": "洁斯凯武器开始满编[[card:Anthropological Mission|人类学任务]]。查看牌表deck:50472eeb73df916aa915。低费神器可以刷任务的同时给[[card:Weapons Manufacturing|武器洪流]]制造弹药，[[card:United Battlefront|联合战线]]也能直接找到任务，让这套本来就有大量非生物咒语的构筑多一套资源引擎。[[card:Boomerang Basics|飞去来入门]]弹[[card:Quantum Riddler|里宠]]等操作也同时和两套引擎有配合。"
+        "current": {
+          "count": 11,
+          "denominator": 98,
+          "share": 0.1122
+        },
+        "previous_week": {
+          "count": 9,
+          "denominator": 133,
+          "share": 0.0677
+        },
+        "previous_four_weeks": {
+          "count": 31,
+          "denominator": 573,
+          "share": 0.0541
+        },
+        "current_top8": {
+          "count": 7,
+          "denominator": 56,
+          "share": 0.125
         }
       },
       {
-        "deck_links": [
+        "archetype_id": "azorius-momo",
+        "display_name": "Azorius Momo",
+        "key_cards": [
           {
-            "deck": {
-              "archetype_id": "mardu-darklight-phoenix",
-              "deck_fingerprint_sha256": "9746db2720ae9b2cb34bf28718a45d99e435ee8a99fd6e37f62d7f814fa025fc",
-              "deck_id": "c0713259c03ffc51114d",
-              "display_name": "Mardu Darklight Phoenix",
-              "event_id": "12858960",
-              "final_rank": 6,
-              "player": "YungDingo",
-              "starttime": "2026-11-23 21:00:00.0"
-            },
-            "label": {
-              "en": "Mardu Darklight Phoenix · YungDingo · Rank 6",
-              "zh": "玛尔都暗光凤凰 · YungDingo · 第6名"
-            },
-            "order": 1,
-            "token": "deck:c0713259c03ffc51114d"
+            "name": "Momo, Friendly Flier"
+          },
+          {
+            "name": "Quantum Riddler"
           }
         ],
-        "order": 4,
-        "text": {
-          "en": "The Rakdos Phoenix deck from the World Championship also made a Top 8 in Mardu form, splashing white for [[card:Practiced Offense|Practiced Offense]]. See the decklistdeck:c0713259c03ffc51114d.",
-          "zh": "另外世冠上的红黑凤凰套牌混白加入[[card:Practiced Offense|划一攻势]]的玛尔都版本，本周也拿下一个八强。查看牌表deck:c0713259c03ffc51114d。"
+        "current": {
+          "count": 8,
+          "denominator": 98,
+          "share": 0.0816
+        },
+        "previous_week": {
+          "count": 18,
+          "denominator": 133,
+          "share": 0.1353
+        },
+        "previous_four_weeks": {
+          "count": 44,
+          "denominator": 573,
+          "share": 0.0768
+        },
+        "current_top8": {
+          "count": 3,
+          "denominator": 56,
+          "share": 0.0536
+        }
+      },
+      {
+        "archetype_id": "azorius-control",
+        "display_name": "Azorius Control",
+        "key_cards": [
+          {
+            "name": "The Theorist, Jace Beleren"
+          },
+          {
+            "name": "Countersculpt"
+          }
+        ],
+        "current": {
+          "count": 7,
+          "denominator": 98,
+          "share": 0.0714
+        },
+        "previous_week": {
+          "count": 6,
+          "denominator": 133,
+          "share": 0.0451
+        },
+        "previous_four_weeks": {
+          "count": 31,
+          "denominator": 573,
+          "share": 0.0541
+        },
+        "current_top8": {
+          "count": 3,
+          "denominator": 56,
+          "share": 0.0536
+        }
+      },
+      {
+        "archetype_id": "mono-green-landfall",
+        "display_name": "Mono-Green Landfall",
+        "key_cards": [
+          {
+            "name": "Earthbender Ascension"
+          },
+          {
+            "name": "Icetill Explorer"
+          }
+        ],
+        "current": {
+          "count": 6,
+          "denominator": 98,
+          "share": 0.0612
+        },
+        "previous_week": {
+          "count": 9,
+          "denominator": 133,
+          "share": 0.0677
+        },
+        "previous_four_weeks": {
+          "count": 32,
+          "denominator": 573,
+          "share": 0.0558
+        },
+        "current_top8": {
+          "count": 5,
+          "denominator": 56,
+          "share": 0.0893
+        }
+      },
+      {
+        "archetype_id": "dimir-midrange",
+        "display_name": "Dimir Midrange",
+        "key_cards": [
+          {
+            "name": "Kaito, Bane of Nightmares"
+          },
+          {
+            "name": "Enduring Curiosity"
+          }
+        ],
+        "current": {
+          "count": 5,
+          "denominator": 98,
+          "share": 0.051
+        },
+        "previous_week": {
+          "count": 4,
+          "denominator": 133,
+          "share": 0.0301
+        },
+        "previous_four_weeks": {
+          "count": 42,
+          "denominator": 573,
+          "share": 0.0733
+        },
+        "current_top8": {
+          "count": 4,
+          "denominator": 56,
+          "share": 0.0714
+        }
+      },
+      {
+        "archetype_id": "izzet-spellementals",
+        "display_name": "Izzet Spellementals",
+        "key_cards": [
+          {
+            "name": "Sunderflock"
+          },
+          {
+            "name": "Hearth Elemental"
+          }
+        ],
+        "current": {
+          "count": 5,
+          "denominator": 98,
+          "share": 0.051
+        },
+        "previous_week": {
+          "count": 4,
+          "denominator": 133,
+          "share": 0.0301
+        },
+        "previous_four_weeks": {
+          "count": 16,
+          "denominator": 573,
+          "share": 0.0279
+        },
+        "current_top8": {
+          "count": 4,
+          "denominator": 56,
+          "share": 0.0714
+        }
+      },
+      {
+        "archetype_id": "kona-omniscience",
+        "display_name": "Kona Omniscience",
+        "key_cards": [
+          {
+            "name": "Kona, Rescue Beastie"
+          },
+          {
+            "name": "Omniscience"
+          }
+        ],
+        "current": {
+          "count": 4,
+          "denominator": 98,
+          "share": 0.0408
+        },
+        "previous_week": {
+          "count": 0,
+          "denominator": 133,
+          "share": 0.0
+        },
+        "previous_four_weeks": {
+          "count": 2,
+          "denominator": 573,
+          "share": 0.0035
+        },
+        "current_top8": {
+          "count": 1,
+          "denominator": 56,
+          "share": 0.0179
+        }
+      },
+      {
+        "archetype_id": "gruul-fling",
+        "display_name": "Gruul Fling",
+        "key_cards": [
+          {
+            "name": "Callous Sell-Sword"
+          },
+          {
+            "name": "Blossoming Defense"
+          }
+        ],
+        "current": {
+          "count": 3,
+          "denominator": 98,
+          "share": 0.0306
+        },
+        "previous_week": {
+          "count": 1,
+          "denominator": 133,
+          "share": 0.0075
+        },
+        "previous_four_weeks": {
+          "count": 2,
+          "denominator": 573,
+          "share": 0.0035
+        },
+        "current_top8": {
+          "count": 1,
+          "denominator": 56,
+          "share": 0.0179
+        }
+      },
+      {
+        "archetype_id": "lifegain",
+        "display_name": "Lifegain",
+        "key_cards": [
+          {
+            "name": "Liliana the Faultless"
+          },
+          {
+            "name": "Ajani Resolute"
+          }
+        ],
+        "current": {
+          "count": 3,
+          "denominator": 98,
+          "share": 0.0306
+        },
+        "previous_week": {
+          "count": 5,
+          "denominator": 133,
+          "share": 0.0376
+        },
+        "previous_four_weeks": {
+          "count": 34,
+          "denominator": 573,
+          "share": 0.0593
+        },
+        "current_top8": {
+          "count": 2,
+          "denominator": 56,
+          "share": 0.0357
         }
       }
     ],
-    "week": "2026-W48"
+    "other_classified": {
+      "current": {
+        "count": 20,
+        "denominator": 98,
+        "share": 0.2041
+      },
+      "previous_week": {
+        "count": 47,
+        "denominator": 133,
+        "share": 0.3534
+      },
+      "previous_four_weeks": {
+        "count": 243,
+        "denominator": 573,
+        "share": 0.4241
+      },
+      "current_top8": {
+        "count": 11,
+        "denominator": 56,
+        "share": 0.1964
+      }
+    },
+    "unknown": {
+      "current": {
+        "count": 0,
+        "denominator": 98,
+        "share": 0.0
+      },
+      "previous_week": {
+        "count": 0,
+        "denominator": 133,
+        "share": 0.0
+      },
+      "previous_four_weeks": {
+        "count": 0,
+        "denominator": 573,
+        "share": 0.0
+      },
+      "current_top8": {
+        "count": 0,
+        "denominator": 56,
+        "share": 0.0
+      }
+    }
+  },
+  "weekly_summary": {
+    "week": "2026-W49",
+    "items": []
+  },
+  "features": {
+    "week": "2026-W49",
+    "items": []
+  },
+  "review_binding": {
+    "source_event_ids": [
+      "12859893",
+      "12860508",
+      "12860510",
+      "12860518",
+      "12860523",
+      "12860538",
+      "12860546"
+    ],
+    "classifier_digest": "b92b7f93121618dfe340687b683b3ad56d24bc88dd886a7d5b8508bbd931d565",
+    "visual_metadata_digest": "7864e73abd1b196ca875dedf8bcbd3532d073e82da0d7cbf3aeb0eae3e6ed5dd",
+    "machine_fact_digest": "bec32f46af8c305ea4e9300ddbba43ef56c81af0d14451905df700889d84ff45",
+    "pickup_document_digest": "18265c4f1af38d16c3a66b2d64852d77991bda27082596b5ba7bbea81b83035d",
+    "summary_fact_digest": "1ff84534cff3cac4436f4a8aa36a2ce548c7e677d19914ecca0b890b07487591"
+  },
+  "data_files": {
+    "range": "weeks/2026-W49/range.json",
+    "completeness": "weeks/2026-W49/completeness.json",
+    "environment_decks": "weeks/2026-W49/environment_decks.json",
+    "feature_decks": "weeks/2026-W49/feature_decks.json"
   }
 }
