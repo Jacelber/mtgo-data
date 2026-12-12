@@ -37,9 +37,14 @@ archetypes:
       - card: Anthropological Mission
         zone: main
         min_count: 1
-      - card: Flow State
-        zone: main
-        min_count: 1
+      - any:
+        - all:
+          - {card: Flow State, zone: main, min_count: 1}
+        - all:
+          - {card: Flashback, zone: main, min_count: 1}
+          - total_count: [Consider, Sleight of Hand, Opt]
+            zone: main
+            min_count: 4
     colors: [blue, red]
 - id: dimir-mission
   name: Dimir Mission
@@ -94,19 +99,11 @@ archetypes:
     - white
     - blue
     - green
-  # The reviewed Bant shell keeps its subtype with a single red Avatar and
-  # Quark's Bar. Rule evidence still records all four observed spell colors.
-  - id: lotus-scapeshift-bant-north-wind-avatar
+  - id: lotus-scapeshift-wurg-primary
     priority: 100
-    subtype_id: bant
+    subtype_id: wurg
     conditions:
-      all:
-      - card: North Wind Avatar
-        zone: main
-        exact_count: 1
-      - card: Quark's Bar
-        zone: main
-        min_count: 1
+      all: []
     colors: [white, blue, red, green]
   - id: lotus-scapeshift-sultai-primary
     priority: 100
@@ -145,6 +142,8 @@ archetypes:
     name: Simic Scapeshift
   - id: wubg
     name: WUBG Scapeshift
+  - id: wurg
+    name: WURG Scapeshift
   conditions:
     all:
     - card: Lotus Field
@@ -595,6 +594,21 @@ archetypes:
         zone: main
         min_count: 1
     colors: [white, blue, red]
+- id: izzet-self-bounce
+  name: Izzet Self-Bounce
+  priority: 100
+  color_profile: default
+  rules:
+  - id: izzet-self-bounce-saga
+    priority: 100
+    subtype_id: null
+    conditions:
+      all:
+      - {card: Boomerang Basics, zone: main, min_count: 2}
+      - {card: This Town Ain't Big Enough, zone: main, min_count: 1}
+      - {card: Stormchaser's Talent, zone: main, min_count: 2}
+      - {card: The Naked Time, zone: main, min_count: 2}
+    colors: [blue, red]
 - id: dimir-bounce
   name: Dimir Bounce
   priority: 100
@@ -1085,12 +1099,14 @@ archetypes:
         min_count: 1
 - id: mono-white-humans
   name: Mono-White Humans
+  color_profile: default
   priority: 100
   rules:
   - id: mono-white-humans-primary
     priority: 100
     subtype_id: null
-    conditions:
+    colors: [white]
+    conditions: &pioneer_humans_primary
       all:
       - card: Coppercoat Vanguard
         zone: main
@@ -1104,7 +1120,8 @@ archetypes:
   - id: mono-white-humans-mox-amber
     priority: 100
     subtype_id: null
-    conditions:
+    colors: [white]
+    conditions: &pioneer_humans_mox_amber
       all:
       - card: Thalia's Lieutenant
         zone: main
@@ -1121,6 +1138,21 @@ archetypes:
       - card: Coppercoat Vanguard
         zone: main
         exact_count: 0
+- id: orzhov-humans
+  name: Orzhov Humans
+  priority: 100
+  color_profile: default
+  rules:
+  - id: orzhov-humans-primary
+    priority: 100
+    subtype_id: null
+    conditions: *pioneer_humans_primary
+    colors: [white, black]
+  - id: orzhov-humans-mox-amber
+    priority: 100
+    subtype_id: null
+    conditions: *pioneer_humans_mox_amber
+    colors: [white, black]
 - id: boros-land-destruction
   name: Boros Land Destruction
   priority: 100
@@ -2573,6 +2605,22 @@ archetypes:
       - card: Breeding Pool
         zone: main
         min_count: 1
+- id: sultai-reanimator
+  name: Sultai Reanimator
+  priority: 100
+  color_profile: default
+  rules:
+  - id: sultai-reanimator-last-gift
+    priority: 100
+    subtype_id: null
+    conditions:
+      all:
+      - {card: Bringer of the Last Gift, zone: main, min_count: 2}
+      - {card: Superior Spider-Man, zone: main, min_count: 2}
+      - total_count: [Overlord of the Balemurk, Stitcher's Supplier, Witherbloom Command]
+        zone: main
+        min_count: 2
+    colors: [blue, black, green]
 - id: dimir-reanimate
   name: Dimir Reanimate
   priority: 100
@@ -3032,6 +3080,23 @@ archetypes:
       - card: Moonshadow
         zone: main
         min_count: 1
+- id: mardu-darklight-phoenix
+  name: Mardu Darklight Phoenix
+  priority: 110
+  color_profile: default
+  rules:
+  - id: mardu-darklight-phoenix-discard
+    priority: 110
+    subtype_id: null
+    conditions:
+      all:
+      - {card: Darklight Phoenix, zone: main, min_count: 2}
+      - {card: Hollow One, zone: main, min_count: 2}
+      - {card: Prized Amalgam, zone: main, min_count: 2}
+      - total_count: [Hardened Academic, Insolent Neonate, Masked Meower]
+        zone: main
+        min_count: 2
+    colors: [white, black, red]
 - id: rakdos-phoenix
   name: Rakdos Phoenix
   priority: 110

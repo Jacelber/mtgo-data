@@ -896,6 +896,11 @@ const manaIdentities = Object.freeze({
     "four-color-wildfire/non-black": Object.freeze(["w", "u", "r", "g"]),
   }),
   pioneer: Object.freeze({
+    "izzet-self-bounce": Object.freeze(["u", "r"]),
+    "mardu-darklight-phoenix": Object.freeze(["w", "b", "r"]),
+    "sultai-reanimator": Object.freeze(["u", "b", "g"]),
+    "orzhov-humans": Object.freeze(["w", "b"]),
+    "lotus-scapeshift/wurg": Object.freeze(["w", "u", "r", "g"]),
     "nine-lives-combo": Object.freeze(["w", "u"]),
     "izzet-mission": Object.freeze(["u", "r"]),
     "dimir-mission": Object.freeze(["u", "b"]),
