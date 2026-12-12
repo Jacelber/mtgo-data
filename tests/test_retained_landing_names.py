@@ -1,5 +1,8 @@
 """Retired display names reuse decisions, without reviving old classifications."""
 import json
+from pathlib import Path
+
+import jsonschema
 
 import pytest
 import yaml
@@ -39,6 +42,8 @@ def build(fixture):
 
 def test_only_needed_approved_names_retained_and_removed_when_page_changes(retained):
     old = build(retained)
+    schema = Path(__file__).resolve().parents[1] / "schemas/mtgo-archetype-localization.schema.json"
+    jsonschema.validate(old, json.loads(schema.read_text(encoding="utf-8")))
     assert {x["identity_id"] for x in old["names"]} == {"active", "retired"}
     assert next(x for x in old["names"] if x["identity_id"] == "retired")["display"]["zh"] == "旧名称"
     retained[1]["documents"]["landing"]["environment"]["rows"] = [{"archetype_id": "active"}]
