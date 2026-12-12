@@ -494,6 +494,26 @@ def prepare_facts(root, format_id, week, output):
                      "reuse": "same processed retained events passed to existing builders"}}
 
 
+def melee_review_member(event, format_id, event_id, review):
+    review["known_input_quality"] = event.get("quality", {})
+    decks = {item["participant_id"]: item for item in event["decklists"]
+             if item.get("status") == "submitted" and item.get("game_format") == format_id}
+    for row in review["available_records"]:
+        row["event_metadata"] = event.get("metadata", {})
+        row["date"] = event.get("metadata", {}).get("date", {}).get("start")
+        row["event_name"] = event.get("metadata", {}).get("name", "")
+        deck = decks[row["participant_id"]]
+        row["source_url"] = deck.get("source_url") or deck.get("url")
+        cards = deck["cards"]
+        row["main_deck"] = [{"name": c["name"], "qty": c["quantity"]} for c in cards if c["section"] == "main"]
+        row["sideboard"] = [{"name": c["name"], "qty": c["quantity"]} for c in cards if c["section"] == "sideboard"]
+        row["reference"] = f"melee:{event_id}:{row['participant_id']}"
+        row["source_locator"] = f"data/{format_id}/melee/events/{event_id}.json#participant/{row['participant_id']}"
+    return {"source": "melee", "events": [event_id], "records": review["available_records"],
+            "review_counts": review["review_counts"], "unavailable": review["unavailable_records"],
+            "known_input_quality": event.get("quality", {})}
+
+
 def classification_material(root, format_id, week, melee_ids, output, localization=None):
     """Separate source submissions in one immutable full-deck Web carrier."""
     from mtgmeta import weekly_review
@@ -512,7 +532,10 @@ def classification_material(root, format_id, week, melee_ids, output, localizati
         row["main_deck"] = player.get("main_deck")
         row["sideboard"] = player.get("sideboard")
         row["reference"] = f"mtgo:{row['event_id']}:{row['rank']}"
-    members = [{"source": "mtgo", "events": mtgo["event_ids"], "records": mtgo["records"],
+    from mtgmeta.color_review import review_rows, review_counts
+    display = review_rows(mtgo["records"], mtgo.get("color_reviews", {}))
+    members = [{"source": "mtgo", "events": mtgo["event_ids"], "records": display,
+                "review_counts": review_counts(display),
                 "unavailable": [], "packet": submissions.full_classification_packet(mtgo)}]
     blocked = []
     for event_id in melee_ids:
@@ -520,25 +543,13 @@ def classification_material(root, format_id, week, melee_ids, output, localizati
             review = weekly_review.build_melee_review(root, format_id, event_id, refresh_retained=True)
             if review["classifier"]["subject_digest"] != mtgo["classifier"]["subject_digest"]:
                 raise ValueError("Melee/MTGO classifier subjects differ")
-            event_path = root / f"data/{format_id}/melee/events/{event_id}.json"
-            event = read(event_path)
-            review["known_input_quality"] = event.get("quality", {})
-            decks = {item["participant_id"]: item for item in event["decklists"]
-                     if item.get("status") == "submitted" and item.get("game_format") == format_id}
-            for row in review["available_records"]:
-                row["event_metadata"] = event.get("metadata", {})
-                row["date"] = event.get("metadata", {}).get("date", {}).get("start")
-                row["event_name"] = event.get("metadata", {}).get("name", "")
-                cards = decks[row["participant_id"]]["cards"]
-                row["main_deck"] = [{"name": c["name"], "qty": c["quantity"]} for c in cards if c["section"] == "main"]
-                row["sideboard"] = [{"name": c["name"], "qty": c["quantity"]} for c in cards if c["section"] == "sideboard"]
-                row["reference"] = f"melee:{event_id}:{row['participant_id']}"
-                row["source_locator"] = f"data/{format_id}/melee/events/{event_id}.json#participant/{row['participant_id']}"
-            packet = submissions.make_packet("melee_classification", format_id, week,
+            event = read(root / f"data/{format_id}/melee/events/{event_id}.json")
+            member = melee_review_member(event, format_id, event_id, review)
+            member["packet"] = submissions.make_packet("melee_classification", format_id, week,
                 {f"melee.{event_id}": review}, bindings={"event_id": event_id,
-                 "source_digest": digest(event), "classifier": review["classifier"]["subject_digest"]})
-            members.append({"source": "melee", "events": [event_id], "records": review["available_records"],
-                            "unavailable": review["unavailable_records"], "known_input_quality": event.get("quality", {}), "packet": packet})
+                 "source_digest": digest(event),
+                 "classifier": review["classifier"]["subject_digest"]})
+            members.append(member)
         except (ValueError, OSError, KeyError) as exc:
             blocked.append({"source": "melee", "event_id": event_id, "error": str(exc)})
     for member in members:
@@ -550,6 +561,7 @@ def classification_material(root, format_id, week, melee_ids, output, localizati
     names = read(names_path).get("names", []) if names_path.is_file() else []
     (output / "index.html").write_text(render_classification(material, lookup, names), encoding="utf-8")
     return {"material": str(output / "index.html"), "blocked": blocked, "state": "partial" if blocked else "ready",
+            "review_counts": [{"source": m["source"], "events": m["events"], **m["review_counts"]} for m in members],
             "scope": {"mtgo": mtgo["event_ids"], "melee": melee_ids}, "fetched": 0}
 
 

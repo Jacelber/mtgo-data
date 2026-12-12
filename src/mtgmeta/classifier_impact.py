@@ -10,6 +10,7 @@ from typing import Any
 
 from .classifier import ClassificationResult, classifier_digest, classify_deck
 from .classifier_cards import with_repository_facts
+from .color_review import inspect_result, review_palette
 from .config import load_rule_set
 from .melee.classification import _adapt_decklist
 from .mtgo import load_mtgo_event_collection_context
@@ -143,7 +144,12 @@ def _melee_decks(root: Path, format_id: str) -> list[dict[str, Any]]:
     return rows
 
 
-def _classify(rule_set: Any, deck: Mapping[str, Any]) -> dict[str, Any]:
+def _palette(root, rules_path, fmt):
+    path = Path(rules_path).resolve()
+    return review_palette(path.parent.parent if path.parent.name == "my_archetypes" else root, fmt)
+
+
+def _classify(rule_set, deck, palette):
     adapter_errors = deck.get("__adapter_errors")
     if isinstance(adapter_errors, list):
         return {
@@ -156,8 +162,9 @@ def _classify(rule_set: Any, deck: Mapping[str, Any]) -> dict[str, Any]:
             "matched_rule_ids": [],
             "overridden_rule_ids": [],
             "errors": adapter_errors,
-        }
-    return _identity(classify_deck(rule_set, deck))
+        }, None
+    result = classify_deck(rule_set, deck)
+    return _identity(result), inspect_result(palette, result)
 
 
 def _expected_map(path: Path | None) -> dict[str, dict[str, Any]] | None:
@@ -216,9 +223,12 @@ def capture_classifier_pipeline(root: str | Path, format_id: str, rules_path: st
     if rule_set.format != format_id:
         raise ValueError("snapshot rules must match requested format")
     records = sorted(_mtgo_decks(root, format_id) + _melee_decks(root, format_id), key=lambda r: r["record_id"])
+    palette = _palette(root, root / rules_path, format_id)
+    pairs = {r["record_id"]: _classify(rule_set, r["deck"], palette) for r in records}
     return {"schema_version": "1.0.0", "operation": "classifier_pipeline_snapshot", "format": format_id,
             "classifier_subject": classifier_digest(rule_set), "sources": _source_digests(root, records),
-            "records": {r["record_id"]: _classify(rule_set, r["deck"]) for r in records}}
+            "records": {key: pair[0] for key, pair in pairs.items()},
+            "color_reviews": {key: pair[1] for key, pair in pairs.items()}}
 
 
 def _validate_pipeline_snapshot(snapshot: dict[str, Any], root: Path, format_id: str,
@@ -286,9 +296,26 @@ def compare_classifier_impact(
         for item in records
     ]
     changes = []
+    old_palette = _palette(root, accepted_path, format_id) if accepted_path else {}
+    new_palette = _palette(root, candidate_path, format_id)
+    frozen_colors = snapshot.get("color_reviews") if snapshot is not None else None
+    comparable = snapshot is None or frozen_colors is not None
+    if frozen_colors is not None and set(frozen_colors) != set(snapshot["records"]):
+        raise ValueError("incomplete snapshot color reviews")
+    colors = []
     for item in records:
-        before = snapshot["records"][item["record_id"]] if snapshot is not None else _classify(accepted, item["deck"])
-        after = _classify(candidate, item["deck"])
+        rid = item["record_id"]
+        if snapshot is None:
+            before, old_color = _classify(accepted, item["deck"], old_palette)
+        else:
+            before = snapshot["records"][rid]
+            old_color = frozen_colors[rid] if comparable else None
+        after, new_color = _classify(candidate, item["deck"], new_palette)
+        # A newly visible mismatch need not change a single classification.
+        if any(c and c["state"] in {"mismatch", "incomplete"} for c in (old_color, new_color)):
+            colors.append({key: item[key] for key in ("source", "event_id", "record_id", "source_locator")}
+                          | {"before": old_color, "after": new_color})
+
         if before == after:
             continue
         changes.append(
@@ -303,6 +330,13 @@ def compare_classifier_impact(
             }
         )
 
+    def ids(phase, state):
+        return {r["record_id"] for r in colors if (r[phase] or {}).get("state") == state}
+
+    prior = ids("before", "mismatch")
+    remaining = ids("after", "mismatch")
+    incomplete = ids("after", "incomplete")
+    added = remaining - prior - ids("before", "incomplete")
     expected = _expected_map(expected_path)
     actual_by_id = {item["record_id"]: item for item in changes}
     missing_expected = []
@@ -360,6 +394,14 @@ def compare_classifier_impact(
             ),
             "missing_expected_record_ids": missing_expected,
             "unexpected_record_ids": unexpected,
+        },
+        "color_review": {
+            "before_count": len(prior) if comparable else None,
+            "after_count": len(remaining),
+            "new_record_ids": sorted(added) if comparable else None,
+            "remaining_record_ids": sorted(remaining),
+            "incomplete_record_ids": sorted(incomplete),
+            "records": colors,
         },
         "changes": changes,
     }

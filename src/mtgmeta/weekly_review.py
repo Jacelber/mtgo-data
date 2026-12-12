@@ -11,6 +11,7 @@ from typing import Any
 import yaml  # type: ignore[import-untyped]
 
 from .classifier import NO_SIDEBOARD_REASON, ClassificationResult, classifier_digest, classify_deck, identity_review_payload
+from .color_review import inspect_result, review_palette, review_rows, review_counts
 from .config import load_rule_set
 from .mtgo import load_mtgo_event_collection_context
 from .mtgo.classification import load_mtgo_events_for_format
@@ -235,6 +236,8 @@ def build_mtgo_weekly_review(
         raise ValueError(f"{format_id} {week_id}: no retained official events")
     rows: list[dict[str, Any]] = []
     event_summaries: list[dict[str, Any]] = []
+    palette = review_palette(root, format_id)
+    checks = {}
 
     for week_event in events:
         event_id = str(week_event.get("event_id", ""))
@@ -274,6 +277,9 @@ def build_mtgo_weekly_review(
                 "priority_reasons": _priority_reasons(result),
                 "source_locator": f"{source_file}#players/{index}",
             }
+            check = inspect_result(palette, result)
+            if check:
+                checks[row["source_locator"]] = check
             if bind_deck_material:
                 # New submissions cover the displayed full deck even if a
                 # changed non-signature card leaves its classification intact.
@@ -326,11 +332,13 @@ def build_mtgo_weekly_review(
         "event_ids": subject["event_ids"],
         "events": event_summaries,
         "records": rows,
-        "machine_priority_records": [
-            row for row in rows if row["priority_reasons"]
-        ],
         "decklists_embedded": False,
     }
+    # Derived review hints never replace the submitted classification or its digest.
+    display = review_rows(rows, checks)
+    document["color_reviews"] = checks
+    document["review_counts"] = review_counts(display)
+    document["machine_priority_records"] = [row for row in display if row["priority_reasons"]]
     if name_review_bootstrap:
         document["review_status"] = "pending_owner_review"
         document["name_candidates"] = name_candidates
@@ -396,14 +404,23 @@ def build_melee_review(
     )
     event = _json_object(event_path)
     rule_path = root / "my_archetypes" / f"{format_id}.yaml"
-    overlay = (build_classification_overlay_from_paths(event_path, rule_path, root)
+    palette = review_palette(root, format_id)
+    checks = {}
+
+    def observe(participant, result):
+        check = inspect_result(palette, result)
+        if check:
+            checks[participant] = check
+
+    overlay = (build_classification_overlay_from_paths(event_path, rule_path, root, on_result=observe)
                if refresh_retained else _json_object(classification_path))
     rules = load_rule_set(rule_path)
     desired = classifier_digest(rules)
     classifier = overlay.get("classifier")
     if not isinstance(classifier, dict) or classifier.get("digest") != desired:
         raise ValueError(f"Melee {event_id} classification is not review-ready")
-    reproduced = overlay if refresh_retained else build_classification_overlay_from_paths(event_path, rule_path, root)
+    reproduced = overlay if refresh_retained else build_classification_overlay_from_paths(
+        event_path, rule_path, root, on_result=observe)
     if overlay != reproduced:
         raise ValueError(
             f"Melee {event_id} classification cannot be reproduced from retained source"
@@ -495,6 +512,7 @@ def build_melee_review(
                 ),
             }
         )
+    rows = review_rows(rows, {r["source_locator"]: checks.get(r["participant_id"]) for r in rows})
     rows.sort(key=lambda item: (item["rank"] is None, item["rank"] or 0, item["participant_id"]))
     unavailable = [
         {
@@ -516,6 +534,7 @@ def build_melee_review(
             "subject_digest": desired,
         },
         "available_records": rows,
+        "review_counts": review_counts(rows),
         "unavailable_records": unavailable,
         "machine_priority_records": [row for row in rows if row["priority_reasons"]],
         "decklists_embedded": False,
