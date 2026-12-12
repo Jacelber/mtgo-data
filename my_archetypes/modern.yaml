@@ -305,6 +305,13 @@ archetypes:
       - card: Shape Anew
         zone: main
         min_count: 3
+      # Leave dedicated cascade and Samwise/Familiar engines to their own rules.
+      - {card: Glimpse of Tomorrow, zone: main, max_count: 2}
+      - any:
+        - all:
+          - {card: Samwise Gamgee, zone: main, max_count: 2}
+        - all:
+          - {card: Cauldron Familiar, zone: main, max_count: 2}
 - id: dimir-unearth
   name: Dimir Unearth
   priority: 659500
@@ -379,10 +386,22 @@ archetypes:
 - id: thopter-sword
   name: Thopter Sword
   priority: 648800
+  color_profile: default
   subtypes:
   - id: bant
     name: Bant
+  - id: jeskai
+    name: Jeskai
   rules:
+  - id: thopter-sword-jeskai
+    priority: 689922
+    subtype_id: jeskai
+    conditions:
+      all:
+      - {card: Thopter Foundry, zone: main, min_count: 2}
+      - {card: Sword of the Meek, zone: main, min_count: 1}
+      - {card: Goblin Engineer, zone: main, min_count: 2}
+    colors: [white, blue, red]
   - id: thopter-sword-bant
     priority: 648800
     subtype_id: bant
@@ -3730,6 +3749,19 @@ archetypes:
       - card: Island
         zone: main
         min_count: 1
+  - id: tron-mono-green-scrying
+    priority: 690870
+    subtype_id: mono-green
+    conditions:
+      all:
+      - {card: Urza's Mine, zone: main, min_count: 3}
+      - {card: Urza's Power Plant, zone: main, min_count: 3}
+      - {card: Urza's Tower, zone: main, min_count: 3}
+      - {card: Expedition Map, zone: main, min_count: 2}
+      - {card: Sylvan Scrying, zone: main, min_count: 2}
+      - {card: 'Karn, the Great Creator', zone: main, min_count: 2}
+      - {card: Eldrazi Temple, zone: main, exact_count: 0}
+    colors: [green]
   - id: tron-mono-green-classic
     priority: 690870
     subtype_id: mono-green
@@ -5160,8 +5192,9 @@ archetypes:
         zone: main
         exact_count: 0
 - id: eight-rack
-  name: 8-Rack
+  name: Mono-Black Rack
   priority: 636600
+  color_profile: default
   rules:
   - id: eight-rack-primary
     priority: 636600
@@ -5171,9 +5204,15 @@ archetypes:
       - card: The Rack
         zone: main
         min_count: 3
-      - card: Raven's Crime
-        zone: main
-        min_count: 2
+      - any:
+        - all:
+          - {card: Raven's Crime, zone: main, min_count: 2}
+        - all:
+          - {card: Bandit's Talent, zone: main, min_count: 2}
+          - total_count: [Thoughtseize, Inquisition of Kozilek, Blackmail, Wrench Mind]
+            zone: main
+            min_count: 6
+    colors: [black]
 - id: dark-maestro
   name: Dark Maestro
   priority: 636500
@@ -5783,146 +5822,67 @@ archetypes:
   - id: selesnya
     name: Selesnya
 - id: badgermole-combo
-  name: Badgermole Combo
+  name: Landfall
   priority: 624800
+  color_profile: default
   subtypes:
-  - id: golgari
-    name: Golgari
   - id: mono-green
     name: Mono-Green
-  - id: landfall
-    name: Landfall
+  - id: golgari
+    name: Golgari
   - id: selesnya
     name: Selesnya
+  - id: simic
+    name: Simic
+  - id: bant
+    name: Bant
+  color_subtypes:
+    mono-green: [green]
+    golgari: [black, green]
+    selesnya: [white, green]
+    simic: [blue, green]
+    bant: [white, blue, green]
+  conditions:
+    all:
+    - {card: Badgermole Cub, zone: main, min_count: 2}
+    - {card: 'Ashaya, Soul of the Wild', zone: main, min_count: 1}
+    - {card: Quirion Ranger, zone: main, min_count: 1}
+    - {card: Vizier of Remedies, zone: main, exact_count: 0}
+    - any:
+      - all:
+        - {card: Springheart Nantuko, zone: main, min_count: 2}
+      - all:
+        - {card: Springheart Nantuko, zone: main, min_count: 1}
+        - {card: Green Sun's Zenith, zone: main, min_count: 2}
   rules:
-  - id: badgermole-combo-golgari
+  # Only the Shape Anew variant needs priority over the generic artifact route.
+  - id: landfall-nantuko-shape-anew
+    priority: 667502
+    subtype_id: null
+    conditions:
+      all:
+      - {card: Shape Anew, zone: main, min_count: 3}
+  - id: landfall-nantuko-ashaya
     priority: 624800
-    subtype_id: golgari
+    subtype_id: null
     conditions:
       all:
-      - card: Badgermole Cub
-        zone: main
-        min_count: 3
-      - card: Leyline of Abundance
-        zone: main
-        min_count: 3
-      - card: Green Sun's Zenith
-        zone: main
-        min_count: 3
-      - card: Quirion Ranger
-        zone: main
-        min_count: 3
-      - card: Vizier of Remedies
-        zone: main
-        exact_count: 0
-      - card: __classifier-semantic-main-white-source__
-        zone: main
-        exact_count: 0
-      - card: __classifier-semantic-main-blue-source__
-        zone: main
-        exact_count: 0
-      - card: __classifier-semantic-main-red-source__
-        zone: main
-        exact_count: 0
-      - card: __classifier-semantic-main-black-source__
-        zone: main
-        min_count: 1
-  - id: badgermole-combo-mono-green
-    priority: 624700
-    subtype_id: mono-green
-    conditions:
-      all:
-      - card: Badgermole Cub
-        zone: main
-        min_count: 3
-      - card: Leyline of Abundance
-        zone: main
-        min_count: 3
-      - card: Green Sun's Zenith
-        zone: main
-        min_count: 3
-      - card: Quirion Ranger
-        zone: main
-        min_count: 3
-      - card: Vizier of Remedies
-        zone: main
-        exact_count: 0
-      - card: __classifier-semantic-main-blue-source__
-        zone: main
-        exact_count: 0
-      - card: __classifier-semantic-main-red-source__
-        zone: main
-        exact_count: 0
-      - card: __classifier-semantic-main-black-source__
-        zone: main
-        exact_count: 0
-    colors:
-    - green
-  - id: badgermole-combo-landfall
-    priority: 624600
-    subtype_id: landfall
-    conditions:
-      all:
-      - card: Badgermole Cub
-        zone: main
-        min_count: 3
-      - card: Green Sun's Zenith
-        zone: main
-        min_count: 3
-      - card: Quirion Ranger
-        zone: main
-        min_count: 2
-      - card: Springheart Nantuko
-        zone: main
-        min_count: 3
-      - card: Ashaya, Soul of the Wild
-        zone: main
-        min_count: 1
-      - card: Icetill Explorer
-        zone: main
-        min_count: 3
-      - card: Leyline of Abundance
-        zone: main
-        exact_count: 0
-      - card: Vizier of Remedies
-        zone: main
-        exact_count: 0
-  - id: badgermole-combo-selesnya
-    priority: 624801
-    subtype_id: selesnya
-    conditions:
-      all:
-      - card: Badgermole Cub
-        zone: main
-        min_count: 3
-      - card: Leyline of Abundance
-        zone: main
-        min_count: 3
-      - card: Green Sun's Zenith
-        zone: main
-        min_count: 3
-      - card: Quirion Ranger
-        zone: main
-        min_count: 3
-      - card: Vizier of Remedies
-        zone: main
-        exact_count: 0
-      - card: __classifier-semantic-main-green-source__
-        zone: main
-        min_count: 1
-      - card: __classifier-semantic-main-blue-source__
-        zone: main
-        exact_count: 0
-      - card: __classifier-semantic-main-black-source__
-        zone: main
-        exact_count: 0
-      - card: __classifier-semantic-main-red-source__
-        zone: main
-        exact_count: 0
-    colors:
-    - white
-    - green
+      - {card: Shape Anew, zone: main, max_count: 2}
+- id: bant-reliquary-combo
+  name: Bant Reliquary Combo
+  priority: 692503
   color_profile: default
+  rules:
+  - id: bant-reliquary-combo-raft-steerer
+    priority: 692503
+    subtype_id: null
+    conditions:
+      all:
+      - {card: Knight of the Reliquary, zone: main, min_count: 2}
+      - {card: Elven Raft-Steerer, zone: main, min_count: 2}
+      - {card: Icetill Explorer, zone: main, min_count: 2}
+      - {card: Ghost Quarter, zone: main, min_count: 2}
+    colors: [white, blue, green]
 - id: rhinos
   name: Rhinos
   priority: 624000
@@ -7932,9 +7892,12 @@ archetypes:
       - card: Solitude
         zone: main
         min_count: 3
-      - card: Psychic Frog
-        zone: main
-        min_count: 3
+      - any:
+        - all:
+          - {card: Psychic Frog, zone: main, min_count: 3}
+        - all:
+          - {card: 'Phelia, Exuberant Shepherd', zone: main, min_count: 2}
+          - {card: 'Ketramose, the New Dawn', zone: main, min_count: 1}
       - card: Wrath of the Skies
         zone: main
         max_count: 2
@@ -11438,32 +11401,6 @@ archetypes:
     colors:
     - blue
     - black
-- id: bant-landfall
-  name: Bant Landfall
-  priority: 692501
-  color_profile: default
-  rules:
-  - id: bant-landfall-nantuko-avatar
-    priority: 692501
-    subtype_id: null
-    conditions:
-      all:
-      - card: Avatar of Burgeoning Echoes
-        zone: main
-        min_count: 1
-      - card: Springheart Nantuko
-        zone: main
-        min_count: 1
-      - card: Quirion Ranger
-        zone: main
-        min_count: 1
-      - card: Badgermole Cub
-        zone: main
-        min_count: 1
-    colors:
-    - white
-    - blue
-    - green
 - id: multi-color-aggro
   name: Multi-Color Aggro
   priority: 692502

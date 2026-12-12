@@ -260,6 +260,11 @@ const manaIdentities = Object.freeze({
     "changelings/five-color": Object.freeze(["w", "u", "b", "r", "g"]),
   }),
   modern: Object.freeze({
+    "thopter-sword/jeskai": Object.freeze(["w", "u", "r"]),
+    "bant-reliquary-combo": Object.freeze(["w", "u", "g"]),
+    "rakdos-delirium/jund": Object.freeze(["b", "r", "g"]),
+    "badgermole-combo/bant": Object.freeze(["w", "u", "g"]),
+    "badgermole-combo/simic": Object.freeze(["u", "g"]),
     "simic-mission": Object.freeze(["u", "g"]),
     "burn/rakdos-cutter": Object.freeze(["b", "r"]),
     "burn/naya": Object.freeze(["w", "r", "g"]),
