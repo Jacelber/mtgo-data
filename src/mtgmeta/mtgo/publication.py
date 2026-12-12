@@ -848,7 +848,7 @@ def intentional_unknowns(
     root: Path,
     formats: tuple[str, ...] | None = None,
 ) -> dict[str, dict[tuple[str, str, str], dict[str, str]]]:
-    """Read the existing random-card-pile policy, without expanding its scope."""
+    """Read only explicit, per-deck Owner decisions for the requested formats."""
     config = yaml.safe_load((root / "configs/mtgo_intentional_unknowns.yaml").read_text(encoding="utf-8"))
     if config.get("schema_version") != "1.0.0":
         raise ValueError("Intentional Unknown registry has an unsupported schema version")
@@ -867,19 +867,21 @@ def intentional_unknowns(
             raise ValueError("Intentional Unknown registry contains a non-object")
         format_name = item.get("format")
         event_id = str(item.get("event_id", ""))
-        deck_id = str(item.get("deck_id", ""))
-        source_file = str(item.get("source_file", ""))
+        deck_id = str(item.get("deck_id") or "")
+        source_file = str(item.get("source_file") or "")
         disposition = item.get("disposition")
         reason_code = item.get("reason_code")
-        owner_accepted_on = str(item.get("owner_accepted_on", ""))
-        evidence = str(item.get("evidence", ""))
+        owner_accepted_on = str(item.get("owner_accepted_on") or "")
+        evidence = item.get("evidence")
         if format_name not in result:
             continue
-        if not event_id.isdigit() or not deck_id or not source_file:
+        if not event_id.isdigit() or not deck_id.strip() or not source_file.strip():
             raise ValueError("Intentional Unknown registry contains an invalid identity")
-        if disposition != "intentional_unknown" or reason_code != "random_card_pile":
-            raise ValueError("Only Owner-accepted random card piles may remain intentional Unknown")
-        if not owner_accepted_on or not evidence:
+        if disposition != "intentional_unknown" or reason_code not in (
+            "random_card_pile", "other_format_placeholder"
+        ):
+            raise ValueError("Only Owner-accepted random card piles or other-format placeholders may remain intentional Unknown")
+        if not owner_accepted_on.strip() or not isinstance(evidence, str) or not evidence.strip():
             raise ValueError("Intentional Unknown registry entry lacks acceptance evidence")
         key = (event_id, deck_id, source_file)
         if key in result[format_name]:
