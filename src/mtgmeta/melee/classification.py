@@ -9,7 +9,7 @@ from __future__ import annotations
 
 import argparse
 from collections import Counter
-from collections.abc import Mapping, Sequence
+from collections.abc import Callable, Mapping, Sequence
 from hashlib import sha256
 import json
 import os
@@ -232,6 +232,7 @@ def build_classification_overlay(
     event_sha256: str,
     rule_path: str,
     rule_sha256: str,
+    on_result: Callable[[str, ClassificationResult], None] | None = None,
 ) -> dict[str, Any]:
     """Classify every submitted decklist for the rule-set format."""
 
@@ -323,6 +324,8 @@ def build_classification_overlay(
             continue
 
         result = classify_deck(rule_set, deck)
+        if on_result is not None:
+            on_result(participant_id, result)
         statuses[result.status] += 1
         if len(result.matched_rules) > 1:
             multiple_matches += 1
@@ -424,6 +427,8 @@ def build_classification_overlay_from_paths(
     event_path: Path,
     rule_path: Path,
     repository_root: Path,
+    *,
+    on_result: Callable[[str, ClassificationResult], None] | None = None,
 ) -> dict[str, Any]:
     """Load, hash, and classify one normalized event with one shared rule set."""
 
@@ -441,6 +446,7 @@ def build_classification_overlay_from_paths(
         event_sha256=_sha256_bytes(event_bytes),
         rule_path=_repository_relative(rule_path, root),
         rule_sha256=_sha256_bytes(rule_bytes),
+        on_result=on_result,
     )
 
 

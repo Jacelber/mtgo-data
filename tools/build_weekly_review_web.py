@@ -274,7 +274,10 @@ def build_scope(args):
         data['full_classification_submission'] = submissions.full_classification_packet(review)
         (output / 'full-classification-submission.json').write_text(
             json.dumps(data['full_classification_submission'], ensure_ascii=False, indent=2), encoding='utf-8')
-    payload = json.dumps(data, ensure_ascii=False).replace('<', '\\u003c')
+    from mtgmeta.color_review import review_rows
+    display = review_rows(source_review['records'], source_review.get('color_reviews', {}))
+    web_data = dict(data, classification=dict(source_review, records=display))
+    payload = json.dumps(web_data, ensure_ascii=False).replace('<', '\\u003c')
     template = Path(__file__).with_name('weekly_review_web.html').read_text(encoding='utf-8')
     if getattr(args, 'multi_scope', False):
         template = template.replace('<nav>', '<nav><a href="../../index.html">返回赛制入口</a>')

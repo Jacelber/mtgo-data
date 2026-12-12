@@ -21,17 +21,19 @@ from tools import build_simple_card_localization as names, build_landing_card_im
 
 
 def audit(root: Path, format_id: str, event_id: str) -> dict:
-    """Report retained coverage and Unknown decks without changing inputs."""
+    """Report retained coverage, Unknown decks and independent color checks."""
+    from mtgmeta.color_review import compare_colors, review_palette, inspect_result
     from mtgmeta.classifier import classifier_digest
     from mtgmeta.mtgo.normalize import load_rules_for_format
     root = root.resolve()
     event_path = root / f"data/{format_id}/melee/events/{event_id}.json"
     event = json.loads(event_path.read_bytes())
     overlay = json.loads((root / f"data/{format_id}/melee/classifications/{event_id}.json").read_bytes())
+    rules = load_rules_for_format(root, format_id)
     if (event["metadata"]["event_id"] != event_id or event["metadata"]["constructed_format"] != format_id
             or overlay["event_id"] != event_id or overlay["format"] != format_id
             or overlay["input"]["event_sha256"] != hashlib.sha256(event_path.read_bytes()).hexdigest()
-            or overlay["classifier"]["digest"] != classifier_digest(load_rules_for_format(root, format_id))):
+            or overlay["classifier"]["digest"] != classifier_digest(rules)):
         raise ValueError("Event, classification and selected rules do not bind the same input")
     def indexed(values, key):
         result = {item[key]: item for item in values}
@@ -51,12 +53,37 @@ def audit(root: Path, format_id: str, event_id: str) -> dict:
                 "rank": standings.get(identifier, {}).get("rank"), "decklist": decks.get(identifier),
                 "classification": records.get(identifier)}
     unknown = [row(identifier) for identifier, record in records.items() if record["classification_status"] == "unknown"]
+    palette = review_palette(root, format_id)
+    mismatches, incomplete = [], []
+    for identifier, record in records.items():
+        if record["classification_status"] != "classified":
+            continue
+        selected = record["selected"]
+        check = compare_colors(palette, selected["archetype_id"], selected.get("subtype_id"),
+                               record.get("identity_review"))
+        if check["state"] == "incomplete":
+            incomplete.append({**row(identifier), "color_review": check})
+        if check["state"] != "mismatch":
+            continue
+        # Retained overlays have compact colors only. Recover contributing cards
+        # on demand from the bound deck, without rewriting the overlay.
+        from mtgmeta.classifier import classify_deck
+        from mtgmeta.melee.classification import _adapt_decklist
+        deck, errors = _adapt_decklist(decks[identifier])
+        if errors or deck is None:
+            raise ValueError("Cannot recover retained color evidence")
+        full = inspect_result(palette, classify_deck(rules, deck))
+        if not full or any(full[k] != check[k] for k in ("identity", "actual", "state")):
+            raise ValueError("Retained color evidence differs from the selected rules")
+        mismatches.append({**row(identifier), "color_review": full})
     unavailable = [row(identifier) for identifier, deck in decks.items() if deck["status"] != "submitted"]
     return {"event_id": event_id, "format": format_id, "participants": len(participants),
             "standings": len(standings), "deck_entries": len(decks),
             "participant_coverage_equal": set(participants) == set(standings) == set(decks),
             "deck_statuses": dict(Counter(item["status"] for item in decks.values())),
             "classification": overlay["summary"], "unknown": sorted(unknown, key=lambda item: item["rank"] or 0),
+            "color_mismatches": sorted(mismatches, key=lambda item: item["rank"] or 0),
+            "color_incomplete": incomplete,
             "unavailable": unavailable, "disqualified": [row(i) for i, p in participants.items() if p["status"] == "disqualified"],
             "raw_artifacts_verified": len(event["provenance"]["raw_artifacts"]),
             "quality": event["quality"], "classification_quality": overlay["quality"], "fetched": 0}
@@ -116,6 +143,8 @@ def main(argv=None):
     check.add_argument("--format", required=True)
     check.add_argument("--event-id", required=True)
     check.add_argument("--output", type=Path, required=True)
+    check.add_argument("--review-dir", type=Path)
+    check.add_argument("--localization", type=Path)
     command = sub.add_parser("preview")
     command.add_argument("--record", type=Path, required=True)
     command.add_argument("--resource-site", type=Path)
@@ -130,8 +159,29 @@ def main(argv=None):
             if args.output.exists():
                 raise ValueError("Audit output exists; retain it and choose a new path")
             result = audit(args.root, args.format, args.event_id)
+            if args.review_dir:
+                from mtgmeta.weekly_review import build_melee_review
+                from tools.weekly_maintenance import melee_review_member, read, render_classification
+                root, dest = args.root.resolve(), args.review_dir.resolve()
+                require_private_output(root, dest / "index.html")
+                if dest.exists() or args.output.resolve() in {dest / "index.html", dest / "materials.json"}:
+                    raise ValueError("Use a new directory for the Melee review")
+                review = build_melee_review(root, args.format, args.event_id)
+                event = read(root / f"data/{args.format}/melee/events/{args.event_id}.json")
+                member = melee_review_member(event, args.format, args.event_id, review)
+                material = {"format": args.format, "week": "Melee " + args.event_id,
+                            "members": [member], "blocked": []}
+                catalog = args.localization or root / "assets/card-localization/cards.json"
+                page = render_classification(material, read(catalog) if catalog.is_file() else {})
+                dest.mkdir(parents=True)
+                save(dest / "materials.json", material)
+                (dest / "index.html").write_text(page, encoding="utf-8")
+                result["review_page"] = str(dest / "index.html")
             save(args.output, result)
             print(json.dumps({"audit": str(args.output), "participants": result["participants"],
+                              "color_mismatches": len(result["color_mismatches"]),
+                              "color_incomplete": len(result["color_incomplete"]),
+                              "review_page": result.get("review_page"),
                               "classification": {key: result["classification"][key] for key in
                                ("classified", "unknown", "conflicts", "invalid_decks")}, "fetched": 0}, ensure_ascii=False))
         else:

@@ -550,6 +550,31 @@ def test_retained_corpus_impact_has_no_false_change_for_same_rules(tmp_path: Pat
     assert impact["changes"] == []
 
 
+def test_color_review_can_change_without_classification_changes(tmp_path, monkeypatch):
+    from dataclasses import replace
+    from mtgmeta import classifier_impact
+
+    root = _synthetic_root(tmp_path, [_player(1, "Alpha Card")])
+    rules = "my_archetypes/standard.yaml"
+    _write_yaml(root / "old" / rules, _rules())
+    for directory, color in [(root / "old", "u"), (root, "b")]:
+        _write_yaml(directory / "configs/archetype_mana_identities.yaml", {
+            "schema_version": "1.0",
+            "formats": {"standard": {"approved": {"alpha": ["u"], "alpha/one": [color]}}},
+        })
+    classify = classifier_impact.classify_deck
+
+    def with_observation(*args):
+        return replace(classify(*args), identity_diagnostics={"observation": {"colors": "U"}})
+
+    monkeypatch.setattr(classifier_impact, "classify_deck", with_observation)
+    impact = compare_classifier_impact(root, "standard", f"old/{rules}", rules)
+    assert impact["changes"] == []
+    colors = impact["color_review"]
+    assert (colors["before_count"], colors["after_count"]) == (0, 1)
+    assert colors["new_record_ids"] == colors["remaining_record_ids"] == [colors["records"][0]["record_id"]]
+
+
 def test_v2_completion_record_binds_full_review_subjects() -> None:
     reviews = [
         {

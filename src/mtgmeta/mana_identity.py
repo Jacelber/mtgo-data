@@ -21,6 +21,7 @@ class ManaIdentityEntry:
     colors: tuple[str, ...]
     status: str
     basis: str | None = None
+    review_alternatives: tuple[tuple[str, ...], ...] = ()
 
 
 def _validated_colors(value: object, identity_id: str) -> tuple[str, ...]:
@@ -70,11 +71,21 @@ def load_mana_identities(
         candidates = format_value.get("candidates", {})
         if not isinstance(approved, dict) or not isinstance(candidates, dict):
             raise ValueError(f"Invalid mana identity groups: {format_id}")
+        alternatives = format_value.get("review_alternatives", {})
+        if not isinstance(alternatives, dict) or alternatives.keys() - approved.keys():
+            raise ValueError(f"Color review alternatives require approved identities: {format_id}")
         for identity_id, colors in approved.items():
             if not isinstance(identity_id, str):
                 raise ValueError(f"Invalid mana identity key: {format_id}")
+            indicator = _validated_colors(colors, identity_id)
+            extra = alternatives.get(identity_id, [])
+            if not isinstance(extra, list):
+                raise ValueError(f"Invalid review alternatives: {format_id}/{identity_id}")
+            accepted = tuple(_validated_colors(group, identity_id) for group in extra)
+            if len(set((indicator, *accepted))) != 1 + len(accepted):
+                raise ValueError(f"Duplicate review colors: {format_id}/{identity_id}")
             entries[identity_id] = ManaIdentityEntry(
-                _validated_colors(colors, identity_id), "approved"
+                indicator, "approved", review_alternatives=accepted
             )
         for identity_id, candidate in candidates.items():
             if identity_id in entries:
