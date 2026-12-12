@@ -54,7 +54,10 @@ def compose(root, preview, scope, envelopes, work):
     paths = set(material['files'])
     for value in material['inputs'].values():
         paths.update(value)
-    paths.update(files(root, ['configs/*.yaml', 'my_archetypes/*.yaml', 'schemas/*.json']))
+    # The rule loader uses this snapshot to select the repository's approved
+    # names and colors. It belongs only in the private validation source.
+    paths.update(files(root, ['configs/*.yaml', 'my_archetypes/*.yaml', 'schemas/*.json',
+                              'src/mtgmeta/data/classifier_card_facts.json']))
     # Old closeout workspaces may contain downloaded overlays. They are seeds,
     # not source products; the generated-overlay verifier installs them once.
     prefixes = tuple(item['public_prefix'] + '/' for item in config['generated_overlays'])
