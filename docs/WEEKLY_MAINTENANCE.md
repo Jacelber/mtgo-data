@@ -189,12 +189,9 @@ Owner 决定类别、子类、名称和允许的 intentional Unknown；Codex 负
 不能表达已确认构筑；数量条件取能成立的较低阈值。要求四张而非较低数量时，须有
 低阈值导致身份迁移、冲突或分类丢失的具体证据。
 
-类别内容变化按 [周维护第 3 步](../.agents/skills/weekly-maintenance/references/3-rules.md)
-执行 QUALITY 的 R3。默认已上线分类正确，以实际部署绑定的分类结果为唯一基准，
-逐副核对同赛制 MTGO／Melee 相同主备牌的最终候选分类。每项变化须说明旧规则遗漏
-或新规则过宽，无法判定时只提交相关差异。缺少正式逐副结果时明确覆盖缺口。
-本批未上线牌表按固定材料和用户意见审核。未经授权的测试结果不得用于分类比较、
-审阅、汇报或发布判断。有效结果复用，纯名称变化只检查名称和消费者。
+类别内容变化按 QUALITY 的 R3 比较同一批完整同赛制 MTGO／Melee 保留牌表，
+核对全部已批准迁移及未解释的分类、子类、匹配、冲突和状态变化。有效结果复用；
+纯名称变化只检查名称和消费者，不机械重跑分类器。
 
 每个待审赛制依次满足以下依赖：
 
@@ -210,7 +207,7 @@ Owner 决定类别、子类、名称和允许的 intentional Unknown；Codex 负
 续作先核对当前阶段及已有有效结论；已结束周次不因入口修复而重开。
 
 ```text
-python .agents/skills/weekly-maintenance/scripts/compare_published.py --format <format> --cache <private-cache> --output <new-result.json>
+python tools/compare_classifier_impact.py --format <format> --accepted-rules <accepted.yaml> --candidate-rules <candidate.yaml> --expected-changes <accepted-changes.json>
 python tools/export_weekly_classification_review.py mtgo --week <week> --format <format> --output <review.json>
 python tools/export_weekly_classification_review.py melee --format <format> --event-id <event> --output <review.json>
 ```
