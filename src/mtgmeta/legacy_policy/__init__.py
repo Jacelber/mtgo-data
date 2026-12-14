@@ -105,6 +105,7 @@ def classify(
     if result.status == "classified" and result.archetype_id in {
         "mystic-forge-combo",
         "goblins",
+        "omni-tell",
     }:
         from .colors import audit
         from .families import remap
@@ -112,7 +113,19 @@ def classify(
         color = audit(
             {"main": main, "side": side, "candidate": {"parent": result.archetype_id}}
         )
-        if result.archetype_id == "mystic-forge-combo":
+        if result.archetype_id == "omni-tell":
+            # Keep uncommon builds on the parent. Only a Simic main deck
+            # splashing black in the sideboard stays in the Simic subtype.
+            if color["issues"]:
+                return result
+            sid = {"UG": "simic", "UB": "dimir"}.get(color["colors"])
+            if color["colors"] == "UBG":
+                primary = audit({"main": main, "side": {}, "candidate": {"parent": "omni-tell"}})
+                if not primary["issues"] and primary["colors"] == "UG":
+                    sid = "simic"
+            if not sid:
+                return result
+        elif result.archetype_id == "mystic-forge-combo":
             sid = {
                 "": "colorless",
                 "U": "mono-blue",
