@@ -3737,6 +3737,20 @@ formats:
     candidates: {}
   legacy:
     review_alternatives:
+      lands: [
+        [w], [u], [b], [r], [w, u], [w, b], [w, r],
+        [w, g], [u, b], [u, r], [u, g], [b, r], [b, g], [r, g],
+        [w, u, b], [w, u, r], [w, u, g], [w, b, r], [w, b, g], [w, r, g], [u, b, r],
+        [u, b, g], [u, r, g], [b, r, g], [w, u, b, r], [w, u, b, g], [w, u, r, g], [w, b, r, g],
+        [u, b, r, g], [w, u, b, r, g], [c]
+      ]
+      nexus-show-and-tell:
+      - [u, b]
+      - [u, g]
+      - [w, u]
+      - [w, u, g]
+      helm-saga-storm:
+      - [b]
       blue-tron/multicolor: [
         [w], [u], [b], [r], [g], [w, u], [w, b], [w, r], [w, g], [u, b], [u, r], [u, g], [b, r],
         [b, g], [r, g], [w, u, b], [w, u, r], [w, u, g], [w, b, r], [w, b, g], [w, r, g],
@@ -3758,6 +3772,13 @@ formats:
         [w, u, b, r, g]
       ]
     approved:
+      nexus-show-and-tell:
+      - u
+      mono-blue-displacer-combo:
+      - u
+      helm-saga-storm:
+      - b
+      - g
       temur-mission:
       - u
       - r
