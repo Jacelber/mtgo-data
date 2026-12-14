@@ -1921,6 +1921,10 @@ const representativeCards = Object.freeze({
       Object.freeze({"name": "The Naked Time", "image": "../images/representative-cards/pioneer/the-naked-time.jpg"}),
       Object.freeze({"name": "Boomerang Basics", "image": "../images/representative-cards/pioneer/boomerang-basics.jpg"}),
     ]),
+    "orzhov-lifegain": Object.freeze([
+      Object.freeze({"name": "Amalia Benavides Aguirre", "image": "../images/representative-cards/pioneer/amalia-benavides-aguirre.jpg"}),
+      Object.freeze({"name": "Lunarch Veteran", "image": "../images/representative-cards/pioneer/lunarch-veteran.jpg"}),
+    ]),
   }),
   legacy: Object.freeze({
     "dimir-tempo": Object.freeze([
@@ -2026,6 +2030,10 @@ const representativeCards = Object.freeze({
     "mono-red-prison": Object.freeze([
       Object.freeze({"name": "Blood Moon", "image": "../images/representative-cards/legacy/blood-moon.jpg"}),
       Object.freeze({"name": "Chalice of the Void", "image": "../images/representative-cards/legacy/chalice-of-the-void.jpg"}),
+    ]),
+    "affinity-stompy": Object.freeze([
+      Object.freeze({"name": "Kappa Cannoneer", "image": "../images/representative-cards/legacy/kappa-cannoneer.jpg"}),
+      Object.freeze({"name": "Pinnacle Emissary", "image": "../images/representative-cards/legacy/pinnacle-emissary.jpg"}),
     ]),
   }),
 });
