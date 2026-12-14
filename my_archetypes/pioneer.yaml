@@ -409,9 +409,13 @@ archetypes:
     subtype_id: null
     conditions:
       all:
-      - card: Monastery Swiftspear
-        zone: main
-        min_count: 1
+      - any:
+        - all:
+          - {card: Monastery Swiftspear, zone: main, min_count: 1}
+        - all:
+          - {card: Hired Claw, zone: main, min_count: 2}
+          - {card: Screaming Nemesis, zone: main, min_count: 2}
+          - {card: Magebane Lizard, zone: main, min_count: 2}
       - any:
         - all:
           - card: Ramunap Ruins
@@ -618,9 +622,13 @@ archetypes:
     subtype_id: null
     conditions:
       all:
-      - card: Hopeless Nightmare
-        zone: main
-        min_count: 1
+      - any:
+        - all:
+          - {card: Hopeless Nightmare, zone: main, min_count: 1}
+        - all:
+          - {card: Fear of Isolation, zone: main, min_count: 1}
+          - {card: Boomerang Basics, zone: main, min_count: 1}
+          - {card: Momentum Breaker, zone: main, min_count: 1}
       - card: This Town Ain't Big Enough
         zone: main
         min_count: 1
@@ -863,6 +871,9 @@ archetypes:
           - card: Shrapnel Blast
             zone: main
             min_count: 1
+        - all:
+          - {card: Witherbloom Charm, zone: main, min_count: 1}
+          - {card: Mayhem Devil, zone: main, min_count: 1}
       - card: Lively Dirge
         zone: main
         min_count: 1
@@ -931,10 +942,12 @@ archetypes:
       - card: Mayhem Devil
         zone: main
         min_count: 1
-      # The accepted cat/Oven engine also keeps Ygra in the sideboard.
-      - card: Ygra, Eater of All
-        zone: any
-        min_count: 1
+      - any:
+        - all:
+          - {card: "Ygra, Eater of All", zone: any, min_count: 1}
+        - all:
+          - {card: Biotech Specialist, zone: main, min_count: 1}
+          - {card: Lively Dirge, zone: main, min_count: 1}
   - id: jund-sacrifice-artifact-support
     priority: 102
     subtype_id: null
@@ -1788,7 +1801,7 @@ archetypes:
   - id: dimir-rona-primary
     priority: 100
     subtype_id: null
-    conditions:
+    conditions: &pioneer-rona-combo
       all:
       - card: Rona, Herald of Invasion
         zone: main
@@ -3092,7 +3105,12 @@ archetypes:
       all:
       - {card: Darklight Phoenix, zone: main, min_count: 2}
       - {card: Hollow One, zone: main, min_count: 2}
-      - {card: Prized Amalgam, zone: main, min_count: 2}
+      - any:
+        - all:
+          - {card: Prized Amalgam, zone: main, min_count: 2}
+        - all:
+          - {card: Bloodghast, zone: main, min_count: 2}
+          - {card: Practiced Offense, zone: main, min_count: 2}
       - total_count: [Hardened Academic, Insolent Neonate, Masked Meower]
         zone: main
         min_count: 2
@@ -3520,10 +3538,11 @@ archetypes:
         max_count: 0
 - id: boros-aggro
   name: Boros Aggro
-  priority: 100
+  priority: 101
   rules:
+  # The Kumano/Nemesis creature core takes precedence over shared burn spells.
   - id: boros-aggro-kumano-nemesis
-    priority: 100
+    priority: 101
     subtype_id: null
     conditions:
       all:
@@ -3724,3 +3743,108 @@ archetypes:
       - card: Madcap Experiment
         zone: main
         min_count: 1
+- id: orzhov-lifegain
+  name: Orzhov Lifegain
+  priority: 100
+  color_profile: default
+  rules:
+  - id: orzhov-lifegain-core
+    priority: 100
+    subtype_id: null
+    conditions:
+      all:
+      - card: Amalia Benavides Aguirre
+        zone: main
+        min_count: 1
+      - card: Case of the Uneaten Feast
+        zone: main
+        min_count: 1
+      - card: Lunarch Veteran
+        zone: main
+        min_count: 1
+    colors:
+    - white
+    - black
+- id: gruul-fling
+  name: Gruul Fling
+  priority: 100
+  color_profile: default
+  card_uses:
+    Callous Sell-Sword: fling_secondary
+    Elusive Otter: fling_secondary
+  rules:
+  - id: gruul-fling-core
+    priority: 100
+    subtype_id: null
+    conditions:
+      all:
+      - card: Callous Sell-Sword
+        zone: main
+        min_count: 1
+      - card: Slickshot Show-Off
+        zone: main
+        min_count: 1
+      - card: Leyline of Resonance
+        zone: main
+        min_count: 1
+    colors:
+    - red
+    - green
+- id: gruul-ramp
+  name: Gruul Ramp
+  priority: 100
+  color_profile: default
+  rules:
+  - id: gruul-ramp-core
+    priority: 100
+    subtype_id: null
+    conditions:
+      all:
+      - card: Castle Garenbrig
+        zone: main
+        min_count: 1
+      - card: Cultivate
+        zone: main
+        min_count: 1
+      - card: Cavalier of Thorns
+        zone: main
+        min_count: 1
+      - card: Vibrance
+        zone: main
+        min_count: 1
+    colors:
+    - red
+    - green
+- id: rakdos-discard
+  name: Rakdos Discard
+  priority: 100
+  color_profile: default
+  rules:
+  - id: rakdos-discard-core
+    priority: 100
+    subtype_id: null
+    conditions:
+      all:
+      - card: Cool but Rude
+        zone: main
+        min_count: 1
+      - card: Monument to Endurance
+        zone: main
+        min_count: 1
+      - card: Fear of Missing Out
+        zone: main
+        min_count: 1
+    colors:
+    - black
+    - red
+- id: mono-blue-rona
+  name: Mono-Blue Rona Combo
+  priority: 101
+  color_profile: default
+  rules:
+  - id: mono-blue-rona-core
+    priority: 101
+    subtype_id: null
+    conditions: *pioneer-rona-combo
+    colors:
+    - blue
