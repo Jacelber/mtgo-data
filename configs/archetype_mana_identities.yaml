@@ -1,7 +1,25 @@
 schema_version: '1.0'
 formats:
   standard:
+    review_alternatives:
+      temur-elementals:
+      - [w, u, b, r, g]
     approved:
+      boros-aggro:
+      - w
+      - r
+      azorius-tune-up:
+      - w
+      - u
+      abzan-superfriends:
+      - w
+      - b
+      - g
+      4-color-mission:
+      - u
+      - b
+      - r
+      - g
       4-color-midrange:
       - w
       - u
@@ -864,6 +882,22 @@ formats:
     candidates: {}
   modern:
     review_alternatives:
+      simic-neoform:
+      - [w, u, g]
+      eldrazi-aggro:
+      - [r]
+      - [u, r]
+      - [r, g]
+      mono-blue-belcher:
+      - [w, u]
+      five-color-ritual:
+      - [w, u, b, r]
+      - [w, u, b, g]
+      - [w, u, r, g]
+      - [w, b, r, g]
+      - [u, b, r, g]
+      cheerios:
+      - [w, u, r]
       ruby-storm:
       - [w, r]
       - [u, r]
@@ -903,6 +937,10 @@ formats:
       - [w, b, r, g]
       - [u, b, r, g]
     approved:
+      esper-tempo:
+      - w
+      - u
+      - b
       thopter-sword/jeskai:
       - w
       - u
@@ -2484,9 +2522,11 @@ formats:
       - r
     candidates: {}
   pauper:
-    # These six strategies accept all complete observations, including colorless.
-    # Each registered display indicator is already accepted by default.
     review_alternatives:
+      spy-combo:
+      - [b, r, g]
+      # The six strategies below accept every complete observation, including colorless.
+      # Each registered display indicator is already accepted by default.
       altar-tron: [
         [w], [u], [b], [r], [g], [w, u], [w, b], [w, r], [w, g], [u, b], [u, r], [u, g], [b, r],
         [r, g], [w, u, b], [w, u, r], [w, u, g], [w, b, r], [w, b, g], [w, r, g], [u, b, r],
@@ -2567,6 +2607,10 @@ formats:
       boros-snacker:
       - w
       - r
+      naya-snacker:
+      - w
+      - r
+      - g
       boros-synthesizer:
       - w
       - r
@@ -3113,9 +3157,25 @@ formats:
     candidates: {}
   pioneer:
     review_alternatives:
+      auras:
+      - [w, u, g]
       four-color-elementals:
       - [w, u, r, g]
     approved:
+      orzhov-lifegain:
+      - w
+      - b
+      gruul-fling:
+      - r
+      - g
+      gruul-ramp:
+      - r
+      - g
+      rakdos-discard:
+      - b
+      - r
+      mono-blue-rona:
+      - u
       izzet-self-bounce:
       - u
       - r
@@ -3677,6 +3737,28 @@ formats:
     candidates: {}
   legacy:
     review_alternatives:
+      cradle-control:
+      - [b, g]
+      sultai-doomsday:
+      - [w, u, b]
+      omni-tell:
+      - [u, b, g]
+      omni-tell/simic:
+      - [u, b, g]
+      lands: [
+        [w], [u], [b], [r], [w, u], [w, b], [w, r],
+        [w, g], [u, b], [u, r], [u, g], [b, r], [b, g], [r, g],
+        [w, u, b], [w, u, r], [w, u, g], [w, b, r], [w, b, g], [w, r, g], [u, b, r],
+        [u, b, g], [u, r, g], [b, r, g], [w, u, b, r], [w, u, b, g], [w, u, r, g], [w, b, r, g],
+        [u, b, r, g], [w, u, b, r, g], [c]
+      ]
+      nexus-show-and-tell:
+      - [u, b]
+      - [u, g]
+      - [w, u]
+      - [w, u, g]
+      helm-saga-storm:
+      - [b]
       blue-tron/multicolor: [
         [w], [u], [b], [r], [g], [w, u], [w, b], [w, r], [w, g], [u, b], [u, r], [u, g], [b, r],
         [b, g], [r, g], [w, u, b], [w, u, r], [w, u, g], [w, b, r], [w, b, g], [w, r, g],
@@ -3698,6 +3780,13 @@ formats:
         [w, u, b, r, g]
       ]
     approved:
+      nexus-show-and-tell:
+      - u
+      mono-blue-displacer-combo:
+      - u
+      helm-saga-storm:
+      - b
+      - g
       temur-mission:
       - u
       - r
@@ -4010,6 +4099,12 @@ formats:
       - u
       - r
       omni-tell:
+      - u
+      - b
+      omni-tell/simic:
+      - u
+      - g
+      omni-tell/dimir:
       - u
       - b
       death-and-taxes-yorion-black-white:

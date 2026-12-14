@@ -257,15 +257,19 @@ archetypes:
       - card: Retract
         zone: main
         min_count: 1
-      - card: Bone Saw
-        zone: main
-        min_count: 1
       - card: Cathar's Shield
         zone: main
         min_count: 1
-      - card: Kite Shield
-        zone: main
-        max_count: 2
+      - any:
+        - all:
+          - {card: Bone Saw, zone: main, min_count: 1}
+          - {card: Kite Shield, zone: main, max_count: 2}
+        - all:
+          - {card: Bone Saw, zone: main, max_count: 2}
+          - {card: Grapeshot, zone: main, min_count: 1}
+          - total_count: [Accorder's Shield, Spidersilk Net, Kite Shield]
+            zone: main
+            min_count: 6
 - id: solemnity-blink
   name: Solemnity Blink
   priority: 673650
@@ -3171,12 +3175,15 @@ archetypes:
       - card: Birthing Ritual
         zone: main
         min_count: 3
-      - card: Shardless Agent
-        zone: main
-        min_count: 3
-      - card: Omnath, Locus of Creation
-        zone: main
-        min_count: 3
+      - any:
+        - all:
+          - {card: Shardless Agent, zone: main, min_count: 3}
+          - {card: "Omnath, Locus of Creation", zone: main, min_count: 3}
+        - all:
+          - {card: "Omnath, Locus of Creation", zone: main, min_count: 1}
+          - {card: White Orchid Phantom, zone: main, min_count: 2}
+          - {card: Leyline Binding, zone: main, min_count: 2}
+          - {card: Solitude, zone: main, min_count: 2}
       - card: Magmatic Hellkite
         zone: main
         max_count: 2
@@ -4041,9 +4048,14 @@ archetypes:
       - card: Eldrazi Temple
         zone: main
         min_count: 3
-      - card: Ugin's Labyrinth
-        zone: main
-        min_count: 3
+      - any:
+        - all:
+          - {card: Ugin's Labyrinth, zone: main, min_count: 3}
+        - all:
+          - {card: Green Sun's Zenith, zone: main, min_count: 2}
+          - {card: Thought-Knot Seer, zone: main, min_count: 2}
+          - {card: Badgermole Cub, zone: main, min_count: 2}
+          - {card: Ouroboroid, zone: main, max_count: 2}
       - card: Forest
         zone: main
         min_count: 1
@@ -6904,9 +6916,14 @@ archetypes:
       - card: Faithless Looting
         zone: main
         min_count: 3
-      - card: Bloodghast
-        zone: main
-        min_count: 3
+      - any:
+        - all:
+          - {card: Bloodghast, zone: main, min_count: 3}
+        - all:
+          - {card: Dark Matter Manipulator, zone: main, min_count: 2}
+          - {card: Fear of Missing Out, zone: main, min_count: 2}
+          - {card: Blood Crypt, zone: main, min_count: 1}
+          - {card: __classifier-semantic-main-blue-source__, zone: main, exact_count: 0}
       - card: Stitcher's Supplier
         zone: main
         min_count: 3
@@ -11432,3 +11449,19 @@ archetypes:
     - black
     - red
     - green
+- id: esper-tempo
+  name: Esper Tempo
+  priority: 638200
+  color_profile: default
+  rules:
+  - id: esper-tempo-frog-offense
+    priority: 638200
+    subtype_id: null
+    conditions:
+      all:
+      - {card: Psychic Frog, zone: main, min_count: 2}
+      - {card: Nethergoyf, zone: main, min_count: 2}
+      - {card: Moonshadow, zone: main, min_count: 2}
+      - {card: Dark Matter Manipulator, zone: main, min_count: 2}
+      - {card: Practiced Offense, zone: main, min_count: 1}
+    colors: [white, blue, black]

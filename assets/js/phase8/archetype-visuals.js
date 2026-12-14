@@ -2,6 +2,10 @@
 
 const manaIdentities = Object.freeze({
   standard: Object.freeze({
+    "boros-aggro": Object.freeze(["w", "r"]),
+    "azorius-tune-up": Object.freeze(["w", "u"]),
+    "abzan-superfriends": Object.freeze(["w", "b", "g"]),
+    "4-color-mission": Object.freeze(["u", "b", "r", "g"]),
     "4-color-midrange": Object.freeze(["w", "u", "r", "g"]),
     "izzet-kobayashi-maru": Object.freeze(["u", "r"]),
     "dark-jeskai-control/non-white": Object.freeze(["u", "b", "r", "g"]),
@@ -260,6 +264,7 @@ const manaIdentities = Object.freeze({
     "changelings/five-color": Object.freeze(["w", "u", "b", "r", "g"]),
   }),
   modern: Object.freeze({
+    "esper-tempo": Object.freeze(["w", "u", "b"]),
     "thopter-sword/jeskai": Object.freeze(["w", "u", "r"]),
     "bant-reliquary-combo": Object.freeze(["w", "u", "g"]),
     "rakdos-delirium/jund": Object.freeze(["b", "r", "g"]),
@@ -742,6 +747,7 @@ const manaIdentities = Object.freeze({
     "bogles": Object.freeze(["w", "g"]),
     "boros-madness": Object.freeze(["w", "r"]),
     "boros-snacker": Object.freeze(["w", "r"]),
+    "naya-snacker": Object.freeze(["w", "r", "g"]),
     "boros-synthesizer": Object.freeze(["w", "r"]),
     "cycle-storm": Object.freeze(["b"]),
     "dimir-affinity": Object.freeze(["u", "b"]),
@@ -901,6 +907,11 @@ const manaIdentities = Object.freeze({
     "four-color-wildfire/non-black": Object.freeze(["w", "u", "r", "g"]),
   }),
   pioneer: Object.freeze({
+    "orzhov-lifegain": Object.freeze(["w", "b"]),
+    "gruul-fling": Object.freeze(["r", "g"]),
+    "gruul-ramp": Object.freeze(["r", "g"]),
+    "rakdos-discard": Object.freeze(["b", "r"]),
+    "mono-blue-rona": Object.freeze(["u"]),
     "izzet-self-bounce": Object.freeze(["u", "r"]),
     "mardu-darklight-phoenix": Object.freeze(["w", "b", "r"]),
     "sultai-reanimator": Object.freeze(["u", "b", "g"]),
@@ -1067,6 +1078,9 @@ const manaIdentities = Object.freeze({
     "discover-combo": Object.freeze(["w", "r", "g"]),
   }),
   legacy: Object.freeze({
+    "nexus-show-and-tell": Object.freeze(["u"]),
+    "mono-blue-displacer-combo": Object.freeze(["u"]),
+    "helm-saga-storm": Object.freeze(["b", "g"]),
     "temur-mission": Object.freeze(["u", "r", "g"]),
     "goblin-belcher": Object.freeze(["r", "g"]),
     "thought-lash-oracles": Object.freeze(["u"]),
@@ -1160,6 +1174,8 @@ const manaIdentities = Object.freeze({
     "multicolor-beanstalk-control/wug": Object.freeze(["w", "u", "g"]),
     "sewers/ur": Object.freeze(["u", "r"]),
     "omni-tell": Object.freeze(["u", "b"]),
+    "omni-tell/simic": Object.freeze(["u", "g"]),
+    "omni-tell/dimir": Object.freeze(["u", "b"]),
     "death-and-taxes-yorion-black-white": Object.freeze(["w", "b"]),
     "tes": Object.freeze(["u", "b", "r", "g"]),
     "abzan-devoted-druid": Object.freeze(["w", "b", "g"]),
@@ -1921,6 +1937,10 @@ const representativeCards = Object.freeze({
       Object.freeze({"name": "The Naked Time", "image": "../images/representative-cards/pioneer/the-naked-time.jpg"}),
       Object.freeze({"name": "Boomerang Basics", "image": "../images/representative-cards/pioneer/boomerang-basics.jpg"}),
     ]),
+    "orzhov-lifegain": Object.freeze([
+      Object.freeze({"name": "Amalia Benavides Aguirre", "image": "../images/representative-cards/pioneer/amalia-benavides-aguirre.jpg"}),
+      Object.freeze({"name": "Lunarch Veteran", "image": "../images/representative-cards/pioneer/lunarch-veteran.jpg"}),
+    ]),
   }),
   legacy: Object.freeze({
     "dimir-tempo": Object.freeze([
@@ -2026,6 +2046,10 @@ const representativeCards = Object.freeze({
     "mono-red-prison": Object.freeze([
       Object.freeze({"name": "Blood Moon", "image": "../images/representative-cards/legacy/blood-moon.jpg"}),
       Object.freeze({"name": "Chalice of the Void", "image": "../images/representative-cards/legacy/chalice-of-the-void.jpg"}),
+    ]),
+    "affinity-stompy": Object.freeze([
+      Object.freeze({"name": "Kappa Cannoneer", "image": "../images/representative-cards/legacy/kappa-cannoneer.jpg"}),
+      Object.freeze({"name": "Pinnacle Emissary", "image": "../images/representative-cards/legacy/pinnacle-emissary.jpg"}),
     ]),
   }),
 });

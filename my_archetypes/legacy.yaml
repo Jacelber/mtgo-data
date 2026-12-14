@@ -17386,13 +17386,7 @@ archetypes:
       - card: Amped Raptor
         zone: main
         min_count: 3
-      - card: Dragon's Rage Channeler
-        zone: main
-        min_count: 3
       - card: Lightning Bolt
-        zone: main
-        min_count: 3
-      - card: Mishra's Bauble
         zone: main
         min_count: 3
       - card: Urza's Bauble
@@ -17404,9 +17398,15 @@ archetypes:
       - card: Thoughtseize
         zone: main
         min_count: 1
-      - card: Night's Whisper
-        zone: main
-        min_count: 2
+      - any:
+        - all:
+          - {card: Dragon's Rage Channeler, zone: main, min_count: 3}
+          - {card: Mishra's Bauble, zone: main, min_count: 3}
+          - {card: Night's Whisper, zone: main, min_count: 2}
+        - all:
+          - {card: Salt Vampire, zone: main, min_count: 2}
+          - {card: Razorkin Needlehead, zone: main, min_count: 2}
+          - {card: Winds of Change, zone: main, min_count: 1}
       - card: Orcish Bowmasters
         zone: main
         min_count: 2
@@ -22050,6 +22050,34 @@ archetypes:
           - {card: Acererak the Archlich, zone: main, min_count: 1}
         - all:
           - {card: Cavern Harpy, zone: main, min_count: 1}
+- id: nexus-show-and-tell
+  name: Nexus Show and Tell
+  priority: 130
+  rules:
+  - id: nexus-show-and-tell-tower
+    priority: 130
+    subtype_id: null
+    conditions:
+      all:
+      - {card: Planar Nexus, zone: main, min_count: 2}
+      - {card: Urza's Tower, zone: main, min_count: 2}
+      - {card: Show and Tell, zone: main, min_count: 3}
+      - {card: Omniscience, zone: main, min_count: 2}
+- id: helm-saga-storm
+  name: Helm Saga Storm
+  priority: 130
+  rules:
+  - id: helm-saga-storm-leyline
+    priority: 130
+    subtype_id: null
+    conditions:
+      all:
+      - {card: Urza's Saga, zone: main, min_count: 2}
+      - {card: Dark Ritual, zone: main, min_count: 2}
+      - {card: Beseech the Mirror, zone: main, min_count: 2}
+      - {card: Helm of Obedience, zone: main, min_count: 1}
+      - {card: Leyline of the Void, zone: main, min_count: 2}
+      - {card: Tendrils of Agony, zone: main, min_count: 1}
 
 semantic_features:
   manifest_path: configs/legacy_semantic_features.yaml
