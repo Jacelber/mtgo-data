@@ -6,7 +6,7 @@
   "classifier": {
     "name": "shared-rule-classifier",
     "contract_version": "1.0.0",
-    "digest": "552d2db6d4a8992b89fb15162669db466ce48a7ac2c51296ee8c5dfe43a2551c"
+    "digest": "8823b14556322734c81605b9ec4900e87d4a38d47b195eea893ae65013e2af38"
   },
   "input": {
     "event_path": "data/legacy/melee/events/502629.json",
@@ -18,11 +18,11 @@
   },
   "taxonomy": {
     "rule_path": "my_archetypes/legacy.yaml",
-    "rule_sha256": "189b4d90117ec12aa9466e529f816d4c2f8bb522a9fe2ce55e534e6f05417759",
+    "rule_sha256": "f2cb37a1cb994ae79b653b83b797d2eb1c591436229c229409d9b7a2d3589f38",
     "rule_schema_version": "1.2.0",
-    "archetype_count": 234,
-    "rule_count": 314,
-    "subtype_count": 70
+    "archetype_count": 237,
+    "rule_count": 316,
+    "subtype_count": 72
   },
   "summary": {
     "total_records": 1230,
@@ -30,10 +30,10 @@
     "unknown": 1,
     "conflicts": 0,
     "invalid_decks": 0,
-    "multiple_matches": 620,
-    "overridden_matches": 404,
-    "selected_subtypes": 511,
-    "parent_only": 718,
+    "multiple_matches": 622,
+    "overridden_matches": 406,
+    "selected_subtypes": 521,
+    "parent_only": 708,
     "same_parent_multiple_subtype_matches": 0,
     "residual_subtype_violations": 0,
     "selected_by_parent": {
@@ -53,7 +53,7 @@
       "bant-vial": 1,
       "beseech-mission": 1,
       "blue-moon": 1,
-      "blue-tron": 27,
+      "blue-tron": 25,
       "boros-armageddon": 1,
       "boros-death-and-taxes": 1,
       "boros-energy": 57,
@@ -123,6 +123,7 @@
       "naya-energy": 4,
       "naya-initiative": 1,
       "necro-storm": 2,
+      "nexus-show-and-tell": 2,
       "nic-fit": 2,
       "ninjas": 2,
       "non-white-reanimator": 1,
@@ -160,8 +161,7 @@
       "blue-tron/azorius": 3,
       "blue-tron/dimir": 2,
       "blue-tron/mono-blue": 2,
-      "blue-tron/multicolor": 19,
-      "blue-tron/simic": 1,
+      "blue-tron/multicolor": 18,
       "dimir-hogaak/dimir": 134,
       "dimir-hogaak/green-splash": 12,
       "dimir-tempo/dimir": 29,
@@ -180,6 +180,8 @@
       "mystic-forge-combo/colorless": 27,
       "mystic-forge-combo/mono-white": 2,
       "ninjas/dimir": 2,
+      "omni-tell/dimir": 1,
+      "omni-tell/simic": 11,
       "sewers/ur": 49,
       "sewers/urg": 3,
       "sewers/wur": 9,
@@ -6896,8 +6898,8 @@
       "selected": {
         "archetype_id": "omni-tell",
         "archetype_name": "Omni-Tell",
-        "subtype_id": null,
-        "subtype_name": null,
+        "subtype_id": "simic",
+        "subtype_name": "Simic Omni-Tell",
         "rule_id": "omni-tell-builtin",
         "priority": 100
       },
@@ -6905,8 +6907,8 @@
         {
           "archetype_id": "omni-tell",
           "archetype_name": "Omni-Tell",
-          "subtype_id": null,
-          "subtype_name": null,
+          "subtype_id": "simic",
+          "subtype_name": "Simic Omni-Tell",
           "rule_id": "omni-tell-builtin",
           "priority": 100,
           "evidence": [
@@ -6941,8 +6943,8 @@
         {
           "archetype_id": "omni-tell",
           "archetype_name": "Omni-Tell",
-          "subtype_id": null,
-          "subtype_name": null,
+          "subtype_id": "simic",
+          "subtype_name": "Simic Omni-Tell",
           "rule_id": "omni-tell-builtin",
           "priority": 100,
           "evidence": [
@@ -6984,9 +6986,7 @@
         "internal_colors": "UG",
         "source_colors": "UG",
         "policy": "retain",
-        "review_checks": [
-          "内部用色与登记指示不同：核对家族边界，不据此自动改类"
-        ],
+        "review_checks": [],
         "missing": [],
         "unresolved": []
       }
@@ -44233,8 +44233,8 @@
       "selected": {
         "archetype_id": "omni-tell",
         "archetype_name": "Omni-Tell",
-        "subtype_id": null,
-        "subtype_name": null,
+        "subtype_id": "simic",
+        "subtype_name": "Simic Omni-Tell",
         "rule_id": "omni-tell-builtin",
         "priority": 100
       },
@@ -44242,8 +44242,8 @@
         {
           "archetype_id": "omni-tell",
           "archetype_name": "Omni-Tell",
-          "subtype_id": null,
-          "subtype_name": null,
+          "subtype_id": "simic",
+          "subtype_name": "Simic Omni-Tell",
           "rule_id": "omni-tell-builtin",
           "priority": 100,
           "evidence": [
@@ -44276,8 +44276,8 @@
         {
           "archetype_id": "omni-tell",
           "archetype_name": "Omni-Tell",
-          "subtype_id": null,
-          "subtype_name": null,
+          "subtype_id": "simic",
+          "subtype_name": "Simic Omni-Tell",
           "rule_id": "r32-omni-flow-stock",
           "priority": 100,
           "evidence": [
@@ -44352,8 +44352,8 @@
         {
           "archetype_id": "omni-tell",
           "archetype_name": "Omni-Tell",
-          "subtype_id": null,
-          "subtype_name": null,
+          "subtype_id": "simic",
+          "subtype_name": "Simic Omni-Tell",
           "rule_id": "omni-tell-builtin",
           "priority": 100,
           "evidence": [
@@ -44386,8 +44386,8 @@
         {
           "archetype_id": "omni-tell",
           "archetype_name": "Omni-Tell",
-          "subtype_id": null,
-          "subtype_name": null,
+          "subtype_id": "simic",
+          "subtype_name": "Simic Omni-Tell",
           "rule_id": "r32-omni-flow-stock",
           "priority": 100,
           "evidence": [
@@ -44469,9 +44469,7 @@
         "internal_colors": "UG",
         "source_colors": "UG",
         "policy": "retain",
-        "review_checks": [
-          "内部用色与登记指示不同：核对家族边界，不据此自动改类"
-        ],
+        "review_checks": [],
         "missing": [],
         "unresolved": []
       }
@@ -48617,8 +48615,8 @@
       "selected": {
         "archetype_id": "omni-tell",
         "archetype_name": "Omni-Tell",
-        "subtype_id": null,
-        "subtype_name": null,
+        "subtype_id": "simic",
+        "subtype_name": "Simic Omni-Tell",
         "rule_id": "omni-tell-builtin",
         "priority": 100
       },
@@ -48626,8 +48624,8 @@
         {
           "archetype_id": "omni-tell",
           "archetype_name": "Omni-Tell",
-          "subtype_id": null,
-          "subtype_name": null,
+          "subtype_id": "simic",
+          "subtype_name": "Simic Omni-Tell",
           "rule_id": "omni-tell-builtin",
           "priority": 100,
           "evidence": [
@@ -48662,8 +48660,8 @@
         {
           "archetype_id": "omni-tell",
           "archetype_name": "Omni-Tell",
-          "subtype_id": null,
-          "subtype_name": null,
+          "subtype_id": "simic",
+          "subtype_name": "Simic Omni-Tell",
           "rule_id": "omni-tell-builtin",
           "priority": 100,
           "evidence": [
@@ -48705,9 +48703,7 @@
         "internal_colors": "UG",
         "source_colors": "UG",
         "policy": "retain",
-        "review_checks": [
-          "内部用色与登记指示不同：核对家族边界，不据此自动改类"
-        ],
+        "review_checks": [],
         "missing": [],
         "unresolved": []
       }
@@ -142845,19 +142841,61 @@
       "participant_id": "participant-4b55022315dbda8d0bb02051fb9c50b931ed2d73b139b0a849485045a76af660",
       "classification_status": "classified",
       "selected": {
-        "archetype_id": "blue-tron",
-        "archetype_name": "Blue Tron",
-        "subtype_id": "multicolor",
-        "subtype_name": "Multi-Color Blue Tron",
-        "rule_id": "mono-blue-tron-builtin",
-        "priority": 100
+        "archetype_id": "nexus-show-and-tell",
+        "archetype_name": "Nexus Show and Tell",
+        "subtype_id": null,
+        "subtype_name": null,
+        "rule_id": "nexus-show-and-tell-tower",
+        "priority": 130
       },
       "matched_rules": [
         {
-          "archetype_id": "blue-tron",
+          "archetype_id": "nexus-show-and-tell",
+          "archetype_name": "Nexus Show and Tell",
+          "subtype_id": null,
+          "subtype_name": null,
+          "rule_id": "nexus-show-and-tell-tower",
+          "priority": 130,
+          "evidence": [
+            {
+              "card": "Planar Nexus",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Urza's Tower",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Show and Tell",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 3,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Omniscience",
+              "zone": "main",
+              "actual_count": 3,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            }
+          ]
+        },
+        {
+          "archetype_id": "mono-blue-tron",
           "archetype_name": "Blue Tron",
-          "subtype_id": "multicolor",
-          "subtype_name": "Multi-Color Blue Tron",
+          "subtype_id": null,
+          "subtype_name": null,
           "rule_id": "mono-blue-tron-builtin",
           "priority": 100,
           "evidence": [
@@ -142882,10 +142920,54 @@
       ],
       "top_priority_matches": [
         {
-          "archetype_id": "blue-tron",
+          "archetype_id": "nexus-show-and-tell",
+          "archetype_name": "Nexus Show and Tell",
+          "subtype_id": null,
+          "subtype_name": null,
+          "rule_id": "nexus-show-and-tell-tower",
+          "priority": 130,
+          "evidence": [
+            {
+              "card": "Planar Nexus",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Urza's Tower",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Show and Tell",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 3,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Omniscience",
+              "zone": "main",
+              "actual_count": 3,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            }
+          ]
+        }
+      ],
+      "overridden_matches": [
+        {
+          "archetype_id": "mono-blue-tron",
           "archetype_name": "Blue Tron",
-          "subtype_id": "multicolor",
-          "subtype_name": "Multi-Color Blue Tron",
+          "subtype_id": null,
+          "subtype_name": null,
           "rule_id": "mono-blue-tron-builtin",
           "priority": 100,
           "evidence": [
@@ -142908,20 +142990,17 @@
           ]
         }
       ],
-      "overridden_matches": [],
       "conflict_matches": [],
       "conflict_kind": null,
       "priority_tie": false,
       "errors": [],
       "unknown_deck": null,
       "identity_review": {
-        "colors": "WU",
-        "internal_colors": "WU",
+        "colors": "U",
+        "internal_colors": "U",
         "source_colors": "U",
         "policy": "retain",
-        "review_checks": [
-          "内部用色与登记指示不同：核对家族边界，不据此自动改类"
-        ],
+        "review_checks": [],
         "missing": [],
         "unresolved": []
       }
@@ -166838,8 +166917,8 @@
       "selected": {
         "archetype_id": "omni-tell",
         "archetype_name": "Omni-Tell",
-        "subtype_id": null,
-        "subtype_name": null,
+        "subtype_id": "simic",
+        "subtype_name": "Simic Omni-Tell",
         "rule_id": "omni-tell-builtin",
         "priority": 100
       },
@@ -166847,8 +166926,8 @@
         {
           "archetype_id": "omni-tell",
           "archetype_name": "Omni-Tell",
-          "subtype_id": null,
-          "subtype_name": null,
+          "subtype_id": "simic",
+          "subtype_name": "Simic Omni-Tell",
           "rule_id": "omni-tell-builtin",
           "priority": 100,
           "evidence": [
@@ -166883,8 +166962,8 @@
         {
           "archetype_id": "omni-tell",
           "archetype_name": "Omni-Tell",
-          "subtype_id": null,
-          "subtype_name": null,
+          "subtype_id": "simic",
+          "subtype_name": "Simic Omni-Tell",
           "rule_id": "omni-tell-builtin",
           "priority": 100,
           "evidence": [
@@ -166926,9 +167005,7 @@
         "internal_colors": "UG",
         "source_colors": "UG",
         "policy": "retain",
-        "review_checks": [
-          "内部用色与登记指示不同：核对家族边界，不据此自动改类"
-        ],
+        "review_checks": [],
         "missing": [],
         "unresolved": []
       }
@@ -207691,8 +207768,8 @@
       "selected": {
         "archetype_id": "omni-tell",
         "archetype_name": "Omni-Tell",
-        "subtype_id": null,
-        "subtype_name": null,
+        "subtype_id": "simic",
+        "subtype_name": "Simic Omni-Tell",
         "rule_id": "omni-tell-builtin",
         "priority": 100
       },
@@ -207700,8 +207777,8 @@
         {
           "archetype_id": "omni-tell",
           "archetype_name": "Omni-Tell",
-          "subtype_id": null,
-          "subtype_name": null,
+          "subtype_id": "simic",
+          "subtype_name": "Simic Omni-Tell",
           "rule_id": "omni-tell-builtin",
           "priority": 100,
           "evidence": [
@@ -207736,8 +207813,8 @@
         {
           "archetype_id": "omni-tell",
           "archetype_name": "Omni-Tell",
-          "subtype_id": null,
-          "subtype_name": null,
+          "subtype_id": "simic",
+          "subtype_name": "Simic Omni-Tell",
           "rule_id": "omni-tell-builtin",
           "priority": 100,
           "evidence": [
@@ -207779,9 +207856,7 @@
         "internal_colors": "UG",
         "source_colors": "UG",
         "policy": "retain",
-        "review_checks": [
-          "内部用色与登记指示不同：核对家族边界，不据此自动改类"
-        ],
+        "review_checks": [],
         "missing": [],
         "unresolved": []
       }
@@ -224073,8 +224148,8 @@
       "selected": {
         "archetype_id": "omni-tell",
         "archetype_name": "Omni-Tell",
-        "subtype_id": null,
-        "subtype_name": null,
+        "subtype_id": "simic",
+        "subtype_name": "Simic Omni-Tell",
         "rule_id": "omni-tell-builtin",
         "priority": 100
       },
@@ -224082,8 +224157,8 @@
         {
           "archetype_id": "omni-tell",
           "archetype_name": "Omni-Tell",
-          "subtype_id": null,
-          "subtype_name": null,
+          "subtype_id": "simic",
+          "subtype_name": "Simic Omni-Tell",
           "rule_id": "omni-tell-builtin",
           "priority": 100,
           "evidence": [
@@ -224118,8 +224193,8 @@
         {
           "archetype_id": "omni-tell",
           "archetype_name": "Omni-Tell",
-          "subtype_id": null,
-          "subtype_name": null,
+          "subtype_id": "simic",
+          "subtype_name": "Simic Omni-Tell",
           "rule_id": "omni-tell-builtin",
           "priority": 100,
           "evidence": [
@@ -224161,9 +224236,7 @@
         "internal_colors": "UG",
         "source_colors": "UG",
         "policy": "retain",
-        "review_checks": [
-          "内部用色与登记指示不同：核对家族边界，不据此自动改类"
-        ],
+        "review_checks": [],
         "missing": [],
         "unresolved": []
       }
@@ -282546,8 +282619,8 @@
       "selected": {
         "archetype_id": "omni-tell",
         "archetype_name": "Omni-Tell",
-        "subtype_id": null,
-        "subtype_name": null,
+        "subtype_id": "simic",
+        "subtype_name": "Simic Omni-Tell",
         "rule_id": "omni-tell-builtin",
         "priority": 100
       },
@@ -282555,8 +282628,8 @@
         {
           "archetype_id": "omni-tell",
           "archetype_name": "Omni-Tell",
-          "subtype_id": null,
-          "subtype_name": null,
+          "subtype_id": "simic",
+          "subtype_name": "Simic Omni-Tell",
           "rule_id": "omni-tell-builtin",
           "priority": 100,
           "evidence": [
@@ -282591,8 +282664,8 @@
         {
           "archetype_id": "omni-tell",
           "archetype_name": "Omni-Tell",
-          "subtype_id": null,
-          "subtype_name": null,
+          "subtype_id": "simic",
+          "subtype_name": "Simic Omni-Tell",
           "rule_id": "omni-tell-builtin",
           "priority": 100,
           "evidence": [
@@ -282634,9 +282707,7 @@
         "internal_colors": "UG",
         "source_colors": "UG",
         "policy": "retain",
-        "review_checks": [
-          "内部用色与登记指示不同：核对家族边界，不据此自动改类"
-        ],
+        "review_checks": [],
         "missing": [],
         "unresolved": []
       }
@@ -321677,8 +321748,8 @@
       "selected": {
         "archetype_id": "omni-tell",
         "archetype_name": "Omni-Tell",
-        "subtype_id": null,
-        "subtype_name": null,
+        "subtype_id": "simic",
+        "subtype_name": "Simic Omni-Tell",
         "rule_id": "omni-tell-builtin",
         "priority": 100
       },
@@ -321686,8 +321757,8 @@
         {
           "archetype_id": "omni-tell",
           "archetype_name": "Omni-Tell",
-          "subtype_id": null,
-          "subtype_name": null,
+          "subtype_id": "simic",
+          "subtype_name": "Simic Omni-Tell",
           "rule_id": "omni-tell-builtin",
           "priority": 100,
           "evidence": [
@@ -321722,8 +321793,8 @@
         {
           "archetype_id": "omni-tell",
           "archetype_name": "Omni-Tell",
-          "subtype_id": null,
-          "subtype_name": null,
+          "subtype_id": "simic",
+          "subtype_name": "Simic Omni-Tell",
           "rule_id": "omni-tell-builtin",
           "priority": 100,
           "evidence": [
@@ -321765,9 +321836,7 @@
         "internal_colors": "UG",
         "source_colors": "UG",
         "policy": "retain",
-        "review_checks": [
-          "内部用色与登记指示不同：核对家族边界，不据此自动改类"
-        ],
+        "review_checks": [],
         "missing": [],
         "unresolved": []
       }
@@ -323078,8 +323147,8 @@
       "selected": {
         "archetype_id": "omni-tell",
         "archetype_name": "Omni-Tell",
-        "subtype_id": null,
-        "subtype_name": null,
+        "subtype_id": "dimir",
+        "subtype_name": "Dimir Omni-Tell",
         "rule_id": "omni-tell-builtin",
         "priority": 100
       },
@@ -323087,8 +323156,8 @@
         {
           "archetype_id": "omni-tell",
           "archetype_name": "Omni-Tell",
-          "subtype_id": null,
-          "subtype_name": null,
+          "subtype_id": "dimir",
+          "subtype_name": "Dimir Omni-Tell",
           "rule_id": "omni-tell-builtin",
           "priority": 100,
           "evidence": [
@@ -323123,8 +323192,8 @@
         {
           "archetype_id": "omni-tell",
           "archetype_name": "Omni-Tell",
-          "subtype_id": null,
-          "subtype_name": null,
+          "subtype_id": "dimir",
+          "subtype_name": "Dimir Omni-Tell",
           "rule_id": "omni-tell-builtin",
           "priority": 100,
           "evidence": [
@@ -340709,19 +340778,61 @@
       "participant_id": "participant-c092c9f4b0669ac4b2fff49095c1478ebd03f5b780ef3a9297d2b9236a2d0f85",
       "classification_status": "classified",
       "selected": {
-        "archetype_id": "blue-tron",
-        "archetype_name": "Blue Tron",
-        "subtype_id": "simic",
-        "subtype_name": "Simic Tron",
-        "rule_id": "mono-blue-tron-builtin",
-        "priority": 100
+        "archetype_id": "nexus-show-and-tell",
+        "archetype_name": "Nexus Show and Tell",
+        "subtype_id": null,
+        "subtype_name": null,
+        "rule_id": "nexus-show-and-tell-tower",
+        "priority": 130
       },
       "matched_rules": [
         {
-          "archetype_id": "blue-tron",
+          "archetype_id": "nexus-show-and-tell",
+          "archetype_name": "Nexus Show and Tell",
+          "subtype_id": null,
+          "subtype_name": null,
+          "rule_id": "nexus-show-and-tell-tower",
+          "priority": 130,
+          "evidence": [
+            {
+              "card": "Planar Nexus",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Urza's Tower",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Show and Tell",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 3,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Omniscience",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            }
+          ]
+        },
+        {
+          "archetype_id": "mono-blue-tron",
           "archetype_name": "Blue Tron",
-          "subtype_id": "simic",
-          "subtype_name": "Simic Tron",
+          "subtype_id": null,
+          "subtype_name": null,
           "rule_id": "mono-blue-tron-builtin",
           "priority": 100,
           "evidence": [
@@ -340746,10 +340857,54 @@
       ],
       "top_priority_matches": [
         {
-          "archetype_id": "blue-tron",
+          "archetype_id": "nexus-show-and-tell",
+          "archetype_name": "Nexus Show and Tell",
+          "subtype_id": null,
+          "subtype_name": null,
+          "rule_id": "nexus-show-and-tell-tower",
+          "priority": 130,
+          "evidence": [
+            {
+              "card": "Planar Nexus",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Urza's Tower",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Show and Tell",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 3,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Omniscience",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            }
+          ]
+        }
+      ],
+      "overridden_matches": [
+        {
+          "archetype_id": "mono-blue-tron",
           "archetype_name": "Blue Tron",
-          "subtype_id": "simic",
-          "subtype_name": "Simic Tron",
+          "subtype_id": null,
+          "subtype_name": null,
           "rule_id": "mono-blue-tron-builtin",
           "priority": 100,
           "evidence": [
@@ -340772,7 +340927,6 @@
           ]
         }
       ],
-      "overridden_matches": [],
       "conflict_matches": [],
       "conflict_kind": null,
       "priority_tie": false,
@@ -340783,7 +340937,9 @@
         "internal_colors": "UG",
         "source_colors": "UG",
         "policy": "retain",
-        "review_checks": [],
+        "review_checks": [
+          "内部用色与登记指示不同：核对家族边界，不据此自动改类"
+        ],
         "missing": [],
         "unresolved": []
       }
@@ -397585,8 +397741,8 @@
       "selected": {
         "archetype_id": "omni-tell",
         "archetype_name": "Omni-Tell",
-        "subtype_id": null,
-        "subtype_name": null,
+        "subtype_id": "simic",
+        "subtype_name": "Simic Omni-Tell",
         "rule_id": "omni-tell-builtin",
         "priority": 100
       },
@@ -397594,8 +397750,8 @@
         {
           "archetype_id": "omni-tell",
           "archetype_name": "Omni-Tell",
-          "subtype_id": null,
-          "subtype_name": null,
+          "subtype_id": "simic",
+          "subtype_name": "Simic Omni-Tell",
           "rule_id": "omni-tell-builtin",
           "priority": 100,
           "evidence": [
@@ -397630,8 +397786,8 @@
         {
           "archetype_id": "omni-tell",
           "archetype_name": "Omni-Tell",
-          "subtype_id": null,
-          "subtype_name": null,
+          "subtype_id": "simic",
+          "subtype_name": "Simic Omni-Tell",
           "rule_id": "omni-tell-builtin",
           "priority": 100,
           "evidence": [
@@ -397673,9 +397829,7 @@
         "internal_colors": "UG",
         "source_colors": "UG",
         "policy": "retain",
-        "review_checks": [
-          "内部用色与登记指示不同：核对家族边界，不据此自动改类"
-        ],
+        "review_checks": [],
         "missing": [],
         "unresolved": []
       }
@@ -403367,8 +403521,8 @@
       "selected": {
         "archetype_id": "omni-tell",
         "archetype_name": "Omni-Tell",
-        "subtype_id": null,
-        "subtype_name": null,
+        "subtype_id": "simic",
+        "subtype_name": "Simic Omni-Tell",
         "rule_id": "omni-tell-builtin",
         "priority": 100
       },
@@ -403376,8 +403530,8 @@
         {
           "archetype_id": "omni-tell",
           "archetype_name": "Omni-Tell",
-          "subtype_id": null,
-          "subtype_name": null,
+          "subtype_id": "simic",
+          "subtype_name": "Simic Omni-Tell",
           "rule_id": "omni-tell-builtin",
           "priority": 100,
           "evidence": [
@@ -403412,8 +403566,8 @@
         {
           "archetype_id": "omni-tell",
           "archetype_name": "Omni-Tell",
-          "subtype_id": null,
-          "subtype_name": null,
+          "subtype_id": "simic",
+          "subtype_name": "Simic Omni-Tell",
           "rule_id": "omni-tell-builtin",
           "priority": 100,
           "evidence": [
@@ -403455,9 +403609,7 @@
         "internal_colors": "UG",
         "source_colors": "UG",
         "policy": "retain",
-        "review_checks": [
-          "内部用色与登记指示不同：核对家族边界，不据此自动改类"
-        ],
+        "review_checks": [],
         "missing": [],
         "unresolved": []
       }
@@ -426936,8 +427088,8 @@
       "selected": {
         "archetype_id": "omni-tell",
         "archetype_name": "Omni-Tell",
-        "subtype_id": null,
-        "subtype_name": null,
+        "subtype_id": "simic",
+        "subtype_name": "Simic Omni-Tell",
         "rule_id": "w49-omni-tell-wish-stock",
         "priority": 0
       },
@@ -426945,8 +427097,8 @@
         {
           "archetype_id": "omni-tell",
           "archetype_name": "Omni-Tell",
-          "subtype_id": null,
-          "subtype_name": null,
+          "subtype_id": "simic",
+          "subtype_name": "Simic Omni-Tell",
           "rule_id": "w49-omni-tell-wish-stock",
           "priority": 0,
           "evidence": [
@@ -427021,8 +427173,8 @@
         {
           "archetype_id": "omni-tell",
           "archetype_name": "Omni-Tell",
-          "subtype_id": null,
-          "subtype_name": null,
+          "subtype_id": "simic",
+          "subtype_name": "Simic Omni-Tell",
           "rule_id": "w49-omni-tell-wish-stock",
           "priority": 0,
           "evidence": [
@@ -427104,9 +427256,7 @@
         "internal_colors": "UG",
         "source_colors": "UG",
         "policy": "retain",
-        "review_checks": [
-          "内部用色与登记指示不同：核对家族边界，不据此自动改类"
-        ],
+        "review_checks": [],
         "missing": [],
         "unresolved": []
       }

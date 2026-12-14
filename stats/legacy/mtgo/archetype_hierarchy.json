@@ -2,12 +2,12 @@
   "schema_version": "1.1.0",
   "format": "legacy",
   "source": "mtgo",
-  "classifier_digest": "552d2db6d4a8992b89fb15162669db466ce48a7ac2c51296ee8c5dfe43a2551c",
-  "rules_updated": "2026-12-12T22:48:57+09:00",
+  "classifier_digest": "8823b14556322734c81605b9ec4900e87d4a38d47b195eea893ae65013e2af38",
+  "rules_updated": "2026-12-14T22:33:10+09:00",
   "summary": {
-    "parents": 234,
-    "leaves": 284,
-    "expandable_parents": 11
+    "parents": 237,
+    "leaves": 289,
+    "expandable_parents": 12
   },
   "parents": [
     {
@@ -680,6 +680,12 @@
       ]
     },
     {
+      "id": "helm-saga-storm",
+      "name": "Helm Saga Storm",
+      "expandable": false,
+      "subtype_ids": []
+    },
+    {
       "id": "high-tide",
       "name": "High Tide",
       "expandable": false,
@@ -928,6 +934,12 @@
       "subtype_ids": []
     },
     {
+      "id": "mono-blue-displacer-combo",
+      "name": "Mono-Blue Displacer Combo",
+      "expandable": false,
+      "subtype_ids": []
+    },
+    {
       "id": "mono-blue-fantasticar",
       "name": "Mono-Blue Fantasticar",
       "expandable": false,
@@ -1091,6 +1103,12 @@
       "subtype_ids": []
     },
     {
+      "id": "nexus-show-and-tell",
+      "name": "Nexus Show and Tell",
+      "expandable": false,
+      "subtype_ids": []
+    },
+    {
       "id": "nic-fit",
       "name": "Nic Fit",
       "expandable": false,
@@ -1149,8 +1167,11 @@
     {
       "id": "omni-tell",
       "name": "Omni-Tell",
-      "expandable": false,
-      "subtype_ids": []
+      "expandable": true,
+      "subtype_ids": [
+        "omni-tell/dimir",
+        "omni-tell/simic"
+      ]
     },
     {
       "id": "oops-all-spells",
@@ -2484,6 +2505,14 @@
       "subtype_id": "selesnya"
     },
     {
+      "id": "helm-saga-storm",
+      "kind": "archetype",
+      "name": "Helm Saga Storm",
+      "display_name": "Helm Saga Storm",
+      "parent_id": "helm-saga-storm",
+      "subtype_id": null
+    },
+    {
       "id": "high-tide",
       "kind": "archetype",
       "name": "High Tide",
@@ -2812,6 +2841,14 @@
       "subtype_id": null
     },
     {
+      "id": "mono-blue-displacer-combo",
+      "kind": "archetype",
+      "name": "Mono-Blue Displacer Combo",
+      "display_name": "Mono-Blue Displacer Combo",
+      "parent_id": "mono-blue-displacer-combo",
+      "subtype_id": null
+    },
+    {
       "id": "mono-blue-fantasticar",
       "kind": "archetype",
       "name": "Mono-Blue Fantasticar",
@@ -3084,6 +3121,14 @@
       "subtype_id": null
     },
     {
+      "id": "nexus-show-and-tell",
+      "kind": "archetype",
+      "name": "Nexus Show and Tell",
+      "display_name": "Nexus Show and Tell",
+      "parent_id": "nexus-show-and-tell",
+      "subtype_id": null
+    },
+    {
       "id": "nic-fit",
       "kind": "archetype",
       "name": "Nic Fit",
@@ -3154,6 +3199,22 @@
       "display_name": "Reanimator (Non-White)",
       "parent_id": "non-white-reanimator",
       "subtype_id": null
+    },
+    {
+      "id": "omni-tell/dimir",
+      "kind": "subtype",
+      "name": "Dimir Omni-Tell",
+      "display_name": "Dimir Omni-Tell",
+      "parent_id": "omni-tell",
+      "subtype_id": "dimir"
+    },
+    {
+      "id": "omni-tell/simic",
+      "kind": "subtype",
+      "name": "Simic Omni-Tell",
+      "display_name": "Simic Omni-Tell",
+      "parent_id": "omni-tell",
+      "subtype_id": "simic"
     },
     {
       "id": "omni-tell",
