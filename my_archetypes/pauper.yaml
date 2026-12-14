@@ -1540,6 +1540,23 @@ archetypes:
       - card: Basilisk Gate
         zone: main
         exact_count: 0
+      - {card: Writhing Chrysalis, zone: main, max_count: 1}
+- id: naya-snacker
+  name: Naya Snacker
+  priority: 8901
+  color_profile: default
+  rules:
+  - id: naya-snacker
+    priority: 8901
+    subtype_id: null
+    conditions:
+      all:
+      - {card: Sneaky Snacker, zone: main, min_count: 3}
+      - {card: Pursue the Past, zone: main, min_count: 1}
+      - {card: Kor Skyfisher, zone: main, min_count: 3}
+      - {card: Basilisk Gate, zone: main, exact_count: 0}
+      - {card: Writhing Chrysalis, zone: main, min_count: 2}
+    colors: [white, red, green]
 - id: naya-gates
   name: "Naya Gates"
   priority: 8800
@@ -2654,7 +2671,11 @@ archetypes:
       - {card: Silverbluff Bridge, zone: main, min_count: 1}
       - {card: Mulldrifter, zone: main, min_count: 2}
       - {card: "Bender's Waterskin", zone: main, min_count: 1}
-      - {card: Cryogen Relic, zone: main, min_count: 1}
+      - any:
+        - all:
+          - {card: Cryogen Relic, zone: main, min_count: 1}
+        - all:
+          - {card: Dispatch, zone: main, min_count: 2}
     colors: [white, blue, red]
 - id: domain-ephemerate
   name: "Domain Ephemerate"
