@@ -247,6 +247,19 @@ class PaymentObserver:
                     and re.search(r"\b" + tribe + r"\b", f.faces[0].type_line)
                 ):
                     extra |= set("WUBRG")
+                    # Ramp Elementals can pay either half of Emptiness with
+                    # tribal lands. Leave the ordinary land observation intact.
+                    if (
+                        fmt == "standard"
+                        and parent == "temur-elementals"
+                        and f.key == "Emptiness"
+                        and ck(ordinary.colors) == "URG"
+                    ):
+                        old = replace(
+                            old,
+                            paid_colors=frozenset("WB"),
+                            reason="ramp-elementals:tribal-hybrid",
+                        )
                     if n == "Wastescape Battlemage":
                         abilities |= set("UG")
                     if n == "Nulldrifter":

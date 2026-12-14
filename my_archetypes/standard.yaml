@@ -1460,8 +1460,13 @@ archetypes:
       all:
       - card: Hired Claw
         min_count: 3
-      - card: Burst Lightning
-        min_count: 3
+      - any:
+        - all:
+          - {card: Burst Lightning, min_count: 3}
+        - all:
+          - {card: Burst Lightning, zone: main, min_count: 2}
+          - {card: Stadium Headliner, zone: main, min_count: 2}
+          - {card: Emberheart Challenger, zone: main, min_count: 2}
       - card: Mountain
         min_count: 12
 - id: mardu-discard
@@ -2629,9 +2634,13 @@ archetypes:
     subtype_id: null
     conditions:
       all:
-      - card: Scalding Viper
-        zone: main
-        min_count: 3
+      - any:
+        - all:
+          - {card: Scalding Viper, zone: main, min_count: 3}
+        - all:
+          - {card: Emberheart Challenger, zone: main, min_count: 2}
+          - {card: Nova Hellkite, zone: main, min_count: 2}
+          - {card: Vibrant Outburst, zone: main, min_count: 2}
       - card: Hired Claw
         zone: main
         min_count: 3
@@ -3695,12 +3704,14 @@ archetypes:
       - card: Day of Judgment
         zone: main
         min_count: 3
-      - card: Stock Up
-        zone: main
-        min_count: 3
-      - card: No More Lies
-        zone: main
-        min_count: 2
+      - any:
+        - all:
+          - {card: Stock Up, zone: main, min_count: 3}
+          - {card: No More Lies, zone: main, min_count: 2}
+        - all:
+          - {card: "The Theorist, Jace Beleren", zone: main, min_count: 2}
+          - {card: Countersculpt, zone: main, min_count: 2}
+          - {card: "Elenda, Saint of Dusk", zone: side, min_count: 1}
       - card: Jeskai Revelation
         zone: any
         exact_count: 0
@@ -4826,9 +4837,12 @@ archetypes:
       - card: Sephiroth, Fabled SOLDIER
         zone: main
         min_count: 3
-      - card: Greedy Freebooter
-        zone: main
-        min_count: 3
+      - any:
+        - all:
+          - {card: Greedy Freebooter, zone: main, min_count: 3}
+        - all:
+          - {card: Lake-town Lookout, zone: main, min_count: 2}
+          - {card: Bloodghast, zone: main, min_count: 2}
       - card: The Sackville-Bagginses
         zone: main
         min_count: 3
@@ -6937,3 +6951,105 @@ archetypes:
     colors:
     - white
     - red
+- id: boros-aggro
+  name: Boros Aggro
+  priority: 78165
+  color_profile: default
+  rules:
+  - id: boros-aggro-core
+    priority: 78165
+    subtype_id: null
+    conditions:
+      all:
+      - card: Stadium Headliner
+        zone: main
+        min_count: 2
+      - card: Lightning, Army of One
+        zone: main
+        min_count: 2
+      - card: Voice of Victory
+        zone: main
+        min_count: 2
+      - card: Boros Charm
+        zone: main
+        min_count: 1
+    colors:
+    - white
+    - red
+- id: azorius-tune-up
+  name: Azorius Tune Up
+  priority: 78166
+  color_profile: default
+  rules:
+  - id: azorius-tune-up-core
+    priority: 78166
+    subtype_id: null
+    conditions:
+      all:
+      - card: Tune Up
+        zone: main
+        min_count: 1
+      - card: Deep Space 9
+        zone: main
+        min_count: 1
+      - card: Omniscience
+        zone: main
+        min_count: 1
+    colors:
+    - white
+    - blue
+- id: abzan-superfriends
+  name: Abzan Superfriends
+  priority: 78167
+  color_profile: default
+  rules:
+  - id: abzan-superfriends-core
+    priority: 78167
+    subtype_id: null
+    conditions:
+      all:
+      - card: United Battlefront
+        zone: main
+        min_count: 1
+      - card: Way of the Paradox
+        zone: main
+        min_count: 1
+      - card: Ajani Resolute
+        zone: main
+        min_count: 1
+      - card: Ajani, Outland Chaperone
+        zone: main
+        min_count: 1
+    colors:
+    - white
+    - black
+    - green
+- id: 4-color-mission
+  name: 4-Color Mission
+  priority: 78168
+  color_profile: default
+  rules:
+  - id: 4-color-mission-core
+    priority: 78168
+    subtype_id: null
+    conditions:
+      all:
+      - card: Anthropological Mission
+        zone: main
+        min_count: 1
+      - card: Flashback
+        zone: main
+        min_count: 1
+      - card: Professor Dellian Fel
+        zone: main
+        min_count: 1
+      - total_count:
+        - Opt
+        - Sleight of Hand
+        zone: main
+        min_count: 4
+    colors:
+    - blue
+    - black
+    - red
+    - green
