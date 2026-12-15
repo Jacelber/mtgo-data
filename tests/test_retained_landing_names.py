@@ -67,6 +67,30 @@ def test_unaccepted_or_wrong_scope_cannot_supply_names(retained, damage):
         build(retained)
 
 
+@pytest.mark.parametrize("detail_name", ["Active", "Unrelated"])
+def test_promoted_subtype_preserves_the_accepted_environment_label(retained, detail_name):
+    root, bundle, ledger = retained
+    packet = review.make_packet("preview", "modern", "2026-W40", {"final_page": {"names": {
+        "active": {"en": "Before", "zh": "原合计"}}}}, bindings={})
+    accepted = ledger["records"][0]["formats"]["modern"]["preview_acceptance"]
+    accepted.update(submission=packet, decisions=review.record_decision(
+        packet, None, ["final_page"], evidence="fixture", accepted_on="2026-10-07", entrypoint="fixture://preview"))
+    page = bundle["documents"]["landing"]
+    page["environment"]["rows"] = [{"archetype_id": "active", "display_name": "Before"}]
+    page["data_files"] = {"environment_decks": "detail.json"}
+    detail = {"decks": {"A": {"archetype_id": "active", "subtypes": [
+        {"id": "old", "name": detail_name, "display_name": detail_name}]}}}
+    (root / "stats/modern/mtgo/landing/detail.json").write_text(json.dumps(detail))
+    if detail_name != "Active":
+        with pytest.raises(names.MTGOLandingEditorialError, match="active/old"):
+            build(retained)
+        return
+    parent, old = build(retained)["names"]
+    assert parent["landing_display"] == {"en": "Before", "zh": "原合计"}
+    assert old["identity_id"] == "active/old"
+    assert old["display"] == parent["display"] == {"en": "Active", "zh": "当前"}
+
+
 def test_expanded_deck_and_feature_require_subtype_names():
     page = {"environment": {"rows": [{"archetype_id": "a"}]},
             "features": {"items": [{"archetype_id": "b", "subtype_id": "feature"}]}}

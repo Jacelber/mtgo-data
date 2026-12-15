@@ -27,6 +27,11 @@ def share(count, total):
     return Fraction(count, total) if total else None
 
 
+def article_identity(record):
+    """Both tables use the parent, including before thresholding and sorting."""
+    return record['archetype_id'], None
+
+
 def summarize(periods):
     """Periods are current week, previous week, and pooled previous four weeks."""
     counters = []
@@ -34,7 +39,7 @@ def summarize(periods):
     for records in periods:
         high, top = Counter(), Counter()
         for record in records:
-            key = (record['archetype_id'], record['subtype_id'])
+            key = article_identity(record)
             high[key] += int(record['is_high_score'])
             top[key] += int(record['is_top8'])
         counters.append((high, top))
@@ -108,6 +113,11 @@ def main():
     rule_document = yaml.safe_load(ctx.paths['rules'].read_text('utf-8'))
     input_paths = [Path('configs/formats.yaml'), Path('configs/mtgo_archetype_names.yaml'),
                    ctx.paths['rules'].relative_to(root)]
+    # load_rule_set uses the facts file to identify a repository-backed
+    # snapshot and read its matching names and mana indicators.
+    facts = Path('src/mtgmeta/data/classifier_card_facts.json')
+    if (root / facts).is_file():
+        input_paths.extend([facts, Path('configs/archetype_mana_identities.yaml')])
     if rule_document.get('semantic_features'):
         semantic_path = Path(rule_document['semantic_features']['manifest_path'])
         if not (root / semantic_path).resolve().is_relative_to(root):
@@ -139,7 +149,7 @@ def main():
     names[('unknown', None)] = '未分类'
     def name(key):
         if key not in names:
-            raise ValueError(f'Missing approved Chinese leaf name: {key}')
+            raise ValueError(f'Missing approved Chinese parent name: {key}')
         return names[key]
     processed = [(d, process_event(e, rules)) for d, e in events]
     current_events = sorted([(d, e) for d, e in processed if monday <= d < end],
@@ -175,7 +185,7 @@ def main():
         placements = []
         for rank in range(1, 9):
             r = by_rank.get(rank)
-            key = (r['archetype_id'], r['subtype_id']) if r and r['main_deck'] else None
+            key = article_identity(r) if r and r['main_deck'] else None
             placements.append({'rank': rank, 'identity': list(key) if key else None,
                                'name': name(key) if key else '牌表缺失'})
         event_table.append({'date': d.isoformat(), 'event_id': event['event_id'],
@@ -188,7 +198,7 @@ def main():
               'four_week_period': [start.isoformat(), (monday-timedelta(days=1)).isoformat()],
               'four_week_method': 'pooled_raw_counts_excluding_current_week',
               'draft_note': args.draft_note, 'expected_current_events': args.expected_current_events,
-              'image_style': 'table_only', 'events_per_block': args.events_per_block,
+              'image_style': 'table_only', 'group_by': 'parent', 'events_per_block': args.events_per_block,
               'classifier_digest': classifier_digest(rules), 'input_sha256': frozen,
               'totals': totals, 'reference_weeks': [
                   {'monday': (monday-timedelta(weeks=i)).isoformat(),

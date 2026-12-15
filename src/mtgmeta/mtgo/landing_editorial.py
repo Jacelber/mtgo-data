@@ -686,7 +686,7 @@ def landing_name_identities(page: dict, decks: dict | None = None) -> set[str]:
     return identities
 
 
-def retained_landing_names(root: Path, format_id: str, active: set[str]) -> list[dict]:
+def retained_landing_names(root: Path, format_id: str, active: dict[str, dict]) -> list[dict]:
     """Project accepted old display names without adding retired taxonomy rows."""
     from .review_submission import require_accepted
 
@@ -701,8 +701,12 @@ def retained_landing_names(root: Path, format_id: str, active: set[str]) -> list
         if not detail_path.is_relative_to(path.parent.resolve()):
             raise MTGOLandingEditorialError("Retained Landing detail path escapes its directory")
         decks = json.loads(detail_path.read_text(encoding="utf-8"))
-    required = landing_name_identities(page, decks) - active
-    if not required:
+    required = landing_name_identities(page, decks) - active.keys()
+    renamed = {row["archetype_id"]: row["display_name"]
+               for row in page.get("environment", {}).get("rows", [])
+               if row.get("display_name") and row["archetype_id"] in active
+               and row["display_name"] != active[row["archetype_id"]]["en"]}
+    if not required and not renamed:
         return []
     week = page["week"]["id"]
     ledger = yaml.safe_load((root / "configs/mtgo_weekly_review_completions.yaml").read_text(encoding="utf-8"))
@@ -718,11 +722,23 @@ def retained_landing_names(root: Path, format_id: str, active: set[str]) -> list
             continue
         require_accepted(packet, accepted.get("decisions", {}))
         names = packet.get("dimensions", {}).get("final_page", {}).get("names", {})
-        for identity in sorted(required):
+        # Older previews recorded the environment row but not its expanded
+        # subtype. Only reuse an approved parent translation for a promoted
+        # subtype if both labels in that exact frozen detail match it.
+        for identity in sorted(required | renamed.keys()):
             display = names.get(identity)
+            parent, _, subtype = identity.partition("/")
+            if identity in renamed and (display or {}).get("en") != renamed[identity]:
+                continue
+            if display is None and subtype and parent in renamed and parent in names:
+                details = [item for deck in (decks or {}).get("decks", {}).values()
+                           if deck.get("archetype_id") == parent
+                           for item in deck.get("subtypes", []) if item.get("id") == subtype]
+                if (names[parent].get("en") == renamed[parent] and len(details) == 1
+                        and details[0].get("name") == details[0].get("display_name") == active[parent]["en"]):
+                    display = active[parent]
             if not isinstance(display, dict) or any(not str(display.get(lang) or "").strip() for lang in ("en", "zh")):
                 continue
-            parent, _, subtype = identity.partition("/")
             rows.append({"identity_id": identity, "parent_id": parent,
                          "subtype_id": subtype or None, "display": display,
                          "retained_landing": {"week": week, "preview_digest": packet["digest"]}})
@@ -798,11 +814,13 @@ def build_public_name_contract(
         raise MTGOLandingEditorialError(
             f"bilingual name catalog has no approved identities for {format_id}"
         )
-    retained = retained_landing_names(root, format_id, {item["identity_id"] for item in names})
-    # Bind the approval in the projection digest, keeping the public row schema
-    # identical for current and retained bilingual display names.
-    names.extend({key: row[key] for key in ("identity_id", "parent_id", "subtype_id", "display")}
-                 for row in retained)
+    current = {item["identity_id"]: item for item in names}
+    retained = retained_landing_names(root, format_id, {key: row["display"] for key, row in current.items()})
+    for row in retained:
+        if row["identity_id"] in current:
+            current[row["identity_id"]]["landing_display"] = row["display"]
+        else:
+            names.append({key: row[key] for key in ("identity_id", "parent_id", "subtype_id", "display")})
     if retained:
         projection_subject_digest = document_digest({
             "current_projection": projection_subject_digest, "retained_landing_names": retained,
