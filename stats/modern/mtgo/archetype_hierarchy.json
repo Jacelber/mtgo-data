@@ -2,12 +2,12 @@
   "schema_version": "1.1.0",
   "format": "modern",
   "source": "mtgo",
-  "classifier_digest": "5505d9175788b27856f3af4739de8e8ce06291052d9de44991f9ea9a5ef1847a",
+  "classifier_digest": "22f3d8db671727b93850e02c08cdddf6af1d79f781b8c2d9559374c4b04ed8f2",
   "rules_updated": "2026-12-14T21:51:18+09:00",
   "summary": {
-    "parents": 257,
-    "leaves": 412,
-    "expandable_parents": 49
+    "parents": 258,
+    "leaves": 410,
+    "expandable_parents": 48
   },
   "parents": [
     {
@@ -1089,6 +1089,12 @@
       ]
     },
     {
+      "id": "jund-delirium",
+      "name": "Jund Delirium",
+      "expandable": false,
+      "subtype_ids": []
+    },
+    {
       "id": "jund-goblins",
       "name": "Jund Goblins",
       "expandable": false,
@@ -1505,14 +1511,9 @@
     },
     {
       "id": "rakdos-delirium",
-      "name": "Delirium",
-      "expandable": true,
-      "subtype_ids": [
-        "rakdos-delirium/grixis",
-        "rakdos-delirium/jund",
-        "rakdos-delirium/mardu",
-        "rakdos-delirium/rakdos"
-      ]
+      "name": "Rakdos Delirium",
+      "expandable": false,
+      "subtype_ids": []
     },
     {
       "id": "rakdos-hollow-one",
@@ -3792,6 +3793,14 @@
       "subtype_id": "jund"
     },
     {
+      "id": "jund-delirium",
+      "kind": "archetype",
+      "name": "Jund Delirium",
+      "display_name": "Jund Delirium",
+      "parent_id": "jund-delirium",
+      "subtype_id": null
+    },
+    {
       "id": "jund-goblins",
       "kind": "archetype",
       "name": "Jund Goblins",
@@ -4520,36 +4529,12 @@
       "subtype_id": null
     },
     {
-      "id": "rakdos-delirium/grixis",
-      "kind": "subtype",
-      "name": "Grixis Delirium",
-      "display_name": "Grixis Delirium",
-      "parent_id": "rakdos-delirium",
-      "subtype_id": "grixis"
-    },
-    {
-      "id": "rakdos-delirium/jund",
-      "kind": "subtype",
-      "name": "Jund Delirium",
-      "display_name": "Jund Delirium",
-      "parent_id": "rakdos-delirium",
-      "subtype_id": "jund"
-    },
-    {
-      "id": "rakdos-delirium/mardu",
-      "kind": "subtype",
-      "name": "Mardu Delirium",
-      "display_name": "Mardu Delirium",
-      "parent_id": "rakdos-delirium",
-      "subtype_id": "mardu"
-    },
-    {
-      "id": "rakdos-delirium/rakdos",
-      "kind": "subtype",
+      "id": "rakdos-delirium",
+      "kind": "archetype",
       "name": "Rakdos Delirium",
       "display_name": "Rakdos Delirium",
       "parent_id": "rakdos-delirium",
-      "subtype_id": "rakdos"
+      "subtype_id": null
     },
     {
       "id": "rakdos-hollow-one/mardu",

@@ -3790,6 +3790,25 @@ archetypes:
     colors:
     - red
     - green
+- id: mono-green-ramp
+  name: Mono-Green Ramp
+  priority: 101
+  color_profile: default
+  rules:
+  # Land ramp into large creatures can also run Nykthos.
+  - id: mono-green-ramp-core
+    priority: 101
+    subtype_id: null
+    conditions:
+      all:
+      - {card: Castle Garenbrig, zone: main, min_count: 1}
+      - {card: Cavalier of Thorns, zone: main, min_count: 1}
+      - any:
+        - all:
+          - {card: Nissa's Pilgrimage, zone: main, min_count: 1}
+        - all:
+          - {card: Cultivate, zone: main, min_count: 1}
+    colors: [green]
 - id: gruul-ramp
   name: Gruul Ramp
   priority: 100

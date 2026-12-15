@@ -45,6 +45,7 @@
       throw new Error(`Invalid classifier name contract for ${expectedFormat}`);
     }
     const names = new Map();
+    const landingNames = new Map();
     document.names.forEach(item => {
       const resolvedId = identityId(item?.parent_id, item?.subtype_id ?? null);
       const english = item?.display?.en;
@@ -60,13 +61,20 @@
         throw new Error(`Invalid classifier name entry: ${resolvedId}`);
       }
       names.set(resolvedId, Object.freeze({ en: english, zh: chinese }));
+      if (item.landing_display) {
+        const { en, zh } = item.landing_display;
+        if (typeof en !== "string" || !en.trim() || typeof zh !== "string" || !zh.trim()) {
+          throw new Error(`Invalid retained Landing name: ${resolvedId}`);
+        }
+        landingNames.set(resolvedId, Object.freeze({ en, zh }));
+      }
     });
     document.names.forEach(item => {
       if (item.subtype_id !== null && !names.has(item.parent_id)) {
         throw new Error(`Classifier subtype has no parent name: ${item.identity_id}`);
       }
     });
-    return Object.freeze({ format: document.format, names });
+    return Object.freeze({ format: document.format, names, landingNames });
   }
 
   function resolve(contract, parentId, subtypeId, language, unknownLabel) {

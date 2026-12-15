@@ -56,6 +56,7 @@ function landingFunctions(language = "zh", loadedContext = {}) {
     pct: value => `${(Number(value) * 100).toFixed(1)}%`,
     state: {
       compositionIdentity: null,
+      classifierNameContract: loadedContext.classifierNameContract,
       detailIdentity: null,
       format: "standard",
       landingFeatureOpen: new Set(),
@@ -74,6 +75,7 @@ function landingFunctions(language = "zh", loadedContext = {}) {
       landingFreshness,
       landingDirection,
       landingEnvironmentDetailTitle,
+      landingEnvironmentName,
       landingEnvironmentRows,
       landingRepresentatives,
       landingFeatureHtml,
@@ -84,6 +86,16 @@ function landingFunctions(language = "zh", loadedContext = {}) {
     };`, context);
   return context.__landing;
 }
+
+test("only the retained environment uses its previous parent label", () => {
+  const landingNames = new Map([["active", { en: "Before", zh: "原合计" }]]);
+  for (const lang of ["zh", "en"]) {
+    const reader = landingFunctions(lang, { classifierNameContract: { landingNames } });
+    const row = { archetype_id: "active", display_name: "Before" };
+    assert.equal(reader.landingEnvironmentName(row), lang === "zh" ? "原合计" : "Before");
+    assert.equal(reader.landingEnvironmentName({ ...row, display_name: "New" }), "active");
+  }
+});
 
 test("tabletop Feature preserves event and Swiss record without an MTGO average", () => {
   const item = {destination_id: "deck:aaaaaaaaaaaaaaaaaaaa", archetype_id: "a", subtype_id: null,

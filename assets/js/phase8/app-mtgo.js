@@ -151,13 +151,19 @@ function landingSummaryHtml(landing) {
   )).join("")}</div>`;
 }
 
+function landingEnvironmentName(row) {
+  const retained = state.classifierNameContract?.landingNames?.get(row.archetype_id);
+  return retained && retained.en === row.display_name
+    ? localizedValue(retained) : classifierName(row.archetype_id);
+}
+
 function landingCompositionHtml(landing) {
   const rows = landing.environment?.rows || [];
   const segments = rows.map((row, index) => {
     const representative = REPRESENTATIVE_CARDS[state.format]?.[row.archetype_id]?.[0];
     return {
       id: row.archetype_id,
-      name: classifierName(row.archetype_id),
+      name: landingEnvironmentName(row),
       share: Number(row.current?.share) || 0,
       color: `composition-color-${index % 6 + 1}`,
       image: representative?.image,
@@ -234,7 +240,7 @@ function landingEnvironmentDetailTitle(row, deck) {
   ));
   return subtype
     ? classifierName(row.archetype_id, subtype.id)
-    : classifierName(row.archetype_id);
+    : landingEnvironmentName(row);
 }
 
 function landingEnvironmentDetail(row) {
@@ -258,7 +264,7 @@ function landingEnvironmentRows(landing) {
     const direction = landingDirection(row, landing.comparison?.available);
     const open = state.detailIdentity === row.archetype_id;
     return `<tbody class="landing-environment-group"><tr class="landing-environment-row" data-landing-row="${escapeHtml(row.archetype_id)}">
-      <td class="landing-deck-cell"><button class="landing-deck-button" type="button" data-detail-identity="${escapeHtml(row.archetype_id)}" aria-expanded="${open}">${manaIdentityHtml(row.archetype_id)}<span>${escapeHtml(classifierName(row.archetype_id))}</span></button></td>
+      <td class="landing-deck-cell"><button class="landing-deck-button" type="button" data-detail-identity="${escapeHtml(row.archetype_id)}" aria-expanded="${open}">${manaIdentityHtml(row.archetype_id)}<span>${escapeHtml(landingEnvironmentName(row))}</span></button></td>
       <td class="landing-cards-cell">${landingRepresentatives(row)}</td>
       <td class="landing-share-cell" data-label="${t("landing.current_short")}">${pct(row.current?.share)}</td>
       <td class="landing-share-cell" data-label="${t("landing.previous_short")}">${pct(row.previous_week?.share)}</td>

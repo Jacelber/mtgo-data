@@ -267,7 +267,7 @@ const manaIdentities = Object.freeze({
     "esper-tempo": Object.freeze(["w", "u", "b"]),
     "thopter-sword/jeskai": Object.freeze(["w", "u", "r"]),
     "bant-reliquary-combo": Object.freeze(["w", "u", "g"]),
-    "rakdos-delirium/jund": Object.freeze(["b", "r", "g"]),
+    "jund-delirium": Object.freeze(["b", "r", "g"]),
     "badgermole-combo/bant": Object.freeze(["w", "u", "g"]),
     "badgermole-combo/simic": Object.freeze(["u", "g"]),
     "simic-mission": Object.freeze(["u", "g"]),
@@ -695,9 +695,6 @@ const manaIdentities = Object.freeze({
     "azorius-miracles/azorius": Object.freeze(["w", "u"]),
     "azorius-miracles/bant": Object.freeze(["w", "u", "g"]),
     "azorius-miracles/four-color-non-black": Object.freeze(["w", "u", "r", "g"]),
-    "rakdos-delirium/rakdos": Object.freeze(["b", "r"]),
-    "rakdos-delirium/mardu": Object.freeze(["w", "b", "r"]),
-    "rakdos-delirium/grixis": Object.freeze(["u", "b", "r"]),
     "shape-anew/izzet": Object.freeze(["u", "r"]),
     "shape-anew/grixis": Object.freeze(["u", "b", "r"]),
     "shape-anew/four-color-non-black": Object.freeze(["w", "u", "r", "g"]),
@@ -909,6 +906,7 @@ const manaIdentities = Object.freeze({
   pioneer: Object.freeze({
     "orzhov-lifegain": Object.freeze(["w", "b"]),
     "gruul-fling": Object.freeze(["r", "g"]),
+    "mono-green-ramp": Object.freeze(["g"]),
     "gruul-ramp": Object.freeze(["r", "g"]),
     "rakdos-discard": Object.freeze(["b", "r"]),
     "mono-blue-rona": Object.freeze(["u"]),
@@ -1672,6 +1670,10 @@ const representativeCards = Object.freeze({
     "invigorator-scapeshift": Object.freeze([
       Object.freeze({"name": "Hexhaven Invigorator", "image": "../images/representative-cards/modern/hexhaven-invigorator.jpg"}),
       Object.freeze({"name": "Valakut, the Molten Pinnacle", "image": "../images/representative-cards/modern/valakut-the-molten-pinnacle.jpg"}),
+    ]),
+    "grixis-delirium": Object.freeze([
+      Object.freeze({"name": "Detective's Phoenix", "image": "../images/representative-cards/modern/detectives-phoenix.jpg"}),
+      Object.freeze({"name": "Kaito, Bane of Nightmares", "image": "../images/representative-cards/modern/kaito-bane-of-nightmares.jpg"}),
     ]),
   }),
   pauper: Object.freeze({
