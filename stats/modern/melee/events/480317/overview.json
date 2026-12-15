@@ -10,10 +10,10 @@
     "event_sha256": "2e078617e5bab796e518af638e5a64d0b3cc915999a8ddfc163c315e9e18aeac",
     "event_schema_version": "2.2.0",
     "classification_path": "data/modern/melee/classifications/480317.json",
-    "classification_sha256": "6de6ffdd3d930c93ad1e13447a7ad79dd0683fd5277fdd773a6dd69e777a9825",
+    "classification_sha256": "bc4a092e29daa236fc0c78237244ec3cb19d06faef89a886032337ef681752c4",
     "classification_schema_version": "1.1.0",
     "opportunity_path": "data/modern/melee/opportunities/480317.json",
-    "opportunity_sha256": "5bec954457fa01c2fe6f2b17e3803dd5c7daca99b980b96ee9179e004ca4c5e1",
+    "opportunity_sha256": "1579f607c84b263ed7ad1fdce88710679c69d38ae8779df0d2b0eeeebe3d34ba",
     "opportunity_schema_version": "1.1.0",
     "taxonomy_path": "my_archetypes/modern.yaml",
     "taxonomy_sha256": "539219740741e8ae8e8402fb4857bea5bf5d293970d08d66300bb97f3d4eb32b",
@@ -1243,403 +1243,90 @@
           "group_id": "archetype:rakdos-delirium",
           "classification_status": "classified",
           "archetype_id": "rakdos-delirium",
-          "archetype_name": "Delirium",
-          "expandable": true,
-          "deck_count": 39,
-          "metagame_share": 0.0975,
-          "constructed_points": 389,
-          "theoretical_rounds": 351,
-          "effective_theoretical_rounds": 351,
-          "average_points_per_effective_round": 1.108262,
-          "completed_or_officially_exempt_rounds": 254,
-          "completion_rate": 0.723647,
-          "played_match_participations": 251,
-          "source_match_count": 242,
+          "archetype_name": "Rakdos Delirium",
+          "expandable": false,
+          "deck_count": 33,
+          "metagame_share": 0.0825,
+          "constructed_points": 344,
+          "theoretical_rounds": 297,
+          "effective_theoretical_rounds": 297,
+          "average_points_per_effective_round": 1.158249,
+          "completed_or_officially_exempt_rounds": 222,
+          "completion_rate": 0.747475,
+          "played_match_participations": 220,
+          "source_match_count": 212,
           "result_counts": {
-            "administrative_result": 8,
-            "drop_unplayed": 89,
-            "played_draw": 8,
-            "played_loss": 119,
-            "played_win": 127
+            "drop_unplayed": 75,
+            "played_draw": 5,
+            "played_loss": 104,
+            "played_win": 113
           },
-          "drop_player_count": 25,
-          "drop_unplayed_rounds": 89,
+          "drop_player_count": 21,
+          "drop_unplayed_rounds": 75,
           "intentional_draw_opportunities": 0,
           "bye_count": 0,
           "top8_lock_player_count": 0,
           "top8_lock_exemptions": 0,
-          "disqualified_player_count": 1,
+          "disqualified_player_count": 0,
           "high_score": {
-            "count": 13,
-            "field_share": 0.103175,
-            "high_score_conversion": 0.333333,
+            "count": 12,
+            "field_share": 0.095238,
+            "high_score_conversion": 0.363636,
             "day2_high_score_rate": null,
             "effective_round_distribution": {
-              "9": 39
+              "9": 33
             }
           },
           "match_record": {
             "all_matches": {
-              "wins": 127,
-              "losses": 116,
-              "draws": 8,
-              "matches": 251,
-              "win_rate": 0.521912,
+              "wins": 113,
+              "losses": 102,
+              "draws": 5,
+              "matches": 220,
+              "win_rate": 0.525,
               "confidence_interval_95": {
-                "lower": 0.460252,
-                "upper": 0.582912
+                "lower": 0.45915,
+                "upper": 0.589991
               },
               "literal_record": {
-                "wins": 127,
-                "losses": 116,
-                "draws": 8,
-                "matches": 251,
-                "win_rate": 0.505976,
+                "wins": 113,
+                "losses": 102,
+                "draws": 5,
+                "matches": 220,
+                "win_rate": 0.513636,
                 "win_rate_method": "wins_over_valid_matches",
                 "confidence_interval_95": {
-                  "lower": 0.444501,
-                  "upper": 0.567271
+                  "lower": 0.447924,
+                  "upper": 0.578881
                 }
               }
             },
             "non_mirror": {
-              "wins": 115,
-              "losses": 104,
-              "draws": 8,
-              "matches": 227,
-              "win_rate": 0.524229,
+              "wins": 103,
+              "losses": 92,
+              "draws": 5,
+              "matches": 200,
+              "win_rate": 0.5275,
               "confidence_interval_95": {
-                "lower": 0.4594,
-                "upper": 0.588252
+                "lower": 0.458445,
+                "upper": 0.595519
               },
               "literal_record": {
-                "wins": 115,
-                "losses": 104,
-                "draws": 8,
-                "matches": 227,
-                "win_rate": 0.506608,
+                "wins": 103,
+                "losses": 92,
+                "draws": 5,
+                "matches": 200,
+                "win_rate": 0.515,
                 "win_rate_method": "wins_over_valid_matches",
                 "confidence_interval_95": {
-                  "lower": 0.442002,
-                  "upper": 0.570994
+                  "lower": 0.446107,
+                  "upper": 0.583327
                 }
               }
             },
-            "mirror_match_count": 12
+            "mirror_match_count": 10
           },
-          "subtypes": [
-            {
-              "group_id": "subtype:rakdos-delirium/rakdos",
-              "subtype_id": "rakdos",
-              "subtype_name": "Rakdos Delirium",
-              "display_name": "Rakdos Delirium",
-              "deck_count": 33,
-              "metagame_share": 0.0825,
-              "constructed_points": 344,
-              "theoretical_rounds": 297,
-              "effective_theoretical_rounds": 297,
-              "average_points_per_effective_round": 1.158249,
-              "completed_or_officially_exempt_rounds": 222,
-              "completion_rate": 0.747475,
-              "played_match_participations": 220,
-              "source_match_count": 212,
-              "result_counts": {
-                "drop_unplayed": 75,
-                "played_draw": 5,
-                "played_loss": 104,
-                "played_win": 113
-              },
-              "drop_player_count": 21,
-              "drop_unplayed_rounds": 75,
-              "intentional_draw_opportunities": 0,
-              "bye_count": 0,
-              "top8_lock_player_count": 0,
-              "top8_lock_exemptions": 0,
-              "disqualified_player_count": 0,
-              "high_score": {
-                "count": 12,
-                "field_share": 0.095238,
-                "high_score_conversion": 0.363636,
-                "day2_high_score_rate": null,
-                "effective_round_distribution": {
-                  "9": 33
-                }
-              },
-              "match_record": {
-                "all_matches": {
-                  "wins": 113,
-                  "losses": 102,
-                  "draws": 5,
-                  "matches": 220,
-                  "win_rate": 0.525,
-                  "confidence_interval_95": {
-                    "lower": 0.45915,
-                    "upper": 0.589991
-                  },
-                  "literal_record": {
-                    "wins": 113,
-                    "losses": 102,
-                    "draws": 5,
-                    "matches": 220,
-                    "win_rate": 0.513636,
-                    "win_rate_method": "wins_over_valid_matches",
-                    "confidence_interval_95": {
-                      "lower": 0.447924,
-                      "upper": 0.578881
-                    }
-                  }
-                },
-                "non_mirror": {
-                  "wins": 103,
-                  "losses": 92,
-                  "draws": 5,
-                  "matches": 200,
-                  "win_rate": 0.5275,
-                  "confidence_interval_95": {
-                    "lower": 0.458445,
-                    "upper": 0.595519
-                  },
-                  "literal_record": {
-                    "wins": 103,
-                    "losses": 92,
-                    "draws": 5,
-                    "matches": 200,
-                    "win_rate": 0.515,
-                    "win_rate_method": "wins_over_valid_matches",
-                    "confidence_interval_95": {
-                      "lower": 0.446107,
-                      "upper": 0.583327
-                    }
-                  }
-                },
-                "mirror_match_count": 10
-              }
-            },
-            {
-              "group_id": "subtype:rakdos-delirium/mardu",
-              "subtype_id": "mardu",
-              "subtype_name": "Mardu Delirium",
-              "display_name": "Mardu Delirium",
-              "deck_count": 6,
-              "metagame_share": 0.015,
-              "constructed_points": 45,
-              "theoretical_rounds": 54,
-              "effective_theoretical_rounds": 54,
-              "average_points_per_effective_round": 0.833333,
-              "completed_or_officially_exempt_rounds": 32,
-              "completion_rate": 0.592593,
-              "played_match_participations": 31,
-              "source_match_count": 32,
-              "result_counts": {
-                "administrative_result": 8,
-                "drop_unplayed": 14,
-                "played_draw": 3,
-                "played_loss": 15,
-                "played_win": 14
-              },
-              "drop_player_count": 4,
-              "drop_unplayed_rounds": 14,
-              "intentional_draw_opportunities": 0,
-              "bye_count": 0,
-              "top8_lock_player_count": 0,
-              "top8_lock_exemptions": 0,
-              "disqualified_player_count": 1,
-              "high_score": {
-                "count": 1,
-                "field_share": 0.007937,
-                "high_score_conversion": 0.166667,
-                "day2_high_score_rate": null,
-                "effective_round_distribution": {
-                  "9": 6
-                }
-              },
-              "match_record": {
-                "all_matches": {
-                  "wins": 14,
-                  "losses": 14,
-                  "draws": 3,
-                  "matches": 31,
-                  "win_rate": 0.5,
-                  "confidence_interval_95": {
-                    "lower": 0.333976,
-                    "upper": 0.666024
-                  },
-                  "literal_record": {
-                    "wins": 14,
-                    "losses": 14,
-                    "draws": 3,
-                    "matches": 31,
-                    "win_rate": 0.451613,
-                    "win_rate_method": "wins_over_valid_matches",
-                    "confidence_interval_95": {
-                      "lower": 0.291615,
-                      "upper": 0.622281
-                    }
-                  }
-                },
-                "non_mirror": {
-                  "wins": 14,
-                  "losses": 14,
-                  "draws": 3,
-                  "matches": 31,
-                  "win_rate": 0.5,
-                  "confidence_interval_95": {
-                    "lower": 0.333976,
-                    "upper": 0.666024
-                  },
-                  "literal_record": {
-                    "wins": 14,
-                    "losses": 14,
-                    "draws": 3,
-                    "matches": 31,
-                    "win_rate": 0.451613,
-                    "win_rate_method": "wins_over_valid_matches",
-                    "confidence_interval_95": {
-                      "lower": 0.291615,
-                      "upper": 0.622281
-                    }
-                  }
-                },
-                "mirror_match_count": 0
-              }
-            },
-            {
-              "group_id": "subtype:rakdos-delirium/grixis",
-              "subtype_id": "grixis",
-              "subtype_name": "Grixis Delirium",
-              "display_name": "Grixis Delirium",
-              "deck_count": 0,
-              "metagame_share": 0.0,
-              "constructed_points": 0,
-              "theoretical_rounds": 0,
-              "effective_theoretical_rounds": 0,
-              "average_points_per_effective_round": null,
-              "completed_or_officially_exempt_rounds": 0,
-              "completion_rate": null,
-              "played_match_participations": 0,
-              "source_match_count": 0,
-              "result_counts": {},
-              "drop_player_count": 0,
-              "drop_unplayed_rounds": 0,
-              "intentional_draw_opportunities": 0,
-              "bye_count": 0,
-              "top8_lock_player_count": 0,
-              "top8_lock_exemptions": 0,
-              "disqualified_player_count": 0,
-              "high_score": {
-                "count": 0,
-                "field_share": 0.0,
-                "high_score_conversion": null,
-                "day2_high_score_rate": null,
-                "effective_round_distribution": {}
-              },
-              "match_record": {
-                "all_matches": {
-                  "wins": 0,
-                  "losses": 0,
-                  "draws": 0,
-                  "matches": 0,
-                  "win_rate": null,
-                  "confidence_interval_95": null,
-                  "literal_record": {
-                    "wins": 0,
-                    "losses": 0,
-                    "draws": 0,
-                    "matches": 0,
-                    "win_rate": null,
-                    "win_rate_method": "wins_over_valid_matches",
-                    "confidence_interval_95": null
-                  }
-                },
-                "non_mirror": {
-                  "wins": 0,
-                  "losses": 0,
-                  "draws": 0,
-                  "matches": 0,
-                  "win_rate": null,
-                  "confidence_interval_95": null,
-                  "literal_record": {
-                    "wins": 0,
-                    "losses": 0,
-                    "draws": 0,
-                    "matches": 0,
-                    "win_rate": null,
-                    "win_rate_method": "wins_over_valid_matches",
-                    "confidence_interval_95": null
-                  }
-                },
-                "mirror_match_count": 0
-              }
-            },
-            {
-              "group_id": "subtype:rakdos-delirium/jund",
-              "subtype_id": "jund",
-              "subtype_name": "Jund Delirium",
-              "display_name": "Jund Delirium",
-              "deck_count": 0,
-              "metagame_share": 0.0,
-              "constructed_points": 0,
-              "theoretical_rounds": 0,
-              "effective_theoretical_rounds": 0,
-              "average_points_per_effective_round": null,
-              "completed_or_officially_exempt_rounds": 0,
-              "completion_rate": null,
-              "played_match_participations": 0,
-              "source_match_count": 0,
-              "result_counts": {},
-              "drop_player_count": 0,
-              "drop_unplayed_rounds": 0,
-              "intentional_draw_opportunities": 0,
-              "bye_count": 0,
-              "top8_lock_player_count": 0,
-              "top8_lock_exemptions": 0,
-              "disqualified_player_count": 0,
-              "high_score": {
-                "count": 0,
-                "field_share": 0.0,
-                "high_score_conversion": null,
-                "day2_high_score_rate": null,
-                "effective_round_distribution": {}
-              },
-              "match_record": {
-                "all_matches": {
-                  "wins": 0,
-                  "losses": 0,
-                  "draws": 0,
-                  "matches": 0,
-                  "win_rate": null,
-                  "confidence_interval_95": null,
-                  "literal_record": {
-                    "wins": 0,
-                    "losses": 0,
-                    "draws": 0,
-                    "matches": 0,
-                    "win_rate": null,
-                    "win_rate_method": "wins_over_valid_matches",
-                    "confidence_interval_95": null
-                  }
-                },
-                "non_mirror": {
-                  "wins": 0,
-                  "losses": 0,
-                  "draws": 0,
-                  "matches": 0,
-                  "win_rate": null,
-                  "confidence_interval_95": null,
-                  "literal_record": {
-                    "wins": 0,
-                    "losses": 0,
-                    "draws": 0,
-                    "matches": 0,
-                    "win_rate": null,
-                    "win_rate_method": "wins_over_valid_matches",
-                    "confidence_interval_95": null
-                  }
-                },
-                "mirror_match_count": 0
-              }
-            }
-          ]
+          "subtypes": []
         },
         {
           "group_id": "archetype:chant-control",
@@ -5291,6 +4978,96 @@
                 "confidence_interval_95": {
                   "lower": 0.348497,
                   "upper": 0.651503
+                }
+              }
+            },
+            "mirror_match_count": 0
+          },
+          "subtypes": []
+        },
+        {
+          "group_id": "archetype:mardu-delirium",
+          "classification_status": "classified",
+          "archetype_id": "mardu-delirium",
+          "archetype_name": "Mardu Delirium",
+          "expandable": false,
+          "deck_count": 6,
+          "metagame_share": 0.015,
+          "constructed_points": 45,
+          "theoretical_rounds": 54,
+          "effective_theoretical_rounds": 54,
+          "average_points_per_effective_round": 0.833333,
+          "completed_or_officially_exempt_rounds": 32,
+          "completion_rate": 0.592593,
+          "played_match_participations": 31,
+          "source_match_count": 32,
+          "result_counts": {
+            "administrative_result": 8,
+            "drop_unplayed": 14,
+            "played_draw": 3,
+            "played_loss": 15,
+            "played_win": 14
+          },
+          "drop_player_count": 4,
+          "drop_unplayed_rounds": 14,
+          "intentional_draw_opportunities": 0,
+          "bye_count": 0,
+          "top8_lock_player_count": 0,
+          "top8_lock_exemptions": 0,
+          "disqualified_player_count": 1,
+          "high_score": {
+            "count": 1,
+            "field_share": 0.007937,
+            "high_score_conversion": 0.166667,
+            "day2_high_score_rate": null,
+            "effective_round_distribution": {
+              "9": 6
+            }
+          },
+          "match_record": {
+            "all_matches": {
+              "wins": 14,
+              "losses": 14,
+              "draws": 3,
+              "matches": 31,
+              "win_rate": 0.5,
+              "confidence_interval_95": {
+                "lower": 0.333976,
+                "upper": 0.666024
+              },
+              "literal_record": {
+                "wins": 14,
+                "losses": 14,
+                "draws": 3,
+                "matches": 31,
+                "win_rate": 0.451613,
+                "win_rate_method": "wins_over_valid_matches",
+                "confidence_interval_95": {
+                  "lower": 0.291615,
+                  "upper": 0.622281
+                }
+              }
+            },
+            "non_mirror": {
+              "wins": 14,
+              "losses": 14,
+              "draws": 3,
+              "matches": 31,
+              "win_rate": 0.5,
+              "confidence_interval_95": {
+                "lower": 0.333976,
+                "upper": 0.666024
+              },
+              "literal_record": {
+                "wins": 14,
+                "losses": 14,
+                "draws": 3,
+                "matches": 31,
+                "win_rate": 0.451613,
+                "win_rate_method": "wins_over_valid_matches",
+                "confidence_interval_95": {
+                  "lower": 0.291615,
+                  "upper": 0.622281
                 }
               }
             },
