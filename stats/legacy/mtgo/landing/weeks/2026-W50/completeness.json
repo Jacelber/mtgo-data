@@ -1,0 +1,102 @@
+{
+  "schema_version": "1.0.0",
+  "document_type": "mtgo_completeness_range",
+  "format": "legacy",
+  "source": "mtgo",
+  "period": {
+    "type": "1w",
+    "start": "2026-12-07",
+    "end": "2026-12-13",
+    "weeks": 1
+  },
+  "matchup_coverage": {
+    "formula_version": "videre-range-coverage-v1",
+    "status": "available",
+    "period": {
+      "start": "2026-12-07",
+      "end": "2026-12-13"
+    },
+    "expected_event_count": 5,
+    "available_event_count": 3,
+    "deferred_event_count": 0,
+    "missing_event_count": 2,
+    "excluded_event_count": 0,
+    "available_event_ids": [
+      "12860559",
+      "12861743",
+      "12861747"
+    ],
+    "deferred_event_ids": [],
+    "missing_event_ids": [
+      "12861723",
+      "12861760"
+    ],
+    "excluded_events": [],
+    "completeness_rate": 0.6,
+    "unavailable_reason": null
+  },
+  "high_score_decklist_completeness": {
+    "formula_version": "mtgo-high-score-binomial-v1",
+    "status": "available",
+    "period": {
+      "start": "2026-12-07",
+      "end": "2026-12-13"
+    },
+    "eligible_event_count": 5,
+    "unsupported_event_count": 0,
+    "events": [
+      {
+        "event_id": "12860559",
+        "player_count": 47,
+        "round_count": 6,
+        "high_score_threshold": 12,
+        "minimum_decisive_wins": 4,
+        "observed_decklist_count": 15,
+        "expected_decklist_count": 16.15625
+      },
+      {
+        "event_id": "12861743",
+        "player_count": 40,
+        "round_count": 6,
+        "high_score_threshold": 12,
+        "minimum_decisive_wins": 4,
+        "observed_decklist_count": 12,
+        "expected_decklist_count": 13.75
+      },
+      {
+        "event_id": "12861747",
+        "player_count": 55,
+        "round_count": 6,
+        "high_score_threshold": 12,
+        "minimum_decisive_wins": 4,
+        "observed_decklist_count": 18,
+        "expected_decklist_count": 18.90625
+      },
+      {
+        "event_id": "12861723",
+        "player_count": 29,
+        "round_count": 5,
+        "high_score_threshold": 9,
+        "minimum_decisive_wins": 3,
+        "observed_decklist_count": 14,
+        "expected_decklist_count": 14.5
+      },
+      {
+        "event_id": "12861760",
+        "player_count": 56,
+        "round_count": 6,
+        "high_score_threshold": 12,
+        "minimum_decisive_wins": 4,
+        "observed_decklist_count": 17,
+        "expected_decklist_count": 19.25
+      }
+    ],
+    "unsupported_events": [],
+    "observed_decklist_count": 76,
+    "expected_decklist_count": 82.5625,
+    "expected_decklist_count_display": 83,
+    "completeness_rate": 0.920515,
+    "exceeds_model": false,
+    "unavailable_reason": null
+  }
+}

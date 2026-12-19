@@ -4,19 +4,20 @@
   "format": "legacy",
   "source": "mtgo",
   "week": {
-    "id": "2026-W49",
-    "start": "2026-11-30",
-    "end": "2026-12-06"
+    "id": "2026-W50",
+    "start": "2026-12-07",
+    "end": "2026-12-13"
   },
   "state": "ready",
   "source_event_ids": [
-    "12859899",
-    "12860525",
-    "12860530",
-    "12860542"
+    "12860559",
+    "12861723",
+    "12861743",
+    "12861747",
+    "12861760"
   ],
   "classifier": {
-    "digest": "552d2db6d4a8992b89fb15162669db466ce48a7ac2c51296ee8c5dfe43a2551c"
+    "digest": "d06f95dc47959866e681d6a496222be89ed532040ca3c36361698e4de1b2270e"
   },
   "comparison": {
     "available": true,
@@ -31,6 +32,20 @@
   },
   "populations": {
     "current": {
+      "start": "2026-12-07",
+      "end": "2026-12-13",
+      "event_ids": [
+        "12860559",
+        "12861723",
+        "12861743",
+        "12861747",
+        "12861760"
+      ],
+      "event_count": 5,
+      "high_score_count": 76,
+      "top8_count": 40
+    },
+    "previous_week": {
       "start": "2026-11-30",
       "end": "2026-12-06",
       "event_ids": [
@@ -43,33 +58,11 @@
       "high_score_count": 54,
       "top8_count": 32
     },
-    "previous_week": {
-      "start": "2026-11-23",
-      "end": "2026-11-29",
-      "event_ids": [
-        "12858966",
-        "12859847",
-        "12859865",
-        "12859869",
-        "12859877",
-        "12859882"
-      ],
-      "event_count": 6,
-      "high_score_count": 101,
-      "top8_count": 48
-    },
     "previous_four_weeks": {
-      "start": "2026-11-02",
-      "end": "2026-11-29",
+      "start": "2026-11-09",
+      "end": "2026-12-06",
       "event_ids": [
-        "12857422",
-        "12857661",
-        "12857681",
-        "12857685",
-        "12857693",
-        "12857698",
         "12857715",
-        "12857730",
         "12858084",
         "12858102",
         "12858106",
@@ -86,11 +79,15 @@
         "12859865",
         "12859869",
         "12859877",
-        "12859882"
+        "12859882",
+        "12859899",
+        "12860525",
+        "12860530",
+        "12860542"
       ],
-      "event_count": 25,
-      "high_score_count": 456,
-      "top8_count": 200
+      "event_count": 22,
+      "high_score_count": 382,
+      "top8_count": 176
     }
   },
   "environment": {
@@ -108,24 +105,184 @@
           }
         ],
         "current": {
+          "count": 13,
+          "denominator": 76,
+          "share": 0.1711
+        },
+        "previous_week": {
           "count": 8,
           "denominator": 54,
           "share": 0.1481
         },
-        "previous_week": {
-          "count": 17,
-          "denominator": 101,
-          "share": 0.1683
-        },
         "previous_four_weeks": {
-          "count": 56,
-          "denominator": 456,
-          "share": 0.1228
+          "count": 49,
+          "denominator": 382,
+          "share": 0.1283
         },
         "current_top8": {
+          "count": 7,
+          "denominator": 40,
+          "share": 0.175
+        }
+      },
+      {
+        "archetype_id": "azorius-tempo",
+        "display_name": "Azorius Tempo",
+        "key_cards": [
+          {
+            "name": "Phelia, Exuberant Shepherd"
+          },
+          {
+            "name": "Quantum Riddler"
+          }
+        ],
+        "current": {
+          "count": 4,
+          "denominator": 76,
+          "share": 0.0526
+        },
+        "previous_week": {
+          "count": 1,
+          "denominator": 54,
+          "share": 0.0185
+        },
+        "previous_four_weeks": {
+          "count": 11,
+          "denominator": 382,
+          "share": 0.0288
+        },
+        "current_top8": {
+          "count": 4,
+          "denominator": 40,
+          "share": 0.1
+        }
+      },
+      {
+        "archetype_id": "eldrazi",
+        "display_name": "Eldrazi",
+        "key_cards": [
+          {
+            "name": "Eye of Ugin"
+          },
+          {
+            "name": "Eldrazi Linebreaker"
+          }
+        ],
+        "current": {
+          "count": 4,
+          "denominator": 76,
+          "share": 0.0526
+        },
+        "previous_week": {
+          "count": 2,
+          "denominator": 54,
+          "share": 0.037
+        },
+        "previous_four_weeks": {
+          "count": 16,
+          "denominator": 382,
+          "share": 0.0419
+        },
+        "current_top8": {
+          "count": 1,
+          "denominator": 40,
+          "share": 0.025
+        }
+      },
+      {
+        "archetype_id": "elves",
+        "display_name": "Elves",
+        "key_cards": [
+          {
+            "name": "Gaea's Cradle"
+          },
+          {
+            "name": "Allosaurus Shepherd"
+          }
+        ],
+        "current": {
+          "count": 4,
+          "denominator": 76,
+          "share": 0.0526
+        },
+        "previous_week": {
+          "count": 0,
+          "denominator": 54,
+          "share": 0.0
+        },
+        "previous_four_weeks": {
+          "count": 9,
+          "denominator": 382,
+          "share": 0.0236
+        },
+        "current_top8": {
+          "count": 1,
+          "denominator": 40,
+          "share": 0.025
+        }
+      },
+      {
+        "archetype_id": "multicolor-beanstalk-control",
+        "display_name": "Multi-Color Beanstalk Control",
+        "key_cards": [
+          {
+            "name": "Up the Beanstalk"
+          },
+          {
+            "name": "Leyline Binding"
+          }
+        ],
+        "current": {
+          "count": 4,
+          "denominator": 76,
+          "share": 0.0526
+        },
+        "previous_week": {
           "count": 3,
-          "denominator": 32,
-          "share": 0.0938
+          "denominator": 54,
+          "share": 0.0556
+        },
+        "previous_four_weeks": {
+          "count": 16,
+          "denominator": 382,
+          "share": 0.0419
+        },
+        "current_top8": {
+          "count": 2,
+          "denominator": 40,
+          "share": 0.05
+        }
+      },
+      {
+        "archetype_id": "mystic-forge-combo",
+        "display_name": "Mystic Forge Combo",
+        "key_cards": [
+          {
+            "name": "Mystic Forge"
+          },
+          {
+            "name": "Karn, the Great Creator"
+          }
+        ],
+        "current": {
+          "count": 4,
+          "denominator": 76,
+          "share": 0.0526
+        },
+        "previous_week": {
+          "count": 3,
+          "denominator": 54,
+          "share": 0.0556
+        },
+        "previous_four_weeks": {
+          "count": 15,
+          "denominator": 382,
+          "share": 0.0393
+        },
+        "current_top8": {
+          "count": 2,
+          "denominator": 40,
+          "share": 0.05
         }
       },
       {
@@ -140,56 +297,152 @@
           }
         ],
         "current": {
+          "count": 4,
+          "denominator": 76,
+          "share": 0.0526
+        },
+        "previous_week": {
           "count": 6,
           "denominator": 54,
           "share": 0.1111
         },
-        "previous_week": {
-          "count": 5,
-          "denominator": 101,
-          "share": 0.0495
-        },
         "previous_four_weeks": {
-          "count": 25,
-          "denominator": 456,
-          "share": 0.0548
-        },
-        "current_top8": {
-          "count": 5,
-          "denominator": 32,
-          "share": 0.1562
-        }
-      },
-      {
-        "archetype_id": "sewers",
-        "display_name": "Sewers",
-        "key_cards": [
-          {
-            "name": "Sewer-veillance Cam"
-          },
-          {
-            "name": "Goblin Welder"
-          }
-        ],
-        "current": {
-          "count": 4,
-          "denominator": 54,
-          "share": 0.0741
-        },
-        "previous_week": {
-          "count": 1,
-          "denominator": 101,
-          "share": 0.0099
-        },
-        "previous_four_weeks": {
-          "count": 17,
-          "denominator": 456,
-          "share": 0.0373
+          "count": 20,
+          "denominator": 382,
+          "share": 0.0524
         },
         "current_top8": {
           "count": 2,
-          "denominator": 32,
-          "share": 0.0625
+          "denominator": 40,
+          "share": 0.05
+        }
+      },
+      {
+        "archetype_id": "affinity-stompy",
+        "display_name": "Affinity",
+        "key_cards": [
+          {
+            "name": "Kappa Cannoneer"
+          },
+          {
+            "name": "Pinnacle Emissary"
+          }
+        ],
+        "current": {
+          "count": 3,
+          "denominator": 76,
+          "share": 0.0395
+        },
+        "previous_week": {
+          "count": 0,
+          "denominator": 54,
+          "share": 0.0
+        },
+        "previous_four_weeks": {
+          "count": 2,
+          "denominator": 382,
+          "share": 0.0052
+        },
+        "current_top8": {
+          "count": 1,
+          "denominator": 40,
+          "share": 0.025
+        }
+      },
+      {
+        "archetype_id": "death-and-taxes-yorion-black-white",
+        "display_name": "Orzhov Death and Taxes",
+        "key_cards": [
+          {
+            "name": "Aether Vial"
+          },
+          {
+            "name": "Stoneforge Mystic"
+          }
+        ],
+        "current": {
+          "count": 3,
+          "denominator": 76,
+          "share": 0.0395
+        },
+        "previous_week": {
+          "count": 2,
+          "denominator": 54,
+          "share": 0.037
+        },
+        "previous_four_weeks": {
+          "count": 11,
+          "denominator": 382,
+          "share": 0.0288
+        },
+        "current_top8": {
+          "count": 2,
+          "denominator": 40,
+          "share": 0.05
+        }
+      },
+      {
+        "archetype_id": "grixis-reanimator",
+        "display_name": "Grixis Reanimator",
+        "key_cards": [
+          {
+            "name": "Reanimate"
+          },
+          {
+            "name": "Faithless Looting"
+          }
+        ],
+        "current": {
+          "count": 3,
+          "denominator": 76,
+          "share": 0.0395
+        },
+        "previous_week": {
+          "count": 1,
+          "denominator": 54,
+          "share": 0.0185
+        },
+        "previous_four_weeks": {
+          "count": 19,
+          "denominator": 382,
+          "share": 0.0497
+        },
+        "current_top8": {
+          "count": 2,
+          "denominator": 40,
+          "share": 0.05
+        }
+      },
+      {
+        "archetype_id": "lands",
+        "display_name": "Lands",
+        "key_cards": [
+          {
+            "name": "Mox Diamond"
+          },
+          {
+            "name": "Life from the Loam"
+          }
+        ],
+        "current": {
+          "count": 3,
+          "denominator": 76,
+          "share": 0.0395
+        },
+        "previous_week": {
+          "count": 0,
+          "denominator": 54,
+          "share": 0.0
+        },
+        "previous_four_weeks": {
+          "count": 16,
+          "denominator": 382,
+          "share": 0.0419
+        },
+        "current_top8": {
+          "count": 1,
+          "denominator": 40,
+          "share": 0.025
         }
       },
       {
@@ -205,352 +458,487 @@
         ],
         "current": {
           "count": 3,
-          "denominator": 54,
-          "share": 0.0556
+          "denominator": 76,
+          "share": 0.0395
         },
         "previous_week": {
           "count": 3,
-          "denominator": 101,
-          "share": 0.0297
+          "denominator": 54,
+          "share": 0.0556
         },
         "previous_four_weeks": {
           "count": 11,
-          "denominator": 456,
-          "share": 0.0241
+          "denominator": 382,
+          "share": 0.0288
         },
         "current_top8": {
           "count": 2,
-          "denominator": 32,
-          "share": 0.0625
-        }
-      },
-      {
-        "archetype_id": "multicolor-beanstalk-control",
-        "display_name": "Multi-Color Beanstalk Control",
-        "key_cards": [
-          {
-            "name": "Up the Beanstalk"
-          },
-          {
-            "name": "Leyline Binding"
-          }
-        ],
-        "current": {
-          "count": 3,
-          "denominator": 54,
-          "share": 0.0556
-        },
-        "previous_week": {
-          "count": 4,
-          "denominator": 101,
-          "share": 0.0396
-        },
-        "previous_four_weeks": {
-          "count": 20,
-          "denominator": 456,
-          "share": 0.0439
-        },
-        "current_top8": {
-          "count": 2,
-          "denominator": 32,
-          "share": 0.0625
-        }
-      },
-      {
-        "archetype_id": "mystic-forge-combo",
-        "display_name": "Mystic Forge Combo",
-        "key_cards": [
-          {
-            "name": "Mystic Forge"
-          },
-          {
-            "name": "Karn, the Great Creator"
-          }
-        ],
-        "current": {
-          "count": 3,
-          "denominator": 54,
-          "share": 0.0556
-        },
-        "previous_week": {
-          "count": 5,
-          "denominator": 101,
-          "share": 0.0495
-        },
-        "previous_four_weeks": {
-          "count": 15,
-          "denominator": 456,
-          "share": 0.0329
-        },
-        "current_top8": {
-          "count": 2,
-          "denominator": 32,
-          "share": 0.0625
-        }
-      },
-      {
-        "archetype_id": "tes",
-        "display_name": "The Epic Storm (TES)",
-        "key_cards": [
-          {
-            "name": "Lion's Eye Diamond"
-          },
-          {
-            "name": "Echo of Eons"
-          }
-        ],
-        "current": {
-          "count": 3,
-          "denominator": 54,
-          "share": 0.0556
-        },
-        "previous_week": {
-          "count": 1,
-          "denominator": 101,
-          "share": 0.0099
-        },
-        "previous_four_weeks": {
-          "count": 7,
-          "denominator": 456,
-          "share": 0.0154
-        },
-        "current_top8": {
-          "count": 3,
-          "denominator": 32,
-          "share": 0.0938
-        }
-      },
-      {
-        "archetype_id": "boros-energy",
-        "display_name": "Boros Energy",
-        "key_cards": [
-          {
-            "name": "Guide of Souls"
-          },
-          {
-            "name": "Amped Raptor"
-          }
-        ],
-        "current": {
-          "count": 2,
-          "denominator": 54,
-          "share": 0.037
-        },
-        "previous_week": {
-          "count": 3,
-          "denominator": 101,
-          "share": 0.0297
-        },
-        "previous_four_weeks": {
-          "count": 13,
-          "denominator": 456,
-          "share": 0.0285
-        },
-        "current_top8": {
-          "count": 0,
-          "denominator": 32,
-          "share": 0.0
-        }
-      },
-      {
-        "archetype_id": "death-and-taxes-yorion-black-white",
-        "display_name": "Orzhov Death and Taxes",
-        "key_cards": [
-          {
-            "name": "Aether Vial"
-          },
-          {
-            "name": "Stoneforge Mystic"
-          }
-        ],
-        "current": {
-          "count": 2,
-          "denominator": 54,
-          "share": 0.037
-        },
-        "previous_week": {
-          "count": 4,
-          "denominator": 101,
-          "share": 0.0396
-        },
-        "previous_four_weeks": {
-          "count": 13,
-          "denominator": 456,
-          "share": 0.0285
-        },
-        "current_top8": {
-          "count": 2,
-          "denominator": 32,
-          "share": 0.0625
-        }
-      },
-      {
-        "archetype_id": "eldrazi",
-        "display_name": "Eldrazi",
-        "key_cards": [
-          {
-            "name": "Eye of Ugin"
-          },
-          {
-            "name": "Eldrazi Linebreaker"
-          }
-        ],
-        "current": {
-          "count": 2,
-          "denominator": 54,
-          "share": 0.037
-        },
-        "previous_week": {
-          "count": 6,
-          "denominator": 101,
-          "share": 0.0594
-        },
-        "previous_four_weeks": {
-          "count": 23,
-          "denominator": 456,
-          "share": 0.0504
-        },
-        "current_top8": {
-          "count": 1,
-          "denominator": 32,
-          "share": 0.0312
-        }
-      },
-      {
-        "archetype_id": "mono-red-prison",
-        "display_name": "Mono-Red Prison",
-        "key_cards": [
-          {
-            "name": "Blood Moon"
-          },
-          {
-            "name": "Chalice of the Void"
-          }
-        ],
-        "current": {
-          "count": 2,
-          "denominator": 54,
-          "share": 0.037
-        },
-        "previous_week": {
-          "count": 0,
-          "denominator": 101,
-          "share": 0.0
-        },
-        "previous_four_weeks": {
-          "count": 0,
-          "denominator": 456,
-          "share": 0.0
-        },
-        "current_top8": {
-          "count": 1,
-          "denominator": 32,
-          "share": 0.0312
-        }
-      },
-      {
-        "archetype_id": "naya-initiative",
-        "display_name": "Naya Initiative",
-        "key_cards": [
-          {
-            "name": "Seasoned Dungeoneer"
-          },
-          {
-            "name": "Undermountain Adventurer"
-          }
-        ],
-        "current": {
-          "count": 2,
-          "denominator": 54,
-          "share": 0.037
-        },
-        "previous_week": {
-          "count": 0,
-          "denominator": 101,
-          "share": 0.0
-        },
-        "previous_four_weeks": {
-          "count": 4,
-          "denominator": 456,
-          "share": 0.0088
-        },
-        "current_top8": {
-          "count": 1,
-          "denominator": 32,
-          "share": 0.0312
+          "denominator": 40,
+          "share": 0.05
         }
       }
     ],
     "other_classified": {
       "current": {
-        "count": 14,
-        "denominator": 54,
-        "share": 0.2593
+        "count": 24,
+        "denominator": 76,
+        "share": 0.3158
       },
       "previous_week": {
-        "count": 52,
-        "denominator": 101,
-        "share": 0.5149
+        "count": 25,
+        "denominator": 54,
+        "share": 0.463
       },
       "previous_four_weeks": {
-        "count": 252,
-        "denominator": 456,
-        "share": 0.5526
+        "count": 187,
+        "denominator": 382,
+        "share": 0.4895
       },
       "current_top8": {
-        "count": 8,
-        "denominator": 32,
-        "share": 0.25
+        "count": 13,
+        "denominator": 40,
+        "share": 0.325
       }
     },
     "unknown": {
       "current": {
         "count": 0,
-        "denominator": 54,
+        "denominator": 76,
         "share": 0.0
       },
       "previous_week": {
         "count": 0,
-        "denominator": 101,
+        "denominator": 54,
         "share": 0.0
       },
       "previous_four_weeks": {
         "count": 0,
-        "denominator": 456,
+        "denominator": 382,
         "share": 0.0
       },
       "current_top8": {
         "count": 0,
-        "denominator": 32,
+        "denominator": 40,
         "share": 0.0
       }
     }
   },
   "weekly_summary": {
-    "week": "2026-W49",
-    "items": []
+    "week": "2026-W50",
+    "items": [
+      {
+        "order": 1,
+        "text": {
+          "zh": "薪传方面整体变化也不大，两周前的欧洲EW就是霍佳葛独领风骚，八强占一半并最终席卷，MO上这两周也是如此。小比赛中霍佳葛虽然不是每场比赛都有压制所有其他套牌，但整体统计数据明显占优，MO占比也是。欧洲EW的对局胜率和更详细的数据可以在实体大赛tab中查看。",
+          "en": "Little has changed in Legacy. Hogaak took half the Top 8 slots and the trophy at Eternal Weekend Europe two weeks ago, and the story on MTGO since then has been much the same. Hogaak doesn’t dominate every small event, but it’s well ahead in the aggregate results and in its share of the MTGO field. The Tabletop Major Events tab has matchup win rates and a full breakdown of Eternal Weekend Europe."
+        },
+        "deck_links": []
+      },
+      {
+        "order": 2,
+        "text": {
+          "zh": "而本周MO上的Showcase资格赛由纯蓝任务席卷，和欧洲EW上以10-3-1拿下第29名的那套牌主牌完全相同。查看牌表deck:327e97d2ef1cf965f495。用各种0费神器刷任务，然后[[card:Echo of Eons|亘古回声]]配合[[card:Hullbreacher|破船勇盗]]。",
+          "en": "Mono-Blue Mission won this week’s MTGO Showcase Qualifier with the exact same 60-card main deck that went 10–3–1 for 29th place at Eternal Weekend Europe. See the decklistdeck:327e97d2ef1cf965f495. The plan is to cast a string of zero-mana artifacts to advance [[card:Anthropological Mission|Anthropological Mission]], then pair [[card:Echo of Eons|Echo of Eons]] with [[card:Hullbreacher|Hullbreacher]]."
+        },
+        "deck_links": [
+          {
+            "order": 1,
+            "token": "deck:327e97d2ef1cf965f495",
+            "label": {
+              "zh": "纯蓝任务 · Comrade1312 · 第1名",
+              "en": "Mono-Blue Mission · Comrade1312 · Rank 1"
+            },
+            "deck": {
+              "archetype_id": "mono-blue-mission",
+              "display_name": "Mono-Blue Mission",
+              "event_id": "12861723",
+              "deck_id": "327e97d2ef1cf965f495",
+              "deck_fingerprint_sha256": "a9655dc4725d5402b7bbef5d86f25811a5f2883b8ee5fdf88cb7a0acf3388e90",
+              "player": "Comrade1312",
+              "final_rank": 1,
+              "starttime": "2026-12-13 16:00:00.0"
+            }
+          }
+        ]
+      },
+      {
+        "order": 3,
+        "text": {
+          "zh": "[[card:Displacer Kitten|移位幼兽]]的combo在薪传里也存在一段时间了，不过成绩并不多，本周纯蓝移位组合技拿下一个八强。查看牌表deck:b106ce15a92ad07a4494。配合泰兹瑞可以把套牌里所有0费一张张找出来施放，弹[[card:Grim Monolith|灰黑巨石]]可以爆费放[[card:Stock Up|囤积物资]]、卡恩，弹[[card:Does Machines|好发明机器]]滤牌找组件，也都是不错的配合。制胜方面带了贮库，结算大量0费后直接崩脸。",
+          "en": "[[card:Displacer Kitten|Displacer Kitten]] has been around in Legacy for a while, but the combo hasn’t put up many results. This week, Mono-Blue Displacer Combo made the Top 8. See the decklistdeck:b106ce15a92ad07a4494. With [[card:Tezzeret, Cruel Captain|Tezzeret, Cruel Captain]] and Kitten together, you can fetch and cast the deck’s zero-mana artifacts one after another. Blinking [[card:Grim Monolith|Grim Monolith]] gives you a burst of mana for [[card:Stock Up|Stock Up]] or [[card:Karn, the Great Creator|Karn, the Great Creator]], while blinking [[card:Does Machines|Does Machines]] helps you dig for missing pieces. Once you’ve cast enough free spells, [[card:Aetherflux Reservoir|Aetherflux Reservoir]] finishes the job with 50 damage to the face."
+        },
+        "deck_links": [
+          {
+            "order": 1,
+            "token": "deck:b106ce15a92ad07a4494",
+            "label": {
+              "zh": "纯蓝移位组合技 · Chris_McNasty · 第7名",
+              "en": "Mono-Blue Displacer Combo · Chris_McNasty · Rank 7"
+            },
+            "deck": {
+              "archetype_id": "mono-blue-displacer-combo",
+              "display_name": "Mono-Blue Displacer Combo",
+              "event_id": "12861743",
+              "deck_id": "b106ce15a92ad07a4494",
+              "deck_fingerprint_sha256": "c259f3ff6d17bd5ab72676420ed470629a808c693b57b0239046e536c3837637",
+              "player": "Chris_McNasty",
+              "final_rank": 7,
+              "starttime": "2026-12-12 00:00:00.0"
+            }
+          }
+        ]
+      }
+    ]
   },
   "features": {
-    "week": "2026-W49",
-    "items": []
+    "week": "2026-W50",
+    "items": [
+      {
+        "category": "new_deck",
+        "order": 1,
+        "destination_id": "deck:b106ce15a92ad07a4494",
+        "archetype_id": "mono-blue-displacer-combo",
+        "subtype_id": null,
+        "display_name": "Mono-Blue Displacer Combo",
+        "deck": {
+          "event_id": "12861743",
+          "deck_id": "b106ce15a92ad07a4494",
+          "deck_fingerprint_sha256": "c259f3ff6d17bd5ab72676420ed470629a808c693b57b0239046e536c3837637",
+          "player": "Chris_McNasty",
+          "final_rank": 7,
+          "player_count": 40,
+          "starttime": "2026-12-12 00:00:00.0",
+          "main_deck": [
+            {
+              "name": "Aetherflux Reservoir",
+              "qty": 1
+            },
+            {
+              "name": "Ancient Tomb",
+              "qty": 4
+            },
+            {
+              "name": "City of Traitors",
+              "qty": 1
+            },
+            {
+              "name": "Displacer Kitten",
+              "qty": 4
+            },
+            {
+              "name": "Does Machines",
+              "qty": 3
+            },
+            {
+              "name": "Force of Will",
+              "qty": 4
+            },
+            {
+              "name": "Giant's Boulder",
+              "qty": 1
+            },
+            {
+              "name": "Grim Monolith",
+              "qty": 4
+            },
+            {
+              "name": "Island",
+              "qty": 1
+            },
+            {
+              "name": "Karn, the Great Creator",
+              "qty": 4
+            },
+            {
+              "name": "Lion's Eye Diamond",
+              "qty": 2
+            },
+            {
+              "name": "Lotus Petal",
+              "qty": 4
+            },
+            {
+              "name": "Manifold Key",
+              "qty": 1
+            },
+            {
+              "name": "Mishra's Research Desk",
+              "qty": 2
+            },
+            {
+              "name": "Mox Opal",
+              "qty": 4
+            },
+            {
+              "name": "Otawara, Soaring City",
+              "qty": 2
+            },
+            {
+              "name": "Seat of the Synod",
+              "qty": 3
+            },
+            {
+              "name": "Sink into Stupor",
+              "qty": 3
+            },
+            {
+              "name": "Soul-Guide Lantern",
+              "qty": 1
+            },
+            {
+              "name": "Stock Up",
+              "qty": 4
+            },
+            {
+              "name": "Tezzeret, Cruel Captain",
+              "qty": 3
+            },
+            {
+              "name": "Urza's Saga",
+              "qty": 4
+            }
+          ],
+          "side_deck": [
+            {
+              "name": "Aetherflux Reservoir",
+              "qty": 1
+            },
+            {
+              "name": "Boomerang Basics",
+              "qty": 3
+            },
+            {
+              "name": "Consign to Memory",
+              "qty": 2
+            },
+            {
+              "name": "Disruptor Flute",
+              "qty": 2
+            },
+            {
+              "name": "Haywire Mite",
+              "qty": 1
+            },
+            {
+              "name": "Invasion Submersible",
+              "qty": 1
+            },
+            {
+              "name": "Lion's Eye Diamond",
+              "qty": 1
+            },
+            {
+              "name": "Liquimetal Coating",
+              "qty": 1
+            },
+            {
+              "name": "Mycosynth Lattice",
+              "qty": 1
+            },
+            {
+              "name": "Phyrexian Metamorph",
+              "qty": 1
+            },
+            {
+              "name": "Tormod's Crypt",
+              "qty": 1
+            }
+          ]
+        },
+        "headline": {
+          "en": "Mono-Blue Displacer Combo",
+          "zh": "纯蓝移位组合技"
+        },
+        "positioning": {
+          "zh": "移位幼兽配合泰兹瑞连放0费神器，靠乙太流贮库制胜。",
+          "en": "Displacer Kitten and Tezzeret, Cruel Captain chain zero-mana artifacts into a lethal Aetherflux Reservoir activation."
+        },
+        "featured_cards": [
+          {
+            "name": "Displacer Kitten"
+          },
+          {
+            "name": "Tezzeret, Cruel Captain"
+          },
+          {
+            "name": "Does Machines"
+          },
+          {
+            "name": "Aetherflux Reservoir"
+          }
+        ],
+        "supporting_facts": [
+          {
+            "type": "new_archetype",
+            "values": {
+              "prior_record_count_under_current_classifier": 0
+            }
+          }
+        ]
+      },
+      {
+        "category": "new_technology",
+        "order": 1,
+        "destination_id": "deck:327e97d2ef1cf965f495",
+        "archetype_id": "mono-blue-mission",
+        "subtype_id": null,
+        "display_name": "Mono-Blue Mission",
+        "deck": {
+          "event_id": "12861723",
+          "deck_id": "327e97d2ef1cf965f495",
+          "deck_fingerprint_sha256": "a9655dc4725d5402b7bbef5d86f25811a5f2883b8ee5fdf88cb7a0acf3388e90",
+          "player": "Comrade1312",
+          "final_rank": 1,
+          "player_count": 29,
+          "starttime": "2026-12-13 16:00:00.0",
+          "main_deck": [
+            {
+              "name": "Ancient Tomb",
+              "qty": 4
+            },
+            {
+              "name": "Anthropological Mission",
+              "qty": 4
+            },
+            {
+              "name": "Boomerang Basics",
+              "qty": 4
+            },
+            {
+              "name": "Chrome Mox",
+              "qty": 4
+            },
+            {
+              "name": "Defense Grid",
+              "qty": 3
+            },
+            {
+              "name": "Does Machines",
+              "qty": 4
+            },
+            {
+              "name": "Echo of Eons",
+              "qty": 4
+            },
+            {
+              "name": "Hullbreacher",
+              "qty": 2
+            },
+            {
+              "name": "Island",
+              "qty": 2
+            },
+            {
+              "name": "Lion's Eye Diamond",
+              "qty": 4
+            },
+            {
+              "name": "Lotus Petal",
+              "qty": 4
+            },
+            {
+              "name": "Mishra's Bauble",
+              "qty": 1
+            },
+            {
+              "name": "Mox Opal",
+              "qty": 4
+            },
+            {
+              "name": "Seat of the Synod",
+              "qty": 2
+            },
+            {
+              "name": "Sink into Stupor",
+              "qty": 3
+            },
+            {
+              "name": "Stock Up",
+              "qty": 4
+            },
+            {
+              "name": "The One Ring",
+              "qty": 3
+            },
+            {
+              "name": "Urza's Saga",
+              "qty": 4
+            }
+          ],
+          "side_deck": [
+            {
+              "name": "Consign to Memory",
+              "qty": 3
+            },
+            {
+              "name": "Dismember",
+              "qty": 2
+            },
+            {
+              "name": "Disruptor Flute",
+              "qty": 2
+            },
+            {
+              "name": "Force of Will",
+              "qty": 4
+            },
+            {
+              "name": "Leyline of the Void",
+              "qty": 4
+            }
+          ]
+        },
+        "headline": {
+          "en": "Mono-Blue Mission",
+          "zh": "纯蓝任务"
+        },
+        "positioning": {
+          "zh": "用0费神器刷人类学任务，亘古回声配合破船勇盗。",
+          "en": "Zero-mana artifacts advance Anthropological Mission and set up Echo of Eons with Hullbreacher."
+        },
+        "featured_cards": [
+          {
+            "name": "Anthropological Mission"
+          },
+          {
+            "name": "Lion's Eye Diamond"
+          },
+          {
+            "name": "Echo of Eons"
+          },
+          {
+            "name": "Hullbreacher"
+          }
+        ],
+        "supporting_facts": [
+          {
+            "type": "new_archetype",
+            "values": {
+              "prior_record_count_under_current_classifier": 2
+            }
+          }
+        ]
+      }
+    ]
   },
   "review_binding": {
     "source_event_ids": [
-      "12859899",
-      "12860525",
-      "12860530",
-      "12860542"
+      "12860559",
+      "12861723",
+      "12861743",
+      "12861747",
+      "12861760"
     ],
-    "classifier_digest": "552d2db6d4a8992b89fb15162669db466ce48a7ac2c51296ee8c5dfe43a2551c",
-    "visual_metadata_digest": "7864e73abd1b196ca875dedf8bcbd3532d073e82da0d7cbf3aeb0eae3e6ed5dd",
-    "machine_fact_digest": "548461656b4aebeab1246d725a2523de5e994724be7897036c183920655d9ce8",
-    "pickup_document_digest": "93e0555bc93618c878c54edd580e81a71170a3228c73d0957d7dba86d895cb50",
-    "summary_fact_digest": "576231e593c74931cd9c46d61220ee5bca2d59c090289079eac140ab6805f338"
+    "classifier_digest": "d06f95dc47959866e681d6a496222be89ed532040ca3c36361698e4de1b2270e",
+    "visual_metadata_digest": "38f359f2a63bb34d679492ac6ad13d4324521f4821493a32e78e84f2031bae4b",
+    "machine_fact_digest": "29d4133eba92e7b8f387cfca19b8de34a72bfd71f8609907be6391f56966cc40",
+    "pickup_document_digest": "346947cc99ca18a57007ce6c175d63ef1894b82c870547e037748cf3328b57a7",
+    "summary_fact_digest": "2a56a41cea88a9426ad7585b259e441695521f7a2a968642c6656f3abadf7fe5"
   },
   "data_files": {
-    "range": "weeks/2026-W49/range.json",
-    "completeness": "weeks/2026-W49/completeness.json",
-    "environment_decks": "weeks/2026-W49/environment_decks.json",
-    "feature_decks": "weeks/2026-W49/feature_decks.json"
+    "range": "weeks/2026-W50/range.json",
+    "completeness": "weeks/2026-W50/completeness.json",
+    "environment_decks": "weeks/2026-W50/environment_decks.json",
+    "feature_decks": "weeks/2026-W50/feature_decks.json"
   }
 }
