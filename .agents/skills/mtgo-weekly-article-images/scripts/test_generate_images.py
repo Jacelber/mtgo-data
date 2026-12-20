@@ -16,9 +16,10 @@ class ArticleTablesTest(unittest.TestCase):
         now = [record('family', 'a')]*4 + [record('family', 'b')]*3 + [record('bulk')]*193
         prior = [record('old')]*4 + [record('bulk')]*196
         rows, totals = summarize([now, [], prior])
-        self.assertEqual([k for k, _ in rows], [('bulk', None), ('family', 'a'), ('old', None), None])
+        self.assertEqual([k for k, _ in rows], [('bulk', None), ('family', None), ('old', None), None])
+        self.assertEqual(rows[1][1], [[7, 0], [0, 0], [0, 0]])
         self.assertEqual(totals, [(200, 0), (0, 0), (200, 0)])
-        self.assertEqual(rows[-1][1], [[3, 0], [0, 0], [0, 0]])
+        self.assertEqual(rows[-1][1], [[0, 0], [0, 0], [0, 0]])
 
     def test_threshold_precedes_display_rounding(self):
         values = [record('border')]*39 + [record('bulk')]*1961

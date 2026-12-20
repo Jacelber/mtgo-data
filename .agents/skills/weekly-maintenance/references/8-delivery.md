@@ -7,4 +7,5 @@
 实际包、操作、线上受影响入口资源及保留产品须成立。未受环境影响证明复用。`python tools/review_submission.py --root ROOT completion --acceptance ACCEPTANCE --candidate PACKAGE --publication-state STATE --output NEW_FILE`机械绑定真实发布。同批可重复传入 --acceptance，四赛制共用一个已校验解包目录；目录或原包字节变化时拒绝复用。原交付入口也自动生成各赛制content_completion。登记format-completion时继续使用已有分类材料；传 --delivery-record RECORD 从实际已确认包取用资源，核对源码其他内容仍一致，无需复制缓存回源码。图片检查先滚入视野并等待加载，分别记录尚未请求、加载中、加载失败和成功，加载后仍缺失才报告错误。
 不足则取证，不重发、不造completion、不重复Owner验收。
 开发与隔离验收只使用测试替身，不调用真实归档、维护或发布。
-输出：MTGO／Melee／Landing各自事实，本批完成为聚合结论。报告范围与入口后结束，不自动建议优化、下一周或监控。
+数据交付完成后返回第4步交付本批公众号配图。续作时复用已核对且已交付的同版原图与 ZIP，单独继续内容发布不重做配图。
+输出：MTGO／Melee／Landing各自事实，本批完成为聚合结论。常规周维护另列配图交付情况，尚未交付时继续补齐，网站发布记录不代替交图。报告范围与入口后结束，不自动建议优化、下一周或监控。

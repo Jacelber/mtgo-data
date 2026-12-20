@@ -7,6 +7,18 @@ description: 为 MTGO 公众号周报制作各赛制两张纯表格 PNG：每周
 
 使用 [scripts/generate_images.py](scripts/generate_images.py)，沿用 Owner 已确认的标准与摩登样式。读取当前项目 AGENTS.md；统计定义见 docs/STATISTICS_SPEC.md，公众号特定口径见下文。
 
+## 周维护内的常规交付
+
+常规 MTGO 周维护默认在第4步数据上线核对通过后执行，无需 Owner 另开会话、提供赛事数或确认排版。复用本批 stage-data 的 PLAN 和已核验对应线上数据的固定项目副本 ROOT（包括该版本 src、配置、原始赛事和 stats）。仅使用可信项目源码。以含 Pillow 和项目依赖的 Python 在仓库根执行：
+
+```powershell
+python -X utf8 tools/weekly_maintenance.py article-images --root ROOT --plan PLAN --output NEW_PRIVATE_DIR
+```
+
+范围沿用 PLAN 的 week 和 mtgo_formats。仅 Melee 时跳过。入口按接纳登记和五周八强表校验原始赛事，核对本周分类版本、统计和每场八强父类，生成各赛制两张 PNG、原图 ZIP 和本地 verification.json。不得把新规则与旧数据混用。若有缺口，查明原因并保留已有结果，禁止拿试制稿代替。下文的单赛制命令仍可独立使用。
+
+按下文核对实际图片后，在周维护会话直接提供 ZIP 及分赛制原图链接，标明日期与缺口。无需等公众号定稿或网站文案验收。续作时同一版已交付则复用；当周数据或分类修正后用修正版核对，新目录保留新版，按原图内容差异列明需替换的图片并交付完整新版 ZIP。不因单纯文案或网页改动重做配图。
+
 ## 开始与输入
 
 确认本次赛制和目标完整自然周（周一至周日）。周一制作的“本周周报”指刚结束的一周，在回复中给出实际日期。未指定赛制时，从 configs/formats.yaml 选取已公开、可执行且具备 weekly_top8 能力的 MTGO 赛制；仅选择指定范围，不因配图接入新赛制。

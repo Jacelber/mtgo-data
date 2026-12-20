@@ -1048,6 +1048,10 @@ def combine_content_records(root, site, paths, output, *, compose=False):
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     sub = parser.add_subparsers(dest="command", required=True)
+    images = sub.add_parser("article-images", help="Prepare private MTGO tables from the delivered data plan")
+    images.add_argument("--root", type=Path, required=True)
+    images.add_argument("--plan", type=Path, required=True)
+    images.add_argument("--output", type=Path, required=True)
     for name in ("inspect-delivery", "continue-delivery"):
         delivery_cmd = sub.add_parser(name)
         delivery_cmd.add_argument("--record", type=Path, required=True)
@@ -1166,6 +1170,10 @@ def main(argv=None):
     started = perf_counter()
     started_at = datetime.now(timezone.utc).isoformat()
     try:
+        if args.command == "article-images":
+            from tools.weekly_article_images import prepare_images
+            print(json.dumps(prepare_images(args.root, read(args.plan), args.output), ensure_ascii=False))
+            return 0
         if args.command == "combine-content":
             require_private_output(ROOT, args.output.resolve())
             print(json.dumps(combine_content_records(args.root, args.site, args.record, args.output, compose=args.compose), ensure_ascii=False))
