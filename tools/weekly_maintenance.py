@@ -556,13 +556,17 @@ def classification_material(root, format_id, week, melee_ids, output, localizati
         key = member["source"] + ("-" + member["events"][0] if member["source"] == "melee" else "")
         write(output / f"{key}-submission.json", member["packet"])
     material = {"format": format_id, "week": week, "members": members, "blocked": blocked}
+    from mtgmeta.weekly_suggestions import suggest
+    material["suggestions"] = suggest(root, format_id, week, mtgo["classifier"],
+                                      [r for member in members for r in member["records"]])
     write(output / "materials.json", material)
     names_path = root / f"stats/{format_id}/archetype_names.json"
     names = read(names_path).get("names", []) if names_path.is_file() else []
     (output / "index.html").write_text(render_classification(material, lookup, names), encoding="utf-8")
     return {"material": str(output / "index.html"), "blocked": blocked, "state": "partial" if blocked else "ready",
             "review_counts": [{"source": m["source"], "events": m["events"], **m["review_counts"]} for m in members],
-            "scope": {"mtgo": mtgo["event_ids"], "melee": melee_ids}, "fetched": 0}
+            "scope": {"mtgo": mtgo["event_ids"], "melee": melee_ids}, "fetched": 0,
+            "pending_suggestions": [k for k, v in material["suggestions"].items() if not v]}
 
 
 @facts_preparation_batch
@@ -1073,6 +1077,7 @@ def main(argv=None):
     render.add_argument("--kind", choices=("content", "classification"), required=True)
     render.add_argument("--output", type=Path, required=True)
     render.add_argument("--localization", type=Path)
+    render.add_argument("--suggestions", type=Path, help="Private classification names bound to this input")
     stage = sub.add_parser("stage-data")
     stage.add_argument("--root", type=Path, required=True)
     stage.add_argument("--plan", type=Path, required=True)
@@ -1293,15 +1298,35 @@ def main(argv=None):
                               "fetched": 0, "classified": 0}, ensure_ascii=False))
             return 0
         if args.command == "render":
-            material = read(args.input)
-            format_id, _ = scope(material)
-            lookup = args.localization or root / "assets/card-localization/cards.json"
-            names_path = root / f"stats/{format_id}/archetype_names.json"
-            renderer = render_inventory if args.kind == "content" else render_classification
-            text = renderer(material, read(lookup) if lookup.is_file() else {},
-                            read(names_path).get("names", []) if names_path.is_file() else [])
+            from tools.weekly_maintenance_review import complete_suggestions, render_single
+            if args.suggestions:
+                if args.kind != "classification":
+                    raise ValueError("Suggestions are only for classification")
+                material = complete_suggestions(args.input.read_bytes(), read(args.suggestions))
+            else:
+                material = read(args.input)
+            single = args.kind == "classification" and "classification" in material
+            format_id, week = scope(material["classification"] if single else material)
+            if single:
+                text = render_single(material, multi_scope=output.parts[-2:] == (format_id, week))
+            else:
+                lookup = args.localization or root / "assets/card-localization/cards.json"
+                names_path = root / f"stats/{format_id}/archetype_names.json"
+                renderer = render_inventory if args.kind == "content" else render_classification
+                text = renderer(material, read(lookup) if lookup.is_file() else {},
+                                read(names_path).get("names", []) if names_path.is_file() else [])
             (output / "index.html").write_text(text, encoding="utf-8")
-            shutil.copyfile(args.input, output / args.input.name)
+            if args.suggestions:
+                write(output / args.input.name, material)
+                if single and "full_classification_submission" in material:
+                    write(output / "full-classification-submission.json", material["full_classification_submission"])
+                for member in material.get("members", []):
+                    if member["source"] == "mtgo":
+                        write(output / "mtgo-submission.json", member["packet"])
+                    elif member["source"] == "melee" and re.fullmatch(r"[1-9][0-9]*", member["events"][0]):
+                        write(output / f"melee-{member['events'][0]}-submission.json", member["packet"])
+            else:
+                shutil.copyfile(args.input, output / args.input.name)
             write(output / "result.json", {"material": str(output / "index.html"),
                 "retained_material_digest": digest(material), "classified": 0, "fetched": 0})
             print(json.dumps({"material": str(output / "index.html")}, ensure_ascii=False))
