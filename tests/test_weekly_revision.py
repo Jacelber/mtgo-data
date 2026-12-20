@@ -225,8 +225,10 @@ def test_joint_web_shows_source_date_totals_and_existing_names(tmp_path, monkeyp
         "decklists": [{"participant_id": "p1", "status": "submitted", "game_format": "modern", "cards": [
             {"name": "Synthetic Card", "quantity": 60, "section": "main"},
             {"name": "Synthetic Card", "quantity": 15, "section": "sideboard"}]}]})
+    from mtgmeta.color_review import review_counts
     melee = {"classifier": {"subject_digest": "fixed"}, "available_records": [
         {"participant_id": "p1", "rank": 2, "identity": row["identity"]}], "unavailable_records": []}
+    melee["review_counts"] = review_counts(melee["available_records"])
     monkeypatch.setattr(weekly_review, "build_mtgo_weekly_review", lambda *_: deepcopy(mtgo))
     monkeypatch.setattr(weekly_review, "build_melee_review", lambda *_, **kw: deepcopy(melee))
     monkeypatch.setattr(review, "full_classification_packet", lambda *_: {"synthetic": True})

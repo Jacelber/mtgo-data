@@ -22,6 +22,16 @@
 <script id="review-data" type="application/json">__REVIEW_DATA__</script>
 <script>
 // Shared by both offline renderers. Classification and approval stay read-only.
+function visibleReasons(row) {
+  return (row.priority_reasons || []).filter(x=>x!=='multiple_matches' && x!=='overridden_matches');
+}
+function reviewHint(row, suggestions) {
+  const flags={unknown:'未知分类',conflict:'规则冲突',errors:'分类错误',classification_conflict:'分类冲突',subtype_conflict:'子类冲突',invalid_deck:'无效牌表'};
+  const hints=visibleReasons(row).map(x=>x.startsWith('color_')?colorLabel(row):flags[x]||x);
+  const label=suggestions?.[row.reference];
+  if(label) hints.push('建议分类　'+label);
+  return hints.join(' · ');
+}
 function reviewMode(row, mode) {
   const unknown = (row.classification?.status || row.classification_status) === 'unknown';
   const mismatch = row.color_review?.state === 'mismatch';
@@ -30,7 +40,7 @@ function reviewMode(row, mode) {
     case 'color': return mismatch;
     case 'combined': return unknown || mismatch;
     case 'incomplete': return row.color_review?.state === 'incomplete';
-    case 'priority': return !!row.priority_reasons?.length;
+    case 'priority': return !!visibleReasons(row).length;
     default: return true;
   }
 }
@@ -85,7 +95,7 @@ function bindMatrixFilters(records, id, searchable) {
     let n = 0;
     for (const r of records) {
       const match = searchable(r).toLowerCase().includes(q) &&
-        (!priority.checked || r.priority_reasons?.length) && reviewMode(r,mode.value);
+        (!priority.checked || visibleReasons(r).length) && reviewMode(r,mode.value);
       cells.get(id(r)).classList.toggle('dim',!match);
       if (match) n++;
     }
@@ -106,8 +116,8 @@ const identityKey=r=>`${R.format}|${r.identity.parent_id}|${r.identity.subtype_i
 const names=r=>r.classification.status!=='classified'?({unknown:'未知（Unknown）',conflict:'分类冲突',invalid_deck:'无效牌表'}[r.classification.status]||'分类不可用'):r.identity.subtype_chinese||r.identity.parent_chinese||(B&&r.identity.parent_id?`${D.name_proposals?.[identityKey(r)]||r.identity.subtype_english||r.identity.parent_english}（待确认）`:'名称待定');
 const key=r=>`${r.event_id}-${r.rank}`, rows=new Map(R.records.map(r=>[key(r),r]));
 const label=r=>`${r.event_id} / 第${r.rank}名 · ${r.player} · ${names(r)}`;
-const flags={multiple_matches:'命中多个规则',overridden_matches:'存在被覆盖规则',unknown:'未知分类',conflict:'规则冲突',errors:'分类错误',classification_conflict:'分类冲突',subtype_conflict:'子类冲突',invalid_deck:'无效牌表'};
-const flag=r=>r.priority_reasons.map(x=>x.startsWith('color_')?colorLabel(r):flags[x]||x).join('；');
+
+const flag=r=>reviewHint(r,D.suggestions);
 const cardName=n=>D.localization[n]?.zh_name||n;
 function card(c){const l=D.localization[c.name],u=l?.mtgch_url;return `<div class="card">${esc(c.qty)} × ${u&&u.startsWith('https://mtgch.com/')?`<a target="_blank" rel="noopener noreferrer" href="${esc(u)}">${esc(cardName(c.name))}</a>`:esc(cardName(c.name))}<small> ${esc(c.name)}</small></div>`}
 function deckButton(r,text){return `<button data-deck="${key(r)}">${text||esc(label(r))}</button>`}

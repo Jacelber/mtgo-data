@@ -276,6 +276,9 @@ def build_scope(args):
             json.dumps(data['full_classification_submission'], ensure_ascii=False, indent=2), encoding='utf-8')
     from mtgmeta.color_review import review_rows
     display = review_rows(source_review['records'], source_review.get('color_reviews', {}))
+    from mtgmeta.weekly_suggestions import suggest
+    if not bootstrap and subject is None:
+        data['suggestions'] = suggest(ROOT, args.format, args.week, review['classifier'], display)
     web_data = dict(data, classification=dict(source_review, records=display))
     payload = json.dumps(web_data, ensure_ascii=False).replace('<', '\\u003c')
     template = Path(__file__).with_name('weekly_review_web.html').read_text(encoding='utf-8')
@@ -284,7 +287,8 @@ def build_scope(args):
     (output / 'index.html').write_text(template.replace('__REVIEW_DATA__', payload), encoding='utf-8')
     (output / 'review-data.json').write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding='utf-8')
     print(json.dumps({'events': len(review['events']), 'records': len(review['records']),
-                      'priority_records': len(review['machine_priority_records']),
+                      'priority_records': sum(bool(set(r.get('priority_reasons', ())) - {'multiple_matches', 'overridden_matches'}) for r in display),
+                      'pending_suggestions': [k for k, v in data.get('suggestions', {}).items() if not v],
                       'top8': len(subject['all_top8']) if subject is not None else None,
                       'candidates': len(subject['candidate_evidence']) if subject is not None else None,
                       'classification_already_accepted': bool(accepted)}, ensure_ascii=False))
