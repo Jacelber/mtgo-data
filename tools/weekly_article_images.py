@@ -80,7 +80,30 @@ def verify_tables(data, current, stats, sources):
         raise ValueError(f"{fmt}: Top 8 ranks or parents differ from the delivered table")
 
 
-def prepare_images(root, plan, output):
+def changed_images(previous, week, images):
+    """Compare only like-for-like batches, verifying the actual earlier PNGs."""
+    if previous is None:
+        return []
+    record = read(previous / "verification.json")
+    if record["week"] != week or set(record["images"]) != set(images):
+        raise ValueError("Expected previous article images for the same week and formats")
+    for name in images:
+        if sha256((previous / name).read_bytes()).hexdigest() != record["images"][name]:
+            raise ValueError(f"Previous PNG changed: {name}")
+    return [name for name, digest in images.items() if record["images"][name] != digest]
+
+
+def package(archive, output, images):
+    with ZipFile(archive, "x", compression=ZIP_DEFLATED) as bundle:
+        for name in images:
+            bundle.write(output / name, arcname=name)
+    with ZipFile(archive) as bundle:
+        if (bundle.namelist() != list(images)
+                or any(sha256(bundle.read(name)).hexdigest() != digest for name, digest in images.items())):
+            raise ValueError("Article ZIP does not match the checked PNGs")
+
+
+def prepare_images(root, plan, output, previous=None):
     from mtgmeta.config import load_format_registry
     from mtgmeta.mtgo.publication import require_private_output, week_monday
 
@@ -122,13 +145,13 @@ def prepare_images(root, plan, output):
             images[path.relative_to(output).as_posix()] = sha256(path.read_bytes()).hexdigest()
 
     archive = output / f"MTGO-{week}-parent-article-images.zip"
-    with ZipFile(archive, "x", compression=ZIP_DEFLATED) as bundle:
-        for name in images:
-            bundle.write(output / name, arcname=name)
-    with ZipFile(archive) as bundle:
-        if (bundle.namelist() != list(images)
-                or any(sha256(bundle.read(name)).hexdigest() != digest for name, digest in images.items())):
-            raise ValueError("Article ZIP does not match the checked PNGs")
-    result = {"week": week, "events": counts, "images": images, "archive": str(archive)}
+    changed = changed_images(previous, week, images)
+    package(archive, output, images)
+    result = {"week": week, "events": counts, "images": images, "archive": str(archive),
+              "changed": changed}
+    if changed:
+        delta = output / f"MTGO-{week}-replacements.zip"
+        package(delta, output, {name: images[name] for name in changed})
+        result["replacements"] = str(delta)
     (output / "verification.json").write_text(json.dumps(result, indent=2), encoding="utf-8")
     return result

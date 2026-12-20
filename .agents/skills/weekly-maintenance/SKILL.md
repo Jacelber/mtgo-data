@@ -1,6 +1,6 @@
 ---
 name: weekly-maintenance
-description: 执行或续作本项目周维护：联合 MTGO／指定 Melee 分类、统一数据交付、公众号配图、Feature 与 Landing 内容及页面交付。查询或讨论只回答，不启动维护；遵守用户本次范围和终点。
+description: 执行或续作本项目周维护，包括联合分类、数据交付、公众号配图与写作初稿、定稿 PDF 转 Landing 和 Feature、双语网页审核及发布后复盘。查询或讨论只回答，不启动维护；遵守用户本次范围和终点。
 ---
 
 # 周维护
@@ -20,7 +20,7 @@ description: 执行或续作本项目周维护：联合 MTGO／指定 Melee 分�
 | 固定分类材料 | [2-classification.md](references/2-classification.md) |
 | 分类意见落实 | [3-rules.md](references/3-rules.md) |
 | 共用代表牌确认／统一数据交付 | [4-data.md](references/4-data.md) |
-| MTGO 数据上线后默认交付公众号配图 | [配图技能](../mtgo-weekly-article-images/SKILL.md) |
+| 配图与写作初稿、定稿 PDF、双语审核、发布后复盘 | [同一会话的操作顺序](references/article.md) |
 | Feature／环境栏及缺项 | [5-content-options.md](references/5-content-options.md) |
 | 用户输入、英文和实际页面 | [6-content.md](references/6-content.md) |
 | 组合及确认复用 | [7-preview.md](references/7-preview.md) |
@@ -28,8 +28,8 @@ description: 执行或续作本项目周维护：联合 MTGO／指定 Melee 分�
 
 ## 边界
 
-- 常规 MTGO 周维护在第4步数据实际交付后主动制作并在本会话给出每赛制八强表、占比表原图和合并 ZIP，无需另下指令或等待文案。按第4步原计划范围执行，续作复用有效原图。仅查询、仅分类、仅内容修订、单独 Melee 或明确缩小的任务遵守其终点。
-- 用户决定分类含义、Feature有无／对象／类别／展示牌、逐条Feature中文、Landing中文。缺项一次提醒，随后只提醒剩余项；无委托不建议／代写。
+- 常规 MTGO 周维护默认包含[公众号与网站交接](references/article.md)。数据交付后在本会话并行准备配图和写作初稿，先好先给；后续分类修正优先交付本地更新图。定稿一次提交，整理中文后直接准备英文和网页；实际网页验收通过才发布，维护完成后复盘。无须逐项启动、下载再上传或新增审批。
+- 用户决定分类含义和最终选稿、观点、文案。起草与推荐已获委托，初稿不代表已接受。仅查询、仅分类、仅内容修订、单独 Melee 或明确缩小的任务遵守其终点。缺项只询问尚未决定且确有必要的部分。
 - 分类沿用 Owner 已确认的只列异议方式：实际提交完整材料后，用户开始审阅某赛制并列出修改时，未提条目同意现有分类；按当次赛制、周次和固定快照记录，不扩到其他赛制或后来变化，后续无需重复声明。
 - 沿用原表格与弹窗，按第 2 步给 Unknown、分类冲突和颜色不符附上机器建议分类。只展示建议名称，正常多规则命中不提示。把 Unknown 和颜色不符并列优先提交，适用于 MTGO 和指定 Melee。分类修改后复核两份清单及新增差异，按[第 2 步](references/2-classification.md)解释用色。
 - 分类内容按[第 3 步](references/3-rules.md)比较原正式分类器与最终候选分类器。不得新增或运行历史牌表固定分类预期测试。仅在执行机制改变时检查对应机制。
