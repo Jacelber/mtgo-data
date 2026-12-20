@@ -1048,6 +1048,20 @@ def combine_content_records(root, site, paths, output, *, compose=False):
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     sub = parser.add_subparsers(dest="command", required=True)
+    images = sub.add_parser("article-images", help="Prepare private MTGO tables from the delivered data plan")
+    images.add_argument("--root", type=Path, required=True)
+    images.add_argument("--plan", type=Path, required=True)
+    images.add_argument("--output", type=Path, required=True)
+    images.add_argument("--previous", type=Path, help="Previous private article image directory")
+    article = sub.add_parser("article-copy", help="Render private writing, handoff, bilingual or retrospective material")
+    article.add_argument("stage", choices=("draft", "handoff", "review", "recap"))
+    article.add_argument("--plan", type=Path, required=True)
+    article.add_argument("--site", type=Path, required=True)
+    article.add_argument("--source", type=Path, action="append", default=[])
+    article.add_argument("--notes", type=Path, help="Private editorial notes by format")
+    article.add_argument("--draft", type=Path, help="Original draft output directory for comparison")
+    article.add_argument("--url", help="Local preview origin for interactive bilingual review")
+    article.add_argument("--output", type=Path, required=True)
     for name in ("inspect-delivery", "continue-delivery"):
         delivery_cmd = sub.add_parser(name)
         delivery_cmd.add_argument("--record", type=Path, required=True)
@@ -1166,6 +1180,17 @@ def main(argv=None):
     started = perf_counter()
     started_at = datetime.now(timezone.utc).isoformat()
     try:
+        if args.command == "article-images":
+            from tools.weekly_article_images import prepare_images
+            print(json.dumps(prepare_images(args.root, read(args.plan), args.output, args.previous), ensure_ascii=False))
+            return 0
+        if args.command == "article-copy":
+            from tools.weekly_article import render
+            result = render(args.stage, read(args.plan), args.site.resolve(), args.output.resolve(),
+                            sources=[read(path) for path in args.source], notes=read(args.notes) if args.notes else {},
+                            draft=args.draft, url=args.url)
+            print(json.dumps(result, ensure_ascii=False))
+            return 0
         if args.command == "combine-content":
             require_private_output(ROOT, args.output.resolve())
             print(json.dumps(combine_content_records(args.root, args.site, args.record, args.output, compose=args.compose), ensure_ascii=False))
