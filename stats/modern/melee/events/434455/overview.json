@@ -10,13 +10,13 @@
     "event_sha256": "0b4296a9573a4facf4cfde1ce98569156f78fde6f5d2a1d3d662b54e2889e710",
     "event_schema_version": "2.2.0",
     "classification_path": "data/modern/melee/classifications/434455.json",
-    "classification_sha256": "b6cb067cbbcd823c01408cc78242906a54509688b1c6531d6dcc251888c0e6ec",
+    "classification_sha256": "c2a3f9d8f086419022271c67d6151048958d19bb825fcbaca2c64c189b0e2203",
     "classification_schema_version": "1.1.0",
     "opportunity_path": "data/modern/melee/opportunities/434455.json",
-    "opportunity_sha256": "1a1f0f839ce940f2d32a614f3568642827ace54ea5fa2adab29f2a6ca0708930",
+    "opportunity_sha256": "eac54d4de54c1284cefa4c5919312a6ba65cbf8d9dbce2e01d58492435cb5ea7",
     "opportunity_schema_version": "1.1.0",
     "taxonomy_path": "my_archetypes/modern.yaml",
-    "taxonomy_sha256": "539219740741e8ae8e8402fb4857bea5bf5d293970d08d66300bb97f3d4eb32b",
+    "taxonomy_sha256": "c69dcafb181a9355a5c2fd9e6c2a035dabc74a8961c07ff6da29092190a05f4e",
     "taxonomy_schema_version": "1.2.0"
   },
   "event": {
@@ -6681,6 +6681,91 @@
           },
           "subtypes": [
             {
+              "group_id": "subtype:burn/boros-cutter",
+              "subtype_id": "boros-cutter",
+              "subtype_name": "Boros Cutter Burn",
+              "display_name": "Boros Cutter Burn",
+              "deck_count": 1,
+              "metagame_share": 0.002762,
+              "constructed_points": 6,
+              "theoretical_rounds": 5,
+              "effective_theoretical_rounds": 5,
+              "average_points_per_effective_round": 1.2,
+              "completed_or_officially_exempt_rounds": 5,
+              "completion_rate": 1.0,
+              "played_match_participations": 5,
+              "source_match_count": 5,
+              "result_counts": {
+                "played_loss": 3,
+                "played_win": 2
+              },
+              "drop_player_count": 0,
+              "drop_unplayed_rounds": 0,
+              "intentional_draw_opportunities": 0,
+              "bye_count": 0,
+              "top8_lock_player_count": 0,
+              "top8_lock_exemptions": 0,
+              "disqualified_player_count": 0,
+              "high_score": {
+                "count": 0,
+                "field_share": 0.0,
+                "high_score_conversion": 0.0,
+                "day2_high_score_rate": null,
+                "effective_round_distribution": {
+                  "5": 1
+                }
+              },
+              "match_record": {
+                "all_matches": {
+                  "wins": 2,
+                  "losses": 3,
+                  "draws": 0,
+                  "matches": 5,
+                  "win_rate": 0.4,
+                  "confidence_interval_95": {
+                    "lower": 0.117621,
+                    "upper": 0.769276
+                  },
+                  "literal_record": {
+                    "wins": 2,
+                    "losses": 3,
+                    "draws": 0,
+                    "matches": 5,
+                    "win_rate": 0.4,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": {
+                      "lower": 0.117618,
+                      "upper": 0.76928
+                    }
+                  }
+                },
+                "non_mirror": {
+                  "wins": 2,
+                  "losses": 3,
+                  "draws": 0,
+                  "matches": 5,
+                  "win_rate": 0.4,
+                  "confidence_interval_95": {
+                    "lower": 0.117621,
+                    "upper": 0.769276
+                  },
+                  "literal_record": {
+                    "wins": 2,
+                    "losses": 3,
+                    "draws": 0,
+                    "matches": 5,
+                    "win_rate": 0.4,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": {
+                      "lower": 0.117618,
+                      "upper": 0.76928
+                    }
+                  }
+                },
+                "mirror_match_count": 0
+              }
+            },
+            {
               "group_id": "subtype:burn/mono-red-cutter",
               "subtype_id": "mono-red-cutter",
               "subtype_name": "Mono-Red Cutter Burn",
@@ -7083,91 +7168,6 @@
                     "win_rate": null,
                     "win_rate_method": "wins_over_valid_matches",
                     "confidence_interval_95": null
-                  }
-                },
-                "mirror_match_count": 0
-              }
-            },
-            {
-              "group_id": "subtype:burn/boros-cutter",
-              "subtype_id": "boros-cutter",
-              "subtype_name": "Boros Cutter Burn",
-              "display_name": "Boros Cutter Burn",
-              "deck_count": 1,
-              "metagame_share": 0.002762,
-              "constructed_points": 6,
-              "theoretical_rounds": 5,
-              "effective_theoretical_rounds": 5,
-              "average_points_per_effective_round": 1.2,
-              "completed_or_officially_exempt_rounds": 5,
-              "completion_rate": 1.0,
-              "played_match_participations": 5,
-              "source_match_count": 5,
-              "result_counts": {
-                "played_loss": 3,
-                "played_win": 2
-              },
-              "drop_player_count": 0,
-              "drop_unplayed_rounds": 0,
-              "intentional_draw_opportunities": 0,
-              "bye_count": 0,
-              "top8_lock_player_count": 0,
-              "top8_lock_exemptions": 0,
-              "disqualified_player_count": 0,
-              "high_score": {
-                "count": 0,
-                "field_share": 0.0,
-                "high_score_conversion": 0.0,
-                "day2_high_score_rate": null,
-                "effective_round_distribution": {
-                  "5": 1
-                }
-              },
-              "match_record": {
-                "all_matches": {
-                  "wins": 2,
-                  "losses": 3,
-                  "draws": 0,
-                  "matches": 5,
-                  "win_rate": 0.4,
-                  "confidence_interval_95": {
-                    "lower": 0.117621,
-                    "upper": 0.769276
-                  },
-                  "literal_record": {
-                    "wins": 2,
-                    "losses": 3,
-                    "draws": 0,
-                    "matches": 5,
-                    "win_rate": 0.4,
-                    "win_rate_method": "wins_over_valid_matches",
-                    "confidence_interval_95": {
-                      "lower": 0.117618,
-                      "upper": 0.76928
-                    }
-                  }
-                },
-                "non_mirror": {
-                  "wins": 2,
-                  "losses": 3,
-                  "draws": 0,
-                  "matches": 5,
-                  "win_rate": 0.4,
-                  "confidence_interval_95": {
-                    "lower": 0.117621,
-                    "upper": 0.769276
-                  },
-                  "literal_record": {
-                    "wins": 2,
-                    "losses": 3,
-                    "draws": 0,
-                    "matches": 5,
-                    "win_rate": 0.4,
-                    "win_rate_method": "wins_over_valid_matches",
-                    "confidence_interval_95": {
-                      "lower": 0.117618,
-                      "upper": 0.76928
-                    }
                   }
                 },
                 "mirror_match_count": 0
@@ -16161,6 +16161,91 @@
           },
           "subtypes": [
             {
+              "group_id": "subtype:burn/boros-cutter",
+              "subtype_id": "boros-cutter",
+              "subtype_name": "Boros Cutter Burn",
+              "display_name": "Boros Cutter Burn",
+              "deck_count": 1,
+              "metagame_share": 0.004545,
+              "constructed_points": 6,
+              "theoretical_rounds": 5,
+              "effective_theoretical_rounds": 5,
+              "average_points_per_effective_round": 1.2,
+              "completed_or_officially_exempt_rounds": 5,
+              "completion_rate": 1.0,
+              "played_match_participations": 5,
+              "source_match_count": 5,
+              "result_counts": {
+                "played_loss": 3,
+                "played_win": 2
+              },
+              "drop_player_count": 0,
+              "drop_unplayed_rounds": 0,
+              "intentional_draw_opportunities": 0,
+              "bye_count": 0,
+              "top8_lock_player_count": 0,
+              "top8_lock_exemptions": 0,
+              "disqualified_player_count": 0,
+              "high_score": {
+                "count": 0,
+                "field_share": 0.0,
+                "high_score_conversion": null,
+                "day2_high_score_rate": 0.0,
+                "effective_round_distribution": {
+                  "5": 1
+                }
+              },
+              "match_record": {
+                "all_matches": {
+                  "wins": 2,
+                  "losses": 3,
+                  "draws": 0,
+                  "matches": 5,
+                  "win_rate": 0.4,
+                  "confidence_interval_95": {
+                    "lower": 0.117621,
+                    "upper": 0.769276
+                  },
+                  "literal_record": {
+                    "wins": 2,
+                    "losses": 3,
+                    "draws": 0,
+                    "matches": 5,
+                    "win_rate": 0.4,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": {
+                      "lower": 0.117618,
+                      "upper": 0.76928
+                    }
+                  }
+                },
+                "non_mirror": {
+                  "wins": 2,
+                  "losses": 3,
+                  "draws": 0,
+                  "matches": 5,
+                  "win_rate": 0.4,
+                  "confidence_interval_95": {
+                    "lower": 0.117621,
+                    "upper": 0.769276
+                  },
+                  "literal_record": {
+                    "wins": 2,
+                    "losses": 3,
+                    "draws": 0,
+                    "matches": 5,
+                    "win_rate": 0.4,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": {
+                      "lower": 0.117618,
+                      "upper": 0.76928
+                    }
+                  }
+                },
+                "mirror_match_count": 0
+              }
+            },
+            {
               "group_id": "subtype:burn/mono-red-cutter",
               "subtype_id": "mono-red-cutter",
               "subtype_name": "Mono-Red Cutter Burn",
@@ -16563,91 +16648,6 @@
                     "win_rate": null,
                     "win_rate_method": "wins_over_valid_matches",
                     "confidence_interval_95": null
-                  }
-                },
-                "mirror_match_count": 0
-              }
-            },
-            {
-              "group_id": "subtype:burn/boros-cutter",
-              "subtype_id": "boros-cutter",
-              "subtype_name": "Boros Cutter Burn",
-              "display_name": "Boros Cutter Burn",
-              "deck_count": 1,
-              "metagame_share": 0.004545,
-              "constructed_points": 6,
-              "theoretical_rounds": 5,
-              "effective_theoretical_rounds": 5,
-              "average_points_per_effective_round": 1.2,
-              "completed_or_officially_exempt_rounds": 5,
-              "completion_rate": 1.0,
-              "played_match_participations": 5,
-              "source_match_count": 5,
-              "result_counts": {
-                "played_loss": 3,
-                "played_win": 2
-              },
-              "drop_player_count": 0,
-              "drop_unplayed_rounds": 0,
-              "intentional_draw_opportunities": 0,
-              "bye_count": 0,
-              "top8_lock_player_count": 0,
-              "top8_lock_exemptions": 0,
-              "disqualified_player_count": 0,
-              "high_score": {
-                "count": 0,
-                "field_share": 0.0,
-                "high_score_conversion": null,
-                "day2_high_score_rate": 0.0,
-                "effective_round_distribution": {
-                  "5": 1
-                }
-              },
-              "match_record": {
-                "all_matches": {
-                  "wins": 2,
-                  "losses": 3,
-                  "draws": 0,
-                  "matches": 5,
-                  "win_rate": 0.4,
-                  "confidence_interval_95": {
-                    "lower": 0.117621,
-                    "upper": 0.769276
-                  },
-                  "literal_record": {
-                    "wins": 2,
-                    "losses": 3,
-                    "draws": 0,
-                    "matches": 5,
-                    "win_rate": 0.4,
-                    "win_rate_method": "wins_over_valid_matches",
-                    "confidence_interval_95": {
-                      "lower": 0.117618,
-                      "upper": 0.76928
-                    }
-                  }
-                },
-                "non_mirror": {
-                  "wins": 2,
-                  "losses": 3,
-                  "draws": 0,
-                  "matches": 5,
-                  "win_rate": 0.4,
-                  "confidence_interval_95": {
-                    "lower": 0.117621,
-                    "upper": 0.769276
-                  },
-                  "literal_record": {
-                    "wins": 2,
-                    "losses": 3,
-                    "draws": 0,
-                    "matches": 5,
-                    "win_rate": 0.4,
-                    "win_rate_method": "wins_over_valid_matches",
-                    "confidence_interval_95": {
-                      "lower": 0.117618,
-                      "upper": 0.76928
-                    }
                   }
                 },
                 "mirror_match_count": 0
@@ -25774,6 +25774,83 @@
           },
           "subtypes": [
             {
+              "group_id": "subtype:burn/boros-cutter",
+              "subtype_id": "boros-cutter",
+              "subtype_name": "Boros Cutter Burn",
+              "display_name": "Boros Cutter Burn",
+              "deck_count": 1,
+              "metagame_share": 0.002762,
+              "constructed_points": 12,
+              "theoretical_rounds": 10,
+              "effective_theoretical_rounds": 10,
+              "average_points_per_effective_round": 1.2,
+              "completed_or_officially_exempt_rounds": 10,
+              "completion_rate": 1.0,
+              "played_match_participations": 10,
+              "source_match_count": 10,
+              "result_counts": {
+                "played_loss": 6,
+                "played_win": 4
+              },
+              "drop_player_count": 0,
+              "drop_unplayed_rounds": 0,
+              "intentional_draw_opportunities": 0,
+              "bye_count": 0,
+              "top8_lock_player_count": 0,
+              "top8_lock_exemptions": 0,
+              "disqualified_player_count": 0,
+              "high_score": null,
+              "match_record": {
+                "all_matches": {
+                  "wins": 4,
+                  "losses": 6,
+                  "draws": 0,
+                  "matches": 10,
+                  "win_rate": 0.4,
+                  "confidence_interval_95": {
+                    "lower": 0.16818,
+                    "upper": 0.687326
+                  },
+                  "literal_record": {
+                    "wins": 4,
+                    "losses": 6,
+                    "draws": 0,
+                    "matches": 10,
+                    "win_rate": 0.4,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": {
+                      "lower": 0.168178,
+                      "upper": 0.68733
+                    }
+                  }
+                },
+                "non_mirror": {
+                  "wins": 4,
+                  "losses": 6,
+                  "draws": 0,
+                  "matches": 10,
+                  "win_rate": 0.4,
+                  "confidence_interval_95": {
+                    "lower": 0.16818,
+                    "upper": 0.687326
+                  },
+                  "literal_record": {
+                    "wins": 4,
+                    "losses": 6,
+                    "draws": 0,
+                    "matches": 10,
+                    "win_rate": 0.4,
+                    "win_rate_method": "wins_over_valid_matches",
+                    "confidence_interval_95": {
+                      "lower": 0.168178,
+                      "upper": 0.68733
+                    }
+                  }
+                },
+                "mirror_match_count": 0
+              }
+            },
+            {
               "group_id": "subtype:burn/mono-red-cutter",
               "subtype_id": "mono-red-cutter",
               "subtype_name": "Mono-Red Cutter Burn",
@@ -26140,83 +26217,6 @@
                     "win_rate": null,
                     "win_rate_method": "wins_over_valid_matches",
                     "confidence_interval_95": null
-                  }
-                },
-                "mirror_match_count": 0
-              }
-            },
-            {
-              "group_id": "subtype:burn/boros-cutter",
-              "subtype_id": "boros-cutter",
-              "subtype_name": "Boros Cutter Burn",
-              "display_name": "Boros Cutter Burn",
-              "deck_count": 1,
-              "metagame_share": 0.002762,
-              "constructed_points": 12,
-              "theoretical_rounds": 10,
-              "effective_theoretical_rounds": 10,
-              "average_points_per_effective_round": 1.2,
-              "completed_or_officially_exempt_rounds": 10,
-              "completion_rate": 1.0,
-              "played_match_participations": 10,
-              "source_match_count": 10,
-              "result_counts": {
-                "played_loss": 6,
-                "played_win": 4
-              },
-              "drop_player_count": 0,
-              "drop_unplayed_rounds": 0,
-              "intentional_draw_opportunities": 0,
-              "bye_count": 0,
-              "top8_lock_player_count": 0,
-              "top8_lock_exemptions": 0,
-              "disqualified_player_count": 0,
-              "high_score": null,
-              "match_record": {
-                "all_matches": {
-                  "wins": 4,
-                  "losses": 6,
-                  "draws": 0,
-                  "matches": 10,
-                  "win_rate": 0.4,
-                  "confidence_interval_95": {
-                    "lower": 0.16818,
-                    "upper": 0.687326
-                  },
-                  "literal_record": {
-                    "wins": 4,
-                    "losses": 6,
-                    "draws": 0,
-                    "matches": 10,
-                    "win_rate": 0.4,
-                    "win_rate_method": "wins_over_valid_matches",
-                    "confidence_interval_95": {
-                      "lower": 0.168178,
-                      "upper": 0.68733
-                    }
-                  }
-                },
-                "non_mirror": {
-                  "wins": 4,
-                  "losses": 6,
-                  "draws": 0,
-                  "matches": 10,
-                  "win_rate": 0.4,
-                  "confidence_interval_95": {
-                    "lower": 0.16818,
-                    "upper": 0.687326
-                  },
-                  "literal_record": {
-                    "wins": 4,
-                    "losses": 6,
-                    "draws": 0,
-                    "matches": 10,
-                    "win_rate": 0.4,
-                    "win_rate_method": "wins_over_valid_matches",
-                    "confidence_interval_95": {
-                      "lower": 0.168178,
-                      "upper": 0.68733
-                    }
                   }
                 },
                 "mirror_match_count": 0

@@ -2346,6 +2346,12 @@ archetypes:
           - {card: Fiery Temper, zone: main, min_count: 2}
           - {card: Sneaky Snacker, zone: main, min_count: 2}
           - {card: Grab the Prize, zone: main, min_count: 2}
+        - all:
+          - {card: Fiery Temper, zone: main, min_count: 1}
+          - {card: Sneaky Snacker, zone: main, min_count: 2}
+          - {card: Grab the Prize, zone: main, min_count: 2}
+          - {card: Goblin Tomb Raider, zone: main, min_count: 2}
+          - {card: Galvanic Blast, zone: main, min_count: 2}
       - card: "Lava Dart"
         zone: main
         min_count: 3
@@ -3744,8 +3750,13 @@ archetypes:
           - {card: Overgrowth, zone: main, min_count: 2}
       - any:
         - all:
-          - {card: Twitch, zone: main, min_count: 2}
           - {card: Make It So, zone: main, min_count: 2}
+          - any:
+            - all:
+              - {card: Twitch, zone: main, min_count: 2}
+            - all:
+              - {card: Esper Sojourners, zone: main, min_count: 2}
+              - {card: Vizier of Tumbling Sands, zone: main, min_count: 2}
         - all:
           - {card: Psychic Puppetry, zone: main, min_count: 2}
           - {card: Emerald Charm, zone: main, min_count: 2}

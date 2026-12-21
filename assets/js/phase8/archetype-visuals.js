@@ -3,6 +3,7 @@
 const manaIdentities = Object.freeze({
   standard: Object.freeze({
     "boros-aggro": Object.freeze(["w", "r"]),
+    "boros-fling": Object.freeze(["w", "r"]),
     "azorius-tune-up": Object.freeze(["w", "u"]),
     "abzan-superfriends": Object.freeze(["w", "b", "g"]),
     "4-color-mission": Object.freeze(["u", "b", "r", "g"]),
@@ -264,6 +265,11 @@ const manaIdentities = Object.freeze({
     "changelings/five-color": Object.freeze(["w", "u", "b", "r", "g"]),
   }),
   modern: Object.freeze({
+    "abzan-energy": Object.freeze(["w", "b", "g"]),
+    "four-color-energy": Object.freeze(["w", "u", "b", "g"]),
+    "grixis-self-mill": Object.freeze(["u", "b", "r"]),
+    "simic-rotpriest": Object.freeze(["u", "g"]),
+    "mono-white-cage": Object.freeze(["w"]),
     "esper-tempo": Object.freeze(["w", "u", "b"]),
     "thopter-sword/jeskai": Object.freeze(["w", "u", "r"]),
     "bant-reliquary-combo": Object.freeze(["w", "u", "g"]),
@@ -905,6 +911,9 @@ const manaIdentities = Object.freeze({
   }),
   pioneer: Object.freeze({
     "orzhov-lifegain": Object.freeze(["w", "b"]),
+    "esper-midrange": Object.freeze(["w", "u", "b"]),
+    "izzet-fling": Object.freeze(["u", "r"]),
+    "azorius-humans": Object.freeze(["w", "u"]),
     "gruul-fling": Object.freeze(["r", "g"]),
     "mono-green-ramp": Object.freeze(["g"]),
     "gruul-ramp": Object.freeze(["r", "g"]),
@@ -1080,6 +1089,7 @@ const manaIdentities = Object.freeze({
     "mono-blue-displacer-combo": Object.freeze(["u"]),
     "helm-saga-storm": Object.freeze(["b", "g"]),
     "temur-mission": Object.freeze(["u", "r", "g"]),
+    "jeskai-mission": Object.freeze(["w", "u", "r"]),
     "goblin-belcher": Object.freeze(["r", "g"]),
     "thought-lash-oracles": Object.freeze(["u"]),
     "azorius-paradigm-shift-oracles": Object.freeze(["w", "u"]),
@@ -1352,6 +1362,7 @@ const manaIdentities = Object.freeze({
     "tron/mono-green": Object.freeze(["g"]),
     "tron/mono-red": Object.freeze(["r"]),
     "tron/selesnya": Object.freeze(["w", "g"]),
+    "elves/jund": Object.freeze(["b", "r", "g"]),
     "elves/golgari": Object.freeze(["b", "g"]),
     "elves/selesnya": Object.freeze(["w", "g"]),
     "elves/gruul": Object.freeze(["r", "g"]),
@@ -1375,6 +1386,8 @@ const manaIdentities = Object.freeze({
     "dimir-hogaak": Object.freeze(["u", "b"]),
     "dimir-hogaak/dimir": Object.freeze(["u", "b"]),
     "dimir-hogaak/green-splash": Object.freeze(["u", "b", "g"]),
+    "aluren": Object.freeze(["w", "g"]),
+    "aluren/cradle": Object.freeze(["w", "g"]),
     "sultai-aluren": Object.freeze(["u", "b", "g"]),
     "orzhov-energy": Object.freeze(["w", "b"]),
     "mono-blue-control": Object.freeze(["u"]),
@@ -1943,6 +1956,10 @@ const representativeCards = Object.freeze({
       Object.freeze({"name": "Amalia Benavides Aguirre", "image": "../images/representative-cards/pioneer/amalia-benavides-aguirre.jpg"}),
       Object.freeze({"name": "Lunarch Veteran", "image": "../images/representative-cards/pioneer/lunarch-veteran.jpg"}),
     ]),
+    "selesnya-angels": Object.freeze([
+      Object.freeze({"name": "Giada, Font of Hope", "image": "../images/representative-cards/pioneer/giada-font-of-hope.jpg"}),
+      Object.freeze({"name": "Collected Company", "image": "../images/representative-cards/pioneer/collected-company.jpg"}),
+    ]),
   }),
   legacy: Object.freeze({
     "dimir-tempo": Object.freeze([
@@ -2052,6 +2069,18 @@ const representativeCards = Object.freeze({
     "affinity-stompy": Object.freeze([
       Object.freeze({"name": "Kappa Cannoneer", "image": "../images/representative-cards/legacy/kappa-cannoneer.jpg"}),
       Object.freeze({"name": "Pinnacle Emissary", "image": "../images/representative-cards/legacy/pinnacle-emissary.jpg"}),
+    ]),
+    "mono-blue-mission": Object.freeze([
+      Object.freeze({"name": "Anthropological Mission", "image": "../images/representative-cards/legacy/anthropological-mission.jpg"}),
+      Object.freeze({"name": "Echo of Eons", "image": "../images/representative-cards/legacy/echo-of-eons.jpg"}),
+    ]),
+    "mono-black-reanimator": Object.freeze([
+      Object.freeze({"name": "Reanimate", "image": "../images/representative-cards/legacy/reanimate.jpg"}),
+      Object.freeze({"name": "Unmask", "image": "../images/representative-cards/legacy/unmask.jpg"}),
+    ]),
+    "dimir-reanimator": Object.freeze([
+      Object.freeze({"name": "Reanimate", "image": "../images/representative-cards/legacy/reanimate.jpg"}),
+      Object.freeze({"name": "Force of Will", "image": "../images/representative-cards/legacy/force-of-will.jpg"}),
     ]),
   }),
 });

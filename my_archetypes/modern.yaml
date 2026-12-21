@@ -1493,6 +1493,26 @@ archetypes:
   name: Affinity
   priority: 435000
   rules:
+  - id: affinity-kappa-manufacturing
+    priority: 675020
+    subtype_id: null
+    conditions:
+      all:
+      - card: Kappa Cannoneer
+        zone: main
+        min_count: 3
+      - card: Weapons Manufacturing
+        zone: main
+        min_count: 3
+      - card: Mox Opal
+        zone: main
+        min_count: 3
+      - card: Urza's Saga
+        zone: main
+        min_count: 3
+      - card: Cori-Steel Cutter
+        zone: main
+        min_count: 3
   - id: affinity-primary
     priority: 435000
     subtype_id: null
@@ -4522,6 +4542,8 @@ archetypes:
   priority: 206300
   color_profile: default
   subtypes:
+  - id: boros-cutter
+    name: Boros Cutter Burn
   - id: mono-red-cutter
     name: Mono-Red Cutter Burn
   - id: boros
@@ -4535,6 +4557,29 @@ archetypes:
   - id: naya
     name: Naya Burn
   rules:
+  - id: burn-boros-cutter-manufacturing
+    priority: 675010
+    subtype_id: boros-cutter
+    conditions:
+      all:
+      - card: Cori-Steel Cutter
+        zone: main
+        min_count: 2
+      - card: Weapons Manufacturing
+        zone: main
+        min_count: 2
+      - card: Galvanic Blast
+        zone: main
+        min_count: 2
+      - card: Shrapnel Blast
+        zone: main
+        min_count: 2
+      - card: Lightning Bolt
+        zone: main
+        min_count: 2
+    colors:
+    - white
+    - red
   - id: burn-rakdos-cutter
     priority: 672920
     subtype_id: rakdos-cutter
@@ -8548,6 +8593,29 @@ archetypes:
       - card: Hardened Academic
         zone: main
         min_count: 1
+  - id: rakdos-hollow-one-mardu-ending
+    priority: 627911
+    subtype_id: mardu
+    conditions:
+      all:
+      - card: Hollow One
+        zone: main
+        min_count: 3
+      - card: Burning Inquiry
+        zone: main
+        min_count: 3
+      - card: Detective's Phoenix
+        zone: main
+        min_count: 3
+      - card: Prismatic Ending
+        zone: main
+        min_count: 2
+      - card: Sacred Foundry
+        zone: main
+        min_count: 1
+      - card: Vengevine
+        zone: main
+        exact_count: 0
   - id: rakdos-hollow-one-mardu-wear-tear
     priority: 627910
     subtype_id: mardu
@@ -9093,6 +9161,26 @@ archetypes:
   name: Elves
   priority: 689800
   rules:
+  - id: elves-quirion
+    priority: 689800
+    subtype_id: null
+    conditions:
+      all:
+      - card: Heritage Druid
+        zone: main
+        min_count: 3
+      - card: Nettle Sentinel
+        zone: main
+        min_count: 3
+      - card: Priest of Titania
+        zone: main
+        min_count: 3
+      - card: Quirion Ranger
+        zone: main
+        min_count: 2
+      - card: Wirewood Symbiote
+        zone: main
+        max_count: 2
   - id: elves-primary
     priority: 689800
     subtype_id: null
@@ -11242,6 +11330,28 @@ archetypes:
   priority: 685010
   color_profile: default
   rules:
+  - id: mono-white-energy-ranger
+    priority: 685010
+    subtype_id: null
+    conditions:
+      all:
+      - card: Guide of Souls
+        zone: main
+        min_count: 2
+      - card: Ocelot Pride
+        zone: main
+        min_count: 2
+      - card: Ranger-Captain of Eos
+        zone: main
+        min_count: 2
+      - card: Starfield Shepherd
+        zone: main
+        min_count: 2
+      - card: Enlightened Confidant
+        zone: main
+        exact_count: 0
+    colors:
+    - white
   - id: mono-white-energy-primary
     priority: 685010
     subtype_id: null
@@ -11465,3 +11575,139 @@ archetypes:
       - {card: Dark Matter Manipulator, zone: main, min_count: 2}
       - {card: Practiced Offense, zone: main, min_count: 1}
     colors: [white, blue, black]
+- id: abzan-energy
+  name: Abzan Energy
+  priority: 685020
+  color_profile: default
+  rules:
+  - id: abzan-energy-core
+    priority: 685020
+    subtype_id: null
+    conditions:
+      all:
+      - card: Guide of Souls
+        zone: main
+        min_count: 2
+      - card: Ocelot Pride
+        zone: main
+        min_count: 2
+      - card: Birthing Ritual
+        zone: main
+        min_count: 2
+      - card: Orcish Bowmasters
+        zone: main
+        min_count: 2
+    colors:
+    - white
+    - black
+    - green
+- id: four-color-energy
+  name: 4-Color Energy
+  priority: 685020
+  color_profile: default
+  rules:
+  - id: four-color-energy-core
+    priority: 685020
+    subtype_id: null
+    conditions:
+      all:
+      - card: Guide of Souls
+        zone: main
+        min_count: 2
+      - card: Ocelot Pride
+        zone: main
+        min_count: 2
+      - card: Birthing Ritual
+        zone: main
+        min_count: 2
+      - card: Orcish Bowmasters
+        zone: main
+        min_count: 2
+    colors:
+    - white
+    - blue
+    - black
+    - green
+- id: grixis-self-mill
+  name: Grixis Self-Mill
+  priority: 685021
+  color_profile: default
+  rules:
+  - id: grixis-self-mill-core
+    priority: 685021
+    subtype_id: null
+    conditions:
+      all:
+      - card: Stitcher's Supplier
+        zone: main
+        min_count: 2
+      - card: Souls of the Lost
+        zone: main
+        min_count: 2
+      - card: Bloodghast
+        zone: main
+        min_count: 2
+      - card: Wonder
+        zone: main
+        min_count: 1
+      - total_count:
+        - Faithless Looting
+        - Otherworldly Gaze
+        - Winternight Stories
+        zone: main
+        min_count: 4
+    colors:
+    - blue
+    - black
+    - red
+- id: simic-rotpriest
+  name: Simic Rotpriest
+  priority: 685022
+  color_profile: default
+  rules:
+  - id: simic-rotpriest-core
+    priority: 685022
+    subtype_id: null
+    conditions:
+      all:
+      - card: Venerated Rotpriest
+        zone: main
+        min_count: 3
+      - card: March of Swirling Mist
+        zone: main
+        min_count: 2
+      - total_count:
+        - Mockingbird
+        - March of Burgeoning Life
+        - Green Sun's Zenith
+        zone: main
+        min_count: 3
+    colors:
+    - blue
+    - green
+- id: mono-white-cage
+  name: Mono-White Cage
+  priority: 685023
+  color_profile: default
+  rules:
+  - id: mono-white-cage-core
+    priority: 685023
+    subtype_id: null
+    conditions:
+      all:
+      - card: Collector's Cage
+        zone: main
+        min_count: 2
+      - card: Guide of Souls
+        zone: main
+        min_count: 2
+      - card: Ocelot Pride
+        zone: main
+        min_count: 2
+      - total_count:
+        - Emrakul, the Aeons Torn
+        - Ulamog, the Ceaseless Hunger
+        zone: main
+        min_count: 2
+    colors:
+    - white

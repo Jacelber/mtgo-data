@@ -5,28 +5,23 @@
   "source": "mtgo",
   "period": {
     "type": "36w",
-    "start": "2026-04-06",
-    "end": "2026-12-13",
+    "start": "2026-04-13",
+    "end": "2026-12-20",
     "weeks": 36
   },
   "matchup_coverage": {
     "formula_version": "videre-range-coverage-v1",
     "status": "available",
     "period": {
-      "start": "2026-04-06",
-      "end": "2026-12-13"
+      "start": "2026-04-13",
+      "end": "2026-12-20"
     },
     "expected_event_count": 445,
-    "available_event_count": 421,
+    "available_event_count": 426,
     "deferred_event_count": 0,
-    "missing_event_count": 24,
+    "missing_event_count": 19,
     "excluded_event_count": 0,
     "available_event_ids": [
-      "12838150",
-      "12838154",
-      "12838169",
-      "12838179",
-      "12838854",
       "12838910",
       "12838930",
       "12839206",
@@ -442,16 +437,20 @@
       "12861744",
       "12861745",
       "12861749",
-      "12861753"
+      "12861753",
+      "12861768",
+      "12861775",
+      "12861781",
+      "12861784",
+      "12862629",
+      "12862638",
+      "12862644",
+      "12862648",
+      "12862652",
+      "12862657"
     ],
     "deferred_event_ids": [],
     "missing_event_ids": [
-      "12838872",
-      "12838881",
-      "12838883",
-      "12838888",
-      "12838895",
-      "12838899",
       "12843430",
       "12843822",
       "12843826",
@@ -469,121 +468,23 @@
       "12844347",
       "12847180",
       "12853677",
-      "12861758"
+      "12861758",
+      "12861766"
     ],
     "excluded_events": [],
-    "completeness_rate": 0.946067,
+    "completeness_rate": 0.957303,
     "unavailable_reason": null
   },
   "high_score_decklist_completeness": {
     "formula_version": "mtgo-high-score-binomial-v1",
     "status": "available",
     "period": {
-      "start": "2026-04-06",
-      "end": "2026-12-13"
+      "start": "2026-04-13",
+      "end": "2026-12-20"
     },
     "eligible_event_count": 445,
     "unsupported_event_count": 0,
     "events": [
-      {
-        "event_id": "12838150",
-        "player_count": 85,
-        "round_count": 7,
-        "high_score_threshold": 12,
-        "minimum_decisive_wins": 4,
-        "observed_decklist_count": 32,
-        "expected_decklist_count": 42.5
-      },
-      {
-        "event_id": "12838154",
-        "player_count": 109,
-        "round_count": 7,
-        "high_score_threshold": 12,
-        "minimum_decisive_wins": 4,
-        "observed_decklist_count": 32,
-        "expected_decklist_count": 54.5
-      },
-      {
-        "event_id": "12838169",
-        "player_count": 85,
-        "round_count": 7,
-        "high_score_threshold": 12,
-        "minimum_decisive_wins": 4,
-        "observed_decklist_count": 32,
-        "expected_decklist_count": 42.5
-      },
-      {
-        "event_id": "12838179",
-        "player_count": 88,
-        "round_count": 7,
-        "high_score_threshold": 12,
-        "minimum_decisive_wins": 4,
-        "observed_decklist_count": 32,
-        "expected_decklist_count": 44.0
-      },
-      {
-        "event_id": "12838854",
-        "player_count": 93,
-        "round_count": 7,
-        "high_score_threshold": 12,
-        "minimum_decisive_wins": 4,
-        "observed_decklist_count": 32,
-        "expected_decklist_count": 46.5
-      },
-      {
-        "event_id": "12838872",
-        "player_count": 95,
-        "round_count": 7,
-        "high_score_threshold": 12,
-        "minimum_decisive_wins": 4,
-        "observed_decklist_count": 32,
-        "expected_decklist_count": 47.5
-      },
-      {
-        "event_id": "12838881",
-        "player_count": 57,
-        "round_count": 6,
-        "high_score_threshold": 12,
-        "minimum_decisive_wins": 4,
-        "observed_decklist_count": 19,
-        "expected_decklist_count": 19.59375
-      },
-      {
-        "event_id": "12838883",
-        "player_count": 40,
-        "round_count": 6,
-        "high_score_threshold": 12,
-        "minimum_decisive_wins": 4,
-        "observed_decklist_count": 13,
-        "expected_decklist_count": 13.75
-      },
-      {
-        "event_id": "12838888",
-        "player_count": 93,
-        "round_count": 7,
-        "high_score_threshold": 12,
-        "minimum_decisive_wins": 4,
-        "observed_decklist_count": 32,
-        "expected_decklist_count": 46.5
-      },
-      {
-        "event_id": "12838895",
-        "player_count": 74,
-        "round_count": 7,
-        "high_score_threshold": 12,
-        "minimum_decisive_wins": 4,
-        "observed_decklist_count": 25,
-        "expected_decklist_count": 37.0
-      },
-      {
-        "event_id": "12838899",
-        "player_count": 71,
-        "round_count": 7,
-        "high_score_threshold": 12,
-        "minimum_decisive_wins": 4,
-        "observed_decklist_count": 30,
-        "expected_decklist_count": 35.5
-      },
       {
         "event_id": "12838910",
         "player_count": 73,
@@ -4489,13 +4390,112 @@
         "minimum_decisive_wins": 4,
         "observed_decklist_count": 16,
         "expected_decklist_count": 17.53125
+      },
+      {
+        "event_id": "12861766",
+        "player_count": 48,
+        "round_count": 6,
+        "high_score_threshold": 12,
+        "minimum_decisive_wins": 4,
+        "observed_decklist_count": 16,
+        "expected_decklist_count": 16.5
+      },
+      {
+        "event_id": "12861768",
+        "player_count": 65,
+        "round_count": 7,
+        "high_score_threshold": 12,
+        "minimum_decisive_wins": 4,
+        "observed_decklist_count": 28,
+        "expected_decklist_count": 32.5
+      },
+      {
+        "event_id": "12861775",
+        "player_count": 31,
+        "round_count": 5,
+        "high_score_threshold": 9,
+        "minimum_decisive_wins": 3,
+        "observed_decklist_count": 15,
+        "expected_decklist_count": 15.5
+      },
+      {
+        "event_id": "12861781",
+        "player_count": 47,
+        "round_count": 6,
+        "high_score_threshold": 12,
+        "minimum_decisive_wins": 4,
+        "observed_decklist_count": 16,
+        "expected_decklist_count": 16.15625
+      },
+      {
+        "event_id": "12861784",
+        "player_count": 59,
+        "round_count": 6,
+        "high_score_threshold": 12,
+        "minimum_decisive_wins": 4,
+        "observed_decklist_count": 19,
+        "expected_decklist_count": 20.28125
+      },
+      {
+        "event_id": "12862629",
+        "player_count": 48,
+        "round_count": 6,
+        "high_score_threshold": 12,
+        "minimum_decisive_wins": 4,
+        "observed_decklist_count": 15,
+        "expected_decklist_count": 16.5
+      },
+      {
+        "event_id": "12862638",
+        "player_count": 56,
+        "round_count": 6,
+        "high_score_threshold": 12,
+        "minimum_decisive_wins": 4,
+        "observed_decklist_count": 19,
+        "expected_decklist_count": 19.25
+      },
+      {
+        "event_id": "12862644",
+        "player_count": 26,
+        "round_count": 5,
+        "high_score_threshold": 9,
+        "minimum_decisive_wins": 3,
+        "observed_decklist_count": 12,
+        "expected_decklist_count": 13.0
+      },
+      {
+        "event_id": "12862648",
+        "player_count": 56,
+        "round_count": 6,
+        "high_score_threshold": 12,
+        "minimum_decisive_wins": 4,
+        "observed_decklist_count": 18,
+        "expected_decklist_count": 19.25
+      },
+      {
+        "event_id": "12862652",
+        "player_count": 54,
+        "round_count": 6,
+        "high_score_threshold": 12,
+        "minimum_decisive_wins": 4,
+        "observed_decklist_count": 17,
+        "expected_decklist_count": 18.5625
+      },
+      {
+        "event_id": "12862657",
+        "player_count": 44,
+        "round_count": 6,
+        "high_score_threshold": 12,
+        "minimum_decisive_wins": 4,
+        "observed_decklist_count": 15,
+        "expected_decklist_count": 15.125
       }
     ],
     "unsupported_events": [],
-    "observed_decklist_count": 10938,
-    "expected_decklist_count": 15755.603515625,
-    "expected_decklist_count_display": 15756,
-    "completeness_rate": 0.694229,
+    "observed_decklist_count": 10817,
+    "expected_decklist_count": 15528.384765625,
+    "expected_decklist_count_display": 15528,
+    "completeness_rate": 0.696595,
     "exceeds_model": false,
     "unavailable_reason": null
   }
