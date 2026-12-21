@@ -1943,6 +1943,10 @@ const representativeCards = Object.freeze({
       Object.freeze({"name": "Amalia Benavides Aguirre", "image": "../images/representative-cards/pioneer/amalia-benavides-aguirre.jpg"}),
       Object.freeze({"name": "Lunarch Veteran", "image": "../images/representative-cards/pioneer/lunarch-veteran.jpg"}),
     ]),
+    "selesnya-angels": Object.freeze([
+      Object.freeze({"name": "Giada, Font of Hope", "image": "../images/representative-cards/pioneer/giada-font-of-hope.jpg"}),
+      Object.freeze({"name": "Collected Company", "image": "../images/representative-cards/pioneer/collected-company.jpg"}),
+    ]),
   }),
   legacy: Object.freeze({
     "dimir-tempo": Object.freeze([
@@ -2052,6 +2056,18 @@ const representativeCards = Object.freeze({
     "affinity-stompy": Object.freeze([
       Object.freeze({"name": "Kappa Cannoneer", "image": "../images/representative-cards/legacy/kappa-cannoneer.jpg"}),
       Object.freeze({"name": "Pinnacle Emissary", "image": "../images/representative-cards/legacy/pinnacle-emissary.jpg"}),
+    ]),
+    "mono-blue-mission": Object.freeze([
+      Object.freeze({"name": "Anthropological Mission", "image": "../images/representative-cards/legacy/anthropological-mission.jpg"}),
+      Object.freeze({"name": "Echo of Eons", "image": "../images/representative-cards/legacy/echo-of-eons.jpg"}),
+    ]),
+    "mono-black-reanimator": Object.freeze([
+      Object.freeze({"name": "Reanimate", "image": "../images/representative-cards/legacy/reanimate.jpg"}),
+      Object.freeze({"name": "Unmask", "image": "../images/representative-cards/legacy/unmask.jpg"}),
+    ]),
+    "dimir-reanimator": Object.freeze([
+      Object.freeze({"name": "Reanimate", "image": "../images/representative-cards/legacy/reanimate.jpg"}),
+      Object.freeze({"name": "Force of Will", "image": "../images/representative-cards/legacy/force-of-will.jpg"}),
     ]),
   }),
 });
