@@ -1699,6 +1699,18 @@ archetypes:
   name: Esper Legends
   priority: 110
   rules:
+  - id: esper-legends-ooze
+    priority: 110
+    subtype_id: null
+    conditions:
+      all:
+      - {card: Plaza of Heroes, zone: main, min_count: 2}
+      - {card: "Raffine, Scheming Seer", zone: main, min_count: 2}
+      - {card: "Cecil, Dark Knight", zone: main, min_count: 2}
+      - {card: The Ooze, zone: main, min_count: 1}
+      - {card: Uldaros Theorix, zone: main, min_count: 1}
+      - {card: "Loki, God of Mischief", zone: main, exact_count: 0}
+      - {card: "Carnage, Crimson Chaos", zone: main, exact_count: 0}
   - id: esper-legends-primary
     priority: 110
     subtype_id: null
@@ -3866,4 +3878,89 @@ archetypes:
     subtype_id: null
     conditions: *pioneer-rona-combo
     colors:
+    - blue
+- id: esper-midrange
+  name: Esper Midrange
+  priority: 111
+  color_profile: default
+  rules:
+  - id: esper-midrange-core
+    priority: 111
+    subtype_id: null
+    conditions:
+      all:
+      - card: Raffine, Scheming Seer
+        zone: main
+        min_count: 2
+      - card: Salt Vampire
+        zone: main
+        min_count: 2
+      - card: Voice of Victory
+        zone: main
+        min_count: 2
+      - card: Kaito, Bane of Nightmares
+        zone: main
+        min_count: 1
+      - card: Practiced Offense
+        zone: main
+        min_count: 2
+    colors:
+    - white
+    - blue
+    - black
+- id: izzet-fling
+  name: Izzet Fling
+  priority: 111
+  color_profile: default
+  rules:
+  - id: izzet-fling-core
+    priority: 111
+    subtype_id: null
+    conditions:
+      all:
+      - card: Callous Sell-Sword
+        zone: main
+        min_count: 2
+      - card: Slickshot Show-Off
+        zone: main
+        min_count: 2
+      - card: Cacophony Scamp
+        zone: main
+        min_count: 2
+      - total_count:
+        - Ancestral Anger
+        - Full Bore
+        - Wild Ride
+        - Turn Inside Out
+        zone: main
+        min_count: 4
+    colors:
+    - blue
+    - red
+  card_uses:
+    Callous Sell-Sword: fling_secondary
+- id: azorius-humans
+  name: Azorius Humans
+  priority: 111
+  color_profile: default
+  rules:
+  - id: azorius-humans-core
+    priority: 111
+    subtype_id: null
+    conditions:
+      all:
+      - card: Thalia's Lieutenant
+        zone: main
+        min_count: 2
+      - card: Coppercoat Vanguard
+        zone: main
+        min_count: 2
+      - card: Mox Amber
+        zone: main
+        min_count: 2
+      - card: Warden of the Inner Sky
+        zone: main
+        min_count: 2
+    colors:
+    - white
     - blue
