@@ -6,7 +6,7 @@
   "classifier": {
     "name": "shared-rule-classifier",
     "contract_version": "1.0.0",
-    "digest": "d06f95dc47959866e681d6a496222be89ed532040ca3c36361698e4de1b2270e"
+    "digest": "0f11b6600ed9ededcd61ef9dae7aa46144fa95f164f913324b587876c30b00cc"
   },
   "input": {
     "event_path": "data/legacy/melee/events/484136.json",
@@ -18,11 +18,11 @@
   },
   "taxonomy": {
     "rule_path": "my_archetypes/legacy.yaml",
-    "rule_sha256": "f2cb37a1cb994ae79b653b83b797d2eb1c591436229c229409d9b7a2d3589f38",
+    "rule_sha256": "ee4a7085948961e66657f8900052424e4eb8a7e8dcace302aa408572fb395e5e",
     "rule_schema_version": "1.2.0",
-    "archetype_count": 237,
+    "archetype_count": 239,
     "rule_count": 316,
-    "subtype_count": 72
+    "subtype_count": 74
   },
   "summary": {
     "total_records": 694,
@@ -30,8 +30,8 @@
     "unknown": 1,
     "conflicts": 0,
     "invalid_decks": 0,
-    "multiple_matches": 339,
-    "overridden_matches": 191,
+    "multiple_matches": 324,
+    "overridden_matches": 176,
     "selected_subtypes": 286,
     "parent_only": 407,
     "same_parent_multiple_subtype_matches": 0,
@@ -851,7 +851,7 @@
         "archetype_id": "multicolor-beanstalk-control",
         "archetype_name": "Multi-Color Beanstalk Control",
         "subtype_id": "wurg",
-        "subtype_name": "Beanstalk Control (Non-Black)",
+        "subtype_name": "4-Color Beanstalk Control (Non-Black)",
         "rule_id": "bant-beanstalk-builtin",
         "priority": 100
       },
@@ -860,7 +860,7 @@
           "archetype_id": "multicolor-beanstalk-control",
           "archetype_name": "Multi-Color Beanstalk Control",
           "subtype_id": "wurg",
-          "subtype_name": "Beanstalk Control (Non-Black)",
+          "subtype_name": "4-Color Beanstalk Control (Non-Black)",
           "rule_id": "bant-beanstalk-builtin",
           "priority": 100,
           "evidence": [
@@ -896,7 +896,7 @@
           "archetype_id": "multicolor-beanstalk-control",
           "archetype_name": "Multi-Color Beanstalk Control",
           "subtype_id": "wurg",
-          "subtype_name": "Beanstalk Control (Non-Black)",
+          "subtype_name": "4-Color Beanstalk Control (Non-Black)",
           "rule_id": "bant-beanstalk-builtin",
           "priority": 100,
           "evidence": [
@@ -1362,7 +1362,7 @@
         "archetype_name": "Elves",
         "subtype_id": "golgari",
         "subtype_name": "Golgari Elves",
-        "rule_id": "b123-elves-speaker-sabertooth",
+        "rule_id": "elves-mana-creature-engine",
         "priority": 110
       },
       "matched_rules": [
@@ -1371,14 +1371,14 @@
           "archetype_name": "Elves",
           "subtype_id": "golgari",
           "subtype_name": "Golgari Elves",
-          "rule_id": "b123-elves-speaker-sabertooth",
+          "rule_id": "elves-mana-creature-engine",
           "priority": 110,
           "evidence": [
             {
               "card": "Green Sun's Zenith",
               "zone": "main",
               "actual_count": 4,
-              "min_count": 4,
+              "min_count": 3,
               "max_count": null,
               "exact_count": null
             },
@@ -1386,7 +1386,39 @@
               "card": "Gaea's Cradle",
               "zone": "main",
               "actual_count": 4,
-              "min_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Natural Order",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Allosaurus Shepherd",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Llanowar Elves",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Fyndhorn Elves",
+              "zone": "main",
+              "actual_count": 2,
+              "min_count": 2,
               "max_count": null,
               "exact_count": null
             },
@@ -1399,50 +1431,10 @@
               "exact_count": null
             },
             {
-              "card": "Quirion Ranger",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Allosaurus Shepherd",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Natural Order",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
               "card": "Formidable Speaker",
               "zone": "main",
               "actual_count": 3,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Badgermole Cub",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 4,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Temur Sabertooth",
-              "zone": "main",
-              "actual_count": 1,
-              "min_count": 1,
+              "min_count": 2,
               "max_count": null,
               "exact_count": null
             },
@@ -1459,74 +1451,16 @@
               "zone": "main",
               "actual_count": 0,
               "min_count": null,
-              "max_count": 0,
-              "exact_count": null
-            }
-          ]
-        },
-        {
-          "archetype_id": "cradle-control",
-          "archetype_name": "Cradle Control",
-          "subtype_id": null,
-          "subtype_name": null,
-          "rule_id": "cradle-natural-order",
-          "priority": 100,
-          "evidence": [
-            {
-              "card": "Green Sun's Zenith",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 3,
-              "max_count": null,
+              "max_count": 1,
               "exact_count": null
             },
             {
-              "card": "Natural Order",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 2,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Gaea's Cradle",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 2,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Craterhoof Behemoth",
-              "zone": "main",
-              "actual_count": 1,
-              "min_count": 1,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Glimpse of Nature",
+              "card": "Wight of the Reliquary",
               "zone": "main",
               "actual_count": 0,
               "min_count": null,
-              "max_count": null,
-              "exact_count": 0
-            },
-            {
-              "card": "Heritage Druid",
-              "zone": "main",
-              "actual_count": 0,
-              "min_count": null,
-              "max_count": null,
-              "exact_count": 0
-            },
-            {
-              "card": "Veteran Explorer",
-              "zone": "main",
-              "actual_count": 0,
-              "min_count": null,
-              "max_count": null,
-              "exact_count": 0
+              "max_count": 1,
+              "exact_count": null
             }
           ]
         }
@@ -1537,14 +1471,14 @@
           "archetype_name": "Elves",
           "subtype_id": "golgari",
           "subtype_name": "Golgari Elves",
-          "rule_id": "b123-elves-speaker-sabertooth",
+          "rule_id": "elves-mana-creature-engine",
           "priority": 110,
           "evidence": [
             {
               "card": "Green Sun's Zenith",
               "zone": "main",
               "actual_count": 4,
-              "min_count": 4,
+              "min_count": 3,
               "max_count": null,
               "exact_count": null
             },
@@ -1552,7 +1486,39 @@
               "card": "Gaea's Cradle",
               "zone": "main",
               "actual_count": 4,
-              "min_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Natural Order",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Allosaurus Shepherd",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Llanowar Elves",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Fyndhorn Elves",
+              "zone": "main",
+              "actual_count": 2,
+              "min_count": 2,
               "max_count": null,
               "exact_count": null
             },
@@ -1565,50 +1531,10 @@
               "exact_count": null
             },
             {
-              "card": "Quirion Ranger",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Allosaurus Shepherd",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Natural Order",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
               "card": "Formidable Speaker",
               "zone": "main",
               "actual_count": 3,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Badgermole Cub",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 4,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Temur Sabertooth",
-              "zone": "main",
-              "actual_count": 1,
-              "min_count": 1,
+              "min_count": 2,
               "max_count": null,
               "exact_count": null
             },
@@ -1625,80 +1551,21 @@
               "zone": "main",
               "actual_count": 0,
               "min_count": null,
-              "max_count": 0,
+              "max_count": 1,
+              "exact_count": null
+            },
+            {
+              "card": "Wight of the Reliquary",
+              "zone": "main",
+              "actual_count": 0,
+              "min_count": null,
+              "max_count": 1,
               "exact_count": null
             }
           ]
         }
       ],
-      "overridden_matches": [
-        {
-          "archetype_id": "cradle-control",
-          "archetype_name": "Cradle Control",
-          "subtype_id": null,
-          "subtype_name": null,
-          "rule_id": "cradle-natural-order",
-          "priority": 100,
-          "evidence": [
-            {
-              "card": "Green Sun's Zenith",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Natural Order",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 2,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Gaea's Cradle",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 2,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Craterhoof Behemoth",
-              "zone": "main",
-              "actual_count": 1,
-              "min_count": 1,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Glimpse of Nature",
-              "zone": "main",
-              "actual_count": 0,
-              "min_count": null,
-              "max_count": null,
-              "exact_count": 0
-            },
-            {
-              "card": "Heritage Druid",
-              "zone": "main",
-              "actual_count": 0,
-              "min_count": null,
-              "max_count": null,
-              "exact_count": 0
-            },
-            {
-              "card": "Veteran Explorer",
-              "zone": "main",
-              "actual_count": 0,
-              "min_count": null,
-              "max_count": null,
-              "exact_count": 0
-            }
-          ]
-        }
-      ],
+      "overridden_matches": [],
       "conflict_matches": [],
       "conflict_kind": null,
       "priority_tie": false,
@@ -7360,7 +7227,7 @@
         "archetype_name": "Elves",
         "subtype_id": "golgari",
         "subtype_name": "Golgari Elves",
-        "rule_id": "b123-elves-speaker-sabertooth",
+        "rule_id": "elves-mana-creature-engine",
         "priority": 110
       },
       "matched_rules": [
@@ -7369,14 +7236,14 @@
           "archetype_name": "Elves",
           "subtype_id": "golgari",
           "subtype_name": "Golgari Elves",
-          "rule_id": "b123-elves-speaker-sabertooth",
+          "rule_id": "elves-mana-creature-engine",
           "priority": 110,
           "evidence": [
             {
               "card": "Green Sun's Zenith",
               "zone": "main",
               "actual_count": 4,
-              "min_count": 4,
+              "min_count": 3,
               "max_count": null,
               "exact_count": null
             },
@@ -7384,7 +7251,39 @@
               "card": "Gaea's Cradle",
               "zone": "main",
               "actual_count": 4,
-              "min_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Natural Order",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Allosaurus Shepherd",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Llanowar Elves",
+              "zone": "main",
+              "actual_count": 3,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Fyndhorn Elves",
+              "zone": "main",
+              "actual_count": 2,
+              "min_count": 2,
               "max_count": null,
               "exact_count": null
             },
@@ -7397,50 +7296,10 @@
               "exact_count": null
             },
             {
-              "card": "Quirion Ranger",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Allosaurus Shepherd",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Natural Order",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
               "card": "Formidable Speaker",
               "zone": "main",
               "actual_count": 4,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Badgermole Cub",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 4,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Temur Sabertooth",
-              "zone": "main",
-              "actual_count": 1,
-              "min_count": 1,
+              "min_count": 2,
               "max_count": null,
               "exact_count": null
             },
@@ -7457,74 +7316,16 @@
               "zone": "main",
               "actual_count": 0,
               "min_count": null,
-              "max_count": 0,
-              "exact_count": null
-            }
-          ]
-        },
-        {
-          "archetype_id": "cradle-control",
-          "archetype_name": "Cradle Control",
-          "subtype_id": null,
-          "subtype_name": null,
-          "rule_id": "cradle-natural-order",
-          "priority": 100,
-          "evidence": [
-            {
-              "card": "Green Sun's Zenith",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 3,
-              "max_count": null,
+              "max_count": 1,
               "exact_count": null
             },
             {
-              "card": "Natural Order",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 2,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Gaea's Cradle",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 2,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Craterhoof Behemoth",
-              "zone": "main",
-              "actual_count": 1,
-              "min_count": 1,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Glimpse of Nature",
+              "card": "Wight of the Reliquary",
               "zone": "main",
               "actual_count": 0,
               "min_count": null,
-              "max_count": null,
-              "exact_count": 0
-            },
-            {
-              "card": "Heritage Druid",
-              "zone": "main",
-              "actual_count": 0,
-              "min_count": null,
-              "max_count": null,
-              "exact_count": 0
-            },
-            {
-              "card": "Veteran Explorer",
-              "zone": "main",
-              "actual_count": 0,
-              "min_count": null,
-              "max_count": null,
-              "exact_count": 0
+              "max_count": 1,
+              "exact_count": null
             }
           ]
         }
@@ -7535,14 +7336,14 @@
           "archetype_name": "Elves",
           "subtype_id": "golgari",
           "subtype_name": "Golgari Elves",
-          "rule_id": "b123-elves-speaker-sabertooth",
+          "rule_id": "elves-mana-creature-engine",
           "priority": 110,
           "evidence": [
             {
               "card": "Green Sun's Zenith",
               "zone": "main",
               "actual_count": 4,
-              "min_count": 4,
+              "min_count": 3,
               "max_count": null,
               "exact_count": null
             },
@@ -7550,7 +7351,39 @@
               "card": "Gaea's Cradle",
               "zone": "main",
               "actual_count": 4,
-              "min_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Natural Order",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Allosaurus Shepherd",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Llanowar Elves",
+              "zone": "main",
+              "actual_count": 3,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Fyndhorn Elves",
+              "zone": "main",
+              "actual_count": 2,
+              "min_count": 2,
               "max_count": null,
               "exact_count": null
             },
@@ -7563,50 +7396,10 @@
               "exact_count": null
             },
             {
-              "card": "Quirion Ranger",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Allosaurus Shepherd",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Natural Order",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
               "card": "Formidable Speaker",
               "zone": "main",
               "actual_count": 4,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Badgermole Cub",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 4,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Temur Sabertooth",
-              "zone": "main",
-              "actual_count": 1,
-              "min_count": 1,
+              "min_count": 2,
               "max_count": null,
               "exact_count": null
             },
@@ -7623,80 +7416,21 @@
               "zone": "main",
               "actual_count": 0,
               "min_count": null,
-              "max_count": 0,
+              "max_count": 1,
+              "exact_count": null
+            },
+            {
+              "card": "Wight of the Reliquary",
+              "zone": "main",
+              "actual_count": 0,
+              "min_count": null,
+              "max_count": 1,
               "exact_count": null
             }
           ]
         }
       ],
-      "overridden_matches": [
-        {
-          "archetype_id": "cradle-control",
-          "archetype_name": "Cradle Control",
-          "subtype_id": null,
-          "subtype_name": null,
-          "rule_id": "cradle-natural-order",
-          "priority": 100,
-          "evidence": [
-            {
-              "card": "Green Sun's Zenith",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Natural Order",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 2,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Gaea's Cradle",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 2,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Craterhoof Behemoth",
-              "zone": "main",
-              "actual_count": 1,
-              "min_count": 1,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Glimpse of Nature",
-              "zone": "main",
-              "actual_count": 0,
-              "min_count": null,
-              "max_count": null,
-              "exact_count": 0
-            },
-            {
-              "card": "Heritage Druid",
-              "zone": "main",
-              "actual_count": 0,
-              "min_count": null,
-              "max_count": null,
-              "exact_count": 0
-            },
-            {
-              "card": "Veteran Explorer",
-              "zone": "main",
-              "actual_count": 0,
-              "min_count": null,
-              "max_count": null,
-              "exact_count": 0
-            }
-          ]
-        }
-      ],
+      "overridden_matches": [],
       "conflict_matches": [],
       "conflict_kind": null,
       "priority_tie": false,
@@ -8656,6 +8390,14 @@
               "min_count": null,
               "max_count": null,
               "exact_count": 0
+            },
+            {
+              "card": "Wight of the Reliquary",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
             }
           ]
         },
@@ -8814,6 +8556,14 @@
               "min_count": null,
               "max_count": null,
               "exact_count": 0
+            },
+            {
+              "card": "Wight of the Reliquary",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
             }
           ]
         },
@@ -9869,7 +9619,7 @@
         "archetype_id": "multicolor-beanstalk-control",
         "archetype_name": "Multi-Color Beanstalk Control",
         "subtype_id": "wubg",
-        "subtype_name": "Beanstalk Control (Non-Red)",
+        "subtype_name": "4-Color Beanstalk Control (Non-Red)",
         "rule_id": "tail-multicolor-bow",
         "priority": 120
       },
@@ -9878,7 +9628,7 @@
           "archetype_id": "multicolor-beanstalk-control",
           "archetype_name": "Multi-Color Beanstalk Control",
           "subtype_id": "wubg",
-          "subtype_name": "Beanstalk Control (Non-Red)",
+          "subtype_name": "4-Color Beanstalk Control (Non-Red)",
           "rule_id": "tail-multicolor-bow",
           "priority": 120,
           "evidence": [
@@ -9944,7 +9694,7 @@
           "archetype_id": "multicolor-beanstalk-control",
           "archetype_name": "Multi-Color Beanstalk Control",
           "subtype_id": "wubg",
-          "subtype_name": "Beanstalk Control (Non-Red)",
+          "subtype_name": "4-Color Beanstalk Control (Non-Red)",
           "rule_id": "tail-multicolor-discard",
           "priority": 120,
           "evidence": [
@@ -10080,7 +9830,7 @@
           "archetype_id": "multicolor-beanstalk-control",
           "archetype_name": "Multi-Color Beanstalk Control",
           "subtype_id": "wubg",
-          "subtype_name": "Beanstalk Control (Non-Red)",
+          "subtype_name": "4-Color Beanstalk Control (Non-Red)",
           "rule_id": "tail-multicolor-bow",
           "priority": 120,
           "evidence": [
@@ -10146,7 +9896,7 @@
           "archetype_id": "multicolor-beanstalk-control",
           "archetype_name": "Multi-Color Beanstalk Control",
           "subtype_id": "wubg",
-          "subtype_name": "Beanstalk Control (Non-Red)",
+          "subtype_name": "4-Color Beanstalk Control (Non-Red)",
           "rule_id": "tail-multicolor-discard",
           "priority": 120,
           "evidence": [
@@ -13471,7 +13221,7 @@
         "archetype_id": "multicolor-beanstalk-control",
         "archetype_name": "Multi-Color Beanstalk Control",
         "subtype_id": "wubg",
-        "subtype_name": "Beanstalk Control (Non-Red)",
+        "subtype_name": "4-Color Beanstalk Control (Non-Red)",
         "rule_id": "tail-multicolor-bow",
         "priority": 120
       },
@@ -13480,7 +13230,7 @@
           "archetype_id": "multicolor-beanstalk-control",
           "archetype_name": "Multi-Color Beanstalk Control",
           "subtype_id": "wubg",
-          "subtype_name": "Beanstalk Control (Non-Red)",
+          "subtype_name": "4-Color Beanstalk Control (Non-Red)",
           "rule_id": "tail-multicolor-bow",
           "priority": 120,
           "evidence": [
@@ -13582,7 +13332,7 @@
           "archetype_id": "multicolor-beanstalk-control",
           "archetype_name": "Multi-Color Beanstalk Control",
           "subtype_id": "wubg",
-          "subtype_name": "Beanstalk Control (Non-Red)",
+          "subtype_name": "4-Color Beanstalk Control (Non-Red)",
           "rule_id": "tail-multicolor-bow",
           "priority": 120,
           "evidence": [
@@ -17136,7 +16886,7 @@
         "archetype_id": "multicolor-beanstalk-control",
         "archetype_name": "Multi-Color Beanstalk Control",
         "subtype_id": "wurg",
-        "subtype_name": "Beanstalk Control (Non-Black)",
+        "subtype_name": "4-Color Beanstalk Control (Non-Black)",
         "rule_id": "bant-beanstalk-builtin",
         "priority": 100
       },
@@ -17145,7 +16895,7 @@
           "archetype_id": "multicolor-beanstalk-control",
           "archetype_name": "Multi-Color Beanstalk Control",
           "subtype_id": "wurg",
-          "subtype_name": "Beanstalk Control (Non-Black)",
+          "subtype_name": "4-Color Beanstalk Control (Non-Black)",
           "rule_id": "bant-beanstalk-builtin",
           "priority": 100,
           "evidence": [
@@ -17181,7 +16931,7 @@
           "archetype_id": "multicolor-beanstalk-control",
           "archetype_name": "Multi-Color Beanstalk Control",
           "subtype_id": "wurg",
-          "subtype_name": "Beanstalk Control (Non-Black)",
+          "subtype_name": "4-Color Beanstalk Control (Non-Black)",
           "rule_id": "bant-beanstalk-builtin",
           "priority": 100,
           "evidence": [
@@ -36924,6 +36674,14 @@
               "min_count": null,
               "max_count": null,
               "exact_count": 0
+            },
+            {
+              "card": "Fiend Artisan",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
             }
           ]
         }
@@ -36992,6 +36750,14 @@
               "min_count": null,
               "max_count": null,
               "exact_count": 0
+            },
+            {
+              "card": "Fiend Artisan",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
             }
           ]
         }
@@ -44657,7 +44423,7 @@
       "classification_status": "classified",
       "selected": {
         "archetype_id": "non-black-miracles",
-        "archetype_name": "Miracles (Non-Black)",
+        "archetype_name": "4-Color Miracles (Non-Black)",
         "subtype_id": null,
         "subtype_name": null,
         "rule_id": "ew26-non-black-miracles-uro-growth",
@@ -44666,7 +44432,7 @@
       "matched_rules": [
         {
           "archetype_id": "non-black-miracles",
-          "archetype_name": "Miracles (Non-Black)",
+          "archetype_name": "4-Color Miracles (Non-Black)",
           "subtype_id": null,
           "subtype_name": null,
           "rule_id": "ew26-non-black-miracles-uro-growth",
@@ -44742,7 +44508,7 @@
       "top_priority_matches": [
         {
           "archetype_id": "non-black-miracles",
-          "archetype_name": "Miracles (Non-Black)",
+          "archetype_name": "4-Color Miracles (Non-Black)",
           "subtype_id": null,
           "subtype_name": null,
           "rule_id": "ew26-non-black-miracles-uro-growth",
@@ -46114,7 +45880,7 @@
         "archetype_name": "Elves",
         "subtype_id": "golgari",
         "subtype_name": "Golgari Elves",
-        "rule_id": "b123-elves-speaker-sabertooth",
+        "rule_id": "elves-mana-creature-engine",
         "priority": 110
       },
       "matched_rules": [
@@ -46123,14 +45889,14 @@
           "archetype_name": "Elves",
           "subtype_id": "golgari",
           "subtype_name": "Golgari Elves",
-          "rule_id": "b123-elves-speaker-sabertooth",
+          "rule_id": "elves-mana-creature-engine",
           "priority": 110,
           "evidence": [
             {
               "card": "Green Sun's Zenith",
               "zone": "main",
               "actual_count": 4,
-              "min_count": 4,
+              "min_count": 3,
               "max_count": null,
               "exact_count": null
             },
@@ -46138,7 +45904,47 @@
               "card": "Gaea's Cradle",
               "zone": "main",
               "actual_count": 4,
-              "min_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Natural Order",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Allosaurus Shepherd",
+              "zone": "main",
+              "actual_count": 3,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Llanowar Elves",
+              "zone": "main",
+              "actual_count": 2,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Fyndhorn Elves",
+              "zone": "main",
+              "actual_count": 2,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Elvish Mystic",
+              "zone": "main",
+              "actual_count": 2,
+              "min_count": 2,
               "max_count": null,
               "exact_count": null
             },
@@ -46151,50 +45957,10 @@
               "exact_count": null
             },
             {
-              "card": "Quirion Ranger",
-              "zone": "main",
-              "actual_count": 3,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Allosaurus Shepherd",
-              "zone": "main",
-              "actual_count": 3,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Natural Order",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
               "card": "Formidable Speaker",
               "zone": "main",
               "actual_count": 4,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Badgermole Cub",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 4,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Temur Sabertooth",
-              "zone": "main",
-              "actual_count": 1,
-              "min_count": 1,
+              "min_count": 2,
               "max_count": null,
               "exact_count": null
             },
@@ -46211,74 +45977,16 @@
               "zone": "main",
               "actual_count": 0,
               "min_count": null,
-              "max_count": 0,
-              "exact_count": null
-            }
-          ]
-        },
-        {
-          "archetype_id": "cradle-control",
-          "archetype_name": "Cradle Control",
-          "subtype_id": null,
-          "subtype_name": null,
-          "rule_id": "cradle-natural-order",
-          "priority": 100,
-          "evidence": [
-            {
-              "card": "Green Sun's Zenith",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 3,
-              "max_count": null,
+              "max_count": 1,
               "exact_count": null
             },
             {
-              "card": "Natural Order",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 2,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Gaea's Cradle",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 2,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Craterhoof Behemoth",
-              "zone": "main",
-              "actual_count": 1,
-              "min_count": 1,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Glimpse of Nature",
+              "card": "Wight of the Reliquary",
               "zone": "main",
               "actual_count": 0,
               "min_count": null,
-              "max_count": null,
-              "exact_count": 0
-            },
-            {
-              "card": "Heritage Druid",
-              "zone": "main",
-              "actual_count": 0,
-              "min_count": null,
-              "max_count": null,
-              "exact_count": 0
-            },
-            {
-              "card": "Veteran Explorer",
-              "zone": "main",
-              "actual_count": 0,
-              "min_count": null,
-              "max_count": null,
-              "exact_count": 0
+              "max_count": 1,
+              "exact_count": null
             }
           ]
         }
@@ -46289,14 +45997,14 @@
           "archetype_name": "Elves",
           "subtype_id": "golgari",
           "subtype_name": "Golgari Elves",
-          "rule_id": "b123-elves-speaker-sabertooth",
+          "rule_id": "elves-mana-creature-engine",
           "priority": 110,
           "evidence": [
             {
               "card": "Green Sun's Zenith",
               "zone": "main",
               "actual_count": 4,
-              "min_count": 4,
+              "min_count": 3,
               "max_count": null,
               "exact_count": null
             },
@@ -46304,7 +46012,47 @@
               "card": "Gaea's Cradle",
               "zone": "main",
               "actual_count": 4,
-              "min_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Natural Order",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Allosaurus Shepherd",
+              "zone": "main",
+              "actual_count": 3,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Llanowar Elves",
+              "zone": "main",
+              "actual_count": 2,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Fyndhorn Elves",
+              "zone": "main",
+              "actual_count": 2,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Elvish Mystic",
+              "zone": "main",
+              "actual_count": 2,
+              "min_count": 2,
               "max_count": null,
               "exact_count": null
             },
@@ -46317,50 +46065,10 @@
               "exact_count": null
             },
             {
-              "card": "Quirion Ranger",
-              "zone": "main",
-              "actual_count": 3,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Allosaurus Shepherd",
-              "zone": "main",
-              "actual_count": 3,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Natural Order",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
               "card": "Formidable Speaker",
               "zone": "main",
               "actual_count": 4,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Badgermole Cub",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 4,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Temur Sabertooth",
-              "zone": "main",
-              "actual_count": 1,
-              "min_count": 1,
+              "min_count": 2,
               "max_count": null,
               "exact_count": null
             },
@@ -46377,80 +46085,21 @@
               "zone": "main",
               "actual_count": 0,
               "min_count": null,
-              "max_count": 0,
+              "max_count": 1,
+              "exact_count": null
+            },
+            {
+              "card": "Wight of the Reliquary",
+              "zone": "main",
+              "actual_count": 0,
+              "min_count": null,
+              "max_count": 1,
               "exact_count": null
             }
           ]
         }
       ],
-      "overridden_matches": [
-        {
-          "archetype_id": "cradle-control",
-          "archetype_name": "Cradle Control",
-          "subtype_id": null,
-          "subtype_name": null,
-          "rule_id": "cradle-natural-order",
-          "priority": 100,
-          "evidence": [
-            {
-              "card": "Green Sun's Zenith",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Natural Order",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 2,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Gaea's Cradle",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 2,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Craterhoof Behemoth",
-              "zone": "main",
-              "actual_count": 1,
-              "min_count": 1,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Glimpse of Nature",
-              "zone": "main",
-              "actual_count": 0,
-              "min_count": null,
-              "max_count": null,
-              "exact_count": 0
-            },
-            {
-              "card": "Heritage Druid",
-              "zone": "main",
-              "actual_count": 0,
-              "min_count": null,
-              "max_count": null,
-              "exact_count": 0
-            },
-            {
-              "card": "Veteran Explorer",
-              "zone": "main",
-              "actual_count": 0,
-              "min_count": null,
-              "max_count": null,
-              "exact_count": 0
-            }
-          ]
-        }
-      ],
+      "overridden_matches": [],
       "conflict_matches": [],
       "conflict_kind": null,
       "priority_tie": false,
@@ -47048,7 +46697,7 @@
         "archetype_name": "Elves",
         "subtype_id": "golgari",
         "subtype_name": "Golgari Elves",
-        "rule_id": "b123-elves-speaker-sabertooth",
+        "rule_id": "elves-mana-creature-engine",
         "priority": 110
       },
       "matched_rules": [
@@ -47057,14 +46706,14 @@
           "archetype_name": "Elves",
           "subtype_id": "golgari",
           "subtype_name": "Golgari Elves",
-          "rule_id": "b123-elves-speaker-sabertooth",
+          "rule_id": "elves-mana-creature-engine",
           "priority": 110,
           "evidence": [
             {
               "card": "Green Sun's Zenith",
               "zone": "main",
               "actual_count": 4,
-              "min_count": 4,
+              "min_count": 3,
               "max_count": null,
               "exact_count": null
             },
@@ -47072,7 +46721,39 @@
               "card": "Gaea's Cradle",
               "zone": "main",
               "actual_count": 4,
-              "min_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Natural Order",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Allosaurus Shepherd",
+              "zone": "main",
+              "actual_count": 3,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Llanowar Elves",
+              "zone": "main",
+              "actual_count": 2,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Elvish Mystic",
+              "zone": "main",
+              "actual_count": 2,
+              "min_count": 2,
               "max_count": null,
               "exact_count": null
             },
@@ -47085,50 +46766,10 @@
               "exact_count": null
             },
             {
-              "card": "Quirion Ranger",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Allosaurus Shepherd",
-              "zone": "main",
-              "actual_count": 3,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Natural Order",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
               "card": "Formidable Speaker",
               "zone": "main",
               "actual_count": 3,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Badgermole Cub",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 4,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Temur Sabertooth",
-              "zone": "main",
-              "actual_count": 1,
-              "min_count": 1,
+              "min_count": 2,
               "max_count": null,
               "exact_count": null
             },
@@ -47145,74 +46786,16 @@
               "zone": "main",
               "actual_count": 0,
               "min_count": null,
-              "max_count": 0,
-              "exact_count": null
-            }
-          ]
-        },
-        {
-          "archetype_id": "cradle-control",
-          "archetype_name": "Cradle Control",
-          "subtype_id": null,
-          "subtype_name": null,
-          "rule_id": "cradle-natural-order",
-          "priority": 100,
-          "evidence": [
-            {
-              "card": "Green Sun's Zenith",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 3,
-              "max_count": null,
+              "max_count": 1,
               "exact_count": null
             },
             {
-              "card": "Natural Order",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 2,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Gaea's Cradle",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 2,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Craterhoof Behemoth",
-              "zone": "main",
-              "actual_count": 1,
-              "min_count": 1,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Glimpse of Nature",
+              "card": "Wight of the Reliquary",
               "zone": "main",
               "actual_count": 0,
               "min_count": null,
-              "max_count": null,
-              "exact_count": 0
-            },
-            {
-              "card": "Heritage Druid",
-              "zone": "main",
-              "actual_count": 0,
-              "min_count": null,
-              "max_count": null,
-              "exact_count": 0
-            },
-            {
-              "card": "Veteran Explorer",
-              "zone": "main",
-              "actual_count": 0,
-              "min_count": null,
-              "max_count": null,
-              "exact_count": 0
+              "max_count": 1,
+              "exact_count": null
             }
           ]
         }
@@ -47223,14 +46806,14 @@
           "archetype_name": "Elves",
           "subtype_id": "golgari",
           "subtype_name": "Golgari Elves",
-          "rule_id": "b123-elves-speaker-sabertooth",
+          "rule_id": "elves-mana-creature-engine",
           "priority": 110,
           "evidence": [
             {
               "card": "Green Sun's Zenith",
               "zone": "main",
               "actual_count": 4,
-              "min_count": 4,
+              "min_count": 3,
               "max_count": null,
               "exact_count": null
             },
@@ -47238,7 +46821,39 @@
               "card": "Gaea's Cradle",
               "zone": "main",
               "actual_count": 4,
-              "min_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Natural Order",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Allosaurus Shepherd",
+              "zone": "main",
+              "actual_count": 3,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Llanowar Elves",
+              "zone": "main",
+              "actual_count": 2,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Elvish Mystic",
+              "zone": "main",
+              "actual_count": 2,
+              "min_count": 2,
               "max_count": null,
               "exact_count": null
             },
@@ -47251,50 +46866,10 @@
               "exact_count": null
             },
             {
-              "card": "Quirion Ranger",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Allosaurus Shepherd",
-              "zone": "main",
-              "actual_count": 3,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Natural Order",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
               "card": "Formidable Speaker",
               "zone": "main",
               "actual_count": 3,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Badgermole Cub",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 4,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Temur Sabertooth",
-              "zone": "main",
-              "actual_count": 1,
-              "min_count": 1,
+              "min_count": 2,
               "max_count": null,
               "exact_count": null
             },
@@ -47311,80 +46886,21 @@
               "zone": "main",
               "actual_count": 0,
               "min_count": null,
-              "max_count": 0,
+              "max_count": 1,
+              "exact_count": null
+            },
+            {
+              "card": "Wight of the Reliquary",
+              "zone": "main",
+              "actual_count": 0,
+              "min_count": null,
+              "max_count": 1,
               "exact_count": null
             }
           ]
         }
       ],
-      "overridden_matches": [
-        {
-          "archetype_id": "cradle-control",
-          "archetype_name": "Cradle Control",
-          "subtype_id": null,
-          "subtype_name": null,
-          "rule_id": "cradle-natural-order",
-          "priority": 100,
-          "evidence": [
-            {
-              "card": "Green Sun's Zenith",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Natural Order",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 2,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Gaea's Cradle",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 2,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Craterhoof Behemoth",
-              "zone": "main",
-              "actual_count": 1,
-              "min_count": 1,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Glimpse of Nature",
-              "zone": "main",
-              "actual_count": 0,
-              "min_count": null,
-              "max_count": null,
-              "exact_count": 0
-            },
-            {
-              "card": "Heritage Druid",
-              "zone": "main",
-              "actual_count": 0,
-              "min_count": null,
-              "max_count": null,
-              "exact_count": 0
-            },
-            {
-              "card": "Veteran Explorer",
-              "zone": "main",
-              "actual_count": 0,
-              "min_count": null,
-              "max_count": null,
-              "exact_count": 0
-            }
-          ]
-        }
-      ],
+      "overridden_matches": [],
       "conflict_matches": [],
       "conflict_kind": null,
       "priority_tie": false,
@@ -49212,7 +48728,7 @@
         "archetype_id": "multicolor-beanstalk-control",
         "archetype_name": "Multi-Color Beanstalk Control",
         "subtype_id": "wubg",
-        "subtype_name": "Beanstalk Control (Non-Red)",
+        "subtype_name": "4-Color Beanstalk Control (Non-Red)",
         "rule_id": "tail-multicolor-bow",
         "priority": 120
       },
@@ -49221,7 +48737,7 @@
           "archetype_id": "multicolor-beanstalk-control",
           "archetype_name": "Multi-Color Beanstalk Control",
           "subtype_id": "wubg",
-          "subtype_name": "Beanstalk Control (Non-Red)",
+          "subtype_name": "4-Color Beanstalk Control (Non-Red)",
           "rule_id": "tail-multicolor-bow",
           "priority": 120,
           "evidence": [
@@ -49323,7 +48839,7 @@
           "archetype_id": "multicolor-beanstalk-control",
           "archetype_name": "Multi-Color Beanstalk Control",
           "subtype_id": "wubg",
-          "subtype_name": "Beanstalk Control (Non-Red)",
+          "subtype_name": "4-Color Beanstalk Control (Non-Red)",
           "rule_id": "tail-multicolor-bow",
           "priority": 120,
           "evidence": [
@@ -49544,7 +49060,7 @@
         "archetype_name": "Elves",
         "subtype_id": "golgari",
         "subtype_name": "Golgari Elves",
-        "rule_id": "b123-elves-speaker-sabertooth",
+        "rule_id": "elves-mana-creature-engine",
         "priority": 110
       },
       "matched_rules": [
@@ -49553,14 +49069,14 @@
           "archetype_name": "Elves",
           "subtype_id": "golgari",
           "subtype_name": "Golgari Elves",
-          "rule_id": "b123-elves-speaker-sabertooth",
+          "rule_id": "elves-mana-creature-engine",
           "priority": 110,
           "evidence": [
             {
               "card": "Green Sun's Zenith",
               "zone": "main",
               "actual_count": 4,
-              "min_count": 4,
+              "min_count": 3,
               "max_count": null,
               "exact_count": null
             },
@@ -49568,7 +49084,39 @@
               "card": "Gaea's Cradle",
               "zone": "main",
               "actual_count": 4,
-              "min_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Natural Order",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Allosaurus Shepherd",
+              "zone": "main",
+              "actual_count": 3,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Llanowar Elves",
+              "zone": "main",
+              "actual_count": 3,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Fyndhorn Elves",
+              "zone": "main",
+              "actual_count": 3,
+              "min_count": 2,
               "max_count": null,
               "exact_count": null
             },
@@ -49581,50 +49129,10 @@
               "exact_count": null
             },
             {
-              "card": "Quirion Ranger",
-              "zone": "main",
-              "actual_count": 3,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Allosaurus Shepherd",
-              "zone": "main",
-              "actual_count": 3,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Natural Order",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
               "card": "Formidable Speaker",
               "zone": "main",
               "actual_count": 3,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Badgermole Cub",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 4,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Temur Sabertooth",
-              "zone": "main",
-              "actual_count": 1,
-              "min_count": 1,
+              "min_count": 2,
               "max_count": null,
               "exact_count": null
             },
@@ -49641,74 +49149,16 @@
               "zone": "main",
               "actual_count": 0,
               "min_count": null,
-              "max_count": 0,
-              "exact_count": null
-            }
-          ]
-        },
-        {
-          "archetype_id": "cradle-control",
-          "archetype_name": "Cradle Control",
-          "subtype_id": null,
-          "subtype_name": null,
-          "rule_id": "cradle-natural-order",
-          "priority": 100,
-          "evidence": [
-            {
-              "card": "Green Sun's Zenith",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 3,
-              "max_count": null,
+              "max_count": 1,
               "exact_count": null
             },
             {
-              "card": "Natural Order",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 2,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Gaea's Cradle",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 2,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Craterhoof Behemoth",
-              "zone": "main",
-              "actual_count": 1,
-              "min_count": 1,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Glimpse of Nature",
+              "card": "Wight of the Reliquary",
               "zone": "main",
               "actual_count": 0,
               "min_count": null,
-              "max_count": null,
-              "exact_count": 0
-            },
-            {
-              "card": "Heritage Druid",
-              "zone": "main",
-              "actual_count": 0,
-              "min_count": null,
-              "max_count": null,
-              "exact_count": 0
-            },
-            {
-              "card": "Veteran Explorer",
-              "zone": "main",
-              "actual_count": 0,
-              "min_count": null,
-              "max_count": null,
-              "exact_count": 0
+              "max_count": 1,
+              "exact_count": null
             }
           ]
         }
@@ -49719,14 +49169,14 @@
           "archetype_name": "Elves",
           "subtype_id": "golgari",
           "subtype_name": "Golgari Elves",
-          "rule_id": "b123-elves-speaker-sabertooth",
+          "rule_id": "elves-mana-creature-engine",
           "priority": 110,
           "evidence": [
             {
               "card": "Green Sun's Zenith",
               "zone": "main",
               "actual_count": 4,
-              "min_count": 4,
+              "min_count": 3,
               "max_count": null,
               "exact_count": null
             },
@@ -49734,7 +49184,39 @@
               "card": "Gaea's Cradle",
               "zone": "main",
               "actual_count": 4,
-              "min_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Natural Order",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Allosaurus Shepherd",
+              "zone": "main",
+              "actual_count": 3,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Llanowar Elves",
+              "zone": "main",
+              "actual_count": 3,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Fyndhorn Elves",
+              "zone": "main",
+              "actual_count": 3,
+              "min_count": 2,
               "max_count": null,
               "exact_count": null
             },
@@ -49747,50 +49229,10 @@
               "exact_count": null
             },
             {
-              "card": "Quirion Ranger",
-              "zone": "main",
-              "actual_count": 3,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Allosaurus Shepherd",
-              "zone": "main",
-              "actual_count": 3,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Natural Order",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
               "card": "Formidable Speaker",
               "zone": "main",
               "actual_count": 3,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Badgermole Cub",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 4,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Temur Sabertooth",
-              "zone": "main",
-              "actual_count": 1,
-              "min_count": 1,
+              "min_count": 2,
               "max_count": null,
               "exact_count": null
             },
@@ -49807,80 +49249,21 @@
               "zone": "main",
               "actual_count": 0,
               "min_count": null,
-              "max_count": 0,
+              "max_count": 1,
+              "exact_count": null
+            },
+            {
+              "card": "Wight of the Reliquary",
+              "zone": "main",
+              "actual_count": 0,
+              "min_count": null,
+              "max_count": 1,
               "exact_count": null
             }
           ]
         }
       ],
-      "overridden_matches": [
-        {
-          "archetype_id": "cradle-control",
-          "archetype_name": "Cradle Control",
-          "subtype_id": null,
-          "subtype_name": null,
-          "rule_id": "cradle-natural-order",
-          "priority": 100,
-          "evidence": [
-            {
-              "card": "Green Sun's Zenith",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Natural Order",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 2,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Gaea's Cradle",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 2,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Craterhoof Behemoth",
-              "zone": "main",
-              "actual_count": 1,
-              "min_count": 1,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Glimpse of Nature",
-              "zone": "main",
-              "actual_count": 0,
-              "min_count": null,
-              "max_count": null,
-              "exact_count": 0
-            },
-            {
-              "card": "Heritage Druid",
-              "zone": "main",
-              "actual_count": 0,
-              "min_count": null,
-              "max_count": null,
-              "exact_count": 0
-            },
-            {
-              "card": "Veteran Explorer",
-              "zone": "main",
-              "actual_count": 0,
-              "min_count": null,
-              "max_count": null,
-              "exact_count": 0
-            }
-          ]
-        }
-      ],
+      "overridden_matches": [],
       "conflict_matches": [],
       "conflict_kind": null,
       "priority_tie": false,
@@ -63400,6 +62783,14 @@
               "min_count": null,
               "max_count": null,
               "exact_count": 0
+            },
+            {
+              "card": "Wight of the Reliquary",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
             }
           ]
         },
@@ -63558,6 +62949,14 @@
               "min_count": null,
               "max_count": null,
               "exact_count": 0
+            },
+            {
+              "card": "Wight of the Reliquary",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
             }
           ]
         },
@@ -66778,7 +66177,7 @@
         "archetype_name": "Elves",
         "subtype_id": "golgari",
         "subtype_name": "Golgari Elves",
-        "rule_id": "b123-elves-speaker-sabertooth",
+        "rule_id": "elves-mana-creature-engine",
         "priority": 110
       },
       "matched_rules": [
@@ -66787,14 +66186,14 @@
           "archetype_name": "Elves",
           "subtype_id": "golgari",
           "subtype_name": "Golgari Elves",
-          "rule_id": "b123-elves-speaker-sabertooth",
+          "rule_id": "elves-mana-creature-engine",
           "priority": 110,
           "evidence": [
             {
               "card": "Green Sun's Zenith",
               "zone": "main",
               "actual_count": 4,
-              "min_count": 4,
+              "min_count": 3,
               "max_count": null,
               "exact_count": null
             },
@@ -66802,7 +66201,31 @@
               "card": "Gaea's Cradle",
               "zone": "main",
               "actual_count": 4,
-              "min_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Natural Order",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Allosaurus Shepherd",
+              "zone": "main",
+              "actual_count": 3,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Elvish Mystic",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
               "max_count": null,
               "exact_count": null
             },
@@ -66815,50 +66238,10 @@
               "exact_count": null
             },
             {
-              "card": "Quirion Ranger",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Allosaurus Shepherd",
-              "zone": "main",
-              "actual_count": 3,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Natural Order",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
               "card": "Formidable Speaker",
               "zone": "main",
               "actual_count": 4,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Badgermole Cub",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 4,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Temur Sabertooth",
-              "zone": "main",
-              "actual_count": 1,
-              "min_count": 1,
+              "min_count": 2,
               "max_count": null,
               "exact_count": null
             },
@@ -66875,74 +66258,16 @@
               "zone": "main",
               "actual_count": 0,
               "min_count": null,
-              "max_count": 0,
-              "exact_count": null
-            }
-          ]
-        },
-        {
-          "archetype_id": "cradle-control",
-          "archetype_name": "Cradle Control",
-          "subtype_id": null,
-          "subtype_name": null,
-          "rule_id": "cradle-natural-order",
-          "priority": 100,
-          "evidence": [
-            {
-              "card": "Green Sun's Zenith",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 3,
-              "max_count": null,
+              "max_count": 1,
               "exact_count": null
             },
             {
-              "card": "Natural Order",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 2,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Gaea's Cradle",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 2,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Craterhoof Behemoth",
-              "zone": "main",
-              "actual_count": 1,
-              "min_count": 1,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Glimpse of Nature",
+              "card": "Wight of the Reliquary",
               "zone": "main",
               "actual_count": 0,
               "min_count": null,
-              "max_count": null,
-              "exact_count": 0
-            },
-            {
-              "card": "Heritage Druid",
-              "zone": "main",
-              "actual_count": 0,
-              "min_count": null,
-              "max_count": null,
-              "exact_count": 0
-            },
-            {
-              "card": "Veteran Explorer",
-              "zone": "main",
-              "actual_count": 0,
-              "min_count": null,
-              "max_count": null,
-              "exact_count": 0
+              "max_count": 1,
+              "exact_count": null
             }
           ]
         }
@@ -66953,14 +66278,14 @@
           "archetype_name": "Elves",
           "subtype_id": "golgari",
           "subtype_name": "Golgari Elves",
-          "rule_id": "b123-elves-speaker-sabertooth",
+          "rule_id": "elves-mana-creature-engine",
           "priority": 110,
           "evidence": [
             {
               "card": "Green Sun's Zenith",
               "zone": "main",
               "actual_count": 4,
-              "min_count": 4,
+              "min_count": 3,
               "max_count": null,
               "exact_count": null
             },
@@ -66968,7 +66293,31 @@
               "card": "Gaea's Cradle",
               "zone": "main",
               "actual_count": 4,
-              "min_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Natural Order",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Allosaurus Shepherd",
+              "zone": "main",
+              "actual_count": 3,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Elvish Mystic",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
               "max_count": null,
               "exact_count": null
             },
@@ -66981,50 +66330,10 @@
               "exact_count": null
             },
             {
-              "card": "Quirion Ranger",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Allosaurus Shepherd",
-              "zone": "main",
-              "actual_count": 3,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Natural Order",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
               "card": "Formidable Speaker",
               "zone": "main",
               "actual_count": 4,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Badgermole Cub",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 4,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Temur Sabertooth",
-              "zone": "main",
-              "actual_count": 1,
-              "min_count": 1,
+              "min_count": 2,
               "max_count": null,
               "exact_count": null
             },
@@ -67041,80 +66350,21 @@
               "zone": "main",
               "actual_count": 0,
               "min_count": null,
-              "max_count": 0,
+              "max_count": 1,
+              "exact_count": null
+            },
+            {
+              "card": "Wight of the Reliquary",
+              "zone": "main",
+              "actual_count": 0,
+              "min_count": null,
+              "max_count": 1,
               "exact_count": null
             }
           ]
         }
       ],
-      "overridden_matches": [
-        {
-          "archetype_id": "cradle-control",
-          "archetype_name": "Cradle Control",
-          "subtype_id": null,
-          "subtype_name": null,
-          "rule_id": "cradle-natural-order",
-          "priority": 100,
-          "evidence": [
-            {
-              "card": "Green Sun's Zenith",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Natural Order",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 2,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Gaea's Cradle",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 2,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Craterhoof Behemoth",
-              "zone": "main",
-              "actual_count": 1,
-              "min_count": 1,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Glimpse of Nature",
-              "zone": "main",
-              "actual_count": 0,
-              "min_count": null,
-              "max_count": null,
-              "exact_count": 0
-            },
-            {
-              "card": "Heritage Druid",
-              "zone": "main",
-              "actual_count": 0,
-              "min_count": null,
-              "max_count": null,
-              "exact_count": 0
-            },
-            {
-              "card": "Veteran Explorer",
-              "zone": "main",
-              "actual_count": 0,
-              "min_count": null,
-              "max_count": null,
-              "exact_count": 0
-            }
-          ]
-        }
-      ],
+      "overridden_matches": [],
       "conflict_matches": [],
       "conflict_kind": null,
       "priority_tie": false,
@@ -70931,14 +70181,6 @@
               "exact_count": null
             },
             {
-              "card": "Planar Nexus",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 1,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
               "card": "Crop Rotation",
               "zone": "main",
               "actual_count": 4,
@@ -71000,14 +70242,6 @@
             },
             {
               "card": "Glimmerpost",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 1,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Planar Nexus",
               "zone": "main",
               "actual_count": 4,
               "min_count": 1,
@@ -74080,7 +73314,7 @@
         "archetype_name": "Elves",
         "subtype_id": "gruul",
         "subtype_name": "Gruul Elves",
-        "rule_id": "b123-elves-speaker-sabertooth",
+        "rule_id": "elves-mana-creature-engine",
         "priority": 110
       },
       "matched_rules": [
@@ -74089,14 +73323,14 @@
           "archetype_name": "Elves",
           "subtype_id": "gruul",
           "subtype_name": "Gruul Elves",
-          "rule_id": "b123-elves-speaker-sabertooth",
+          "rule_id": "elves-mana-creature-engine",
           "priority": 110,
           "evidence": [
             {
               "card": "Green Sun's Zenith",
               "zone": "main",
               "actual_count": 4,
-              "min_count": 4,
+              "min_count": 3,
               "max_count": null,
               "exact_count": null
             },
@@ -74104,7 +73338,39 @@
               "card": "Gaea's Cradle",
               "zone": "main",
               "actual_count": 4,
-              "min_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Natural Order",
+              "zone": "main",
+              "actual_count": 3,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Allosaurus Shepherd",
+              "zone": "main",
+              "actual_count": 3,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Llanowar Elves",
+              "zone": "main",
+              "actual_count": 3,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Fyndhorn Elves",
+              "zone": "main",
+              "actual_count": 2,
+              "min_count": 2,
               "max_count": null,
               "exact_count": null
             },
@@ -74117,50 +73383,10 @@
               "exact_count": null
             },
             {
-              "card": "Quirion Ranger",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Allosaurus Shepherd",
-              "zone": "main",
-              "actual_count": 3,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Natural Order",
-              "zone": "main",
-              "actual_count": 3,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
               "card": "Formidable Speaker",
               "zone": "main",
               "actual_count": 4,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Badgermole Cub",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 4,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Temur Sabertooth",
-              "zone": "main",
-              "actual_count": 1,
-              "min_count": 1,
+              "min_count": 2,
               "max_count": null,
               "exact_count": null
             },
@@ -74177,74 +73403,16 @@
               "zone": "main",
               "actual_count": 0,
               "min_count": null,
-              "max_count": 0,
-              "exact_count": null
-            }
-          ]
-        },
-        {
-          "archetype_id": "cradle-control",
-          "archetype_name": "Cradle Control",
-          "subtype_id": null,
-          "subtype_name": null,
-          "rule_id": "cradle-natural-order",
-          "priority": 100,
-          "evidence": [
-            {
-              "card": "Green Sun's Zenith",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 3,
-              "max_count": null,
+              "max_count": 1,
               "exact_count": null
             },
             {
-              "card": "Natural Order",
-              "zone": "main",
-              "actual_count": 3,
-              "min_count": 2,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Gaea's Cradle",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 2,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Craterhoof Behemoth",
-              "zone": "main",
-              "actual_count": 1,
-              "min_count": 1,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Glimpse of Nature",
+              "card": "Wight of the Reliquary",
               "zone": "main",
               "actual_count": 0,
               "min_count": null,
-              "max_count": null,
-              "exact_count": 0
-            },
-            {
-              "card": "Heritage Druid",
-              "zone": "main",
-              "actual_count": 0,
-              "min_count": null,
-              "max_count": null,
-              "exact_count": 0
-            },
-            {
-              "card": "Veteran Explorer",
-              "zone": "main",
-              "actual_count": 0,
-              "min_count": null,
-              "max_count": null,
-              "exact_count": 0
+              "max_count": 1,
+              "exact_count": null
             }
           ]
         }
@@ -74255,14 +73423,14 @@
           "archetype_name": "Elves",
           "subtype_id": "gruul",
           "subtype_name": "Gruul Elves",
-          "rule_id": "b123-elves-speaker-sabertooth",
+          "rule_id": "elves-mana-creature-engine",
           "priority": 110,
           "evidence": [
             {
               "card": "Green Sun's Zenith",
               "zone": "main",
               "actual_count": 4,
-              "min_count": 4,
+              "min_count": 3,
               "max_count": null,
               "exact_count": null
             },
@@ -74270,7 +73438,39 @@
               "card": "Gaea's Cradle",
               "zone": "main",
               "actual_count": 4,
-              "min_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Natural Order",
+              "zone": "main",
+              "actual_count": 3,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Allosaurus Shepherd",
+              "zone": "main",
+              "actual_count": 3,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Llanowar Elves",
+              "zone": "main",
+              "actual_count": 3,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Fyndhorn Elves",
+              "zone": "main",
+              "actual_count": 2,
+              "min_count": 2,
               "max_count": null,
               "exact_count": null
             },
@@ -74283,50 +73483,10 @@
               "exact_count": null
             },
             {
-              "card": "Quirion Ranger",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Allosaurus Shepherd",
-              "zone": "main",
-              "actual_count": 3,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Natural Order",
-              "zone": "main",
-              "actual_count": 3,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
               "card": "Formidable Speaker",
               "zone": "main",
               "actual_count": 4,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Badgermole Cub",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 4,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Temur Sabertooth",
-              "zone": "main",
-              "actual_count": 1,
-              "min_count": 1,
+              "min_count": 2,
               "max_count": null,
               "exact_count": null
             },
@@ -74343,80 +73503,21 @@
               "zone": "main",
               "actual_count": 0,
               "min_count": null,
-              "max_count": 0,
+              "max_count": 1,
+              "exact_count": null
+            },
+            {
+              "card": "Wight of the Reliquary",
+              "zone": "main",
+              "actual_count": 0,
+              "min_count": null,
+              "max_count": 1,
               "exact_count": null
             }
           ]
         }
       ],
-      "overridden_matches": [
-        {
-          "archetype_id": "cradle-control",
-          "archetype_name": "Cradle Control",
-          "subtype_id": null,
-          "subtype_name": null,
-          "rule_id": "cradle-natural-order",
-          "priority": 100,
-          "evidence": [
-            {
-              "card": "Green Sun's Zenith",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Natural Order",
-              "zone": "main",
-              "actual_count": 3,
-              "min_count": 2,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Gaea's Cradle",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 2,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Craterhoof Behemoth",
-              "zone": "main",
-              "actual_count": 1,
-              "min_count": 1,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Glimpse of Nature",
-              "zone": "main",
-              "actual_count": 0,
-              "min_count": null,
-              "max_count": null,
-              "exact_count": 0
-            },
-            {
-              "card": "Heritage Druid",
-              "zone": "main",
-              "actual_count": 0,
-              "min_count": null,
-              "max_count": null,
-              "exact_count": 0
-            },
-            {
-              "card": "Veteran Explorer",
-              "zone": "main",
-              "actual_count": 0,
-              "min_count": null,
-              "max_count": null,
-              "exact_count": 0
-            }
-          ]
-        }
-      ],
+      "overridden_matches": [],
       "conflict_matches": [],
       "conflict_kind": null,
       "priority_tie": false,
@@ -78592,7 +77693,7 @@
         "archetype_name": "Elves",
         "subtype_id": "golgari",
         "subtype_name": "Golgari Elves",
-        "rule_id": "b123-elves-speaker-sabertooth",
+        "rule_id": "elves-mana-creature-engine",
         "priority": 110
       },
       "matched_rules": [
@@ -78601,14 +77702,14 @@
           "archetype_name": "Elves",
           "subtype_id": "golgari",
           "subtype_name": "Golgari Elves",
-          "rule_id": "b123-elves-speaker-sabertooth",
+          "rule_id": "elves-mana-creature-engine",
           "priority": 110,
           "evidence": [
             {
               "card": "Green Sun's Zenith",
               "zone": "main",
               "actual_count": 4,
-              "min_count": 4,
+              "min_count": 3,
               "max_count": null,
               "exact_count": null
             },
@@ -78616,7 +77717,39 @@
               "card": "Gaea's Cradle",
               "zone": "main",
               "actual_count": 4,
-              "min_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Natural Order",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Allosaurus Shepherd",
+              "zone": "main",
+              "actual_count": 3,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Llanowar Elves",
+              "zone": "main",
+              "actual_count": 2,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Fyndhorn Elves",
+              "zone": "main",
+              "actual_count": 2,
+              "min_count": 2,
               "max_count": null,
               "exact_count": null
             },
@@ -78629,50 +77762,10 @@
               "exact_count": null
             },
             {
-              "card": "Quirion Ranger",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Allosaurus Shepherd",
-              "zone": "main",
-              "actual_count": 3,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Natural Order",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
               "card": "Formidable Speaker",
               "zone": "main",
               "actual_count": 4,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Badgermole Cub",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 4,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Temur Sabertooth",
-              "zone": "main",
-              "actual_count": 1,
-              "min_count": 1,
+              "min_count": 2,
               "max_count": null,
               "exact_count": null
             },
@@ -78689,74 +77782,16 @@
               "zone": "main",
               "actual_count": 0,
               "min_count": null,
-              "max_count": 0,
-              "exact_count": null
-            }
-          ]
-        },
-        {
-          "archetype_id": "cradle-control",
-          "archetype_name": "Cradle Control",
-          "subtype_id": null,
-          "subtype_name": null,
-          "rule_id": "cradle-natural-order",
-          "priority": 100,
-          "evidence": [
-            {
-              "card": "Green Sun's Zenith",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 3,
-              "max_count": null,
+              "max_count": 1,
               "exact_count": null
             },
             {
-              "card": "Natural Order",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 2,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Gaea's Cradle",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 2,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Craterhoof Behemoth",
-              "zone": "main",
-              "actual_count": 1,
-              "min_count": 1,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Glimpse of Nature",
+              "card": "Wight of the Reliquary",
               "zone": "main",
               "actual_count": 0,
               "min_count": null,
-              "max_count": null,
-              "exact_count": 0
-            },
-            {
-              "card": "Heritage Druid",
-              "zone": "main",
-              "actual_count": 0,
-              "min_count": null,
-              "max_count": null,
-              "exact_count": 0
-            },
-            {
-              "card": "Veteran Explorer",
-              "zone": "main",
-              "actual_count": 0,
-              "min_count": null,
-              "max_count": null,
-              "exact_count": 0
+              "max_count": 1,
+              "exact_count": null
             }
           ]
         }
@@ -78767,14 +77802,14 @@
           "archetype_name": "Elves",
           "subtype_id": "golgari",
           "subtype_name": "Golgari Elves",
-          "rule_id": "b123-elves-speaker-sabertooth",
+          "rule_id": "elves-mana-creature-engine",
           "priority": 110,
           "evidence": [
             {
               "card": "Green Sun's Zenith",
               "zone": "main",
               "actual_count": 4,
-              "min_count": 4,
+              "min_count": 3,
               "max_count": null,
               "exact_count": null
             },
@@ -78782,7 +77817,39 @@
               "card": "Gaea's Cradle",
               "zone": "main",
               "actual_count": 4,
-              "min_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Natural Order",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Allosaurus Shepherd",
+              "zone": "main",
+              "actual_count": 3,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Llanowar Elves",
+              "zone": "main",
+              "actual_count": 2,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Fyndhorn Elves",
+              "zone": "main",
+              "actual_count": 2,
+              "min_count": 2,
               "max_count": null,
               "exact_count": null
             },
@@ -78795,50 +77862,10 @@
               "exact_count": null
             },
             {
-              "card": "Quirion Ranger",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Allosaurus Shepherd",
-              "zone": "main",
-              "actual_count": 3,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Natural Order",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
               "card": "Formidable Speaker",
               "zone": "main",
               "actual_count": 4,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Badgermole Cub",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 4,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Temur Sabertooth",
-              "zone": "main",
-              "actual_count": 1,
-              "min_count": 1,
+              "min_count": 2,
               "max_count": null,
               "exact_count": null
             },
@@ -78855,80 +77882,21 @@
               "zone": "main",
               "actual_count": 0,
               "min_count": null,
-              "max_count": 0,
+              "max_count": 1,
+              "exact_count": null
+            },
+            {
+              "card": "Wight of the Reliquary",
+              "zone": "main",
+              "actual_count": 0,
+              "min_count": null,
+              "max_count": 1,
               "exact_count": null
             }
           ]
         }
       ],
-      "overridden_matches": [
-        {
-          "archetype_id": "cradle-control",
-          "archetype_name": "Cradle Control",
-          "subtype_id": null,
-          "subtype_name": null,
-          "rule_id": "cradle-natural-order",
-          "priority": 100,
-          "evidence": [
-            {
-              "card": "Green Sun's Zenith",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Natural Order",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 2,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Gaea's Cradle",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 2,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Craterhoof Behemoth",
-              "zone": "main",
-              "actual_count": 1,
-              "min_count": 1,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Glimpse of Nature",
-              "zone": "main",
-              "actual_count": 0,
-              "min_count": null,
-              "max_count": null,
-              "exact_count": 0
-            },
-            {
-              "card": "Heritage Druid",
-              "zone": "main",
-              "actual_count": 0,
-              "min_count": null,
-              "max_count": null,
-              "exact_count": 0
-            },
-            {
-              "card": "Veteran Explorer",
-              "zone": "main",
-              "actual_count": 0,
-              "min_count": null,
-              "max_count": null,
-              "exact_count": 0
-            }
-          ]
-        }
-      ],
+      "overridden_matches": [],
       "conflict_matches": [],
       "conflict_kind": null,
       "priority_tie": false,
@@ -80129,7 +79097,7 @@
         "archetype_name": "Elves",
         "subtype_id": "golgari",
         "subtype_name": "Golgari Elves",
-        "rule_id": "b123-elves-speaker-sabertooth",
+        "rule_id": "elves-mana-creature-engine",
         "priority": 110
       },
       "matched_rules": [
@@ -80138,14 +79106,14 @@
           "archetype_name": "Elves",
           "subtype_id": "golgari",
           "subtype_name": "Golgari Elves",
-          "rule_id": "b123-elves-speaker-sabertooth",
+          "rule_id": "elves-mana-creature-engine",
           "priority": 110,
           "evidence": [
             {
               "card": "Green Sun's Zenith",
               "zone": "main",
               "actual_count": 4,
-              "min_count": 4,
+              "min_count": 3,
               "max_count": null,
               "exact_count": null
             },
@@ -80153,7 +79121,39 @@
               "card": "Gaea's Cradle",
               "zone": "main",
               "actual_count": 4,
-              "min_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Natural Order",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Allosaurus Shepherd",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Llanowar Elves",
+              "zone": "main",
+              "actual_count": 3,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Elvish Mystic",
+              "zone": "main",
+              "actual_count": 2,
+              "min_count": 2,
               "max_count": null,
               "exact_count": null
             },
@@ -80166,50 +79166,10 @@
               "exact_count": null
             },
             {
-              "card": "Quirion Ranger",
-              "zone": "main",
-              "actual_count": 3,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Allosaurus Shepherd",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Natural Order",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
               "card": "Formidable Speaker",
               "zone": "main",
               "actual_count": 3,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Badgermole Cub",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 4,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Temur Sabertooth",
-              "zone": "main",
-              "actual_count": 1,
-              "min_count": 1,
+              "min_count": 2,
               "max_count": null,
               "exact_count": null
             },
@@ -80226,74 +79186,16 @@
               "zone": "main",
               "actual_count": 0,
               "min_count": null,
-              "max_count": 0,
-              "exact_count": null
-            }
-          ]
-        },
-        {
-          "archetype_id": "cradle-control",
-          "archetype_name": "Cradle Control",
-          "subtype_id": null,
-          "subtype_name": null,
-          "rule_id": "cradle-natural-order",
-          "priority": 100,
-          "evidence": [
-            {
-              "card": "Green Sun's Zenith",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 3,
-              "max_count": null,
+              "max_count": 1,
               "exact_count": null
             },
             {
-              "card": "Natural Order",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 2,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Gaea's Cradle",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 2,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Craterhoof Behemoth",
-              "zone": "main",
-              "actual_count": 1,
-              "min_count": 1,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Glimpse of Nature",
+              "card": "Wight of the Reliquary",
               "zone": "main",
               "actual_count": 0,
               "min_count": null,
-              "max_count": null,
-              "exact_count": 0
-            },
-            {
-              "card": "Heritage Druid",
-              "zone": "main",
-              "actual_count": 0,
-              "min_count": null,
-              "max_count": null,
-              "exact_count": 0
-            },
-            {
-              "card": "Veteran Explorer",
-              "zone": "main",
-              "actual_count": 0,
-              "min_count": null,
-              "max_count": null,
-              "exact_count": 0
+              "max_count": 1,
+              "exact_count": null
             }
           ]
         }
@@ -80304,14 +79206,14 @@
           "archetype_name": "Elves",
           "subtype_id": "golgari",
           "subtype_name": "Golgari Elves",
-          "rule_id": "b123-elves-speaker-sabertooth",
+          "rule_id": "elves-mana-creature-engine",
           "priority": 110,
           "evidence": [
             {
               "card": "Green Sun's Zenith",
               "zone": "main",
               "actual_count": 4,
-              "min_count": 4,
+              "min_count": 3,
               "max_count": null,
               "exact_count": null
             },
@@ -80319,7 +79221,39 @@
               "card": "Gaea's Cradle",
               "zone": "main",
               "actual_count": 4,
-              "min_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Natural Order",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Allosaurus Shepherd",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Llanowar Elves",
+              "zone": "main",
+              "actual_count": 3,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Elvish Mystic",
+              "zone": "main",
+              "actual_count": 2,
+              "min_count": 2,
               "max_count": null,
               "exact_count": null
             },
@@ -80332,50 +79266,10 @@
               "exact_count": null
             },
             {
-              "card": "Quirion Ranger",
-              "zone": "main",
-              "actual_count": 3,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Allosaurus Shepherd",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Natural Order",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
               "card": "Formidable Speaker",
               "zone": "main",
               "actual_count": 3,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Badgermole Cub",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 4,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Temur Sabertooth",
-              "zone": "main",
-              "actual_count": 1,
-              "min_count": 1,
+              "min_count": 2,
               "max_count": null,
               "exact_count": null
             },
@@ -80392,80 +79286,21 @@
               "zone": "main",
               "actual_count": 0,
               "min_count": null,
-              "max_count": 0,
+              "max_count": 1,
+              "exact_count": null
+            },
+            {
+              "card": "Wight of the Reliquary",
+              "zone": "main",
+              "actual_count": 0,
+              "min_count": null,
+              "max_count": 1,
               "exact_count": null
             }
           ]
         }
       ],
-      "overridden_matches": [
-        {
-          "archetype_id": "cradle-control",
-          "archetype_name": "Cradle Control",
-          "subtype_id": null,
-          "subtype_name": null,
-          "rule_id": "cradle-natural-order",
-          "priority": 100,
-          "evidence": [
-            {
-              "card": "Green Sun's Zenith",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Natural Order",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 2,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Gaea's Cradle",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 2,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Craterhoof Behemoth",
-              "zone": "main",
-              "actual_count": 1,
-              "min_count": 1,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Glimpse of Nature",
-              "zone": "main",
-              "actual_count": 0,
-              "min_count": null,
-              "max_count": null,
-              "exact_count": 0
-            },
-            {
-              "card": "Heritage Druid",
-              "zone": "main",
-              "actual_count": 0,
-              "min_count": null,
-              "max_count": null,
-              "exact_count": 0
-            },
-            {
-              "card": "Veteran Explorer",
-              "zone": "main",
-              "actual_count": 0,
-              "min_count": null,
-              "max_count": null,
-              "exact_count": 0
-            }
-          ]
-        }
-      ],
+      "overridden_matches": [],
       "conflict_matches": [],
       "conflict_kind": null,
       "priority_tie": false,
@@ -85953,6 +84788,14 @@
               "min_count": null,
               "max_count": null,
               "exact_count": 0
+            },
+            {
+              "card": "Wight of the Reliquary",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
             }
           ]
         },
@@ -86111,6 +84954,14 @@
               "min_count": null,
               "max_count": null,
               "exact_count": 0
+            },
+            {
+              "card": "Wight of the Reliquary",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
             }
           ]
         },
@@ -95132,7 +93983,7 @@
         "archetype_id": "multicolor-beanstalk-control",
         "archetype_name": "Multi-Color Beanstalk Control",
         "subtype_id": "wubg",
-        "subtype_name": "Beanstalk Control (Non-Red)",
+        "subtype_name": "4-Color Beanstalk Control (Non-Red)",
         "rule_id": "tail-multicolor-bow",
         "priority": 120
       },
@@ -95141,7 +93992,7 @@
           "archetype_id": "multicolor-beanstalk-control",
           "archetype_name": "Multi-Color Beanstalk Control",
           "subtype_id": "wubg",
-          "subtype_name": "Beanstalk Control (Non-Red)",
+          "subtype_name": "4-Color Beanstalk Control (Non-Red)",
           "rule_id": "tail-multicolor-bow",
           "priority": 120,
           "evidence": [
@@ -95243,7 +94094,7 @@
           "archetype_id": "multicolor-beanstalk-control",
           "archetype_name": "Multi-Color Beanstalk Control",
           "subtype_id": "wubg",
-          "subtype_name": "Beanstalk Control (Non-Red)",
+          "subtype_name": "4-Color Beanstalk Control (Non-Red)",
           "rule_id": "tail-multicolor-bow",
           "priority": 120,
           "evidence": [
@@ -96645,7 +95496,7 @@
         "archetype_id": "multicolor-beanstalk-control",
         "archetype_name": "Multi-Color Beanstalk Control",
         "subtype_id": "wurg",
-        "subtype_name": "Beanstalk Control (Non-Black)",
+        "subtype_name": "4-Color Beanstalk Control (Non-Black)",
         "rule_id": "bant-beanstalk-builtin",
         "priority": 100
       },
@@ -96654,7 +95505,7 @@
           "archetype_id": "multicolor-beanstalk-control",
           "archetype_name": "Multi-Color Beanstalk Control",
           "subtype_id": "wurg",
-          "subtype_name": "Beanstalk Control (Non-Black)",
+          "subtype_name": "4-Color Beanstalk Control (Non-Black)",
           "rule_id": "bant-beanstalk-builtin",
           "priority": 100,
           "evidence": [
@@ -96690,7 +95541,7 @@
           "archetype_id": "multicolor-beanstalk-control",
           "archetype_name": "Multi-Color Beanstalk Control",
           "subtype_id": "wurg",
-          "subtype_name": "Beanstalk Control (Non-Black)",
+          "subtype_name": "4-Color Beanstalk Control (Non-Black)",
           "rule_id": "bant-beanstalk-builtin",
           "priority": 100,
           "evidence": [
@@ -100729,7 +99580,7 @@
         "archetype_id": "multicolor-beanstalk-control",
         "archetype_name": "Multi-Color Beanstalk Control",
         "subtype_id": "wurg",
-        "subtype_name": "Beanstalk Control (Non-Black)",
+        "subtype_name": "4-Color Beanstalk Control (Non-Black)",
         "rule_id": "bant-beanstalk-builtin",
         "priority": 100
       },
@@ -100738,7 +99589,7 @@
           "archetype_id": "multicolor-beanstalk-control",
           "archetype_name": "Multi-Color Beanstalk Control",
           "subtype_id": "wurg",
-          "subtype_name": "Beanstalk Control (Non-Black)",
+          "subtype_name": "4-Color Beanstalk Control (Non-Black)",
           "rule_id": "bant-beanstalk-builtin",
           "priority": 100,
           "evidence": [
@@ -100774,7 +99625,7 @@
           "archetype_id": "multicolor-beanstalk-control",
           "archetype_name": "Multi-Color Beanstalk Control",
           "subtype_id": "wurg",
-          "subtype_name": "Beanstalk Control (Non-Black)",
+          "subtype_name": "4-Color Beanstalk Control (Non-Black)",
           "rule_id": "bant-beanstalk-builtin",
           "priority": 100,
           "evidence": [
@@ -107431,7 +106282,7 @@
         "archetype_name": "Elves",
         "subtype_id": "golgari",
         "subtype_name": "Golgari Elves",
-        "rule_id": "b123-elves-speaker-sabertooth",
+        "rule_id": "elves-mana-creature-engine",
         "priority": 110
       },
       "matched_rules": [
@@ -107440,14 +106291,14 @@
           "archetype_name": "Elves",
           "subtype_id": "golgari",
           "subtype_name": "Golgari Elves",
-          "rule_id": "b123-elves-speaker-sabertooth",
+          "rule_id": "elves-mana-creature-engine",
           "priority": 110,
           "evidence": [
             {
               "card": "Green Sun's Zenith",
               "zone": "main",
               "actual_count": 4,
-              "min_count": 4,
+              "min_count": 3,
               "max_count": null,
               "exact_count": null
             },
@@ -107455,7 +106306,39 @@
               "card": "Gaea's Cradle",
               "zone": "main",
               "actual_count": 4,
-              "min_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Natural Order",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Allosaurus Shepherd",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Llanowar Elves",
+              "zone": "main",
+              "actual_count": 2,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Elvish Mystic",
+              "zone": "main",
+              "actual_count": 2,
+              "min_count": 2,
               "max_count": null,
               "exact_count": null
             },
@@ -107468,50 +106351,10 @@
               "exact_count": null
             },
             {
-              "card": "Quirion Ranger",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Allosaurus Shepherd",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Natural Order",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
               "card": "Formidable Speaker",
               "zone": "main",
               "actual_count": 4,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Badgermole Cub",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 4,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Temur Sabertooth",
-              "zone": "main",
-              "actual_count": 1,
-              "min_count": 1,
+              "min_count": 2,
               "max_count": null,
               "exact_count": null
             },
@@ -107528,74 +106371,16 @@
               "zone": "main",
               "actual_count": 0,
               "min_count": null,
-              "max_count": 0,
-              "exact_count": null
-            }
-          ]
-        },
-        {
-          "archetype_id": "cradle-control",
-          "archetype_name": "Cradle Control",
-          "subtype_id": null,
-          "subtype_name": null,
-          "rule_id": "cradle-natural-order",
-          "priority": 100,
-          "evidence": [
-            {
-              "card": "Green Sun's Zenith",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 3,
-              "max_count": null,
+              "max_count": 1,
               "exact_count": null
             },
             {
-              "card": "Natural Order",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 2,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Gaea's Cradle",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 2,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Craterhoof Behemoth",
-              "zone": "main",
-              "actual_count": 1,
-              "min_count": 1,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Glimpse of Nature",
+              "card": "Wight of the Reliquary",
               "zone": "main",
               "actual_count": 0,
               "min_count": null,
-              "max_count": null,
-              "exact_count": 0
-            },
-            {
-              "card": "Heritage Druid",
-              "zone": "main",
-              "actual_count": 0,
-              "min_count": null,
-              "max_count": null,
-              "exact_count": 0
-            },
-            {
-              "card": "Veteran Explorer",
-              "zone": "main",
-              "actual_count": 0,
-              "min_count": null,
-              "max_count": null,
-              "exact_count": 0
+              "max_count": 1,
+              "exact_count": null
             }
           ]
         }
@@ -107606,14 +106391,14 @@
           "archetype_name": "Elves",
           "subtype_id": "golgari",
           "subtype_name": "Golgari Elves",
-          "rule_id": "b123-elves-speaker-sabertooth",
+          "rule_id": "elves-mana-creature-engine",
           "priority": 110,
           "evidence": [
             {
               "card": "Green Sun's Zenith",
               "zone": "main",
               "actual_count": 4,
-              "min_count": 4,
+              "min_count": 3,
               "max_count": null,
               "exact_count": null
             },
@@ -107621,7 +106406,39 @@
               "card": "Gaea's Cradle",
               "zone": "main",
               "actual_count": 4,
-              "min_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Natural Order",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Allosaurus Shepherd",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Llanowar Elves",
+              "zone": "main",
+              "actual_count": 2,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Elvish Mystic",
+              "zone": "main",
+              "actual_count": 2,
+              "min_count": 2,
               "max_count": null,
               "exact_count": null
             },
@@ -107634,50 +106451,10 @@
               "exact_count": null
             },
             {
-              "card": "Quirion Ranger",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Allosaurus Shepherd",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Natural Order",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
               "card": "Formidable Speaker",
               "zone": "main",
               "actual_count": 4,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Badgermole Cub",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 4,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Temur Sabertooth",
-              "zone": "main",
-              "actual_count": 1,
-              "min_count": 1,
+              "min_count": 2,
               "max_count": null,
               "exact_count": null
             },
@@ -107694,80 +106471,21 @@
               "zone": "main",
               "actual_count": 0,
               "min_count": null,
-              "max_count": 0,
+              "max_count": 1,
+              "exact_count": null
+            },
+            {
+              "card": "Wight of the Reliquary",
+              "zone": "main",
+              "actual_count": 0,
+              "min_count": null,
+              "max_count": 1,
               "exact_count": null
             }
           ]
         }
       ],
-      "overridden_matches": [
-        {
-          "archetype_id": "cradle-control",
-          "archetype_name": "Cradle Control",
-          "subtype_id": null,
-          "subtype_name": null,
-          "rule_id": "cradle-natural-order",
-          "priority": 100,
-          "evidence": [
-            {
-              "card": "Green Sun's Zenith",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Natural Order",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 2,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Gaea's Cradle",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 2,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Craterhoof Behemoth",
-              "zone": "main",
-              "actual_count": 1,
-              "min_count": 1,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Glimpse of Nature",
-              "zone": "main",
-              "actual_count": 0,
-              "min_count": null,
-              "max_count": null,
-              "exact_count": 0
-            },
-            {
-              "card": "Heritage Druid",
-              "zone": "main",
-              "actual_count": 0,
-              "min_count": null,
-              "max_count": null,
-              "exact_count": 0
-            },
-            {
-              "card": "Veteran Explorer",
-              "zone": "main",
-              "actual_count": 0,
-              "min_count": null,
-              "max_count": null,
-              "exact_count": 0
-            }
-          ]
-        }
-      ],
+      "overridden_matches": [],
       "conflict_matches": [],
       "conflict_kind": null,
       "priority_tie": false,
@@ -110389,7 +109107,7 @@
         "archetype_name": "Elves",
         "subtype_id": "golgari",
         "subtype_name": "Golgari Elves",
-        "rule_id": "b123-elves-speaker-sabertooth",
+        "rule_id": "elves-mana-creature-engine",
         "priority": 110
       },
       "matched_rules": [
@@ -110398,14 +109116,14 @@
           "archetype_name": "Elves",
           "subtype_id": "golgari",
           "subtype_name": "Golgari Elves",
-          "rule_id": "b123-elves-speaker-sabertooth",
+          "rule_id": "elves-mana-creature-engine",
           "priority": 110,
           "evidence": [
             {
               "card": "Green Sun's Zenith",
               "zone": "main",
               "actual_count": 4,
-              "min_count": 4,
+              "min_count": 3,
               "max_count": null,
               "exact_count": null
             },
@@ -110413,7 +109131,31 @@
               "card": "Gaea's Cradle",
               "zone": "main",
               "actual_count": 4,
-              "min_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Natural Order",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Allosaurus Shepherd",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Llanowar Elves",
+              "zone": "main",
+              "actual_count": 2,
+              "min_count": 2,
               "max_count": null,
               "exact_count": null
             },
@@ -110426,50 +109168,10 @@
               "exact_count": null
             },
             {
-              "card": "Quirion Ranger",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Allosaurus Shepherd",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Natural Order",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
               "card": "Formidable Speaker",
               "zone": "main",
               "actual_count": 4,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Badgermole Cub",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 4,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Temur Sabertooth",
-              "zone": "main",
-              "actual_count": 1,
-              "min_count": 1,
+              "min_count": 2,
               "max_count": null,
               "exact_count": null
             },
@@ -110486,74 +109188,16 @@
               "zone": "main",
               "actual_count": 0,
               "min_count": null,
-              "max_count": 0,
-              "exact_count": null
-            }
-          ]
-        },
-        {
-          "archetype_id": "cradle-control",
-          "archetype_name": "Cradle Control",
-          "subtype_id": null,
-          "subtype_name": null,
-          "rule_id": "cradle-natural-order",
-          "priority": 100,
-          "evidence": [
-            {
-              "card": "Green Sun's Zenith",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 3,
-              "max_count": null,
+              "max_count": 1,
               "exact_count": null
             },
             {
-              "card": "Natural Order",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 2,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Gaea's Cradle",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 2,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Craterhoof Behemoth",
-              "zone": "main",
-              "actual_count": 1,
-              "min_count": 1,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Glimpse of Nature",
+              "card": "Wight of the Reliquary",
               "zone": "main",
               "actual_count": 0,
               "min_count": null,
-              "max_count": null,
-              "exact_count": 0
-            },
-            {
-              "card": "Heritage Druid",
-              "zone": "main",
-              "actual_count": 0,
-              "min_count": null,
-              "max_count": null,
-              "exact_count": 0
-            },
-            {
-              "card": "Veteran Explorer",
-              "zone": "main",
-              "actual_count": 0,
-              "min_count": null,
-              "max_count": null,
-              "exact_count": 0
+              "max_count": 1,
+              "exact_count": null
             }
           ]
         }
@@ -110564,14 +109208,14 @@
           "archetype_name": "Elves",
           "subtype_id": "golgari",
           "subtype_name": "Golgari Elves",
-          "rule_id": "b123-elves-speaker-sabertooth",
+          "rule_id": "elves-mana-creature-engine",
           "priority": 110,
           "evidence": [
             {
               "card": "Green Sun's Zenith",
               "zone": "main",
               "actual_count": 4,
-              "min_count": 4,
+              "min_count": 3,
               "max_count": null,
               "exact_count": null
             },
@@ -110579,7 +109223,31 @@
               "card": "Gaea's Cradle",
               "zone": "main",
               "actual_count": 4,
-              "min_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Natural Order",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Allosaurus Shepherd",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Llanowar Elves",
+              "zone": "main",
+              "actual_count": 2,
+              "min_count": 2,
               "max_count": null,
               "exact_count": null
             },
@@ -110592,50 +109260,10 @@
               "exact_count": null
             },
             {
-              "card": "Quirion Ranger",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Allosaurus Shepherd",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Natural Order",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
               "card": "Formidable Speaker",
               "zone": "main",
               "actual_count": 4,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Badgermole Cub",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 4,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Temur Sabertooth",
-              "zone": "main",
-              "actual_count": 1,
-              "min_count": 1,
+              "min_count": 2,
               "max_count": null,
               "exact_count": null
             },
@@ -110652,80 +109280,21 @@
               "zone": "main",
               "actual_count": 0,
               "min_count": null,
-              "max_count": 0,
+              "max_count": 1,
+              "exact_count": null
+            },
+            {
+              "card": "Wight of the Reliquary",
+              "zone": "main",
+              "actual_count": 0,
+              "min_count": null,
+              "max_count": 1,
               "exact_count": null
             }
           ]
         }
       ],
-      "overridden_matches": [
-        {
-          "archetype_id": "cradle-control",
-          "archetype_name": "Cradle Control",
-          "subtype_id": null,
-          "subtype_name": null,
-          "rule_id": "cradle-natural-order",
-          "priority": 100,
-          "evidence": [
-            {
-              "card": "Green Sun's Zenith",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Natural Order",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 2,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Gaea's Cradle",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 2,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Craterhoof Behemoth",
-              "zone": "main",
-              "actual_count": 1,
-              "min_count": 1,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Glimpse of Nature",
-              "zone": "main",
-              "actual_count": 0,
-              "min_count": null,
-              "max_count": null,
-              "exact_count": 0
-            },
-            {
-              "card": "Heritage Druid",
-              "zone": "main",
-              "actual_count": 0,
-              "min_count": null,
-              "max_count": null,
-              "exact_count": 0
-            },
-            {
-              "card": "Veteran Explorer",
-              "zone": "main",
-              "actual_count": 0,
-              "min_count": null,
-              "max_count": null,
-              "exact_count": 0
-            }
-          ]
-        }
-      ],
+      "overridden_matches": [],
       "conflict_matches": [],
       "conflict_kind": null,
       "priority_tie": false,
@@ -143233,7 +141802,7 @@
         "archetype_name": "Elves",
         "subtype_id": "golgari",
         "subtype_name": "Golgari Elves",
-        "rule_id": "b123-elves-speaker-sabertooth",
+        "rule_id": "elves-mana-creature-engine",
         "priority": 110
       },
       "matched_rules": [
@@ -143242,14 +141811,14 @@
           "archetype_name": "Elves",
           "subtype_id": "golgari",
           "subtype_name": "Golgari Elves",
-          "rule_id": "b123-elves-speaker-sabertooth",
+          "rule_id": "elves-mana-creature-engine",
           "priority": 110,
           "evidence": [
             {
               "card": "Green Sun's Zenith",
               "zone": "main",
               "actual_count": 4,
-              "min_count": 4,
+              "min_count": 3,
               "max_count": null,
               "exact_count": null
             },
@@ -143257,7 +141826,47 @@
               "card": "Gaea's Cradle",
               "zone": "main",
               "actual_count": 4,
-              "min_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Natural Order",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Allosaurus Shepherd",
+              "zone": "main",
+              "actual_count": 3,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Llanowar Elves",
+              "zone": "main",
+              "actual_count": 2,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Fyndhorn Elves",
+              "zone": "main",
+              "actual_count": 2,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Elvish Mystic",
+              "zone": "main",
+              "actual_count": 2,
+              "min_count": 2,
               "max_count": null,
               "exact_count": null
             },
@@ -143270,50 +141879,10 @@
               "exact_count": null
             },
             {
-              "card": "Quirion Ranger",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Allosaurus Shepherd",
-              "zone": "main",
-              "actual_count": 3,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Natural Order",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
               "card": "Formidable Speaker",
               "zone": "main",
               "actual_count": 3,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Badgermole Cub",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 4,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Temur Sabertooth",
-              "zone": "main",
-              "actual_count": 1,
-              "min_count": 1,
+              "min_count": 2,
               "max_count": null,
               "exact_count": null
             },
@@ -143330,74 +141899,16 @@
               "zone": "main",
               "actual_count": 0,
               "min_count": null,
-              "max_count": 0,
-              "exact_count": null
-            }
-          ]
-        },
-        {
-          "archetype_id": "cradle-control",
-          "archetype_name": "Cradle Control",
-          "subtype_id": null,
-          "subtype_name": null,
-          "rule_id": "cradle-natural-order",
-          "priority": 100,
-          "evidence": [
-            {
-              "card": "Green Sun's Zenith",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 3,
-              "max_count": null,
+              "max_count": 1,
               "exact_count": null
             },
             {
-              "card": "Natural Order",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 2,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Gaea's Cradle",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 2,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Craterhoof Behemoth",
-              "zone": "main",
-              "actual_count": 1,
-              "min_count": 1,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Glimpse of Nature",
+              "card": "Wight of the Reliquary",
               "zone": "main",
               "actual_count": 0,
               "min_count": null,
-              "max_count": null,
-              "exact_count": 0
-            },
-            {
-              "card": "Heritage Druid",
-              "zone": "main",
-              "actual_count": 0,
-              "min_count": null,
-              "max_count": null,
-              "exact_count": 0
-            },
-            {
-              "card": "Veteran Explorer",
-              "zone": "main",
-              "actual_count": 0,
-              "min_count": null,
-              "max_count": null,
-              "exact_count": 0
+              "max_count": 1,
+              "exact_count": null
             }
           ]
         }
@@ -143408,14 +141919,14 @@
           "archetype_name": "Elves",
           "subtype_id": "golgari",
           "subtype_name": "Golgari Elves",
-          "rule_id": "b123-elves-speaker-sabertooth",
+          "rule_id": "elves-mana-creature-engine",
           "priority": 110,
           "evidence": [
             {
               "card": "Green Sun's Zenith",
               "zone": "main",
               "actual_count": 4,
-              "min_count": 4,
+              "min_count": 3,
               "max_count": null,
               "exact_count": null
             },
@@ -143423,7 +141934,47 @@
               "card": "Gaea's Cradle",
               "zone": "main",
               "actual_count": 4,
-              "min_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Natural Order",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Allosaurus Shepherd",
+              "zone": "main",
+              "actual_count": 3,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Llanowar Elves",
+              "zone": "main",
+              "actual_count": 2,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Fyndhorn Elves",
+              "zone": "main",
+              "actual_count": 2,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Elvish Mystic",
+              "zone": "main",
+              "actual_count": 2,
+              "min_count": 2,
               "max_count": null,
               "exact_count": null
             },
@@ -143436,50 +141987,10 @@
               "exact_count": null
             },
             {
-              "card": "Quirion Ranger",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Allosaurus Shepherd",
-              "zone": "main",
-              "actual_count": 3,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Natural Order",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
               "card": "Formidable Speaker",
               "zone": "main",
               "actual_count": 3,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Badgermole Cub",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 4,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Temur Sabertooth",
-              "zone": "main",
-              "actual_count": 1,
-              "min_count": 1,
+              "min_count": 2,
               "max_count": null,
               "exact_count": null
             },
@@ -143496,80 +142007,21 @@
               "zone": "main",
               "actual_count": 0,
               "min_count": null,
-              "max_count": 0,
+              "max_count": 1,
+              "exact_count": null
+            },
+            {
+              "card": "Wight of the Reliquary",
+              "zone": "main",
+              "actual_count": 0,
+              "min_count": null,
+              "max_count": 1,
               "exact_count": null
             }
           ]
         }
       ],
-      "overridden_matches": [
-        {
-          "archetype_id": "cradle-control",
-          "archetype_name": "Cradle Control",
-          "subtype_id": null,
-          "subtype_name": null,
-          "rule_id": "cradle-natural-order",
-          "priority": 100,
-          "evidence": [
-            {
-              "card": "Green Sun's Zenith",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Natural Order",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 2,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Gaea's Cradle",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 2,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Craterhoof Behemoth",
-              "zone": "main",
-              "actual_count": 1,
-              "min_count": 1,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Glimpse of Nature",
-              "zone": "main",
-              "actual_count": 0,
-              "min_count": null,
-              "max_count": null,
-              "exact_count": 0
-            },
-            {
-              "card": "Heritage Druid",
-              "zone": "main",
-              "actual_count": 0,
-              "min_count": null,
-              "max_count": null,
-              "exact_count": 0
-            },
-            {
-              "card": "Veteran Explorer",
-              "zone": "main",
-              "actual_count": 0,
-              "min_count": null,
-              "max_count": null,
-              "exact_count": 0
-            }
-          ]
-        }
-      ],
+      "overridden_matches": [],
       "conflict_matches": [],
       "conflict_kind": null,
       "priority_tie": false,
@@ -161338,7 +159790,7 @@
         "archetype_name": "Elves",
         "subtype_id": "golgari",
         "subtype_name": "Golgari Elves",
-        "rule_id": "b123-elves-speaker-sabertooth",
+        "rule_id": "elves-mana-creature-engine",
         "priority": 110
       },
       "matched_rules": [
@@ -161347,14 +159799,14 @@
           "archetype_name": "Elves",
           "subtype_id": "golgari",
           "subtype_name": "Golgari Elves",
-          "rule_id": "b123-elves-speaker-sabertooth",
+          "rule_id": "elves-mana-creature-engine",
           "priority": 110,
           "evidence": [
             {
               "card": "Green Sun's Zenith",
               "zone": "main",
               "actual_count": 4,
-              "min_count": 4,
+              "min_count": 3,
               "max_count": null,
               "exact_count": null
             },
@@ -161362,7 +159814,47 @@
               "card": "Gaea's Cradle",
               "zone": "main",
               "actual_count": 4,
-              "min_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Natural Order",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Allosaurus Shepherd",
+              "zone": "main",
+              "actual_count": 3,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Llanowar Elves",
+              "zone": "main",
+              "actual_count": 2,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Fyndhorn Elves",
+              "zone": "main",
+              "actual_count": 2,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Elvish Mystic",
+              "zone": "main",
+              "actual_count": 2,
+              "min_count": 2,
               "max_count": null,
               "exact_count": null
             },
@@ -161375,50 +159867,10 @@
               "exact_count": null
             },
             {
-              "card": "Quirion Ranger",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Allosaurus Shepherd",
-              "zone": "main",
-              "actual_count": 3,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Natural Order",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
               "card": "Formidable Speaker",
               "zone": "main",
               "actual_count": 3,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Badgermole Cub",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 4,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Temur Sabertooth",
-              "zone": "main",
-              "actual_count": 1,
-              "min_count": 1,
+              "min_count": 2,
               "max_count": null,
               "exact_count": null
             },
@@ -161435,74 +159887,16 @@
               "zone": "main",
               "actual_count": 0,
               "min_count": null,
-              "max_count": 0,
-              "exact_count": null
-            }
-          ]
-        },
-        {
-          "archetype_id": "cradle-control",
-          "archetype_name": "Cradle Control",
-          "subtype_id": null,
-          "subtype_name": null,
-          "rule_id": "cradle-natural-order",
-          "priority": 100,
-          "evidence": [
-            {
-              "card": "Green Sun's Zenith",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 3,
-              "max_count": null,
+              "max_count": 1,
               "exact_count": null
             },
             {
-              "card": "Natural Order",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 2,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Gaea's Cradle",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 2,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Craterhoof Behemoth",
-              "zone": "main",
-              "actual_count": 1,
-              "min_count": 1,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Glimpse of Nature",
+              "card": "Wight of the Reliquary",
               "zone": "main",
               "actual_count": 0,
               "min_count": null,
-              "max_count": null,
-              "exact_count": 0
-            },
-            {
-              "card": "Heritage Druid",
-              "zone": "main",
-              "actual_count": 0,
-              "min_count": null,
-              "max_count": null,
-              "exact_count": 0
-            },
-            {
-              "card": "Veteran Explorer",
-              "zone": "main",
-              "actual_count": 0,
-              "min_count": null,
-              "max_count": null,
-              "exact_count": 0
+              "max_count": 1,
+              "exact_count": null
             }
           ]
         }
@@ -161513,14 +159907,14 @@
           "archetype_name": "Elves",
           "subtype_id": "golgari",
           "subtype_name": "Golgari Elves",
-          "rule_id": "b123-elves-speaker-sabertooth",
+          "rule_id": "elves-mana-creature-engine",
           "priority": 110,
           "evidence": [
             {
               "card": "Green Sun's Zenith",
               "zone": "main",
               "actual_count": 4,
-              "min_count": 4,
+              "min_count": 3,
               "max_count": null,
               "exact_count": null
             },
@@ -161528,7 +159922,47 @@
               "card": "Gaea's Cradle",
               "zone": "main",
               "actual_count": 4,
-              "min_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Natural Order",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Allosaurus Shepherd",
+              "zone": "main",
+              "actual_count": 3,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Llanowar Elves",
+              "zone": "main",
+              "actual_count": 2,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Fyndhorn Elves",
+              "zone": "main",
+              "actual_count": 2,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Elvish Mystic",
+              "zone": "main",
+              "actual_count": 2,
+              "min_count": 2,
               "max_count": null,
               "exact_count": null
             },
@@ -161541,50 +159975,10 @@
               "exact_count": null
             },
             {
-              "card": "Quirion Ranger",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Allosaurus Shepherd",
-              "zone": "main",
-              "actual_count": 3,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Natural Order",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
               "card": "Formidable Speaker",
               "zone": "main",
               "actual_count": 3,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Badgermole Cub",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 4,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Temur Sabertooth",
-              "zone": "main",
-              "actual_count": 1,
-              "min_count": 1,
+              "min_count": 2,
               "max_count": null,
               "exact_count": null
             },
@@ -161601,80 +159995,21 @@
               "zone": "main",
               "actual_count": 0,
               "min_count": null,
-              "max_count": 0,
+              "max_count": 1,
+              "exact_count": null
+            },
+            {
+              "card": "Wight of the Reliquary",
+              "zone": "main",
+              "actual_count": 0,
+              "min_count": null,
+              "max_count": 1,
               "exact_count": null
             }
           ]
         }
       ],
-      "overridden_matches": [
-        {
-          "archetype_id": "cradle-control",
-          "archetype_name": "Cradle Control",
-          "subtype_id": null,
-          "subtype_name": null,
-          "rule_id": "cradle-natural-order",
-          "priority": 100,
-          "evidence": [
-            {
-              "card": "Green Sun's Zenith",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Natural Order",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 2,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Gaea's Cradle",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 2,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Craterhoof Behemoth",
-              "zone": "main",
-              "actual_count": 1,
-              "min_count": 1,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Glimpse of Nature",
-              "zone": "main",
-              "actual_count": 0,
-              "min_count": null,
-              "max_count": null,
-              "exact_count": 0
-            },
-            {
-              "card": "Heritage Druid",
-              "zone": "main",
-              "actual_count": 0,
-              "min_count": null,
-              "max_count": null,
-              "exact_count": 0
-            },
-            {
-              "card": "Veteran Explorer",
-              "zone": "main",
-              "actual_count": 0,
-              "min_count": null,
-              "max_count": null,
-              "exact_count": 0
-            }
-          ]
-        }
-      ],
+      "overridden_matches": [],
       "conflict_matches": [],
       "conflict_kind": null,
       "priority_tie": false,
@@ -176700,7 +175035,7 @@
         "archetype_id": "multicolor-beanstalk-control",
         "archetype_name": "Multi-Color Beanstalk Control",
         "subtype_id": "wubg",
-        "subtype_name": "Beanstalk Control (Non-Red)",
+        "subtype_name": "4-Color Beanstalk Control (Non-Red)",
         "rule_id": "tail-multicolor-bow",
         "priority": 120
       },
@@ -176709,7 +175044,7 @@
           "archetype_id": "multicolor-beanstalk-control",
           "archetype_name": "Multi-Color Beanstalk Control",
           "subtype_id": "wubg",
-          "subtype_name": "Beanstalk Control (Non-Red)",
+          "subtype_name": "4-Color Beanstalk Control (Non-Red)",
           "rule_id": "tail-multicolor-bow",
           "priority": 120,
           "evidence": [
@@ -176811,7 +175146,7 @@
           "archetype_id": "multicolor-beanstalk-control",
           "archetype_name": "Multi-Color Beanstalk Control",
           "subtype_id": "wubg",
-          "subtype_name": "Beanstalk Control (Non-Red)",
+          "subtype_name": "4-Color Beanstalk Control (Non-Red)",
           "rule_id": "tail-multicolor-bow",
           "priority": 120,
           "evidence": [
@@ -178769,7 +177104,7 @@
         "archetype_name": "Elves",
         "subtype_id": "golgari",
         "subtype_name": "Golgari Elves",
-        "rule_id": "b123-elves-speaker-sabertooth",
+        "rule_id": "elves-mana-creature-engine",
         "priority": 110
       },
       "matched_rules": [
@@ -178778,14 +177113,14 @@
           "archetype_name": "Elves",
           "subtype_id": "golgari",
           "subtype_name": "Golgari Elves",
-          "rule_id": "b123-elves-speaker-sabertooth",
+          "rule_id": "elves-mana-creature-engine",
           "priority": 110,
           "evidence": [
             {
               "card": "Green Sun's Zenith",
               "zone": "main",
               "actual_count": 4,
-              "min_count": 4,
+              "min_count": 3,
               "max_count": null,
               "exact_count": null
             },
@@ -178793,7 +177128,47 @@
               "card": "Gaea's Cradle",
               "zone": "main",
               "actual_count": 4,
-              "min_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Natural Order",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Allosaurus Shepherd",
+              "zone": "main",
+              "actual_count": 3,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Llanowar Elves",
+              "zone": "main",
+              "actual_count": 2,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Fyndhorn Elves",
+              "zone": "main",
+              "actual_count": 2,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Elvish Mystic",
+              "zone": "main",
+              "actual_count": 2,
+              "min_count": 2,
               "max_count": null,
               "exact_count": null
             },
@@ -178806,50 +177181,10 @@
               "exact_count": null
             },
             {
-              "card": "Quirion Ranger",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Allosaurus Shepherd",
-              "zone": "main",
-              "actual_count": 3,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Natural Order",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
               "card": "Formidable Speaker",
               "zone": "main",
               "actual_count": 3,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Badgermole Cub",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 4,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Temur Sabertooth",
-              "zone": "main",
-              "actual_count": 1,
-              "min_count": 1,
+              "min_count": 2,
               "max_count": null,
               "exact_count": null
             },
@@ -178866,74 +177201,16 @@
               "zone": "main",
               "actual_count": 0,
               "min_count": null,
-              "max_count": 0,
-              "exact_count": null
-            }
-          ]
-        },
-        {
-          "archetype_id": "cradle-control",
-          "archetype_name": "Cradle Control",
-          "subtype_id": null,
-          "subtype_name": null,
-          "rule_id": "cradle-natural-order",
-          "priority": 100,
-          "evidence": [
-            {
-              "card": "Green Sun's Zenith",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 3,
-              "max_count": null,
+              "max_count": 1,
               "exact_count": null
             },
             {
-              "card": "Natural Order",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 2,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Gaea's Cradle",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 2,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Craterhoof Behemoth",
-              "zone": "main",
-              "actual_count": 1,
-              "min_count": 1,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Glimpse of Nature",
+              "card": "Wight of the Reliquary",
               "zone": "main",
               "actual_count": 0,
               "min_count": null,
-              "max_count": null,
-              "exact_count": 0
-            },
-            {
-              "card": "Heritage Druid",
-              "zone": "main",
-              "actual_count": 0,
-              "min_count": null,
-              "max_count": null,
-              "exact_count": 0
-            },
-            {
-              "card": "Veteran Explorer",
-              "zone": "main",
-              "actual_count": 0,
-              "min_count": null,
-              "max_count": null,
-              "exact_count": 0
+              "max_count": 1,
+              "exact_count": null
             }
           ]
         }
@@ -178944,14 +177221,14 @@
           "archetype_name": "Elves",
           "subtype_id": "golgari",
           "subtype_name": "Golgari Elves",
-          "rule_id": "b123-elves-speaker-sabertooth",
+          "rule_id": "elves-mana-creature-engine",
           "priority": 110,
           "evidence": [
             {
               "card": "Green Sun's Zenith",
               "zone": "main",
               "actual_count": 4,
-              "min_count": 4,
+              "min_count": 3,
               "max_count": null,
               "exact_count": null
             },
@@ -178959,7 +177236,47 @@
               "card": "Gaea's Cradle",
               "zone": "main",
               "actual_count": 4,
-              "min_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Natural Order",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Allosaurus Shepherd",
+              "zone": "main",
+              "actual_count": 3,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Llanowar Elves",
+              "zone": "main",
+              "actual_count": 2,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Fyndhorn Elves",
+              "zone": "main",
+              "actual_count": 2,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Elvish Mystic",
+              "zone": "main",
+              "actual_count": 2,
+              "min_count": 2,
               "max_count": null,
               "exact_count": null
             },
@@ -178972,50 +177289,10 @@
               "exact_count": null
             },
             {
-              "card": "Quirion Ranger",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Allosaurus Shepherd",
-              "zone": "main",
-              "actual_count": 3,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Natural Order",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
               "card": "Formidable Speaker",
               "zone": "main",
               "actual_count": 3,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Badgermole Cub",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 4,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Temur Sabertooth",
-              "zone": "main",
-              "actual_count": 1,
-              "min_count": 1,
+              "min_count": 2,
               "max_count": null,
               "exact_count": null
             },
@@ -179032,80 +177309,21 @@
               "zone": "main",
               "actual_count": 0,
               "min_count": null,
-              "max_count": 0,
+              "max_count": 1,
+              "exact_count": null
+            },
+            {
+              "card": "Wight of the Reliquary",
+              "zone": "main",
+              "actual_count": 0,
+              "min_count": null,
+              "max_count": 1,
               "exact_count": null
             }
           ]
         }
       ],
-      "overridden_matches": [
-        {
-          "archetype_id": "cradle-control",
-          "archetype_name": "Cradle Control",
-          "subtype_id": null,
-          "subtype_name": null,
-          "rule_id": "cradle-natural-order",
-          "priority": 100,
-          "evidence": [
-            {
-              "card": "Green Sun's Zenith",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Natural Order",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 2,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Gaea's Cradle",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 2,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Craterhoof Behemoth",
-              "zone": "main",
-              "actual_count": 1,
-              "min_count": 1,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Glimpse of Nature",
-              "zone": "main",
-              "actual_count": 0,
-              "min_count": null,
-              "max_count": null,
-              "exact_count": 0
-            },
-            {
-              "card": "Heritage Druid",
-              "zone": "main",
-              "actual_count": 0,
-              "min_count": null,
-              "max_count": null,
-              "exact_count": 0
-            },
-            {
-              "card": "Veteran Explorer",
-              "zone": "main",
-              "actual_count": 0,
-              "min_count": null,
-              "max_count": null,
-              "exact_count": 0
-            }
-          ]
-        }
-      ],
+      "overridden_matches": [],
       "conflict_matches": [],
       "conflict_kind": null,
       "priority_tie": false,
@@ -206972,7 +205190,7 @@
         "archetype_name": "Elves",
         "subtype_id": "golgari",
         "subtype_name": "Golgari Elves",
-        "rule_id": "b123-elves-speaker-sabertooth",
+        "rule_id": "elves-mana-creature-engine",
         "priority": 110
       },
       "matched_rules": [
@@ -206981,14 +205199,14 @@
           "archetype_name": "Elves",
           "subtype_id": "golgari",
           "subtype_name": "Golgari Elves",
-          "rule_id": "b123-elves-speaker-sabertooth",
+          "rule_id": "elves-mana-creature-engine",
           "priority": 110,
           "evidence": [
             {
               "card": "Green Sun's Zenith",
               "zone": "main",
               "actual_count": 4,
-              "min_count": 4,
+              "min_count": 3,
               "max_count": null,
               "exact_count": null
             },
@@ -206996,7 +205214,39 @@
               "card": "Gaea's Cradle",
               "zone": "main",
               "actual_count": 4,
-              "min_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Natural Order",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Allosaurus Shepherd",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Llanowar Elves",
+              "zone": "main",
+              "actual_count": 3,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Elvish Mystic",
+              "zone": "main",
+              "actual_count": 2,
+              "min_count": 2,
               "max_count": null,
               "exact_count": null
             },
@@ -207009,50 +205259,10 @@
               "exact_count": null
             },
             {
-              "card": "Quirion Ranger",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Allosaurus Shepherd",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Natural Order",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
               "card": "Formidable Speaker",
               "zone": "main",
               "actual_count": 3,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Badgermole Cub",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 4,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Temur Sabertooth",
-              "zone": "main",
-              "actual_count": 1,
-              "min_count": 1,
+              "min_count": 2,
               "max_count": null,
               "exact_count": null
             },
@@ -207069,74 +205279,16 @@
               "zone": "main",
               "actual_count": 0,
               "min_count": null,
-              "max_count": 0,
-              "exact_count": null
-            }
-          ]
-        },
-        {
-          "archetype_id": "cradle-control",
-          "archetype_name": "Cradle Control",
-          "subtype_id": null,
-          "subtype_name": null,
-          "rule_id": "cradle-natural-order",
-          "priority": 100,
-          "evidence": [
-            {
-              "card": "Green Sun's Zenith",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 3,
-              "max_count": null,
+              "max_count": 1,
               "exact_count": null
             },
             {
-              "card": "Natural Order",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 2,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Gaea's Cradle",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 2,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Craterhoof Behemoth",
-              "zone": "main",
-              "actual_count": 1,
-              "min_count": 1,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Glimpse of Nature",
+              "card": "Wight of the Reliquary",
               "zone": "main",
               "actual_count": 0,
               "min_count": null,
-              "max_count": null,
-              "exact_count": 0
-            },
-            {
-              "card": "Heritage Druid",
-              "zone": "main",
-              "actual_count": 0,
-              "min_count": null,
-              "max_count": null,
-              "exact_count": 0
-            },
-            {
-              "card": "Veteran Explorer",
-              "zone": "main",
-              "actual_count": 0,
-              "min_count": null,
-              "max_count": null,
-              "exact_count": 0
+              "max_count": 1,
+              "exact_count": null
             }
           ]
         }
@@ -207147,14 +205299,14 @@
           "archetype_name": "Elves",
           "subtype_id": "golgari",
           "subtype_name": "Golgari Elves",
-          "rule_id": "b123-elves-speaker-sabertooth",
+          "rule_id": "elves-mana-creature-engine",
           "priority": 110,
           "evidence": [
             {
               "card": "Green Sun's Zenith",
               "zone": "main",
               "actual_count": 4,
-              "min_count": 4,
+              "min_count": 3,
               "max_count": null,
               "exact_count": null
             },
@@ -207162,7 +205314,39 @@
               "card": "Gaea's Cradle",
               "zone": "main",
               "actual_count": 4,
-              "min_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Natural Order",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Allosaurus Shepherd",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Llanowar Elves",
+              "zone": "main",
+              "actual_count": 3,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Elvish Mystic",
+              "zone": "main",
+              "actual_count": 2,
+              "min_count": 2,
               "max_count": null,
               "exact_count": null
             },
@@ -207175,50 +205359,10 @@
               "exact_count": null
             },
             {
-              "card": "Quirion Ranger",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Allosaurus Shepherd",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Natural Order",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
               "card": "Formidable Speaker",
               "zone": "main",
               "actual_count": 3,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Badgermole Cub",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 4,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Temur Sabertooth",
-              "zone": "main",
-              "actual_count": 1,
-              "min_count": 1,
+              "min_count": 2,
               "max_count": null,
               "exact_count": null
             },
@@ -207235,80 +205379,21 @@
               "zone": "main",
               "actual_count": 0,
               "min_count": null,
-              "max_count": 0,
+              "max_count": 1,
+              "exact_count": null
+            },
+            {
+              "card": "Wight of the Reliquary",
+              "zone": "main",
+              "actual_count": 0,
+              "min_count": null,
+              "max_count": 1,
               "exact_count": null
             }
           ]
         }
       ],
-      "overridden_matches": [
-        {
-          "archetype_id": "cradle-control",
-          "archetype_name": "Cradle Control",
-          "subtype_id": null,
-          "subtype_name": null,
-          "rule_id": "cradle-natural-order",
-          "priority": 100,
-          "evidence": [
-            {
-              "card": "Green Sun's Zenith",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 3,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Natural Order",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 2,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Gaea's Cradle",
-              "zone": "main",
-              "actual_count": 4,
-              "min_count": 2,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Craterhoof Behemoth",
-              "zone": "main",
-              "actual_count": 1,
-              "min_count": 1,
-              "max_count": null,
-              "exact_count": null
-            },
-            {
-              "card": "Glimpse of Nature",
-              "zone": "main",
-              "actual_count": 0,
-              "min_count": null,
-              "max_count": null,
-              "exact_count": 0
-            },
-            {
-              "card": "Heritage Druid",
-              "zone": "main",
-              "actual_count": 0,
-              "min_count": null,
-              "max_count": null,
-              "exact_count": 0
-            },
-            {
-              "card": "Veteran Explorer",
-              "zone": "main",
-              "actual_count": 0,
-              "min_count": null,
-              "max_count": null,
-              "exact_count": 0
-            }
-          ]
-        }
-      ],
+      "overridden_matches": [],
       "conflict_matches": [],
       "conflict_kind": null,
       "priority_tie": false,

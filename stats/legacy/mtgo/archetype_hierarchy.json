@@ -2,11 +2,11 @@
   "schema_version": "1.1.0",
   "format": "legacy",
   "source": "mtgo",
-  "classifier_digest": "d06f95dc47959866e681d6a496222be89ed532040ca3c36361698e4de1b2270e",
-  "rules_updated": "2026-12-14T22:33:10+09:00",
+  "classifier_digest": "0f11b6600ed9ededcd61ef9dae7aa46144fa95f164f913324b587876c30b00cc",
+  "rules_updated": "2026-12-21T22:37:06+09:00",
   "summary": {
-    "parents": 237,
-    "leaves": 289,
+    "parents": 239,
+    "leaves": 292,
     "expandable_parents": 12
   },
   "parents": [
@@ -52,6 +52,14 @@
       "name": "Punishing Fire Midrange",
       "expandable": false,
       "subtype_ids": []
+    },
+    {
+      "id": "aluren",
+      "name": "Aluren",
+      "expandable": false,
+      "subtype_ids": [
+        "aluren/cradle"
+      ]
     },
     {
       "id": "aluren-tell",
@@ -487,6 +495,7 @@
       "subtype_ids": [
         "elves/golgari",
         "elves/gruul",
+        "elves/jund",
         "elves/selesnya"
       ]
     },
@@ -744,6 +753,12 @@
     {
       "id": "jeskai-land-destruction",
       "name": "Jeskai Land Destruction",
+      "expandable": false,
+      "subtype_ids": []
+    },
+    {
+      "id": "jeskai-mission",
+      "name": "Jeskai Mission",
       "expandable": false,
       "subtype_ids": []
     },
@@ -1124,7 +1139,7 @@
     },
     {
       "id": "non-black-miracles",
-      "name": "Miracles (Non-Black)",
+      "name": "4-Color Miracles (Non-Black)",
       "expandable": false,
       "subtype_ids": []
     },
@@ -1136,19 +1151,19 @@
     },
     {
       "id": "non-green-control",
-      "name": "Control",
+      "name": "4-Color Control",
       "expandable": false,
       "subtype_ids": []
     },
     {
       "id": "non-green-reanimator",
-      "name": "Reanimator (Non-Green)",
+      "name": "4-Color Reanimator (Non-Green)",
       "expandable": false,
       "subtype_ids": []
     },
     {
       "id": "non-red-depths",
-      "name": "Depths (Non-Red)",
+      "name": "4-Color Depths (Non-Red)",
       "expandable": false,
       "subtype_ids": []
     },
@@ -1160,7 +1175,7 @@
     },
     {
       "id": "non-white-reanimator",
-      "name": "Reanimator (Non-White)",
+      "name": "4-Color Reanimator (Non-White)",
       "expandable": false,
       "subtype_ids": []
     },
@@ -1615,6 +1630,14 @@
       "display_name": "Punishing Fire Midrange",
       "parent_id": "aggro-loam",
       "subtype_id": null
+    },
+    {
+      "id": "aluren/cradle",
+      "kind": "subtype",
+      "name": "Cradle Aluren",
+      "display_name": "Cradle Aluren",
+      "parent_id": "aluren",
+      "subtype_id": "cradle"
     },
     {
       "id": "aluren-tell",
@@ -2225,6 +2248,14 @@
       "subtype_id": "gruul"
     },
     {
+      "id": "elves/jund",
+      "kind": "subtype",
+      "name": "Jund Elves",
+      "display_name": "Jund Elves",
+      "parent_id": "elves",
+      "subtype_id": "jund"
+    },
+    {
       "id": "elves/selesnya",
       "kind": "subtype",
       "name": "Selesnya Elves",
@@ -2590,6 +2621,14 @@
       "name": "Jeskai Land Destruction",
       "display_name": "Jeskai Land Destruction",
       "parent_id": "jeskai-land-destruction",
+      "subtype_id": null
+    },
+    {
+      "id": "jeskai-mission",
+      "kind": "archetype",
+      "name": "Jeskai Mission",
+      "display_name": "Jeskai Mission",
+      "parent_id": "jeskai-mission",
       "subtype_id": null
     },
     {
@@ -2995,16 +3034,16 @@
     {
       "id": "multicolor-beanstalk-control/wubg",
       "kind": "subtype",
-      "name": "Beanstalk Control (Non-Red)",
-      "display_name": "Beanstalk Control (Non-Red)",
+      "name": "4-Color Beanstalk Control (Non-Red)",
+      "display_name": "4-Color Beanstalk Control (Non-Red)",
       "parent_id": "multicolor-beanstalk-control",
       "subtype_id": "wubg"
     },
     {
       "id": "multicolor-beanstalk-control/wubg-yorion",
       "kind": "subtype",
-      "name": "Yorion Beanstalk Control (Non-Red)",
-      "display_name": "Yorion Beanstalk Control (Non-Red)",
+      "name": "4-Color Yorion Beanstalk Control (Non-Red)",
+      "display_name": "4-Color Yorion Beanstalk Control (Non-Red)",
       "parent_id": "multicolor-beanstalk-control",
       "subtype_id": "wubg-yorion"
     },
@@ -3027,16 +3066,16 @@
     {
       "id": "multicolor-beanstalk-control/wurg",
       "kind": "subtype",
-      "name": "Beanstalk Control (Non-Black)",
-      "display_name": "Beanstalk Control (Non-Black)",
+      "name": "4-Color Beanstalk Control (Non-Black)",
+      "display_name": "4-Color Beanstalk Control (Non-Black)",
       "parent_id": "multicolor-beanstalk-control",
       "subtype_id": "wurg"
     },
     {
       "id": "multicolor-beanstalk-control/wurg-yorion",
       "kind": "subtype",
-      "name": "Yorion Beanstalk Control (Non-Black)",
-      "display_name": "Yorion Beanstalk Control (Non-Black)",
+      "name": "4-Color Yorion Beanstalk Control (Non-Black)",
+      "display_name": "4-Color Yorion Beanstalk Control (Non-Black)",
       "parent_id": "multicolor-beanstalk-control",
       "subtype_id": "wurg-yorion"
     },
@@ -3147,8 +3186,8 @@
     {
       "id": "non-black-miracles",
       "kind": "archetype",
-      "name": "Miracles (Non-Black)",
-      "display_name": "Miracles (Non-Black)",
+      "name": "4-Color Miracles (Non-Black)",
+      "display_name": "4-Color Miracles (Non-Black)",
       "parent_id": "non-black-miracles",
       "subtype_id": null
     },
@@ -3163,24 +3202,24 @@
     {
       "id": "non-green-control",
       "kind": "archetype",
-      "name": "Control",
-      "display_name": "Control",
+      "name": "4-Color Control",
+      "display_name": "4-Color Control",
       "parent_id": "non-green-control",
       "subtype_id": null
     },
     {
       "id": "non-green-reanimator",
       "kind": "archetype",
-      "name": "Reanimator (Non-Green)",
-      "display_name": "Reanimator (Non-Green)",
+      "name": "4-Color Reanimator (Non-Green)",
+      "display_name": "4-Color Reanimator (Non-Green)",
       "parent_id": "non-green-reanimator",
       "subtype_id": null
     },
     {
       "id": "non-red-depths",
       "kind": "archetype",
-      "name": "Depths (Non-Red)",
-      "display_name": "Depths (Non-Red)",
+      "name": "4-Color Depths (Non-Red)",
+      "display_name": "4-Color Depths (Non-Red)",
       "parent_id": "non-red-depths",
       "subtype_id": null
     },
@@ -3195,8 +3234,8 @@
     {
       "id": "non-white-reanimator",
       "kind": "archetype",
-      "name": "Reanimator (Non-White)",
-      "display_name": "Reanimator (Non-White)",
+      "name": "4-Color Reanimator (Non-White)",
+      "display_name": "4-Color Reanimator (Non-White)",
       "parent_id": "non-white-reanimator",
       "subtype_id": null
     },
@@ -3475,8 +3514,8 @@
     {
       "id": "sewers/wurg",
       "kind": "subtype",
-      "name": "Sewers (Non-Black)",
-      "display_name": "Sewers (Non-Black)",
+      "name": "4-Color Sewers (Non-Black)",
+      "display_name": "4-Color Sewers (Non-Black)",
       "parent_id": "sewers",
       "subtype_id": "wurg"
     },
