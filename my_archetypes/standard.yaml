@@ -1599,6 +1599,19 @@ archetypes:
         min_count: 4
       - card: Ardyn, the Usurper
         min_count: 2
+  - id: sultai-reanimator-bringer-kavaero
+    priority: 43000
+    subtype_id: null
+    conditions:
+      all:
+      - {card: Bringer of the Last Gift, zone: main, min_count: 2}
+      - {card: Terror of the Peaks, zone: main, min_count: 2}
+      - {card: Superior Spider-Man, zone: main, min_count: 2}
+      - {card: "Ardyn, the Usurper", zone: main, exact_count: 0}
+      - total_count: [Dredger's Insight, Dark Matter Manipulator, Overlord of the Balemurk]
+        zone: main
+        min_count: 4
+    colors: [blue, black, green]
   - id: sultai-reanimator-awaken
     priority: 43000
     subtype_id: null
@@ -2408,6 +2421,8 @@ archetypes:
   conditions: *standard-looting-002
 - id: jeskai-artifacts
   name: Jeskai Artifacts
+  card_uses:
+    The Fire Crystal: normal_cast
   priority: 28000
   color_profile: default
   subtypes:
@@ -5755,6 +5770,8 @@ archetypes:
   color_profile: default
 - id: 4-color-midrange
   name: 4-Color Midrange
+  card_uses:
+    Questing Druid: normal_cast
   priority: 39950
   color_profile: default
   rules:
@@ -5771,6 +5788,19 @@ archetypes:
       - total_count:
         - Thor, God of Thunder
         - Chandra, Torch of Defiance
+        zone: main
+        min_count: 3
+    colors: [white, blue, red, green]
+  - id: 4-color-midrange-web-watch
+    priority: 39950
+    subtype_id: null
+    conditions:
+      all:
+      - {card: Spider Manifestation, zone: main, min_count: 2}
+      - {card: Interdimensional Web Watch, zone: main, min_count: 2}
+      - {card: Starting Town, zone: main, min_count: 2}
+      - {card: Questing Druid, zone: main, min_count: 2}
+      - total_count: ["Bilbo, Thief in the Night", Gwen Stacy, Quintorius Kand]
         zone: main
         min_count: 3
     colors: [white, blue, red, green]
@@ -6971,11 +7001,45 @@ archetypes:
         zone: main
         min_count: 2
       - card: Boros Charm
-        zone: main
+        zone: any
         min_count: 1
     colors:
     - white
     - red
+  - id: boros-aggro-emberheart
+    priority: 78165
+    subtype_id: null
+    conditions:
+      all:
+      - {card: Hired Claw, zone: main, min_count: 2}
+      - {card: Emberheart Challenger, zone: main, min_count: 2}
+      - {card: Erode, zone: main, min_count: 2}
+      - total_count: [Nova Hellkite, Gastal Thrillroller, "Tasha Yar, Out of Time"]
+        zone: main
+        min_count: 4
+      - {card: Cavern of Souls, zone: main, exact_count: 0}
+      - {card: Maelstrom of the Spirit Dragon, zone: main, exact_count: 0}
+      - {card: "Sarkhan, Dragon Ascendant", zone: main, exact_count: 0}
+    colors: [white, red]
+- id: boros-fling
+  name: Boros Fling
+  priority: 78169
+  color_profile: standard-fling
+  card_uses:
+    Callous Sell-Sword: fling_secondary
+  rules:
+  - id: boros-fling-sellsword-pump
+    priority: 78169
+    subtype_id: null
+    conditions:
+      all:
+      - {card: Callous Sell-Sword, zone: main, min_count: 2}
+      - {card: Slickshot Show-Off, zone: main, min_count: 2}
+      - total_count: [Ancestral Anger, Full Bore, Wild Ride, Turn Inside Out]
+        zone: main
+        min_count: 4
+      - {card: Leyline of Resonance, zone: main, max_count: 1}
+    colors: [white, red]
 - id: azorius-tune-up
   name: Azorius Tune Up
   priority: 78166
