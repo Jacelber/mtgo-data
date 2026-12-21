@@ -8496,27 +8496,11 @@ archetypes:
         card: Veteran Explorer
         zone: main
         exact_count: 0
-  - id: cradle-aluren-complete
-    priority: 110
-    subtype_id: null
-    conditions:
-      all:
-      - *id185
-      - *id186
-      - *id187
-      - *id188
-      - *id189
-      - *id190
-      - *id191
-      - card: Aluren
-        zone: main
-        min_count: 3
-      - card: Acererak the Archlich
-        zone: main
-        min_count: 1
-      - card: Formidable Speaker
-        zone: main
-        min_count: 3
+      - any:
+        - all:
+          - {card: Wight of the Reliquary, zone: main, min_count: 2}
+        - all:
+          - {card: Fiend Artisan, zone: main, min_count: 2}
   - id: r32-cradle-atraxa
     priority: 100
     subtype_id: null
@@ -8552,6 +8536,34 @@ archetypes:
       - card: Veteran Explorer
         zone: main
         exact_count: 0
+- id: aluren
+  name: Aluren
+  priority: 110
+  subtypes:
+  - id: cradle
+    name: Cradle Aluren
+  rules:
+  - id: cradle-aluren-complete
+    priority: 110
+    subtype_id: cradle
+    conditions:
+      all:
+      - *id185
+      - *id186
+      - *id187
+      - *id188
+      - *id189
+      - *id190
+      - *id191
+      - card: Aluren
+        zone: main
+        min_count: 3
+      - card: Acererak the Archlich
+        zone: main
+        min_count: 1
+      - card: Formidable Speaker
+        zone: main
+        min_count: 3
 - id: gwx-depths
   name: GWx Depths
   priority: 100
@@ -13012,44 +13024,32 @@ archetypes:
       - card: Fiend Artisan
         zone: main
         max_count: 0
-  - id: b123-elves-speaker-sabertooth
+  - id: elves-mana-creature-engine
     priority: 110
     subtype_id: null
     conditions:
       all:
-      - card: Green Sun's Zenith
-        zone: main
-        min_count: 4
-      - card: Gaea's Cradle
-        zone: main
-        min_count: 4
-      - card: Wirewood Symbiote
-        zone: main
-        min_count: 1
-      - card: Quirion Ranger
-        zone: main
-        min_count: 3
-      - card: Allosaurus Shepherd
-        zone: main
-        min_count: 3
-      - card: Natural Order
-        zone: main
-        min_count: 3
-      - card: Formidable Speaker
-        zone: main
-        min_count: 3
-      - card: Badgermole Cub
-        zone: main
-        min_count: 4
-      - card: Temur Sabertooth
-        zone: main
-        min_count: 1
-      - card: Aluren
-        zone: main
-        max_count: 0
-      - card: Fiend Artisan
-        zone: main
-        max_count: 0
+      - {card: Green Sun's Zenith, zone: main, min_count: 3}
+      - {card: Gaea's Cradle, zone: main, min_count: 2}
+      - {card: Natural Order, zone: main, min_count: 2}
+      - {card: Allosaurus Shepherd, zone: main, min_count: 2}
+      - any:
+        - all:
+          - {card: Llanowar Elves, zone: main, min_count: 2}
+        - all:
+          - {card: Fyndhorn Elves, zone: main, min_count: 2}
+        - all:
+          - {card: Elvish Mystic, zone: main, min_count: 2}
+      - any:
+        - all:
+          - {card: Wirewood Symbiote, zone: main, min_count: 1}
+          - {card: Formidable Speaker, zone: main, min_count: 2}
+        - all:
+          - {card: "Eladamri, Korvecdal", zone: main, min_count: 2}
+          - {card: Quirion Ranger, zone: main, min_count: 2}
+      - {card: Aluren, zone: main, max_count: 0}
+      - {card: Fiend Artisan, zone: main, max_count: 1}
+      - {card: Wight of the Reliquary, zone: main, max_count: 1}
 - id: colorless-painter
   name: Colorless Painter
   priority: 100
