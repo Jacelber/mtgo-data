@@ -113,7 +113,7 @@ def full_name(colors, zh, en, yorion=False):
     if len(colors) == 4:
         missing = next(c for c in "WUBRG" if c not in colors)
         a, b = WORDS[missing]
-        return ("约力昂" if yorion else "") + zh + f"（无{a}）", (
+        return "四色" + ("约力昂" if yorion else "") + zh + f"（无{a}）", "4-Color " + (
             "Yorion " if yorion else ""
         ) + en + f" (Non-{b})"
     a, b, _ = COLORS[colors]

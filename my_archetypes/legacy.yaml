@@ -13519,9 +13519,12 @@ archetypes:
       - card: Life from the Loam
         zone: main
         min_count: 2
-      - card: Mox Diamond
-        zone: main
-        min_count: 3
+      - any:
+        - all:
+          - {card: Mox Diamond, zone: main, min_count: 3}
+        - all:
+          - {card: Hymn to Tourach, zone: main, min_count: 2}
+          - {card: Witherbloom Charm, zone: main, min_count: 1}
       - card: Urza's Saga
         zone: main
         min_count: 3
