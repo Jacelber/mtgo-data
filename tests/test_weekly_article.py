@@ -1,10 +1,11 @@
 """Synthetic writing and revision cases, independent of historical classification results."""
 import json
+import re
 
 import pytest
 
 from tools.weekly_maintenance import main
-from tools.weekly_article import compare, render
+from tools.weekly_article import compare, environment_table, render
 from tools.weekly_article_images import changed_images
 
 
@@ -48,6 +49,8 @@ def batch(tmp_path):
     put(site / "assets/card-localization/cards.json", {"D": {"zh_name": "备牌名称"}})
     put(stats / "archetype_names.json", {"names": [{"identity_id": "test", "display": {"zh": "测试"}}]})
     put(stats / "mtgo/range_1w.json", dict(format="modern", classifier_digest="rules",
+                                          total_high_score=10, total_top8=8,
+                                          archetypes=[dict(id="test", high_score_count=3, top8_count=2)],
                                           period={"start": "2026-05-11", "end": "2026-05-17"}))
     row = dict(rank=1, identity={"parent_id": "test"},
                exact_deck=dict(player=deck["player"], main_deck=deck["main_deck"], sideboard=deck["side_deck"]))
@@ -58,16 +61,52 @@ def batch(tmp_path):
     return plan, site, src, notes
 
 
-def test_writing_outputs_and_cli_do_not_publish_or_overwrite(tmp_path, batch):
+@pytest.fixture
+def images(tmp_path):
+    folder = tmp_path / "images"
+    put(folder / "modern/table-data.json", dict(
+        format="modern", week="2026-W20", classifier_digest="rules", group_by="parent", draft_note="",
+        current_period=["2026-05-11", "2026-05-17"], four_week_period=["2026-04-13", "2026-05-10"],
+        four_week_method="pooled_raw_counts_excluding_current_week", totals=[[10, 8], [0, 8], [45, 32]],
+        rows=[dict(identity=["test", None], name="测试 <A>", counts=[[3, 2], [0, 1], [10, 4]]),
+              dict(identity=None, name="其他", counts=[[7, 6], [0, 7], [35, 28]])]))
+    return folder
+
+
+def test_draft_rejects_missing_or_stale_shares(batch, images):
+    plan, site, _, _ = batch
+    stats = json.loads((site / "stats/modern/mtgo/range_1w.json").read_bytes())
+    with pytest.raises(ValueError, match="--images"):
+        environment_table(None, "modern", plan["week"], stats)
+    with pytest.raises(ValueError, match="stale"):
+        environment_table(images, "modern", "2026-W21", stats)
+    with pytest.raises(ValueError, match="stale"):
+        environment_table(images, "modern", plan["week"], dict(stats, classifier_digest="later"))
+    with pytest.raises(ValueError, match="stale article counts"):
+        environment_table(images, "modern", plan["week"], dict(stats, archetypes=[]))
+    path = images / "modern/table-data.json"
+    table = json.loads(path.read_bytes())
+    table["rows"].pop()
+    put(path, table)
+    with pytest.raises(ValueError, match="incomplete"):
+        environment_table(images, "modern", plan["week"], stats)
+
+
+def test_writing_outputs_and_cli_do_not_publish_or_overwrite(tmp_path, batch, images):
     plan, site, src, notes = batch
     target = tmp_path / "draft"
     args = ["article-copy", "draft", "--plan", str(put(tmp_path / "plan.json", plan)),
             "--source", str(put(tmp_path / "source.json", src)), "--notes", str(put(tmp_path / "notes.json", notes)),
-            "--site", str(site), "--output", str(target)]
+            "--images", str(images), "--site", str(site), "--output", str(target)]
     assert main(args) == 0
     html = (target / "index.html").read_text("utf8")
     assert "差异 &lt;b&gt; &amp; 依据" in html and "P &lt;1&gt;" in html
     assert "备牌名称 / D（备牌1张）" in html and "deck:" not in html
+    assert html.index("环境占比") < html.index("查看牌表")
+    assert "测试 &lt;A&gt;" in html and "其他" in html
+    assert re.findall(r'<td title="[^"]+">([^<]+)', html)[:6] == [
+        "30.0%", "25.0%", "—", "12.5%", "22.2%", "12.5%"]
+    assert "环境占比" not in (target / "copy.txt").read_text("utf8")
     assert main(args) == 2
     assert main([*args[:-1], str(site / "private")]) == 2
     assert not (site / "private").exists()

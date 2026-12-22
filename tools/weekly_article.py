@@ -274,16 +274,67 @@ def recap(first, final, notes):
 STYLE = """
 *{box-sizing:border-box}body{max-width:1160px;margin:auto;padding:30px 4% 80px;color:#193333;background:#fbfaf6;
 font:16px/1.8 system-ui,"Microsoft YaHei",sans-serif;overflow-wrap:anywhere}nav{display:flex;justify-content:space-around;
-position:sticky;top:0;background:#123f3c;padding:10px;border-radius:6px}nav a{color:white}a,summary{color:#05655e;
+position:sticky;top:0;z-index:3;background:#123f3c;padding:10px;border-radius:6px}nav a{color:white}a,summary{color:#05655e;
 cursor:pointer;font-weight:600}h2,article{border-top:1px solid #95b6ae;padding-top:12px;scroll-margin:62px}
 h2{margin:36px 0 12px}small,b{color:#85501e}article{margin-top:22px}.pair{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.shares .scroll{overflow:auto;max-height:340px;margin-top:8px}
+.shares table{width:100%;border-spacing:0;white-space:nowrap;font:14px/1.5 system-ui;font-variant-numeric:tabular-nums}
+.shares th,.shares td{padding:4px 10px;text-align:right;border-bottom:1px solid #d3dfda}
+.shares th:first-child{position:sticky;left:0;text-align:left;background:white}
+.shares thead{position:sticky;top:0;z-index:1}.shares thead tr th,.shares thead th:first-child{background:#e3efec;color:#174a45}
+.shares td:nth-child(-n+3){font-weight:600;color:#06584b;background:#eff8f4}
+.shares tbody tr:hover>*{background:#fff2da}
 details{background:white;border:1px solid #d3dfda;padding:12px;margin:12px 0}figure{margin:14px 0;display:grid;
 grid-template-columns:repeat(4,1fr);gap:10px}img{width:100%}@media(max-width:660px){.pair{grid-template-columns:1fr;
 gap:0}figure{grid-template-columns:1fr 1fr}body{font-size:15px}}
 """
 
 
-def render(stage, plan, site, output, *, sources, notes, draft=None, url=None):
+def environment_table(images, fmt, week, stats):
+    """Use the article's parent rows and pooled denominators, including Other."""
+    if images is None:
+        raise ValueError("Draft requires --images from article-images")
+    data = read(images / fmt / "table-data.json")
+    monday = week_monday(week)
+    period = [(monday - timedelta(days=n)).isoformat() for n in (28, 1)]
+    totals = data["totals"]
+    if (data["week"] != week or data["format"] != fmt or data["draft_note"]
+            or data["classifier_digest"] != stats["classifier_digest"]
+            or data["group_by"] != "parent" or data["four_week_period"] != period
+            or data["four_week_method"] != "pooled_raw_counts_excluding_current_week"
+            or data["current_period"] != [stats["period"]["start"], stats["period"]["end"]]
+            or totals[0] != [stats["total_high_score"], stats["total_top8"]]):
+        raise ValueError(f"{fmt}: stale or incompatible article share table")
+    parts = ['<details class="shares" open><summary>环境占比 · 按父类汇总</summary>',
+             '<div class="scroll" tabindex="0"><table><thead><tr><th>套牌</th>']
+    for label in ("本周", "上周", "此前4周"):
+        parts.append(f"<th>{label}高分</th><th>{label}八强</th>")
+    parts.append("</tr></thead><tbody>")
+    current = {r["id"]: [r["high_score_count"], r["top8_count"]] for r in stats["archetypes"]}
+    sums = [[0, 0] for _ in range(3)]
+    for row in data["rows"]:
+        if row["identity"] is not None:
+            parent, subtype = row["identity"]
+            if subtype is not None or row["counts"][0] != current.get(parent, [0, 0]):
+                raise ValueError(f"{fmt}: stale article counts for {parent}")
+        parts.append(f'<tr><th scope="row">{escape(row["name"])}</th>')
+        for counts, denominators, subtotal in zip(row["counts"], totals, sums, strict=True):
+            for j, n, total in zip(range(2), counts, denominators, strict=True):
+                if type(n) is not int or type(total) is not int or not 0 <= n <= total:
+                    raise ValueError(f"{fmt}: invalid article share count")
+                subtotal[j] += n
+                value = f"{n / total * 100:.1f}%" if total else "—"
+                parts.append(f'<td title="{n} / {total}">{value}</td>')
+        parts.append("</tr>")
+    if sums != totals:
+        raise ValueError(f"{fmt}: incomplete article share table")
+    parts.append('</tbody></table></div>')
+    parts.append(f'<small>此前四周为 {period[0]} 至 {period[1]}，合并原始数量计算。'
+                 '高分和八强各按对应总数计算，悬停可查数量。</small></details>')
+    return "".join(parts)
+
+
+def render(stage, plan, site, output, *, sources, notes, draft=None, url=None, images=None):
     for root in (ROOT, site):
         require_private_output(root, output / "index.html")
     if output.is_relative_to(site) or any(output.is_relative_to(ROOT / d) for d in ("stats", "data")):
@@ -320,6 +371,9 @@ def render(stage, plan, site, output, *, sources, notes, draft=None, url=None):
     for fmt in formats:
         label = LABELS.get(fmt, fmt)
         body.append(f'<h2 id="{fmt}">{label}</h2>')
+        if stage == "draft":
+            stats = read(site / f"stats/{fmt}/mtgo/range_1w.json")
+            body.append(environment_table(images, fmt, week, stats))
         note = notes.get(fmt, {})
         material = (source_material(by_format[fmt], fmt, week, site, note, stage)
                     if writing else published_material(site, fmt, week))
