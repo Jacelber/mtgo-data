@@ -139,8 +139,8 @@ def suggest(root, fmt, week, classifier, rows):
             labels[ref] = "保留 Unknown"
             continue
         if _status(row) == "classified":
-            # A different palette alone does not justify changing the archetype.
-            labels[ref] = names.get(_identity(row), {}).get("chinese")
+            # Keep color mismatches pending for deck review, even when the old name is known.
+            labels[ref] = None
             continue
         candidates = _candidates(rules, row, main, side)
         choice = _pick(row, candidates, _closest(main, side, peers))
