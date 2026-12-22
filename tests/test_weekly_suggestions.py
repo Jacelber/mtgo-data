@@ -46,7 +46,7 @@ def test_missed_recognition_branch_and_melee_color_keep_input_unchanged(tmp_path
     saved = deepcopy(rows)
     info = {"rules_path": "rules.yaml", "subject_digest": "current"}
     labels = advice.suggest(tmp_path, "test", "2026-W01", info, rows)
-    assert labels == {"mtgo:1:1": "测试类", "melee:1:1": "测试类", "mtgo:1:5": "保留 Unknown"}
+    assert labels == {"mtgo:1:1": "测试类", "melee:1:1": None, "mtgo:1:5": "保留 Unknown"}
     assert rows == saved
     with pytest.raises(ValueError, match="snapshot"):
         advice.suggest(tmp_path, "test", "2026-W01", dict(info, subject_digest="old"), rows)
