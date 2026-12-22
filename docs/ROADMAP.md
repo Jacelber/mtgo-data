@@ -36,6 +36,21 @@ Completed and superseded roadmap detail is non-authoritative history:
 
 ---
 
+## Weekly maintenance backlog
+
+- [ ] **Correct classification suggestions when deck colors disagree** (W51, investigation complete, implementation pending Owner decision).
+  In both MTGO and joint MTGO/Melee review, use the deck's reviewed colors,
+  approved color combinations and full main deck and sideboard to assess the
+  suggested archetype. A mismatch alone cannot justify either repeating the
+  old name or changing the deck's strategy. Flag unresolved cases for private
+  review, including builds that need a new name or a color calculation check.
+  Keep one suggestion per flagged deck and preserve the original classification,
+  review decisions and published statistics.
+  Replay the original W51 review inputs across all five formats. Cover Modern
+  Abzan and four-color Energy, Mardu Hollow One, Boros Cutter Burn and Glimpse
+  of Tomorrow, plus the Standard Fire Crystal case. Distinguish rules and names
+  available at review time from those added after review.
+
 # Phase 12 — Front-end productization, editorial landing, and visual system
 
 Phase 12 completed on 2026-08-25 after the Owner accepted P12-16 and its
