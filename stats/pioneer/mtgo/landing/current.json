@@ -4,19 +4,19 @@
   "format": "pioneer",
   "source": "mtgo",
   "week": {
-    "id": "2026-W50",
-    "start": "2026-12-07",
-    "end": "2026-12-13"
+    "id": "2026-W51",
+    "start": "2026-12-14",
+    "end": "2026-12-20"
   },
   "state": "ready",
   "source_event_ids": [
-    "12860554",
-    "12861734",
-    "12861752",
-    "12861762"
+    "12861772",
+    "12862633",
+    "12862651",
+    "12862661"
   ],
   "classifier": {
-    "digest": "6369c1e65a282f26929f8eed940c45767242b3b311c245882e6c74f5e6dbe1d5"
+    "digest": "34befe8eec7a407027b8eabc5055608c68af16f328fc274924fa235796390b89"
   },
   "comparison": {
     "available": true,
@@ -31,6 +31,19 @@
   },
   "populations": {
     "current": {
+      "start": "2026-12-14",
+      "end": "2026-12-20",
+      "event_ids": [
+        "12861772",
+        "12862633",
+        "12862651",
+        "12862661"
+      ],
+      "event_count": 4,
+      "high_score_count": 56,
+      "top8_count": 32
+    },
+    "previous_week": {
       "start": "2026-12-07",
       "end": "2026-12-13",
       "event_ids": [
@@ -43,28 +56,11 @@
       "high_score_count": 56,
       "top8_count": 32
     },
-    "previous_week": {
-      "start": "2026-11-30",
-      "end": "2026-12-06",
-      "event_ids": [
-        "12860504",
-        "12860516",
-        "12860527",
-        "12860544"
-      ],
-      "event_count": 4,
-      "high_score_count": 56,
-      "top8_count": 32
-    },
     "previous_four_weeks": {
-      "start": "2026-11-09",
-      "end": "2026-12-06",
+      "start": "2026-11-16",
+      "end": "2026-12-13",
       "event_ids": [
-        "12857710",
-        "12858111",
-        "12858121",
         "12858131",
-        "12858391",
         "12858923",
         "12858941",
         "12858951",
@@ -76,16 +72,52 @@
         "12860504",
         "12860516",
         "12860527",
-        "12860544"
+        "12860544",
+        "12860554",
+        "12861734",
+        "12861752",
+        "12861762"
       ],
       "event_count": 17,
-      "high_score_count": 267,
+      "high_score_count": 270,
       "top8_count": 136
     }
   },
   "environment": {
     "threshold": 0.03,
     "rows": [
+      {
+        "archetype_id": "jund-artifact-sacrifice",
+        "display_name": "Jund Artifact Sacrifice",
+        "key_cards": [
+          {
+            "name": "Oni-Cult Anvil"
+          },
+          {
+            "name": "Biotech Specialist"
+          }
+        ],
+        "current": {
+          "count": 10,
+          "denominator": 56,
+          "share": 0.1786
+        },
+        "previous_week": {
+          "count": 3,
+          "denominator": 56,
+          "share": 0.0536
+        },
+        "previous_four_weeks": {
+          "count": 14,
+          "denominator": 270,
+          "share": 0.0519
+        },
+        "current_top8": {
+          "count": 6,
+          "denominator": 32,
+          "share": 0.1875
+        }
+      },
       {
         "archetype_id": "golgari-demons",
         "display_name": "Golgari Demons",
@@ -98,24 +130,56 @@
           }
         ],
         "current": {
+          "count": 7,
+          "denominator": 56,
+          "share": 0.125
+        },
+        "previous_week": {
           "count": 11,
           "denominator": 56,
           "share": 0.1964
         },
-        "previous_week": {
+        "previous_four_weeks": {
+          "count": 41,
+          "denominator": 270,
+          "share": 0.1519
+        },
+        "current_top8": {
+          "count": 4,
+          "denominator": 32,
+          "share": 0.125
+        }
+      },
+      {
+        "archetype_id": "temur-lessons",
+        "display_name": "Temur Lessons",
+        "key_cards": [
+          {
+            "name": "Firebending Lesson"
+          },
+          {
+            "name": "Questing Druid"
+          }
+        ],
+        "current": {
           "count": 6,
           "denominator": 56,
           "share": 0.1071
         },
+        "previous_week": {
+          "count": 3,
+          "denominator": 56,
+          "share": 0.0536
+        },
         "previous_four_weeks": {
-          "count": 39,
-          "denominator": 267,
-          "share": 0.1461
+          "count": 23,
+          "denominator": 270,
+          "share": 0.0852
         },
         "current_top8": {
-          "count": 9,
+          "count": 5,
           "denominator": 32,
-          "share": 0.2812
+          "share": 0.1562
         }
       },
       {
@@ -135,51 +199,51 @@
           "share": 0.0893
         },
         "previous_week": {
+          "count": 5,
+          "denominator": 56,
+          "share": 0.0893
+        },
+        "previous_four_weeks": {
+          "count": 9,
+          "denominator": 270,
+          "share": 0.0333
+        },
+        "current_top8": {
+          "count": 4,
+          "denominator": 32,
+          "share": 0.125
+        }
+      },
+      {
+        "archetype_id": "izzet-cauldron",
+        "display_name": "Izzet Cauldron",
+        "key_cards": [
+          {
+            "name": "Agatha's Soul Cauldron"
+          },
+          {
+            "name": "Vivi Ornitier"
+          }
+        ],
+        "current": {
+          "count": 3,
+          "denominator": 56,
+          "share": 0.0536
+        },
+        "previous_week": {
           "count": 1,
           "denominator": 56,
           "share": 0.0179
         },
         "previous_four_weeks": {
-          "count": 7,
-          "denominator": 267,
-          "share": 0.0262
+          "count": 6,
+          "denominator": 270,
+          "share": 0.0222
         },
         "current_top8": {
-          "count": 5,
+          "count": 2,
           "denominator": 32,
-          "share": 0.1562
-        }
-      },
-      {
-        "archetype_id": "izzet-creativity",
-        "display_name": "Izzet Creativity",
-        "key_cards": [
-          {
-            "name": "Indomitable Creativity"
-          },
-          {
-            "name": "Fable of the Mirror-Breaker"
-          }
-        ],
-        "current": {
-          "count": 5,
-          "denominator": 56,
-          "share": 0.0893
-        },
-        "previous_week": {
-          "count": 0,
-          "denominator": 56,
-          "share": 0.0
-        },
-        "previous_four_weeks": {
-          "count": 4,
-          "denominator": 267,
-          "share": 0.015
-        },
-        "current_top8": {
-          "count": 3,
-          "denominator": 32,
-          "share": 0.0938
+          "share": 0.0625
         }
       },
       {
@@ -194,35 +258,35 @@
           }
         ],
         "current": {
-          "count": 5,
-          "denominator": 56,
-          "share": 0.0893
-        },
-        "previous_week": {
           "count": 3,
           "denominator": 56,
           "share": 0.0536
         },
+        "previous_week": {
+          "count": 5,
+          "denominator": 56,
+          "share": 0.0893
+        },
         "previous_four_weeks": {
-          "count": 4,
-          "denominator": 267,
-          "share": 0.015
+          "count": 8,
+          "denominator": 270,
+          "share": 0.0296
         },
         "current_top8": {
-          "count": 3,
+          "count": 0,
           "denominator": 32,
-          "share": 0.0938
+          "share": 0.0
         }
       },
       {
-        "archetype_id": "jund-artifact-sacrifice",
-        "display_name": "Jund Artifact Sacrifice",
+        "archetype_id": "mono-red-aggro",
+        "display_name": "Mono-Red Aggro",
         "key_cards": [
           {
-            "name": "Oni-Cult Anvil"
+            "name": "Kumano Faces Kakkazan"
           },
           {
-            "name": "Biotech Specialist"
+            "name": "Sunspine Lynx"
           }
         ],
         "current": {
@@ -231,14 +295,14 @@
           "share": 0.0536
         },
         "previous_week": {
-          "count": 5,
+          "count": 1,
           "denominator": 56,
-          "share": 0.0893
+          "share": 0.0179
         },
         "previous_four_weeks": {
-          "count": 11,
-          "denominator": 267,
-          "share": 0.0412
+          "count": 9,
+          "denominator": 270,
+          "share": 0.0333
         },
         "current_top8": {
           "count": 2,
@@ -247,30 +311,30 @@
         }
       },
       {
-        "archetype_id": "orzhov-lifegain",
-        "display_name": "Orzhov Lifegain",
+        "archetype_id": "azorius-control",
+        "display_name": "Azorius Control",
         "key_cards": [
           {
-            "name": "Amalia Benavides Aguirre"
+            "name": "Teferi, Hero of Dominaria"
           },
           {
-            "name": "Lunarch Veteran"
+            "name": "No More Lies"
           }
         ],
         "current": {
-          "count": 3,
+          "count": 2,
           "denominator": 56,
-          "share": 0.0536
+          "share": 0.0357
         },
         "previous_week": {
-          "count": 0,
+          "count": 1,
           "denominator": 56,
-          "share": 0.0
+          "share": 0.0179
         },
         "previous_four_weeks": {
-          "count": 0,
-          "denominator": 267,
-          "share": 0.0
+          "count": 7,
+          "denominator": 270,
+          "share": 0.0259
         },
         "current_top8": {
           "count": 1,
@@ -279,46 +343,46 @@
         }
       },
       {
-        "archetype_id": "temur-lessons",
-        "display_name": "Temur Lessons",
+        "archetype_id": "izzet-elementals",
+        "display_name": "Izzet Elementals",
         "key_cards": [
           {
-            "name": "Firebending Lesson"
+            "name": "Hearth Elemental"
           },
           {
-            "name": "Questing Druid"
+            "name": "Eddymurk Crab"
           }
         ],
         "current": {
-          "count": 3,
+          "count": 2,
           "denominator": 56,
-          "share": 0.0536
+          "share": 0.0357
         },
         "previous_week": {
-          "count": 10,
+          "count": 1,
           "denominator": 56,
-          "share": 0.1786
+          "share": 0.0179
         },
         "previous_four_weeks": {
-          "count": 26,
-          "denominator": 267,
-          "share": 0.0974
+          "count": 13,
+          "denominator": 270,
+          "share": 0.0481
         },
         "current_top8": {
-          "count": 2,
+          "count": 1,
           "denominator": 32,
-          "share": 0.0625
+          "share": 0.0312
         }
       },
       {
-        "archetype_id": "dimir-mission",
-        "display_name": "Dimir Mission",
+        "archetype_id": "jeskai-lessons",
+        "display_name": "Jeskai Lessons",
         "key_cards": [
           {
-            "name": "Anthropological Mission"
+            "name": "Gran-Gran"
           },
           {
-            "name": "Thoughtseize"
+            "name": "Jeskai Revelation"
           }
         ],
         "current": {
@@ -327,46 +391,14 @@
           "share": 0.0357
         },
         "previous_week": {
-          "count": 2,
+          "count": 1,
           "denominator": 56,
-          "share": 0.0357
+          "share": 0.0179
         },
         "previous_four_weeks": {
-          "count": 9,
-          "denominator": 267,
-          "share": 0.0337
-        },
-        "current_top8": {
-          "count": 0,
-          "denominator": 32,
-          "share": 0.0
-        }
-      },
-      {
-        "archetype_id": "izzet-mission",
-        "display_name": "Izzet Mission",
-        "key_cards": [
-          {
-            "name": "Anthropological Mission"
-          },
-          {
-            "name": "Vivi Ornitier"
-          }
-        ],
-        "current": {
-          "count": 2,
-          "denominator": 56,
-          "share": 0.0357
-        },
-        "previous_week": {
-          "count": 3,
-          "denominator": 56,
-          "share": 0.0536
-        },
-        "previous_four_weeks": {
-          "count": 25,
-          "denominator": 267,
-          "share": 0.0936
+          "count": 7,
+          "denominator": 270,
+          "share": 0.0259
         },
         "current_top8": {
           "count": 0,
@@ -375,14 +407,14 @@
         }
       },
       {
-        "archetype_id": "lotus-scapeshift",
-        "display_name": "Lotus Scapeshift",
+        "archetype_id": "mono-white-humans",
+        "display_name": "Mono-White Humans",
         "key_cards": [
           {
-            "name": "Lotus Field"
+            "name": "Thalia's Lieutenant"
           },
           {
-            "name": "Scapeshift"
+            "name": "Adeline, Resplendent Cathar"
           }
         ],
         "current": {
@@ -391,14 +423,46 @@
           "share": 0.0357
         },
         "previous_week": {
-          "count": 3,
+          "count": 1,
           "denominator": 56,
-          "share": 0.0536
+          "share": 0.0179
         },
         "previous_four_weeks": {
-          "count": 22,
-          "denominator": 267,
-          "share": 0.0824
+          "count": 7,
+          "denominator": 270,
+          "share": 0.0259
+        },
+        "current_top8": {
+          "count": 1,
+          "denominator": 32,
+          "share": 0.0312
+        }
+      },
+      {
+        "archetype_id": "selesnya-angels",
+        "display_name": "Selesnya Angels",
+        "key_cards": [
+          {
+            "name": "Giada, Font of Hope"
+          },
+          {
+            "name": "Collected Company"
+          }
+        ],
+        "current": {
+          "count": 2,
+          "denominator": 56,
+          "share": 0.0357
+        },
+        "previous_week": {
+          "count": 0,
+          "denominator": 56,
+          "share": 0.0
+        },
+        "previous_four_weeks": {
+          "count": 0,
+          "denominator": 270,
+          "share": 0.0
         },
         "current_top8": {
           "count": 1,
@@ -409,9 +473,9 @@
     ],
     "other_classified": {
       "current": {
-        "count": 15,
+        "count": 9,
         "denominator": 56,
-        "share": 0.2679
+        "share": 0.1607
       },
       "previous_week": {
         "count": 23,
@@ -419,14 +483,14 @@
         "share": 0.4107
       },
       "previous_four_weeks": {
-        "count": 120,
-        "denominator": 267,
-        "share": 0.4494
+        "count": 126,
+        "denominator": 270,
+        "share": 0.4667
       },
       "current_top8": {
-        "count": 6,
+        "count": 5,
         "denominator": 32,
-        "share": 0.1875
+        "share": 0.1562
       }
     },
     "unknown": {
@@ -442,7 +506,7 @@
       },
       "previous_four_weeks": {
         "count": 0,
-        "denominator": 267,
+        "denominator": 270,
         "share": 0.0
       },
       "current_top8": {
@@ -453,396 +517,47 @@
     }
   },
   "weekly_summary": {
-    "week": "2026-W50",
+    "week": "2026-W51",
     "items": [
       {
         "order": 1,
         "text": {
-          "zh": "先驱环境禁牌之后，灵技、小红原地消失，而獾牌中白绿军伍和大绿献力也退出环境。黑绿恶魔基本没受到影响，2费曲线换成[[card:Salt Vampire|盐吸血鬼]]一切照旧，甚至本周的占比还有巨大提升。",
-          "en": "Prowess and Mono-Red have all but disappeared since the Pioneer bans. Two decks that leaned on [[card:Badgermole Cub|Badgermole Cub]], Selesnya Company and Mono-Green Devotion, have also dropped out of the picture. Golgari Demons barely missed a beat. It slotted [[card:Salt Vampire|Salt Vampire]] into the two-drop spot and carried on as usual, even posting a huge jump in metagame share this week."
+          "zh": "比赛较少的先驱，各周之间数据的波动还是比较大。本周勇得神器牺牲来到了两项占比的榜首。而恶魔和课程也都在持续输出成绩。",
+          "en": "With so few Pioneer events, the numbers still swing quite a bit from week to week. Jund Artifact Sacrifice led both the winning field and the Top 8s this week. Demons and Lessons keep putting up results too."
         },
         "deck_links": []
       },
       {
         "order": 2,
         "text": {
-          "zh": "回血也按官方解禁阿玛利亚时希望看到的那样，进入了先驱。这周拿下一个亚军。查看牌表deck:34abd3d7860fff22c65d。底子和标准差不多，把[[card:Hinterland Sanctifier|内陆祝圣僧]]换成了[[card:Lunarch Veteran|月主教长师]]，互动则直接升级成[[card:Thoughtseize|攫取思绪]]和[[card:Fatal Push|送终一击]]。",
-          "en": "Orzhov Lifegain has found a home in Pioneer, just as Wizards hoped when it unbanned [[card:Amalia Benavides Aguirre|Amalia Benavides Aguirre]]. The deck took second place this week. See the decklistdeck:34abd3d7860fff22c65d. The shell is much the same as in Standard, with [[card:Lunarch Veteran|Lunarch Veteran]] in place of [[card:Hinterland Sanctifier|Hinterland Sanctifier]] and an upgrade to [[card:Thoughtseize|Thoughtseize]] and [[card:Fatal Push|Fatal Push]] for interaction."
+          "zh": "说到勇得神器牺牲，周报里为什么还要把它和“勇得牺牲”分开统计？这两套牌大多数组件已经重合了，都是以[[card:Biotech Specialist|生质科技专家]]+[[card:The Sackville-Bagginses|萨克维尔巴金斯家族]]为主。现在周报就看带不带猫炉：神器牺牲不带，普通牺牲带。分成两类主要是这两套牌的演变过程实际是两个路线，在神器牺牲刚出现时，基本都是带[[card:Oni-Cult Anvil|铁砧]]的更偏神器牺牲的版本，之后把[[card:Oni-Cult Anvil|铁砧]]优化掉了。而同一时期的猫炉牺牲，一般是黑绿或者红黑色组（红黑偶尔混绿带[[card:Ygra, Eater of All|依格拉]]），但环境发现标准环境的这套引擎更厉害之后也加入了。以后这两套有可能会演变成同一套牌，不过现在暂时周报还是会继续保持以猫炉为界的这个分类。",
+          "en": "With Jund Artifact Sacrifice back on top, why do I still count it separately from Jund Sacrifice? By now they share most of their cards, right down to the core of [[card:Biotech Specialist|Biotech Specialist]] and [[card:The Sackville-Bagginses|The Sackville-Bagginses]]. I draw the line at [[card:Cauldron Familiar|Cauldron Familiar]] and [[card:Witch's Oven|Witch's Oven]]. Regular Sacrifice plays Cat and Oven, Artifact Sacrifice doesn’t. The two decks got here by different routes. Early Artifact Sacrifice lists leaned much harder on artifacts and almost always played [[card:Oni-Cult Anvil|Oni-Cult Anvil]]. Eventually they cut the Anvil. Meanwhile, Cat-Oven decks were usually Golgari or Rakdos, sometimes splashing green for [[card:Ygra, Eater of All|Ygra]]. Once players realized how good the engine from Standard was, those decks picked it up too. They may well end up as one deck. For now I’m sticking with Cat-Oven as the dividing line."
         },
-        "deck_links": [
-          {
-            "order": 1,
-            "token": "deck:34abd3d7860fff22c65d",
-            "label": {
-              "zh": "黑白回血 · OafMcNamara · 第2名",
-              "en": "Orzhov Lifegain · OafMcNamara · Rank 2"
-            },
-            "deck": {
-              "archetype_id": "orzhov-lifegain",
-              "display_name": "Orzhov Lifegain",
-              "event_id": "12860554",
-              "deck_id": "34abd3d7860fff22c65d",
-              "deck_fingerprint_sha256": "c26747009aac8462c76aeb92473c46e52c05239847c3bf31e16727301afdff30",
-              "player": "OafMcNamara",
-              "final_rank": 2,
-              "starttime": "2026-12-08 01:00:00.0"
-            }
-          }
-        ]
-      },
-      {
-        "order": 3,
-        "text": {
-          "zh": "另外一套纯绿Ramp本周也能拿下一个四强。查看牌表deck:e2966b6178d7c28f4493。这套牌几乎放弃了献力思路，只带一张尼索斯，改用[[card:Nissa's Pilgrimage|妮莎的朝圣]]等ramp咒语，以及[[card:Sunken Citadel|沉没殿堂]]配合[[card:Castle Garenbrig|盖伦碧堡]]出生物。",
-          "en": "Mono-Green Ramp also made the semifinals this week. See the decklistdeck:e2966b6178d7c28f4493. With just one copy of [[card:Nykthos, Shrine to Nyx|Nykthos, Shrine to Nyx]], this build has largely moved away from devotion. It ramps with spells like [[card:Nissa's Pilgrimage|Nissa's Pilgrimage]] and pairs [[card:Sunken Citadel|Sunken Citadel]] with [[card:Castle Garenbrig|Castle Garenbrig]] to power out big creatures."
-        },
-        "deck_links": [
-          {
-            "order": 1,
-            "token": "deck:e2966b6178d7c28f4493",
-            "label": {
-              "zh": "纯绿Ramp · sgcyrus · 第4名",
-              "en": "Mono-Green Ramp · sgcyrus · Rank 4"
-            },
-            "deck": {
-              "archetype_id": "mono-green-ramp",
-              "display_name": "Mono-Green Ramp",
-              "event_id": "12860554",
-              "deck_id": "e2966b6178d7c28f4493",
-              "deck_fingerprint_sha256": "dab7a54009c75832adfda9ed2290860619a9113d702345037b06ef1d695a1328",
-              "player": "sgcyrus",
-              "final_rank": 4,
-              "starttime": "2026-12-08 01:00:00.0"
-            }
-          }
-        ]
+        "deck_links": []
       }
     ]
   },
   "features": {
-    "week": "2026-W50",
-    "items": [
-      {
-        "category": "new_technology",
-        "order": 1,
-        "destination_id": "deck:34abd3d7860fff22c65d",
-        "archetype_id": "orzhov-lifegain",
-        "subtype_id": null,
-        "display_name": "Orzhov Lifegain",
-        "deck": {
-          "event_id": "12860554",
-          "deck_id": "34abd3d7860fff22c65d",
-          "deck_fingerprint_sha256": "c26747009aac8462c76aeb92473c46e52c05239847c3bf31e16727301afdff30",
-          "player": "OafMcNamara",
-          "final_rank": 2,
-          "player_count": 40,
-          "starttime": "2026-12-08 01:00:00.0",
-          "main_deck": [
-            {
-              "name": "Amalia Benavides Aguirre",
-              "qty": 4
-            },
-            {
-              "name": "Brightclimb Pathway",
-              "qty": 4
-            },
-            {
-              "name": "Case of the Uneaten Feast",
-              "qty": 4
-            },
-            {
-              "name": "Caves of Koilos",
-              "qty": 4
-            },
-            {
-              "name": "Concealed Courtyard",
-              "qty": 4
-            },
-            {
-              "name": "Eiganjo, Seat of the Empire",
-              "qty": 1
-            },
-            {
-              "name": "Enlightened Confidant",
-              "qty": 4
-            },
-            {
-              "name": "Fatal Push",
-              "qty": 3
-            },
-            {
-              "name": "Federation Outpost",
-              "qty": 3
-            },
-            {
-              "name": "Godless Shrine",
-              "qty": 4
-            },
-            {
-              "name": "Haliya, Guided by Light",
-              "qty": 4
-            },
-            {
-              "name": "Liliana the Faultless",
-              "qty": 2
-            },
-            {
-              "name": "Lunarch Veteran",
-              "qty": 4
-            },
-            {
-              "name": "Moseo, Vein's New Dean",
-              "qty": 3
-            },
-            {
-              "name": "Plains",
-              "qty": 1
-            },
-            {
-              "name": "Salt Vampire",
-              "qty": 4
-            },
-            {
-              "name": "Starscape Cleric",
-              "qty": 2
-            },
-            {
-              "name": "Swamp",
-              "qty": 1
-            },
-            {
-              "name": "Takenuma, Abandoned Mire",
-              "qty": 1
-            },
-            {
-              "name": "Thoughtseize",
-              "qty": 3
-            }
-          ],
-          "side_deck": [
-            {
-              "name": "Ashiok, Dream Render",
-              "qty": 2
-            },
-            {
-              "name": "Clarion Conqueror",
-              "qty": 2
-            },
-            {
-              "name": "Deafening Silence",
-              "qty": 2
-            },
-            {
-              "name": "Duress",
-              "qty": 2
-            },
-            {
-              "name": "Pyrrhic Strike",
-              "qty": 2
-            },
-            {
-              "name": "Seam Rip",
-              "qty": 2
-            },
-            {
-              "name": "Thoughtseize",
-              "qty": 1
-            },
-            {
-              "name": "Unlicensed Hearse",
-              "qty": 2
-            }
-          ]
-        },
-        "headline": {
-          "en": "Orzhov Lifegain",
-          "zh": "黑白回血"
-        },
-        "positioning": {
-          "zh": "标准的回血套牌来到先驱，换上月主教长师、攫取思绪和送终一击。",
-          "en": "Standard’s Lifegain deck makes the leap to Pioneer with Lunarch Veteran, Thoughtseize and Fatal Push."
-        },
-        "featured_cards": [
-          {
-            "name": "Amalia Benavides Aguirre"
-          },
-          {
-            "name": "Lunarch Veteran"
-          },
-          {
-            "name": "Thoughtseize"
-          },
-          {
-            "name": "Fatal Push"
-          }
-        ],
-        "supporting_facts": [
-          {
-            "type": "new_archetype",
-            "values": {
-              "prior_record_count_under_current_classifier": 0
-            }
-          }
-        ]
-      },
-      {
-        "category": "new_technology",
-        "order": 2,
-        "destination_id": "deck:e2966b6178d7c28f4493",
-        "archetype_id": "mono-green-ramp",
-        "subtype_id": null,
-        "display_name": "Mono-Green Ramp",
-        "deck": {
-          "event_id": "12860554",
-          "deck_id": "e2966b6178d7c28f4493",
-          "deck_fingerprint_sha256": "dab7a54009c75832adfda9ed2290860619a9113d702345037b06ef1d695a1328",
-          "player": "sgcyrus",
-          "final_rank": 4,
-          "player_count": 40,
-          "starttime": "2026-12-08 01:00:00.0",
-          "main_deck": [
-            {
-              "name": "Archdruid's Charm",
-              "qty": 4
-            },
-            {
-              "name": "Castle Garenbrig",
-              "qty": 4
-            },
-            {
-              "name": "Cavalier of Thorns",
-              "qty": 4
-            },
-            {
-              "name": "Cityscape Leveler",
-              "qty": 2
-            },
-            {
-              "name": "Elvish Mystic",
-              "qty": 4
-            },
-            {
-              "name": "Emrakul, the Promised End",
-              "qty": 3
-            },
-            {
-              "name": "Forest",
-              "qty": 11
-            },
-            {
-              "name": "Fountainport",
-              "qty": 2
-            },
-            {
-              "name": "Lair of the Hydra",
-              "qty": 1
-            },
-            {
-              "name": "Llanowar Elves",
-              "qty": 4
-            },
-            {
-              "name": "Nissa's Pilgrimage",
-              "qty": 4
-            },
-            {
-              "name": "Nykthos, Shrine to Nyx",
-              "qty": 1
-            },
-            {
-              "name": "Smuggler's Surprise",
-              "qty": 1
-            },
-            {
-              "name": "Sunken Citadel",
-              "qty": 4
-            },
-            {
-              "name": "Titan of Industry",
-              "qty": 4
-            },
-            {
-              "name": "Ugin, Eye of the Storms",
-              "qty": 3
-            },
-            {
-              "name": "Up the Beanstalk",
-              "qty": 4
-            }
-          ],
-          "side_deck": [
-            {
-              "name": "Cavern of Souls",
-              "qty": 2
-            },
-            {
-              "name": "Dragon Sniper",
-              "qty": 3
-            },
-            {
-              "name": "Ghost Vacuum",
-              "qty": 4
-            },
-            {
-              "name": "Sire of Seven Deaths",
-              "qty": 2
-            },
-            {
-              "name": "The Stone Brain",
-              "qty": 4
-            }
-          ]
-        },
-        "headline": {
-          "en": "Mono-Green Ramp",
-          "zh": "纯绿Ramp"
-        },
-        "positioning": {
-          "zh": "尼索斯只带一张，改用妮莎的朝圣和沉没殿堂配合盖伦碧堡。",
-          "en": "With just one Nykthos, this build leans on Nissa's Pilgrimage and the pairing of Sunken Citadel with Castle Garenbrig."
-        },
-        "featured_cards": [
-          {
-            "name": "Nissa's Pilgrimage"
-          },
-          {
-            "name": "Sunken Citadel"
-          },
-          {
-            "name": "Castle Garenbrig"
-          },
-          {
-            "name": "Emrakul, the Promised End"
-          }
-        ],
-        "supporting_facts": [
-          {
-            "type": "new_archetype",
-            "values": {
-              "prior_record_count_under_current_classifier": 0
-            }
-          }
-        ]
-      }
-    ]
+    "week": "2026-W51",
+    "items": []
   },
   "review_binding": {
     "source_event_ids": [
-      "12860554",
-      "12861734",
-      "12861752",
-      "12861762"
+      "12861772",
+      "12862633",
+      "12862651",
+      "12862661"
     ],
-    "classifier_digest": "6369c1e65a282f26929f8eed940c45767242b3b311c245882e6c74f5e6dbe1d5",
+    "classifier_digest": "34befe8eec7a407027b8eabc5055608c68af16f328fc274924fa235796390b89",
     "visual_metadata_digest": "38f359f2a63bb34d679492ac6ad13d4324521f4821493a32e78e84f2031bae4b",
-    "machine_fact_digest": "dea39bead48a139651c214dc694685882267fef061e464f033a40ef573894644",
-    "pickup_document_digest": "1d8f8f7ae135c2172145707fa66d605a478613d174cc4b10fc5538c065f6b26a",
-    "summary_fact_digest": "d985f82560c8417f5c74de805c606709c6caa8af922b16cbfe7db80ea26e2a7a"
+    "machine_fact_digest": "04628c2b710939f7042a7f8701396bc3403ff0a6dee8d1ee7c7dcd6e3eb476be",
+    "pickup_document_digest": "9384d39fa228ec920c52786cafaa1bd8aceba6d14ce0c8460c06c952457e6e46",
+    "summary_fact_digest": "29cde93300dcafb96ceba25348f9334b58e689155c359845852302b337c120aa"
   },
   "data_files": {
-    "range": "weeks/2026-W50/range.json",
-    "completeness": "weeks/2026-W50/completeness.json",
-    "environment_decks": "weeks/2026-W50/environment_decks.json",
-    "feature_decks": "weeks/2026-W50/feature_decks.json"
+    "range": "weeks/2026-W51/range.json",
+    "completeness": "weeks/2026-W51/completeness.json",
+    "environment_decks": "weeks/2026-W51/environment_decks.json",
+    "feature_decks": "weeks/2026-W51/feature_decks.json"
   }
 }
