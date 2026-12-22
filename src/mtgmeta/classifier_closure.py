@@ -661,6 +661,7 @@ def _protected_input_fingerprints(
     paths: set[Path] = {
         root / "configs" / "formats.yaml",
         root / "configs" / "melee_events.yaml",
+        root / "configs" / "archetype_mana_identities.yaml",
         root / "configs" / "mtgo_archetype_names.yaml",
         root / "configs" / "mtgo_landing_visuals.yaml",
         root / "configs" / "mtgo_intentional_unknowns.yaml",
@@ -829,7 +830,8 @@ def _generate_melee(stage: Path, format_id: str, *, event_ids: set[str] | None =
             )
             write_statistics_document(event_output / "matchup.json", statistics_document_bytes(document, compact=True))
         prefix = event_output.relative_to(stage).as_posix()
-        shared = implementation(stage, COMMON + ["src/mtgmeta/melee/*.py", "src/mtgmeta/classifier_closure.py"])
+        shared = implementation(stage, COMMON + ["src/mtgmeta/melee/*.py", "src/mtgmeta/classifier_closure.py"],
+                                format_id=format_id)
         for name, inputs, outputs, producer in (
             ("classification", [event_path, taxonomy, registry], [classification_path.relative_to(stage).as_posix()], classify),
             ("opportunities", [event_path, classification_path], [opportunity_path.relative_to(stage).as_posix()], opportunities),

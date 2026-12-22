@@ -78,15 +78,11 @@ def test_real_internal_failure_resumes_completed_statistics(tmp_path, monkeypatc
     import subprocess
     from mtgmeta import classifier_closure, catalog
     from mtgmeta.mtgo import publication, stats, matchup, completeness, metadata, landing_editorial
-    _repository(tmp_path)
-    _write(tmp_path / "configs/archetype_mana_identities.yaml", {
-        "schema_version": "1.0", "formats": {
-            "standard": {"approved": {"alpha": ["r"]}},
-            "modern": {"approved": {"alpha": ["u"]}},
-        }})
-    visuals = tmp_path / "assets/js/phase8/archetype-visuals.js"
-    visuals.parent.mkdir(parents=True)
-    visuals.write_text("// Preserve the existing representative bindings.\nconst manaIdentities = Object.freeze({\n});\n")
+    registry = _repository(tmp_path)
+    colors = tmp_path / "configs/archetype_mana_identities.yaml"
+    identities = json.loads(colors.read_text())
+    identities["formats"]["modern"]["approved"] = {"alpha/child": ["u"]}
+    _write(colors, identities)
     _generate(tmp_path, "standard")
     calls = {"stats": 0, "matchup": 0, "completeness": 0}
     real_stats, real_matchup = stats.build_all_stats, matchup.build_all_matchups
@@ -113,13 +109,23 @@ def test_real_internal_failure_resumes_completed_statistics(tmp_path, monkeypatc
     monkeypatch.setattr(catalog, "write_catalog", check_catalog)
     monkeypatch.setattr(landing_editorial, "generate_public_name_contract", lambda *a: None)
     monkeypatch.setattr(classifier_closure, "inspect_format", lambda *a: {"state": "CURRENT"})
+    # An unregistered parent in the last format must block the first producer.
+    with pytest.raises(ValueError, match="modern.*missing mana identities: alpha"):
+        publication.stage_publications(tmp_path, ["standard", "modern"])
+    assert calls["stats"] == 0
     with pytest.raises(OSError, match="third real"):
         publication.stage_publications(tmp_path, ["standard"])
     locator = tmp_path.parent / (tmp_path.name + ".publication-standard.json")
     stage = __import__("pathlib").Path(json.loads(locator.read_text())["stage"])
     original = (stage / "stats/standard/mtgo/index.json").read_bytes()
+    # Repairing only Modern's colors and admission must preserve Standard.
+    identities["formats"]["modern"]["approved"]["alpha"] = ["u"]
+    _write(colors, identities)
+    registry["data_admissions"]["formats"]["modern"]["initial"]["evidence"] = "updated"
+    _write(tmp_path / publication.ADMISSION_PATH, registry)
     result = publication.stage_publications(tmp_path, ["standard"])
     assert result["stage"] == str(stage)
+    assert "mana-identities" in result["executed_steps"]
     assert calls == {"stats": 1, "matchup": 1, "completeness": 2}
     assert (stage / "stats/standard/mtgo/index.json").read_bytes() == original
     assert publication.inspect_publication(stage, "standard") == []
@@ -174,6 +180,14 @@ def _repository(root):
         _write(root / f"stats/{fmt}/mtgo/landing/current.json", {"week": {"id": "2025-W02"}, "source_event_ids": ["100"]})
         _write(root / f"stats/{fmt}/archetype_names.json", {})
     _write(root / "configs/formats.yaml", {"schema_version": "1.3.0", "formats": formats})
+    _write(root / "configs/archetype_mana_identities.yaml", {
+        "schema_version": "1.0", "formats": {
+            "standard": {"approved": {"alpha": ["r"]}},
+            "modern": {"approved": {"alpha": ["u"]}},
+        }})
+    visuals = root / "assets/js/phase8/archetype-visuals.js"
+    visuals.parent.mkdir(parents=True, exist_ok=True)
+    visuals.write_text("// Preserve the existing representative bindings.\nconst manaIdentities = Object.freeze({\n});\n")
     _write(root / "configs/mtgo_archetype_names.yaml", {"schema_version": "1.0.0", "names": names})
     _write(root / "configs/mtgo_intentional_unknowns.yaml", {"schema_version": "1.0.0", "records": []})
     _write(root / "stats/catalog.json", {})

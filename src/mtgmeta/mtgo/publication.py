@@ -577,6 +577,7 @@ def stage_publications(
     include_landing: bool = False,
     execute: bool = False,
     resume_stage: str | Path | None = None,
+    prepared_scopes: Mapping[str, PublicScope] | None = None,
 ) -> dict[str, Any]:
     """Stage one or more accepted formats and materialize them atomically."""
     import os
@@ -600,12 +601,17 @@ def stage_publications(
     if resume_stage is None:
         from ..classifier_preparation import prepare_repository_facts
         prepare_repository_facts(root, formats)
-    subjects = {format_id: resolve_scope(root, format_id) for format_id in formats}
+    # Weekly staging has already checked all incoming rules before Melee.
+    subjects = prepared_scopes
+    if subjects is None:
+        from ..mana_identity import require_rule_mana_identities
+        subjects = {fmt: resolve_scope(root, fmt) for fmt in formats}
+        require_rule_mana_identities(root, formats)
     protected = {
         format_id: _protected_input_fingerprints(root, format_id)
         for format_id in formats
     }
-    from ..generation_progress import GenerationProgress, COMMON, files, implementation
+    from ..generation_progress import GenerationProgress, COMMON, files, format_inputs, implementation
     from ..resource_progress import save
     import shutil
     identity = {"root": str(root), "formats": list(formats), "landing": include_landing}
@@ -688,6 +694,10 @@ def stage_publications(
             lambda: write_rendered_mana_identities(stage))
     for format_id in formats:
         prefix = f"stats/{format_id}/mtgo/"
+        checkpoint = format_inputs(root, format_id, protected[format_id])
+        def producer_code(modules):
+            return implementation(root, COMMON + [f"src/mtgmeta/{m}.py" for m in modules],
+                                  format_id=format_id)
         rules_updated = metadata.rules_last_commit_iso(root, root / "my_archetypes" / f"{format_id}.yaml")
         def landing_step():
             result = landing.generate(stage, format_id)
@@ -706,23 +716,23 @@ def stage_publications(
             steps.append(("landing", ["mtgo/landing", "mtgo/landing_editorial", "mtgo/landing_tabletop", "mtgo/landing_screening", "mtgo/review_submission", "mtgo/stats", "mtgo/matchup", "mtgo/top8", "mtgo/week_lifecycle", "review_workbook"], [prefix + "landing/**/*.json"], landing_step))
         else:
             progress.run(f"{format_id}/retained-landing", {
-                "inputs": protected[format_id], "scope": subjects[format_id].subject_digest,
+                "inputs": checkpoint, "scope": subjects[format_id].subject_digest,
                 "retained": files(root, [prefix + "landing/**/*.json"]),
-                "code": implementation(root, COMMON + ["src/mtgmeta/mtgo/landing*.py", "src/mtgmeta/mtgo/publication.py"])},
+                "code": producer_code(["mtgo/landing*", "mtgo/publication"])},
                 stage, [prefix + "landing/**/*.json"],
                 lambda: _restate_retained_landing(root, stage, format_id, subjects[format_id].week.strftime("%G-W%V")))
         for name, modules, outputs, producer in steps:
-            inputs = protected[format_id] if name in {"landing", "names"} else {
-                p: sha for p, sha in protected[format_id].items() if "/landing/review/" not in p
+            inputs = checkpoint if name in {"landing", "names"} else {
+                p: sha for p, sha in checkpoint.items() if "/landing/review/" not in p
                 and p not in {"configs/mtgo_landing_visuals.yaml", "configs/mtgo_archetype_names.yaml"}}
-            basis = {"inputs": inputs, "code": implementation(root, COMMON + [f"src/mtgmeta/{m}.py" for m in modules]),
+            basis = {"inputs": inputs, "code": producer_code(modules),
                      "scope": subjects[format_id].subject_digest}
             if name == "hierarchy":
                 basis["rules_updated"] = rules_updated
             progress.run(f"{format_id}/{name}", basis, stage, outputs, producer)
         # Metadata binds all final products; its basis therefore includes their bytes.
-        progress.run(f"{format_id}/metadata", {"inputs": protected[format_id],
-            "code": implementation(root, COMMON + ["src/mtgmeta/mtgo/metadata.py", "src/mtgmeta/mtgo/publication.py", "src/mtgmeta/mtgo/stats.py", "src/mtgmeta/mtgo/matchup.py"]),
+        progress.run(f"{format_id}/metadata", {"inputs": checkpoint,
+            "code": producer_code(["mtgo/metadata", "mtgo/publication", "mtgo/stats", "mtgo/matchup"]),
             "products": files(stage, artifact_paths(stage, format_id)),
             "rules_updated": rules_updated}, stage, [prefix + "meta.json"],
             lambda: metadata.generate_metadata(stage, format_id, rules_updated=rules_updated))

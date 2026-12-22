@@ -1,10 +1,13 @@
 """Checkpoints for the existing finite publication producer sequence."""
 from __future__ import annotations
 
+from functools import lru_cache
 import hashlib
 import json
 from pathlib import Path
 from time import perf_counter
+
+import yaml
 
 from .resource_progress import digest, save
 
@@ -32,11 +35,49 @@ COMMON += ["src/mtgmeta/data/*.json", "requirements.txt",
     "configs/archetype_mana_identities.yaml", "configs/mtgo_archetype_names.yaml"]
 
 
-def implementation(root, patterns):
+_FORMAT_CONFIGS = {
+    "configs/archetype_mana_identities.yaml", "configs/mtgo_archetype_names.yaml",
+    "configs/mtgo_landing_visuals.yaml", "configs/mtgo_intentional_unknowns.yaml",
+    "configs/mtgo_weekly_review_completions.yaml",
+}
+
+
+@lru_cache(maxsize=12)
+def _config(content: bytes):
+    # Parse shared registries once per distinct content, even across checkouts.
+    return yaml.safe_load(content)
+
+
+def format_inputs(root, format_id, fingerprints):
+    """Narrow only producer checkpoints. Keep the full input guards intact."""
+    scoped = fingerprints.copy()
+    for path in _FORMAT_CONFIGS.intersection(fingerprints):
+        doc = _config((root / path).read_bytes()).copy()
+        if path == "configs/mtgo_weekly_review_completions.yaml":
+            admissions = doc["data_admissions"]
+            doc["data_admissions"] = {**admissions, "formats": admissions["formats"].get(format_id)}
+            doc["weekly_maintenance"] = doc.get("weekly_maintenance", {}).get(format_id)
+            doc["records"] = [
+                {**row, "formats": row["formats"][format_id]}
+                for row in doc.get("records", []) if format_id in row.get("formats", {})
+            ]
+        elif "formats" in doc:
+            doc["formats"] = doc["formats"].get(format_id)
+        else:
+            key = "names" if "names" in doc else "records"
+            doc[key] = [row for row in doc[key] if row["format"] == format_id]
+        scoped[path] = digest(doc)
+    return scoped
+
+
+def implementation(root, patterns, *, format_id=None):
     # The selected input checkout and the executing checkout can differ during
     # isolated repair. Retain both; never label old source as the executed code.
     executing = Path(__file__).resolve().parents[2]
-    return {"selected": files(root, patterns), "executing": files(executing, patterns)}
+    def inputs(base):
+        hashes = files(base, patterns)
+        return format_inputs(base, format_id, hashes) if format_id else hashes
+    return {"selected": inputs(root), "executing": inputs(executing)}
 
 
 class GenerationProgress:

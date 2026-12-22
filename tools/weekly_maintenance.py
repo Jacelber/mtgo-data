@@ -572,6 +572,7 @@ def classification_material(root, format_id, week, melee_ids, output, localizati
 @facts_preparation_batch
 def stage_data(root, plan, resume_stage=None, previous=None):
     """Finite existing producer order, in an already isolated preparation tree."""
+    from mtgmeta.mana_identity import require_rule_mana_identities
     from mtgmeta.mtgo.publication import stage_publications, resolve_scope
     root = root.resolve()
     if root == ROOT:
@@ -585,9 +586,11 @@ def stage_data(root, plan, resume_stage=None, previous=None):
     formats = plan.get("mtgo_formats", [])
     if len(formats) != len(set(formats)) or any(not re.fullmatch(r"[a-z][a-z0-9-]*", f) for f in formats):
         raise ValueError("Invalid MTGO product scope")
+    subjects = {}
     for format_id in formats:
         scope({"format": format_id, "week": plan["week"]})
-        if resolve_scope(root, format_id).week.strftime("%G-W%V") != plan["week"]:
+        subjects[format_id] = resolve_scope(root, format_id)
+        if subjects[format_id].week.strftime("%G-W%V") != plan["week"]:
             raise ValueError(f"Accepted MTGO scope does not match the planned week: {format_id}")
     if resume_stage is not None:
         if (not previous or previous.get("plan_digest") != digest(plan)
@@ -613,6 +616,7 @@ def stage_data(root, plan, resume_stage=None, previous=None):
         # Data generation consumes the facts already reviewed with the rules.
         # Missing facts can still be prepared; upstream revisions need review.
         prepare_repository_facts(root, sync_formats, refresh=False)
+    require_rule_mana_identities(root, formats)
     # A planned publication adds its raw snapshot to the current catalog. Bind
     # those source bytes before publishing so the catalog update stays derived.
     planned_publications = {f: {item["event_id"] for item in members
@@ -634,7 +638,7 @@ def stage_data(root, plan, resume_stage=None, previous=None):
                 members.append(item)
             else:
                 existing["steps"] = item["steps"]
-    from mtgmeta.generation_progress import GenerationProgress, COMMON, implementation
+    from mtgmeta.generation_progress import GenerationProgress, COMMON, format_inputs, implementation
     progress = GenerationProgress(root.with_name(root.name + ".data-progress.json"),
                                   {"root": str(root), "plan": digest(plan)})
     completed = []
@@ -682,8 +686,9 @@ def stage_data(root, plan, resume_stage=None, previous=None):
                 code = producer(arguments)
                 if code:
                     raise ValueError(f"Melee {event} {name} failed; retained candidate: {root}")
-            progress.run(f"{fmt}/{event}/{name}", {"inputs": before_inputs[fmt],
-                "code": implementation(root, COMMON + ["src/mtgmeta/melee/*.py", "tools/weekly_maintenance.py"])}, root, outputs, generate)
+            progress.run(f"{fmt}/{event}/{name}", {"inputs": format_inputs(root, fmt, before_inputs[fmt]),
+                "code": implementation(root, COMMON + ["src/mtgmeta/melee/*.py", "tools/weekly_maintenance.py"],
+                                       format_id=fmt)}, root, outputs, generate)
             completed.append({"format": item["format"], "event": item["event_id"], "producer": name,
                               "seconds": round(perf_counter() - started, 4)})
     for f in sync_formats:
@@ -692,7 +697,8 @@ def stage_data(root, plan, resume_stage=None, previous=None):
         validate_current_melee(root, f)
     progress.validated()
     if formats:
-        result = stage_publications(root, formats, include_landing=False, execute=False, resume_stage=resume_stage)
+        result = stage_publications(root, formats, include_landing=False, execute=False,
+                                    resume_stage=resume_stage, prepared_scopes=subjects)
     else:
         result = {"stage": str(root), "formats": [], "executed": False}
     config_path = Path(result["stage"]) / "configs/pages_publication.json"
