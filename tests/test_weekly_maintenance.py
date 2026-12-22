@@ -325,6 +325,7 @@ def test_data_wrapper_orders_existing_producers_and_binds_resume(tmp_path, monke
     calls = []
     monkeypatch.setattr(workflow, "require_private_output", lambda *_: None)
     monkeypatch.setattr(publication, "resolve_scope", lambda *_: SimpleNamespace(week=date(2026, 9, 21)))
+    monkeypatch.setattr("mtgmeta.mana_identity.require_rule_mana_identities", lambda *_: calls.append("colors"))
     monkeypatch.setattr(closure, "_protected_input_fingerprints", lambda *_: {})
     for name, module in (("classification", classification), ("opportunities", opportunities), ("stats", stats), ("matchup", matchup), ("publish", publish)):
         monkeypatch.setattr(module, "main", lambda args, name=name: calls.append(name) or 0)
@@ -335,15 +336,17 @@ def test_data_wrapper_orders_existing_producers_and_binds_resume(tmp_path, monke
     plan = {"week": "2026-W39", "mtgo_formats": ["modern"], "melee": [{
         "format": "modern", "event_id": "405588", "steps": ["publish", "stats", "classification", "matchup", "opportunities"]}]}
     result = workflow.stage_data(tmp_path, plan)
-    assert calls[:5] == ["classification", "opportunities", "stats", "matchup", "publish"]
-    assert calls[-1][2] == {"include_landing": False, "execute": False, "resume_stage": None}
+    assert calls[:-1] == ["colors", "classification", "opportunities", "stats", "matchup", "publish"]
+    assert calls[-1][2]["prepared_scopes"]["modern"].week == date(2026, 9, 21)
+    assert calls[-1][2]["include_landing"] is calls[-1][2]["execute"] is False
+    assert calls[-1][2]["resume_stage"] is None
     calls.clear()
     resumed = workflow.stage_data(tmp_path, plan, tmp_path / "staged", result)
-    assert len(calls) == 1 and calls[0][0] == "stage"
+    assert len(calls) == 2 and calls[0] == "colors" and calls[1][0] == "stage"
     assert resumed["reused_melee"] == result["melee_completed"]
     with pytest.raises(ValueError, match="same plan"):
         workflow.stage_data(tmp_path, {**plan, "melee": []}, tmp_path / "staged", result)
-    assert len(calls) == 1
+    assert len(calls) == 2
     calls.clear()
     monkeypatch.setattr(classification, "main", lambda args: 1)
     implementation = tmp_path / "src/mtgmeta/melee/classification.py"
@@ -351,7 +354,7 @@ def test_data_wrapper_orders_existing_producers_and_binds_resume(tmp_path, monke
     implementation.write_text("# changed generation implementation\n")
     with pytest.raises(ValueError, match="classification failed"):
         workflow.stage_data(tmp_path, plan)
-    assert calls == []  # No stats, MTGO stage, or delivery after failure.
+    assert calls == ["colors"]  # No stats, MTGO stage, or delivery after failure.
 
 
 @pytest.mark.parametrize("change_source", [False, True])
@@ -423,6 +426,7 @@ def test_full_melee_plan_reuses_its_checkpoints_after_later_mtgo_failure(tmp_pat
     from mtgmeta.mtgo import publication
     monkeypatch.setattr(workflow, "require_private_output", lambda *_: None)
     monkeypatch.setattr(publication, "resolve_scope", lambda *_: SimpleNamespace(week=date(2026, 10, 5)))
+    monkeypatch.setattr("mtgmeta.mana_identity.require_rule_mana_identities", lambda *_: None)
     member = {"format": "modern", "event_id": "434455",
               "steps": ["classification", "opportunities", "stats", "matchup", "publish"]}
     stale = [member]

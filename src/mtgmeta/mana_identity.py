@@ -110,7 +110,10 @@ def required_mana_identity_ids(
 ) -> frozenset[str]:
     root = Path(repository_root).resolve()
     path = root / "stats" / format_id / "mtgo" / "archetype_hierarchy.json"
-    document = json.loads(path.read_text(encoding="utf-8"))
+    return _hierarchy_ids(json.loads(path.read_text(encoding="utf-8")))
+
+
+def _hierarchy_ids(document) -> frozenset[str]:
     return frozenset(
         item["id"]
         for group in (document.get("parents", []), document.get("leaves", []))
@@ -147,16 +150,10 @@ def rendered_mana_identities(
     return result
 
 
-def require_complete_mana_identities(
-    repository_root: str | Path,
-    format_id: str,
-) -> None:
-    root = Path(repository_root).resolve()
-    formats = load_mana_identities(root)
+def _require_approved(formats, format_id, required):
     if format_id not in formats:
         raise ValueError(f"Missing mana identity format: {format_id}")
     entries = formats[format_id]
-    required = required_mana_identity_ids(root, format_id)
     missing = sorted(required - entries.keys())
     if missing:
         raise ValueError(
@@ -173,6 +170,29 @@ def require_complete_mana_identities(
             f"public format {format_id!r} has unreviewed mana identities: "
             + ", ".join(pending)
         )
+    return entries
+
+
+def require_rule_mana_identities(root: Path, format_ids) -> None:
+    """Check the incoming hierarchy before any format starts generating data."""
+    from .mtgo.matchup import build_matchup_hierarchy
+    from .mtgo.normalize import load_rules_for_format
+
+    if not format_ids:
+        return
+    formats = load_mana_identities(root)
+    for format_id in format_ids:
+        hierarchy = build_matchup_hierarchy(load_rules_for_format(root, format_id))
+        _require_approved(formats, format_id, _hierarchy_ids(hierarchy))
+
+
+def require_complete_mana_identities(
+    repository_root: str | Path,
+    format_id: str,
+) -> None:
+    root = Path(repository_root).resolve()
+    required = required_mana_identity_ids(root, format_id)
+    entries = _require_approved(load_mana_identities(root), format_id, required)
     expected = {
         identity_id: entries[identity_id].colors for identity_id in sorted(required)
     }
