@@ -23,8 +23,10 @@ modern:
 ```
 
 ```text
-python tools/weekly_maintenance.py article-copy draft --plan PLAN --site SITE --source DRAFT_SOURCE --notes NOTES --output NEW_DRAFT
+python tools/weekly_maintenance.py article-copy draft --plan PLAN --site SITE --images IMAGE_DIR --source DRAFT_SOURCE --notes NOTES --output NEW_DRAFT
 ```
+
+选稿和写作与 A 并行。生成初稿页时，IMAGE_DIR 指向 A 同周同版的配图输出目录，直接读取每个赛制的 table-data.json。初稿正文前的占比表须与配图一致，核对三个时段、两种分母、折叠与横向滚动。配图更正后用新目录同步更新初稿表格及受影响的概述，保留原稿。占比表缺失或版本不符时继续独立写稿，修复后再生成完整页面。
 
 每个赛制重复一次 --source，按实际范围一次出稿。提交 index.html 和 copy.txt。正文可复制，点开选稿依据和完整主备牌。作者自行编辑、插图、发表。没有待决的事实问题，不要求逐份批准。
 

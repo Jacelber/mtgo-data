@@ -1059,6 +1059,7 @@ def main(argv=None):
     article.add_argument("--site", type=Path, required=True)
     article.add_argument("--source", type=Path, action="append", default=[])
     article.add_argument("--notes", type=Path, help="Private editorial notes by format")
+    article.add_argument("--images", type=Path, help="Matching article-images directory for draft tables")
     article.add_argument("--draft", type=Path, help="Original draft output directory for comparison")
     article.add_argument("--url", help="Local preview origin for interactive bilingual review")
     article.add_argument("--output", type=Path, required=True)
@@ -1188,7 +1189,7 @@ def main(argv=None):
             from tools.weekly_article import render
             result = render(args.stage, read(args.plan), args.site.resolve(), args.output.resolve(),
                             sources=[read(path) for path in args.source], notes=read(args.notes) if args.notes else {},
-                            draft=args.draft, url=args.url)
+                            draft=args.draft, url=args.url, images=args.images)
             print(json.dumps(result, ensure_ascii=False))
             return 0
         if args.command == "combine-content":
