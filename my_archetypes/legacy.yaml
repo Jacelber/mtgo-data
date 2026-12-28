@@ -8371,6 +8371,21 @@ archetypes:
       - *id182
       - *id183
       - *id184
+- id: orzhov-hogaak
+  name: Orzhov Hogaak
+  priority: 110
+  rules:
+  - id: hogaak-orzhov-phelia
+    priority: 110
+    subtype_id: null
+    conditions:
+      all:
+      - {card: "Hogaak, Arisen Necropolis", zone: main, min_count: 2}
+      - {card: "Phelia, Exuberant Shepherd", zone: main, min_count: 2}
+      - {card: Stitcher's Supplier, zone: main, min_count: 2}
+      - {card: Overlord of the Balemurk, zone: main, min_count: 2}
+      - {card: Scrubland, zone: main, min_count: 1}
+      - {card: Green Sun's Zenith, zone: main, max_count: 0}
 - id: hogaak
   name: 黑绿Hogaak
   priority: 100

@@ -1249,7 +1249,7 @@ archetypes:
       - card: Seasoned Pyromancer
         zone: main
         min_count: 1
-      - card: Orcish Bowmasters
+      - total_count: [Orcish Bowmasters, Fear of Missing Out]
         zone: main
         min_count: 1
       - card: Thoughtseize
@@ -4516,6 +4516,36 @@ archetypes:
       - card: Stinkweed Imp
         zone: main
         min_count: 3
+- id: boros-phoenix
+  name: Boros Phoenix
+  priority: 207501
+  color_profile: default
+  rules:
+  - id: boros-phoenix-dart
+    priority: 207501
+    subtype_id: null
+    conditions:
+      all:
+      - {card: Arclight Phoenix, zone: main, min_count: 3}
+      - {card: Faithless Looting, zone: main, min_count: 2}
+      - {card: Lava Dart, zone: main, min_count: 2}
+      - {card: Life from the Loam, zone: main, exact_count: 0}
+      - {card: __classifier-semantic-main-white-source__, zone: main, min_count: 1}
+    colors: [white, red]
+- id: evolution-combo
+  name: Evolution Combo
+  priority: 646910
+  color_profile: default
+  rules:
+  - id: evolution-combo-witness
+    priority: 646910
+    subtype_id: null
+    conditions:
+      all:
+      - {card: Evolution Witness, zone: main, min_count: 2}
+      - {card: Walking Ballista, zone: main, min_count: 1}
+      - {total_count: [Blade of the Bloodchief, Tarrian's Soulcleaver], zone: main, min_count: 1}
+    colors: [green]
 - id: izzet-phoenix
   name: Izzet Phoenix
   priority: 207500
@@ -10745,8 +10775,21 @@ archetypes:
         min_count: 2
 - id: esper-unearth
   name: Esper Unearth
+  color_profile: default
   priority: 660200
   rules:
+  - id: esper-unearth-oculus
+    priority: 660199
+    subtype_id: null
+    conditions:
+      all:
+      - {card: Unearth, zone: main, min_count: 2}
+      - {card: Abhorrent Oculus, zone: main, min_count: 2}
+      - {card: Psychic Frog, zone: main, min_count: 2}
+      - {card: Dark Matter Manipulator, zone: main, min_count: 2}
+      - {card: Moonshadow, zone: main, min_count: 2}
+      - {card: __classifier-semantic-main-white-source__, zone: main, min_count: 1}
+    colors: [white, blue, black]
   - id: esper-unearth-primary
     priority: 660200
     subtype_id: null

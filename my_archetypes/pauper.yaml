@@ -406,6 +406,23 @@ archetypes:
       - card: "Priest of Titania"
         zone: main
         min_count: 3
+- id: mono-black-auras
+  name: Mono-Black Auras
+  priority: 9641
+  color_profile: default
+  rules:
+  - id: mono-black-auras-shadow
+    priority: 9641
+    subtype_id: null
+    conditions:
+      all:
+      - total_count: [Unholy Strength, Sinister Strength, Spinal Graft]
+        zone: main
+        min_count: 4
+      - total_count: [Tormented Soul, Dauthi Slayer, Dauthi Horror, Dauthi Mercenary]
+        zone: main
+        min_count: 6
+    colors: [black]
 - id: turbo-fog
   name: "Turbo Fog"
   priority: 9640
@@ -1561,6 +1578,16 @@ archetypes:
   name: "Naya Gates"
   priority: 8800
   rules:
+  - id: gates-guardian-rumble
+    priority: 8801
+    subtype_id: null
+    conditions:
+      all:
+      - {card: Basilisk Gate, zone: main, min_count: 2}
+      - {card: Guardian of the Guildpact, zone: main, min_count: 2}
+      - {card: Malevolent Rumble, zone: main, min_count: 2}
+      - {card: Deftblade Elite, zone: main, min_count: 2}
+      - {card: Black Dragon Gate, zone: main, min_count: 2}
   - id: naya-gates
     priority: 8800
     subtype_id: null
@@ -2787,21 +2814,21 @@ archetypes:
   card_uses:
     Sneaky Snacker: noncast_without_support
 - id: packbeast-swarm
-  name: Packbeast Swarm
+  name: Convoke
   priority: 8050
   subtypes:
   - id: boros
-    name: Boros Packbeast Swarm
+    name: Boros Convoke
   - id: mardu
-    name: Mardu Packbeast Swarm
+    name: Mardu Convoke
   - id: mono-white-learn
-    name: Mono-White Learn Packbeast Swarm
+    name: Mono-White Learn Convoke
   - id: mono-white
-    name: Mono-White Packbeast Swarm
+    name: Mono-White Convoke
   - id: esper
-    name: Esper Packbeast Swarm
+    name: Esper Convoke
   - id: selesnya
-    name: Selesnya Packbeast Swarm
+    name: Selesnya Convoke
   rules:
   - id: mono-white-packbeast-combat
     priority: 8019

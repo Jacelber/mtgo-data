@@ -189,9 +189,16 @@ def propose(row: dict, registry: dict) -> dict:
                         "只出现轰炸或阿耶尼，需核对整体体系；不按单一卡名定类"
                     )
             elif mode == "fog-engine":
+                # Campfire and splash removal also appear in blue draw-go lists.
+                blue_draw_go = any(
+                    main.get(n) for n in ("Arcane Denial", "Counterspell")
+                ) and any(
+                    main.get(n) for n in ("Behold the Multiverse", "Plunder the Trollshaws")
+                )
                 branch = (
                     "BG"
-                    if main.get("Tangle")
+                    if not blue_draw_go
+                    and main.get("Tangle")
                     and any(
                         main.get(n)
                         for n in ("Campfire", "Thorn of the Black Rose", "Crypt Rats")

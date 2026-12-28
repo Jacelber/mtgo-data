@@ -841,6 +841,10 @@ formats:
       - w
       - b
       - g
+      mardu-tune-up:
+      - w
+      - b
+      - r
       boros-tune-up:
       - w
       - r
@@ -887,6 +891,8 @@ formats:
     candidates: {}
   modern:
     review_alternatives:
+      five-color-creativity:
+      - [w, u, r, g]
       glimpse-of-tomorrow:
       - [w, u, b, r, g]
       simic-neoform:
@@ -1367,6 +1373,11 @@ formats:
       - r
       hammer-time/mono-white:
       - w
+      boros-phoenix:
+      - w
+      - r
+      evolution-combo:
+      - g
       hardened-scales:
       - g
       hollowvine:
@@ -2339,6 +2350,9 @@ formats:
       hardened-scales/simic:
       - u
       - g
+      hardened-scales/selesnya:
+      - w
+      - g
       dimir-mill/dimir:
       - u
       - b
@@ -2537,6 +2551,17 @@ formats:
     candidates: {}
   pauper:
     review_alternatives:
+      twiddle-storm:
+      - [u, r, g]
+      cycle-storm:
+      - [b, r]
+      slivers: [
+        [w], [u], [b], [r], [g], [w, u],
+        [w, b], [w, r], [u, b], [u, r], [u, g], [b, r],
+        [b, g], [r, g], [w, u, b], [w, u, r], [w, u, g], [w, b, r],
+        [w, b, g], [w, r, g], [u, b, r], [u, b, g], [u, r, g], [b, r, g],
+        [w, u, b, r], [w, u, b, g], [w, u, r, g], [w, b, r, g], [u, b, r, g], [w, u, b, r, g]
+      ]
       walls-combo:
       - [g]
       spy-combo:
@@ -2631,6 +2656,8 @@ formats:
       - w
       - r
       cycle-storm:
+      - b
+      mono-black-auras:
       - b
       dimir-affinity:
       - u
@@ -3467,6 +3494,16 @@ formats:
       - b
       - r
       - g
+      atarka-red:
+      - r
+      - g
+      vannifar-combo:
+      - u
+      - r
+      - g
+      izzet-aggro:
+      - u
+      - r
       esper-bounce:
       - w
       - u
@@ -3771,6 +3808,16 @@ formats:
     candidates: {}
   legacy:
     review_alternatives:
+      tes: [
+        [w], [u], [b], [r], [g], [w, u],
+        [w, b], [w, r], [w, g], [u, b], [u, r], [u, g],
+        [b, r], [b, g], [r, g], [w, u, b], [w, u, r], [w, u, g],
+        [w, b, r], [w, b, g], [w, r, g], [u, b, r], [u, b, g], [u, r, g],
+        [b, r, g], [w, u, b, r], [w, u, b, g], [w, u, r, g], [w, b, r, g], [w, u, b, r, g],
+        [c]
+      ]
+      amulet-titan:
+      - [u, g]
       saga-storm:
       - [b, r]
       - [b, r, g]
@@ -3785,6 +3832,7 @@ formats:
       - [u, b, g]
       cradle-control:
       - [b, g]
+      - [u, b, g]
       sultai-doomsday:
       - [w, u, b]
       omni-tell:
@@ -4154,6 +4202,14 @@ formats:
       omni-tell/simic:
       - u
       - g
+      mono-green-eldrazi:
+      - g
+      orzhov-hogaak:
+      - w
+      - b
+      omni-tell/azorius:
+      - w
+      - u
       omni-tell/dimir:
       - u
       - b

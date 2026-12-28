@@ -6959,6 +6959,20 @@ archetypes:
     - blue
     - black
     - red
+- id: mardu-tune-up
+  name: Mardu Tune Up
+  priority: 78180
+  color_profile: default
+  rules:
+  - id: mardu-tune-up-core
+    priority: 78180
+    subtype_id: null
+    conditions:
+      all:
+      - {card: Tune Up, zone: main, min_count: 2}
+      - {card: "Daretti, Rocketeer Engineer", zone: main, min_count: 2}
+      - {card: Deep Space 9, zone: main, min_count: 1}
+    colors: [white, black, red]
 - id: boros-tune-up
   name: Boros Tune Up
   priority: 78164

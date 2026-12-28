@@ -2,11 +2,11 @@
   "schema_version": "1.1.0",
   "format": "modern",
   "source": "mtgo",
-  "classifier_digest": "82ef5569f952fb598e81336a614adea81f5e361239fece0482121388642ff206",
-  "rules_updated": "2026-12-21T21:09:23+09:00",
+  "classifier_digest": "32ed5f7653ea04af303bcfdc28f2615bb6d091158c73ee64c6a4f5eea59db59b",
+  "rules_updated": "2026-12-21T23:34:25+09:00",
   "summary": {
-    "parents": 263,
-    "leaves": 415,
+    "parents": 265,
+    "leaves": 418,
     "expandable_parents": 48
   },
   "parents": [
@@ -248,6 +248,12 @@
     {
       "id": "boros-legend",
       "name": "Boros Legend",
+      "expandable": false,
+      "subtype_ids": []
+    },
+    {
+      "id": "boros-phoenix",
+      "name": "Boros Phoenix",
       "expandable": false,
       "subtype_ids": []
     },
@@ -669,6 +675,12 @@
       "subtype_ids": []
     },
     {
+      "id": "evolution-combo",
+      "name": "Evolution Combo",
+      "expandable": false,
+      "subtype_ids": []
+    },
+    {
       "id": "fight-rigging",
       "name": "Fight Rigging",
       "expandable": false,
@@ -935,6 +947,7 @@
       "subtype_ids": [
         "hardened-scales/gruul",
         "hardened-scales/mono-green",
+        "hardened-scales/selesnya",
         "hardened-scales/simic"
       ]
     },
@@ -2247,6 +2260,14 @@
       "subtype_id": null
     },
     {
+      "id": "boros-phoenix",
+      "kind": "archetype",
+      "name": "Boros Phoenix",
+      "display_name": "Boros Phoenix",
+      "parent_id": "boros-phoenix",
+      "subtype_id": null
+    },
+    {
       "id": "broodscale-combo/golgari",
       "kind": "subtype",
       "name": "Golgari Broodscale Combo",
@@ -3135,6 +3156,14 @@
       "subtype_id": null
     },
     {
+      "id": "evolution-combo",
+      "kind": "archetype",
+      "name": "Evolution Combo",
+      "display_name": "Evolution Combo",
+      "parent_id": "evolution-combo",
+      "subtype_id": null
+    },
+    {
       "id": "fight-rigging",
       "kind": "archetype",
       "name": "Fight Rigging",
@@ -3533,6 +3562,14 @@
       "display_name": "Mono-Green Hardened Scales",
       "parent_id": "hardened-scales",
       "subtype_id": "mono-green"
+    },
+    {
+      "id": "hardened-scales/selesnya",
+      "kind": "subtype",
+      "name": "Selesnya Hardened Scales",
+      "display_name": "Selesnya Hardened Scales",
+      "parent_id": "hardened-scales",
+      "subtype_id": "selesnya"
     },
     {
       "id": "hardened-scales/simic",
