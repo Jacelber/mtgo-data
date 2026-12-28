@@ -7,6 +7,47 @@ semantic_features:
   manifest_path: configs/classifier_semantic_features.yaml
   manifest_sha256: 87120f979a4bd00e4a2aa601e3001862ce2575d12de355c3a42548b535b40b36
 archetypes:
+- id: izzet-aggro
+  name: Izzet Aggro
+  priority: 100
+  color_profile: default
+  rules:
+  - id: izzet-aggro-eidolon
+    priority: 100
+    subtype_id: null
+    conditions:
+      all:
+      - {card: "Eidolon of the Great Revel", zone: main, min_count: 2}
+      - {card: "Monastery Swiftspear", zone: main, min_count: 2}
+      - {total_count: ["Screaming Nemesis", "Sunspine Lynx", "Bonecrusher Giant"], zone: main, min_count: 4}
+      - {total_count: ["Lightning Strike", "Burst Lightning", "Skewer the Critics"], zone: main, min_count: 4}
+    colors: [blue, red]
+- id: vannifar-combo
+  name: Vannifar Combo
+  priority: 100
+  color_profile: default
+  rules:
+  - id: vannifar-combo-untap
+    priority: 100
+    subtype_id: null
+    conditions:
+      all:
+      - {card: "Prime Speaker Vannifar", zone: main, min_count: 2}
+      - {total_count: ["Corridor Monitor", "Bounding Krasis", "Breaching Hippocamp"], zone: main, min_count: 3}
+    colors: [blue, red, green]
+- id: atarka-red
+  name: Atarka Red
+  priority: 100
+  color_profile: default
+  rules:
+  - id: atarka-red-emissary
+    priority: 100
+    subtype_id: null
+    conditions:
+      all:
+      - {card: "Burning-Tree Emissary", zone: main, min_count: 2}
+      - {card: "Atarka's Command", zone: main, min_count: 2}
+    colors: [red, green]
 - id: nine-lives-combo
   name: Nine Lives Combo
   priority: 100
@@ -386,6 +427,16 @@ archetypes:
   name: Golgari Midrange
   priority: 100
   rules:
+  - id: golgari-midrange-professor
+    priority: 100
+    subtype_id: null
+    conditions:
+      all:
+      - {card: "Thoughtseize", zone: main, min_count: 2}
+      - {card: "Fatal Push", zone: main, min_count: 2}
+      - {card: "Gnarled Professor", zone: main, min_count: 2}
+      - {card: "Sheoldred, the Apocalypse", zone: main, min_count: 2}
+      - {total_count: ["Sentinel of the Nameless City", "Emeritus of Abundance"], zone: main, min_count: 3}
   - id: golgari-midrange-primary
     priority: 100
     subtype_id: null
@@ -1729,7 +1780,7 @@ archetypes:
         zone: main
         max_count: 0
 - id: esper-bounce
-  name: Esper Bounce
+  name: Esper Self-Bounce
   priority: 100
   rules:
   - id: esper-bounce-primary
@@ -1740,7 +1791,7 @@ archetypes:
       - card: Hopeless Nightmare
         zone: main
         min_count: 1
-      - card: This Town Ain't Big Enough
+      - total_count: [This Town Ain't Big Enough, Boomerang Basics]
         zone: main
         min_count: 1
       - card: Nurturing Pixie
@@ -2671,6 +2722,16 @@ archetypes:
   name: Rakdos Midrange
   priority: 100
   rules:
+  - id: rakdos-midrange-moonshadow
+    priority: 100
+    subtype_id: null
+    conditions:
+      all:
+      - {card: "Thoughtseize", zone: main, min_count: 2}
+      - {card: "Fear of Missing Out", zone: main, min_count: 2}
+      - {card: "Moonshadow", zone: main, min_count: 2}
+      - {card: "Dark Matter Manipulator", zone: main, min_count: 2}
+      - {total_count: ["Screaming Nemesis", "Overlord of the Balemurk", "Kroxa, Titan of Death's Hunger"], zone: main, min_count: 2}
   - id: rakdos-midrange-primary
     priority: 100
     subtype_id: null

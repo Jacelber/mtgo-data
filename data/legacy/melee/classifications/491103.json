@@ -6,7 +6,7 @@
   "classifier": {
     "name": "shared-rule-classifier",
     "contract_version": "1.0.0",
-    "digest": "0f11b6600ed9ededcd61ef9dae7aa46144fa95f164f913324b587876c30b00cc"
+    "digest": "0fbb6d3a001eb6d5ecaa13985f2c69f5e78db32ad978e1b314b15e1494c6f30e"
   },
   "input": {
     "event_path": "data/legacy/melee/events/491103.json",
@@ -18,11 +18,11 @@
   },
   "taxonomy": {
     "rule_path": "my_archetypes/legacy.yaml",
-    "rule_sha256": "ee4a7085948961e66657f8900052424e4eb8a7e8dcace302aa408572fb395e5e",
+    "rule_sha256": "e7db622a525af1b64a6975502c966609efe12fd2bdc7d0a0b2e49eba30ce86f5",
     "rule_schema_version": "1.2.0",
-    "archetype_count": 239,
-    "rule_count": 316,
-    "subtype_count": 74
+    "archetype_count": 241,
+    "rule_count": 317,
+    "subtype_count": 75
   },
   "summary": {
     "total_records": 1050,
@@ -32,8 +32,8 @@
     "invalid_decks": 0,
     "multiple_matches": 510,
     "overridden_matches": 229,
-    "selected_subtypes": 451,
-    "parent_only": 599,
+    "selected_subtypes": 452,
+    "parent_only": 598,
     "same_parent_multiple_subtype_matches": 0,
     "residual_subtype_violations": 0,
     "selected_by_parent": {
@@ -168,6 +168,7 @@
       "mystic-forge-combo/mono-blue": 1,
       "mystic-forge-combo/mono-white": 1,
       "ninjas/dimir": 1,
+      "omni-tell/azorius": 1,
       "omni-tell/simic": 5,
       "sewers/ubr": 1,
       "sewers/ur": 11,
@@ -172855,8 +172856,8 @@
       "selected": {
         "archetype_id": "omni-tell",
         "archetype_name": "Omni-Tell",
-        "subtype_id": null,
-        "subtype_name": null,
+        "subtype_id": "azorius",
+        "subtype_name": "Azorius Omni-Tell",
         "rule_id": "omni-tell-builtin",
         "priority": 100
       },
@@ -172864,8 +172865,8 @@
         {
           "archetype_id": "omni-tell",
           "archetype_name": "Omni-Tell",
-          "subtype_id": null,
-          "subtype_name": null,
+          "subtype_id": "azorius",
+          "subtype_name": "Azorius Omni-Tell",
           "rule_id": "omni-tell-builtin",
           "priority": 100,
           "evidence": [
@@ -172900,8 +172901,8 @@
         {
           "archetype_id": "omni-tell",
           "archetype_name": "Omni-Tell",
-          "subtype_id": null,
-          "subtype_name": null,
+          "subtype_id": "azorius",
+          "subtype_name": "Azorius Omni-Tell",
           "rule_id": "omni-tell-builtin",
           "priority": 100,
           "evidence": [
@@ -172943,9 +172944,7 @@
         "internal_colors": "WU",
         "source_colors": "WU",
         "policy": "retain",
-        "review_checks": [
-          "内部用色与登记指示不同：核对家族边界，不据此自动改类"
-        ],
+        "review_checks": [],
         "missing": [],
         "unresolved": []
       }

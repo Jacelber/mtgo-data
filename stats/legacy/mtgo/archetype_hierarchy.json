@@ -2,11 +2,11 @@
   "schema_version": "1.1.0",
   "format": "legacy",
   "source": "mtgo",
-  "classifier_digest": "0f11b6600ed9ededcd61ef9dae7aa46144fa95f164f913324b587876c30b00cc",
-  "rules_updated": "2026-12-21T22:37:06+09:00",
+  "classifier_digest": "0fbb6d3a001eb6d5ecaa13985f2c69f5e78db32ad978e1b314b15e1494c6f30e",
+  "rules_updated": "2026-12-21T23:34:25+09:00",
   "summary": {
-    "parents": 239,
-    "leaves": 292,
+    "parents": 241,
+    "leaves": 295,
     "expandable_parents": 12
   },
   "parents": [
@@ -985,6 +985,12 @@
       "subtype_ids": []
     },
     {
+      "id": "mono-green-eldrazi",
+      "name": "Mono-Green Eldrazi",
+      "expandable": false,
+      "subtype_ids": []
+    },
+    {
       "id": "mono-green-prison",
       "name": "Mono-Green Prison",
       "expandable": false,
@@ -1184,6 +1190,7 @@
       "name": "Omni-Tell",
       "expandable": true,
       "subtype_ids": [
+        "omni-tell/azorius",
         "omni-tell/dimir",
         "omni-tell/simic"
       ]
@@ -1215,6 +1222,12 @@
     {
       "id": "orzhov-energy",
       "name": "Orzhov Energy",
+      "expandable": false,
+      "subtype_ids": []
+    },
+    {
+      "id": "orzhov-hogaak",
+      "name": "Orzhov Hogaak",
       "expandable": false,
       "subtype_ids": []
     },
@@ -2928,6 +2941,14 @@
       "subtype_id": null
     },
     {
+      "id": "mono-green-eldrazi",
+      "kind": "archetype",
+      "name": "Mono-Green Eldrazi",
+      "display_name": "Mono-Green Eldrazi",
+      "parent_id": "mono-green-eldrazi",
+      "subtype_id": null
+    },
+    {
       "id": "mono-green-prison",
       "kind": "archetype",
       "name": "Mono-Green Prison",
@@ -3240,6 +3261,14 @@
       "subtype_id": null
     },
     {
+      "id": "omni-tell/azorius",
+      "kind": "subtype",
+      "name": "Azorius Omni-Tell",
+      "display_name": "Azorius Omni-Tell",
+      "parent_id": "omni-tell",
+      "subtype_id": "azorius"
+    },
+    {
       "id": "omni-tell/dimir",
       "kind": "subtype",
       "name": "Dimir Omni-Tell",
@@ -3301,6 +3330,14 @@
       "name": "Orzhov Energy",
       "display_name": "Orzhov Energy",
       "parent_id": "orzhov-energy",
+      "subtype_id": null
+    },
+    {
+      "id": "orzhov-hogaak",
+      "kind": "archetype",
+      "name": "Orzhov Hogaak",
+      "display_name": "Orzhov Hogaak",
+      "parent_id": "orzhov-hogaak",
       "subtype_id": null
     },
     {

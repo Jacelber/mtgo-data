@@ -118,7 +118,7 @@ def classify(
             # splashing black in the sideboard stays in the Simic subtype.
             if color["issues"]:
                 return result
-            sid = {"UG": "simic", "UB": "dimir"}.get(color["colors"])
+            sid = {"UG": "simic", "UB": "dimir", "WU": "azorius"}.get(color["colors"])
             if color["colors"] == "UBG":
                 primary = audit({"main": main, "side": {}, "candidate": {"parent": "omni-tell"}})
                 if not primary["issues"] and primary["colors"] == "UG":

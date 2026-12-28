@@ -6,7 +6,7 @@
   "classifier": {
     "name": "shared-rule-classifier",
     "contract_version": "1.0.0",
-    "digest": "0f11b6600ed9ededcd61ef9dae7aa46144fa95f164f913324b587876c30b00cc"
+    "digest": "0fbb6d3a001eb6d5ecaa13985f2c69f5e78db32ad978e1b314b15e1494c6f30e"
   },
   "input": {
     "event_path": "data/legacy/melee/events/502629.json",
@@ -18,11 +18,11 @@
   },
   "taxonomy": {
     "rule_path": "my_archetypes/legacy.yaml",
-    "rule_sha256": "ee4a7085948961e66657f8900052424e4eb8a7e8dcace302aa408572fb395e5e",
+    "rule_sha256": "e7db622a525af1b64a6975502c966609efe12fd2bdc7d0a0b2e49eba30ce86f5",
     "rule_schema_version": "1.2.0",
-    "archetype_count": 239,
-    "rule_count": 316,
-    "subtype_count": 74
+    "archetype_count": 241,
+    "rule_count": 317,
+    "subtype_count": 75
   },
   "summary": {
     "total_records": 1230,
@@ -30,10 +30,10 @@
     "unknown": 1,
     "conflicts": 0,
     "invalid_decks": 0,
-    "multiple_matches": 596,
+    "multiple_matches": 597,
     "overridden_matches": 380,
-    "selected_subtypes": 521,
-    "parent_only": 708,
+    "selected_subtypes": 524,
+    "parent_only": 705,
     "same_parent_multiple_subtype_matches": 0,
     "residual_subtype_violations": 0,
     "selected_by_parent": {
@@ -180,6 +180,7 @@
       "mystic-forge-combo/colorless": 27,
       "mystic-forge-combo/mono-white": 2,
       "ninjas/dimir": 2,
+      "omni-tell/azorius": 3,
       "omni-tell/dimir": 1,
       "omni-tell/simic": 11,
       "sewers/ur": 49,
@@ -66813,8 +66814,8 @@
       "selected": {
         "archetype_id": "omni-tell",
         "archetype_name": "Omni-Tell",
-        "subtype_id": null,
-        "subtype_name": null,
+        "subtype_id": "azorius",
+        "subtype_name": "Azorius Omni-Tell",
         "rule_id": "omni-tell-builtin",
         "priority": 100
       },
@@ -66822,8 +66823,8 @@
         {
           "archetype_id": "omni-tell",
           "archetype_name": "Omni-Tell",
-          "subtype_id": null,
-          "subtype_name": null,
+          "subtype_id": "azorius",
+          "subtype_name": "Azorius Omni-Tell",
           "rule_id": "omni-tell-builtin",
           "priority": 100,
           "evidence": [
@@ -66858,8 +66859,8 @@
         {
           "archetype_id": "omni-tell",
           "archetype_name": "Omni-Tell",
-          "subtype_id": null,
-          "subtype_name": null,
+          "subtype_id": "azorius",
+          "subtype_name": "Azorius Omni-Tell",
           "rule_id": "omni-tell-builtin",
           "priority": 100,
           "evidence": [
@@ -66901,9 +66902,7 @@
         "internal_colors": "WU",
         "source_colors": "WU",
         "policy": "retain",
-        "review_checks": [
-          "内部用色与登记指示不同：核对家族边界，不据此自动改类"
-        ],
+        "review_checks": [],
         "missing": [],
         "unresolved": []
       }
@@ -285177,10 +285176,100 @@
         "archetype_name": "Cradle Control",
         "subtype_id": null,
         "subtype_name": null,
-        "rule_id": "w49-cradle-badgermole-order",
+        "rule_id": "cradle-wight-order-toolbox",
         "priority": 0
       },
       "matched_rules": [
+        {
+          "archetype_id": "cradle-control",
+          "archetype_name": "Cradle Control",
+          "subtype_id": null,
+          "subtype_name": null,
+          "rule_id": "cradle-wight-order-toolbox",
+          "priority": 0,
+          "evidence": [
+            {
+              "card": "Wight of the Reliquary",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Green Sun's Zenith",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 3,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Natural Order",
+              "zone": "main",
+              "actual_count": 2,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Gaea's Cradle",
+              "zone": "main",
+              "actual_count": 1,
+              "min_count": 1,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Glimpse of Nature",
+              "zone": "main",
+              "actual_count": 0,
+              "min_count": null,
+              "max_count": 0,
+              "exact_count": null
+            },
+            {
+              "card": "Heritage Druid",
+              "zone": "main",
+              "actual_count": 0,
+              "min_count": null,
+              "max_count": 0,
+              "exact_count": null
+            },
+            {
+              "card": "Veteran Explorer",
+              "zone": "main",
+              "actual_count": 0,
+              "min_count": null,
+              "max_count": 0,
+              "exact_count": null
+            },
+            {
+              "card": "Aluren",
+              "zone": "main",
+              "actual_count": 0,
+              "min_count": null,
+              "max_count": 0,
+              "exact_count": null
+            },
+            {
+              "card": "Vengevine",
+              "zone": "main",
+              "actual_count": 0,
+              "min_count": null,
+              "max_count": 0,
+              "exact_count": null
+            },
+            {
+              "card": "Stitcher's Supplier",
+              "zone": "main",
+              "actual_count": 0,
+              "min_count": null,
+              "max_count": 0,
+              "exact_count": null
+            }
+          ]
+        },
         {
           "archetype_id": "cradle-control",
           "archetype_name": "Cradle Control",
@@ -285257,6 +285346,96 @@
         }
       ],
       "top_priority_matches": [
+        {
+          "archetype_id": "cradle-control",
+          "archetype_name": "Cradle Control",
+          "subtype_id": null,
+          "subtype_name": null,
+          "rule_id": "cradle-wight-order-toolbox",
+          "priority": 0,
+          "evidence": [
+            {
+              "card": "Wight of the Reliquary",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Green Sun's Zenith",
+              "zone": "main",
+              "actual_count": 4,
+              "min_count": 3,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Natural Order",
+              "zone": "main",
+              "actual_count": 2,
+              "min_count": 2,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Gaea's Cradle",
+              "zone": "main",
+              "actual_count": 1,
+              "min_count": 1,
+              "max_count": null,
+              "exact_count": null
+            },
+            {
+              "card": "Glimpse of Nature",
+              "zone": "main",
+              "actual_count": 0,
+              "min_count": null,
+              "max_count": 0,
+              "exact_count": null
+            },
+            {
+              "card": "Heritage Druid",
+              "zone": "main",
+              "actual_count": 0,
+              "min_count": null,
+              "max_count": 0,
+              "exact_count": null
+            },
+            {
+              "card": "Veteran Explorer",
+              "zone": "main",
+              "actual_count": 0,
+              "min_count": null,
+              "max_count": 0,
+              "exact_count": null
+            },
+            {
+              "card": "Aluren",
+              "zone": "main",
+              "actual_count": 0,
+              "min_count": null,
+              "max_count": 0,
+              "exact_count": null
+            },
+            {
+              "card": "Vengevine",
+              "zone": "main",
+              "actual_count": 0,
+              "min_count": null,
+              "max_count": 0,
+              "exact_count": null
+            },
+            {
+              "card": "Stitcher's Supplier",
+              "zone": "main",
+              "actual_count": 0,
+              "min_count": null,
+              "max_count": 0,
+              "exact_count": null
+            }
+          ]
+        },
         {
           "archetype_id": "cradle-control",
           "archetype_name": "Cradle Control",
@@ -354226,8 +354405,8 @@
       "selected": {
         "archetype_id": "omni-tell",
         "archetype_name": "Omni-Tell",
-        "subtype_id": null,
-        "subtype_name": null,
+        "subtype_id": "azorius",
+        "subtype_name": "Azorius Omni-Tell",
         "rule_id": "omni-tell-builtin",
         "priority": 100
       },
@@ -354235,8 +354414,8 @@
         {
           "archetype_id": "omni-tell",
           "archetype_name": "Omni-Tell",
-          "subtype_id": null,
-          "subtype_name": null,
+          "subtype_id": "azorius",
+          "subtype_name": "Azorius Omni-Tell",
           "rule_id": "omni-tell-builtin",
           "priority": 100,
           "evidence": [
@@ -354271,8 +354450,8 @@
         {
           "archetype_id": "omni-tell",
           "archetype_name": "Omni-Tell",
-          "subtype_id": null,
-          "subtype_name": null,
+          "subtype_id": "azorius",
+          "subtype_name": "Azorius Omni-Tell",
           "rule_id": "omni-tell-builtin",
           "priority": 100,
           "evidence": [
@@ -354314,9 +354493,7 @@
         "internal_colors": "WU",
         "source_colors": "WU",
         "policy": "retain",
-        "review_checks": [
-          "内部用色与登记指示不同：核对家族边界，不据此自动改类"
-        ],
+        "review_checks": [],
         "missing": [],
         "unresolved": []
       }
@@ -371865,8 +372042,8 @@
       "selected": {
         "archetype_id": "omni-tell",
         "archetype_name": "Omni-Tell",
-        "subtype_id": null,
-        "subtype_name": null,
+        "subtype_id": "azorius",
+        "subtype_name": "Azorius Omni-Tell",
         "rule_id": "omni-tell-builtin",
         "priority": 100
       },
@@ -371874,8 +372051,8 @@
         {
           "archetype_id": "omni-tell",
           "archetype_name": "Omni-Tell",
-          "subtype_id": null,
-          "subtype_name": null,
+          "subtype_id": "azorius",
+          "subtype_name": "Azorius Omni-Tell",
           "rule_id": "omni-tell-builtin",
           "priority": 100,
           "evidence": [
@@ -371910,8 +372087,8 @@
         {
           "archetype_id": "omni-tell",
           "archetype_name": "Omni-Tell",
-          "subtype_id": null,
-          "subtype_name": null,
+          "subtype_id": "azorius",
+          "subtype_name": "Azorius Omni-Tell",
           "rule_id": "omni-tell-builtin",
           "priority": 100,
           "evidence": [
@@ -371953,9 +372130,7 @@
         "internal_colors": "WU",
         "source_colors": "WU",
         "policy": "retain",
-        "review_checks": [
-          "内部用色与登记指示不同：核对家族边界，不据此自动改类"
-        ],
+        "review_checks": [],
         "missing": [],
         "unresolved": []
       }
