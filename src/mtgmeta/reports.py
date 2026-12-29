@@ -17,6 +17,7 @@ from .classifier import (
     classifier_digest,
     classify_deck,
 )
+from .classifier_cards import with_rule_facts
 from .deck import deck_to_counts
 from .rules import RuleSet
 
@@ -124,6 +125,7 @@ def _base(
     }
 
 
+@with_rule_facts
 def build_classification_reports(
     events: Sequence[tuple[str, Mapping[str, Any]]],
     rule_set: RuleSet,
@@ -131,7 +133,7 @@ def build_classification_reports(
     format_id: str | None = None,
     source: str = "mtgo",
 ) -> dict[str, dict[str, Any]]:
-    """Classify every event deck and return deterministic diagnostic documents."""
+    """Use the classifier's card snapshot for deck IDs and diagnostic lists too."""
 
     resolved_format = rule_set.format if format_id is None else format_id
     if resolved_format != rule_set.format:

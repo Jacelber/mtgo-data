@@ -2,7 +2,9 @@
 
 from __future__ import annotations
 
-from collections.abc import Mapping
+from collections.abc import Iterator, Mapping
+from contextlib import contextmanager
+from contextvars import ContextVar
 from dataclasses import asdict, dataclass, replace
 from hashlib import sha256
 import json
@@ -510,6 +512,48 @@ def _classify_counts(
     )
 
 
+_active_cache: ContextVar[ClassificationCache | None] = ContextVar(
+    "classification_cache", default=None
+)
+
+
+class ClassificationCache:
+    """Share read-only results between producers of one format in one run."""
+
+    def __init__(self, format_id: str) -> None:
+        self.format_id = format_id
+        self._rules: RuleSet | None = None
+        self._digest = ""
+        self._facts_digest = ""
+        self._results: dict[str, ClassificationResult] = {}
+
+    @contextmanager
+    def activate(self) -> Iterator[None]:
+        token = _active_cache.set(self)
+        try:
+            yield
+        finally:
+            _active_cache.reset(token)
+
+    def classify(
+        self, rules: RuleSet, main: dict[str, int], side: dict[str, int]
+    ) -> ClassificationResult:
+        # Each producer loads its own immutable RuleSet. Compare the complete
+        # classifier contract once per load, not once per player.
+        facts_digest = card_facts().digest
+        if rules is not self._rules or facts_digest != self._facts_digest:
+            digest = classifier_digest(rules)
+            if digest != self._digest:
+                self._results.clear()
+            self._rules, self._digest, self._facts_digest = rules, digest, facts_digest
+        # One compact key instead of retaining a tuple per card. Keep zones
+        # separate and ignore both display order and tournament metadata.
+        key = json.dumps((main, side), sort_keys=True, separators=(",", ":"))
+        if key not in self._results:
+            self._results[key] = classify_counts(rules, main, side)
+        return self._results[key]
+
+
 @with_rule_facts
 def classify_deck(rule_set: RuleSet, deck: Mapping[str, Any]) -> ClassificationResult:
     """Normalize and classify one deck, returning a sanitized invalid result."""
@@ -523,6 +567,9 @@ def classify_deck(rule_set: RuleSet, deck: Mapping[str, Any]) -> ClassificationR
     if rule_set.facts is not None and rule_set.schema_version == "1.2.0":
         from .classifier_preparation import require_facts
         require_facts((*main_counts, *side_counts), rule_set.facts)
+    cache = _active_cache.get()
+    if cache is not None and rule_set.format == cache.format_id:
+        return cache.classify(rule_set, main_counts, side_counts)
     return classify_counts(rule_set, main_counts, side_counts)
 
 

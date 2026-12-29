@@ -7,6 +7,7 @@ cutoff. An accepted classifier can restate this membership, not enlarge it.
 from __future__ import annotations
 
 from collections.abc import Mapping, Sequence
+from contextlib import nullcontext
 from dataclasses import dataclass
 from datetime import date, timedelta
 import hashlib
@@ -591,6 +592,7 @@ def stage_publications(
         inspect_format,
     )
     from ..classification_reports_cli import generate_reports
+    from ..classifier import ClassificationCache
     from ..catalog import write_catalog
     from . import completeness, landing, landing_editorial, matchup, metadata, stats, top8
 
@@ -721,6 +723,7 @@ def stage_publications(
                 "code": producer_code(["mtgo/landing*", "mtgo/publication"])},
                 stage, [prefix + "landing/**/*.json"],
                 lambda: _restate_retained_landing(root, stage, format_id, subjects[format_id].week.strftime("%G-W%V")))
+        classifications = ClassificationCache(format_id)
         for name, modules, outputs, producer in steps:
             inputs = checkpoint if name in {"landing", "names"} else {
                 p: sha for p, sha in checkpoint.items() if "/landing/review/" not in p
@@ -729,7 +732,10 @@ def stage_publications(
                      "scope": subjects[format_id].subject_digest}
             if name == "hierarchy":
                 basis["rules_updated"] = rules_updated
-            progress.run(f"{format_id}/{name}", basis, stage, outputs, producer)
+            share = name in {"stats", "matchup", "top8", "reports"}
+            with classifications.activate() if share else nullcontext():
+                progress.run(f"{format_id}/{name}", basis, stage, outputs, producer)
+        del classifications
         # Metadata binds all final products; its basis therefore includes their bytes.
         progress.run(f"{format_id}/metadata", {"inputs": checkpoint,
             "code": producer_code(["mtgo/metadata", "mtgo/publication", "mtgo/stats", "mtgo/matchup"]),
