@@ -260,6 +260,31 @@ def test_all_public_producers_share_membership_and_standard_can_publish_before_l
     assert "300" in resolve_scope(tmp_path, "standard").pending_event_ids
 
 
+def test_publication_scope_is_local_to_one_inspection(tmp_path, monkeypatch):
+    from mtgmeta.mtgo import publication
+
+    _repository(tmp_path)
+    _generate(tmp_path, "standard")
+    original = publication.resolve_scope
+    reads = []
+
+    def counted(root, fmt):
+        reads.append(fmt)
+        return original(root, fmt)
+
+    monkeypatch.setattr(publication, "resolve_scope", counted)
+    assert publication.inspect_publication(tmp_path, "standard") == []
+    assert reads == ["standard"]
+    source = tmp_path / "data/standard/100.json"
+    data = source.read_bytes()
+    changed = data.replace(b"Signal Card", b"Second Card")
+    assert changed != data and len(changed) == len(data)
+    source.write_bytes(changed)
+    with pytest.raises(PublicationError, match="binding has changed"):
+        publication.inspect_publication(tmp_path, "standard")
+    assert reads == ["standard", "standard"]
+
+
 def test_current_binding_rejects_unadmitted_references_even_if_rehashed(tmp_path):
     from mtgmeta.mtgo.publication import inspect_publication, publication_binding
     _repository(tmp_path)

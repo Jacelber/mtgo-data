@@ -15,7 +15,10 @@ import subprocess
 import sys
 import tempfile
 from time import perf_counter
-from typing import Any
+from typing import TYPE_CHECKING, Any
+
+if TYPE_CHECKING:
+    from .mtgo.publication import PublicScope
 
 import yaml
 
@@ -240,11 +243,12 @@ def _inspect_reports(root: Path, format_id: str, desired: str) -> dict[str, Any]
 
 
 def _retained_landing_is_bound(root: Path, format_id: str, document: Mapping[str, Any],
-                               artifacts: Sequence[Path]) -> bool:
+                               artifacts: Sequence[Path], *, scope: PublicScope | None = None) -> bool:
     """A data-only advance can retain the exact previously published week."""
     from .mtgo.publication import resolve_scope, week_monday
     try:
-        scope = resolve_scope(root, format_id)
+        if scope is None:
+            scope = resolve_scope(root, format_id)
         week = document["week"]["id"]
         digest = document["classifier"]["digest"]
         files = document["data_files"]
@@ -266,7 +270,8 @@ def _retained_landing_is_bound(root: Path, format_id: str, document: Mapping[str
         return False
 
 
-def _inspect_landing(root: Path, format_id: str, desired: str) -> dict[str, Any]:
+def _inspect_landing(root: Path, format_id: str, desired: str, *,
+                     scope: PublicScope | None = None) -> dict[str, Any]:
     path = root / "stats" / format_id / "mtgo" / "landing" / "current.json"
     artifacts = [path]
     issues: list[str] = []
@@ -285,7 +290,7 @@ def _inspect_landing(root: Path, format_id: str, desired: str) -> dict[str, Any]
             )
             classifier = document.get("classifier")
             binding = document.get("review_binding")
-            if _retained_landing_is_bound(root, format_id, document, artifacts):
+            if _retained_landing_is_bound(root, format_id, document, artifacts, scope=scope):
                 return _family("mtgo_landing", artifacts, root)
             if not isinstance(classifier, Mapping) or classifier.get("digest") != desired:
                 issues.append("current Landing classifier subject is stale")
@@ -594,17 +599,18 @@ def inspect_format(repository_root: str | Path, format_id: str) -> dict[str, Any
             for name, paths in discovered.items()
             if name != "mtgo_landing"
         }
-        families["mtgo_landing"] = _inspect_landing(root, format_id, desired)
+        from .mtgo.publication import _publication_issues, resolve_scope
+        scope = resolve_scope(root, format_id)
+        families["mtgo_landing"] = _inspect_landing(root, format_id, desired, scope=scope)
         families["public_archetype_names"] = _inspect_names(root, format_id)
         families["classification_reports"] = _inspect_reports(
             root, format_id, desired
         )
-        from .mtgo.publication import inspect_publication
         publication_paths = [root / "stats" / format_id / "mtgo/meta.json"]
         publication_paths.extend(_discover_completeness_paths(root, format_id))
         families["mtgo_publication"] = _family(
             "mtgo_publication", publication_paths,
-            root, inspect_publication(root, format_id))
+            root, _publication_issues(root, scope))
         _format_entry, tabletop_path = _catalog_format(root, format_id)
         families["melee"] = _inspect_melee(
             root, format_id, desired, tabletop_path
