@@ -62,33 +62,57 @@ def test_resume_stage_skips_generation_and_rejects_changed_sources(tmp_path,monk
 def test_publication_resume_preserves_stage_and_does_not_generate(tmp_path,monkeypatch):
     import shutil,subprocess
     from test_mtgo_reviewed_publication import _repository,_generate
-    from mtgmeta.mtgo import publication,stats
-    from mtgmeta import classifier_closure as closure
+    from mtgmeta.mtgo import publication,stats,metadata,landing_editorial
+    from mtgmeta import classifier_closure as closure, catalog
     root=tmp_path/'root';root.mkdir();_repository(root)
     for fmt in ('standard','modern'):_generate(root,fmt)
     stage=tmp_path/'stage';shutil.copytree(root,stage)
     for base in (root,stage):(base/'validate_schemas.py').write_text('# validation implementation')
-    monkeypatch.setattr(closure,'inspect_format',lambda *a:{'state':'CURRENT'})
-    monkeypatch.setattr(stats,'build_all_stats',lambda *a,**k:pytest.fail('resume must not regenerate'))
-    retained = {p.relative_to(stage): p.read_bytes() for directory in ('stats','reports') for p in (stage/directory).rglob('*.json')}
+    # Populate real producer checkpoints before interrupting the final validator.
+    # The synthetic format has no Git history or site catalog.
+    monkeypatch.setattr(metadata,'rules_last_commit_iso',lambda *a:'2025-02-03T00:00:00Z')
+    monkeypatch.setattr(catalog,'write_catalog',lambda *a:None)
+    monkeypatch.setattr(landing_editorial,'generate_public_name_contract',lambda *a:None)
+    checks = []
+    inspect = publication.inspect_publication
+    def counted(*args):
+        checks.append(args)
+        return inspect(*args)
+    def combined(base, fmt):
+        issues = publication.inspect_publication(base, fmt)
+        family = {"state": "STALE_REGENERABLE" if issues else "CURRENT", "issues": issues}
+        return {"state": family["state"], "families": {"mtgo_publication": family}}
+    monkeypatch.setattr(publication, "inspect_publication", counted)
+    monkeypatch.setattr(closure, "inspect_format", combined)
     commands=[]
     def failed(args,**kwargs):
         commands.append(args)
         if any('validate_output_invariants.py' in str(arg) for arg in args):
             raise subprocess.CalledProcessError(2,args)
-        return subprocess.CompletedProcess(args,0)
+        return subprocess.CompletedProcess(args,0,stdout=b'')
     monkeypatch.setattr(subprocess,'run',failed)
     with pytest.raises(subprocess.CalledProcessError):
         publication.stage_publication(root,'standard',resume_stage=stage)
     assert stage.is_dir()
-    monkeypatch.setattr(subprocess,'run',lambda args,**kwargs:subprocess.CompletedProcess(args,0))
+    assert any('validate_output_invariants.py' in str(args) for args in commands)
+    retained = {p.relative_to(stage): p.read_bytes() for directory in ('stats','reports') for p in (stage/directory).rglob('*.json')}
+    monkeypatch.setattr(stats,'build_all_stats',lambda *a,**k:pytest.fail('resume must not regenerate'))
+    monkeypatch.setattr(subprocess,'run',lambda args,**kwargs:subprocess.CompletedProcess(args,0,stdout=b''))
     result=publication.stage_publication(root,'standard',resume_stage=stage)
     assert result['stage']==str(stage) and not result['executed']
+    assert checks == [(stage, "standard"), (stage, "standard")]
     assert {p: (stage/p).read_bytes() for p in retained} == retained
-    extra=stage/'stats/standard/mtgo/unrelated.json';extra.write_text('{}')
+    # Corrupt the finished product at the validation boundary, after the
+    # producers have had their opportunity to repair changed outputs.
+    extra=stage/'stats/standard/mtgo/unrelated.json'
+    def corrupt(base, fmt):
+        victim.write_text('{}')
+        return combined(base, fmt)
+    monkeypatch.setattr(closure,'inspect_format',corrupt)
+    victim=extra
     with pytest.raises(publication.PublicationError,match='invalid staged publication'):
         publication.stage_publication(root,'standard',resume_stage=stage)
     extra.unlink()
-    victim=stage/'stats/standard/mtgo/range_1w.json';victim.write_text('{}')
+    victim=stage/'stats/standard/mtgo/range_1w.json'
     with pytest.raises(publication.PublicationError,match='invalid staged publication'):
         publication.stage_publication(root,'standard',resume_stage=stage)

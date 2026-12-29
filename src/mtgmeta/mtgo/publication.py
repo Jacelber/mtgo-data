@@ -234,17 +234,26 @@ def artifact_paths(root: Path, format_id: str) -> list[str]:
 
 
 def publication_binding(root: Path, format_id: str) -> dict[str, Any]:
-    scope = resolve_scope(root, format_id)
+    return _binding_for_scope(root, resolve_scope(root, format_id))
+
+
+def _binding_for_scope(root: Path, scope: PublicScope) -> dict[str, Any]:
     return {"scope_digest": scope.subject_digest,
             "week": scope.week.strftime("%G-W%V"),
             "artifacts": {relative: hashlib.sha256((root / relative).read_bytes()).hexdigest()
-                          for relative in artifact_paths(root, format_id)}}
+                          for relative in artifact_paths(root, scope.format_id)}}
 
 
 def inspect_publication(root: Path, format_id: str) -> list[str]:
     """Read only: source membership and exact artifact bytes, never regeneration."""
+    return _publication_issues(root, resolve_scope(root, format_id))
+
+
+def _publication_issues(root: Path, scope: PublicScope) -> list[str]:
+    """Compare binding and references to the same freshly resolved admission."""
+    format_id = scope.format_id
     meta = json.loads((root / "stats" / format_id / "mtgo/meta.json").read_text(encoding="utf-8"))
-    expected = publication_binding(root, format_id)
+    expected = _binding_for_scope(root, scope)
     actual = meta.get("publication")
     if not isinstance(actual, dict):
         return ["missing reviewed-publication binding"]
@@ -257,7 +266,7 @@ def inspect_publication(root: Path, format_id: str) -> list[str]:
         document = json.loads((root / "stats" / format_id / "mtgo" / name).read_text(encoding="utf-8"))
         if document.get("latest_complete_week") != week_monday(expected["week"]).isoformat():
             issues.append(f"{name}: public calendar frontier differs")
-    admitted = resolve_scope(root, format_id).event_ids
+    admitted = scope.event_ids
     admitted_melee: set[str] | None = None
     for relative in artifact_paths(root, format_id):
         document = json.loads((root / relative).read_text(encoding="utf-8"))
@@ -746,12 +755,15 @@ def stage_publications(
         "code": implementation(root, ["src/mtgmeta/catalog.py", "src/mtgmeta/config.py"]), "config": files(root, ["configs/formats.yaml"])},
         stage, ["stats/catalog.json"], lambda: write_catalog(stage))
     for format_id in formats:
-        issues = inspect_publication(stage, format_id)
+        closure = inspect_format(stage, format_id)
+        issues = closure.get("families", {}).get("mtgo_publication", {}).get("issues")
+        # A partial inspection (including an early failure) is not proof.
+        if issues is None:
+            issues = inspect_publication(stage, format_id)
         if issues:
             raise PublicationError(
                 f"invalid staged publication for {format_id}: {issues}; {stage}"
             )
-        closure = inspect_format(stage, format_id)
         stale = _staged_mtgo_closure_issues(closure)
         if stale:
             raise PublicationError(
