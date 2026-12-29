@@ -186,11 +186,17 @@ def _sha256(path: Path) -> str:
 
 def publication_inputs(root: Path, selected: set[str]) -> set[str]:
     """Keep validation/composition inputs even when they are not served by Pages."""
-    from mtgmeta.classifier_closure import _protected_input_fingerprints
+    return _input_paths(root, selected)[0]
+
+
+def _input_paths(root: Path, selected: set[str]) -> tuple[set[str], dict[str, set[str]]]:
+    from mtgmeta.classifier_closure import protected_input_paths
     paths = selected | {"configs/pages_publication.json"}
+    protected = {}
     formats = {Path(p).parts[1] for p in selected if p.startswith("stats/") and len(Path(p).parts) > 2}
     for format_id in sorted(formats):
-        paths.update(_protected_input_fingerprints(root, format_id))
+        protected[format_id] = set(protected_input_paths(root, format_id))
+        paths.update(protected[format_id])
         meta = root / f"stats/{format_id}/mtgo/meta.json"
         if meta.is_file():
             # These include diagnostic reports bound by the existing product,
@@ -201,7 +207,19 @@ def publication_inputs(root: Path, selected: set[str]) -> set[str]:
             for event in _read_json(catalog, "Melee catalog")["events"]:
                 for kind in ("classifications", "opportunities"):
                     paths.add(f"data/{format_id}/melee/{kind}/{event['event_id']}.json")
-    return {_safe_relative(path, "publication input") for path in paths}
+    return {_safe_relative(path, "publication input") for path in paths}, protected
+
+
+def publication_input_snapshot(
+    root: Path, selected: set[str]
+) -> tuple[dict[str, str], dict[str, dict[str, str]]]:
+    """One fresh enumeration. Never add protected source paths to the public selection."""
+    paths, protected = _input_paths(root, selected)
+    hashes = {path: _sha256(root / path) for path in sorted(paths)}
+    return hashes, {
+        fmt: {path: hashes[path] for path in sorted(members)}
+        for fmt, members in protected.items()
+    }
 
 
 def validate_public_consumers(root: Path, selected: set[str]) -> None:
@@ -245,9 +263,10 @@ def validate_public_consumers(root: Path, selected: set[str]) -> None:
                     require((base / _safe_relative(entry[key], "Melee consumer reference")).as_posix())
 
 
-def validate_publication(root: Path, config: dict[str, Any], selected: set[str]) -> None:
+def validate_publication(root: Path, config: dict[str, Any], selected: set[str]) -> dict[str, str]:
     from mtgmeta.classifier_closure import validate_current_melee
-    from mtgmeta.mtgo.publication import inspect_publication
+    from mtgmeta.mtgo.publication import _publication_issues, resolve_scope
+    weeks = {}
     validate_public_consumers(root, selected)
     try:
         for relative in sorted(selected):
@@ -256,11 +275,14 @@ def validate_publication(root: Path, config: dict[str, Any], selected: set[str])
                 if parts[2:] == ("melee", "index.json"):
                     validate_current_melee(root, parts[1])
                 elif parts[2:] == ("mtgo", "meta.json"):
-                    problems = inspect_publication(root, parts[1])
+                    scope = resolve_scope(root, parts[1])
+                    problems = _publication_issues(root, scope)
                     if problems:
                         raise PublicationError(f"MTGO product binding is incomplete: {parts[1]}: {problems}")
+                    weeks[parts[1]] = scope.week.strftime("%G-W%V")
     except (ValueError, RuntimeError) as exc:
         raise PublicationError(f"current product/source validation failed: {exc}") from exc
+    return weeks
 
 
 def _tracked_files(root: Path) -> list[str]:
@@ -436,8 +458,7 @@ def build_artifact(
         require_public_representatives(root, selected)
     except (OSError, ValueError) as exc:
         raise PublicationError(str(exc)) from exc
-    inputs = publication_inputs(root, selected)
-    before = _manifest_digest(root, inputs)
+    before, _ = publication_input_snapshot(root, selected)
     validate_publication(root, config, selected)
     measure_artifact(root, config, selected=selected, overlays=overlays)
 
@@ -461,7 +482,8 @@ def build_artifact(
         if _sha256(root / relative) != _sha256(output / relative):
             raise PublicationError(f"copied artifact byte mismatch: {relative}")
 
-    if publication_inputs(root, selected) != inputs or _manifest_digest(root, inputs) != before:
+    after, _ = publication_input_snapshot(root, selected)
+    if after != before:
         raise PublicationError("publication inputs changed while building the artifact")
     tracked = _tracked_files(root)
     tracked_set = set(tracked)
@@ -490,7 +512,7 @@ def build_artifact(
             "manifest_sha256": _manifest_digest(output, artifact_paths),
         },
         "boundary": {
-            "verified_input_files": len(inputs - selected),
+            "verified_input_files": len(before.keys() - selected),
             "excluded_tracked_files": len(tracked_set - selected),
             "excluded_tracked_bytes": _tree_bytes(root, tracked_set - selected),
         },

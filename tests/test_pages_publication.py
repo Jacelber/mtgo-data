@@ -8,6 +8,7 @@ import pytest
 import build_pages_artifact as pages
 from tools.delivery import packages
 from mtgmeta.generation_progress import files
+from mtgmeta.melee.integrity import MeleeSourceIntegrityError
 from melee_synthetic import source_fixture, registry_file, public_products, write_json
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -53,12 +54,42 @@ def test_retained_sources_and_derived_inputs_still_invalidate_fixed_material(tmp
     assert f"data/modern/melee/opportunities/{event.id}.json" in inputs
     assert not any(p.startswith("data") for p in selected)
     before = files(tmp_path, sorted(inputs))
+    assert pages.publication_input_snapshot(tmp_path, selected)[0] == before
     raw = snapshot / "deck-1.json"
     raw.write_bytes(raw.read_bytes() + b" ")
     assert files(tmp_path, sorted(pages.publication_inputs(tmp_path, selected))) != before
     extra = snapshot / "extra.json"
     extra.write_text("{}")
     assert extra.relative_to(tmp_path).as_posix() in pages.publication_inputs(tmp_path, selected)
+    assert extra.relative_to(tmp_path).as_posix() in pages.publication_input_snapshot(tmp_path, selected)[0]
+    raw.unlink()
+    with pytest.raises(MeleeSourceIntegrityError, match="missing retained source file"):
+        pages.publication_input_snapshot(tmp_path, selected)
+
+
+def test_shared_config_hashed_once_per_snapshot_and_rechecked(tmp_path, monkeypatch):
+    shared = "configs/formats.yaml"
+    write_json(tmp_path / "configs/pages_publication.json", {})
+    write_json(tmp_path / shared, {"v": 1})
+    selected = {"stats/modern/index.json", "stats/legacy/index.json"}
+    for name in selected:
+        write_json(tmp_path / name, {})
+    reads = []
+    original = pages._sha256
+
+    def count(path):
+        reads.append(path)
+        return original(path)
+
+    monkeypatch.setattr(pages, "_sha256", count)
+    first, by_format = pages.publication_input_snapshot(tmp_path, selected)
+    assert reads.count(tmp_path / shared) == 1
+    assert by_format["modern"][shared] == by_format["legacy"][shared] == first[shared]
+    write_json(tmp_path / shared, {"v": 2})
+    second, _ = pages.publication_input_snapshot(tmp_path, selected)
+    assert reads.count(tmp_path / shared) == 2
+    assert first[shared] != second[shared]
+    assert shared not in selected
 
 
 def test_consumer_checks_distinguish_build_bindings_and_public_references(tmp_path):

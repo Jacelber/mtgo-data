@@ -24,6 +24,8 @@ def test_site_promotion_failure_reuses_completed_build(tmp_path, monkeypatch):
     root.mkdir()
     work.mkdir()
     (root / "index.html").write_text("fixed")
+    (root / "configs").mkdir()
+    (root / "configs/pages_publication.json").write_text("{}")
     for name in ("names", "images"):
         (work / name).mkdir()
         (work / name / "cache.json").write_text("verified fixture")
@@ -47,7 +49,7 @@ def test_site_promotion_failure_reuses_completed_build(tmp_path, monkeypatch):
     record = {"identity": {"root": str(root), "target": "synthetic"}}
     with monkeypatch.context() as fault:
         fault.setattr(Path, "replace", interrupted)
-        with pytest.raises(OSError):
+        with pytest.raises(OSError, match="interrupted after completed build"):
             resources.prepare_site(record, work)
     assert (work / "site-complete.json").is_file()
     result = resources.prepare_site(record, work)

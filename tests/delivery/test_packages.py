@@ -26,6 +26,23 @@ class PackageTests(unittest.TestCase):
         packages.extract(self.root / "first/product.tar.gz", first, self.root / "preview", target="test")
         self.assertEqual((self.root / "preview/melee/index.html").read_text(), "Tabletop")
 
+    def test_hashes_are_returned_only_after_full_manifest_validation(self):
+        from unittest.mock import patch
+        (self.site / "ordinary.txt").write_text("extra", encoding="utf-8")
+        candidate = self.root / "candidate"
+        manifest = packages.prepare(self.site, candidate, target="test", source="test")
+        package = candidate / "product.tar.gz"
+        hashes = {}
+        with patch.object(tarfile, "open", wraps=tarfile.open) as opening:
+            packages.verify(package, manifest, target="test", file_hashes=hashes)
+            self.assertEqual(opening.call_count, 1)
+        self.assertEqual(hashes, {name: packages.sha256(self.site / name)
+                                  for name in (*packages.PROBES, "ordinary.txt")})
+        rejected = {}
+        with self.assertRaises(ValueError):
+            packages.verify(package, dict(manifest, probes={}), target="test", file_hashes=rejected)
+        self.assertEqual(rejected, {})
+
     def test_legitimate_new_content_forms_new_candidate_without_freezing_old_values(self):
         first = packages.prepare(self.site, self.root / "first", target="test", source="A")
         (self.site / "index.html").write_text("new accepted MTGO", encoding="utf-8")

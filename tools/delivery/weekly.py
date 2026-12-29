@@ -121,9 +121,6 @@ def inspect(path, *, remote=None):
 def continue_delivery(path, *, remote=None, verify=None, resources=None):
     """Advance existing actions, checkpointing before uncertain remote effects."""
     remote = remote or Remote()
-    if verify is None:
-        from tools.delivery.verification import verify_material
-        verify = verify_material
     path = Path(path).resolve()
     record = read(path)
     work = path.parent / (path.stem + ".work")

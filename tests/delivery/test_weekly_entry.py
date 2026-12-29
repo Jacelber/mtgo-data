@@ -152,7 +152,7 @@ def test_live_adapter_calls_existing_interfaces_without_real_network(tmp_path, m
         assert kwargs == {"preparation": operation, "automatic": True}
         return fake.send(weekly.read(record), mode)
     monkeypatch.setattr(weekly.commands, "dispatch", dispatch)
-    monkeypatch.setattr(verification, "verify_material", lambda *a: calls.append("verify"))
+    monkeypatch.setattr(verification, "_verify_observed", lambda *a: calls.append("verify"))
     assert weekly.continue_delivery(record)["state"] == "delivered"
     assert fake.sends == fake.archives == fake.preparations == 1
     assert calls.index("verify") < calls.index("private") < calls.index("remember")
