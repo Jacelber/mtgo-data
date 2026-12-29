@@ -1,0 +1,4778 @@
+schema_version: 1.3.0
+source: mtgo
+format: pauper
+week:
+  id: 2026-W52
+  start: '2026-12-21'
+  end: '2026-12-27'
+bindings:
+  source_event_ids:
+  - '12862668'
+  - '12862675'
+  - '12862685'
+  - '12863239'
+  - '12863257'
+  - '12863270'
+  - '12863285'
+  classifier_digest: b91567cd1199ca4649cdb4d64c48d969ff82333c00bf79044bf9a75999fd5586
+  selection_policy_digest: 4990e767a5371313d2f0e16c5ff6b9c97439e6e6f34e13f8dac5c8a6ee80adca
+  machine_fact_digest: 1de105754d896de93e53065ae50c7a7c1675451f09810f0183550972476e484d
+  link_catalog_digest: 1b4cd931c3480d7528a9dc59ce0ea838033f0a4f95e5bdecd113b371ec2854b2
+  bilingual_catalog_digest: 5d8a744eaa787c13e075fe60d9c3406d00dc27181b7bae91aa391541e735a5ca
+  content_sha256: 8b249c949de8608a92487c4e8db6f8e4ded4fadd6cf0e10dd45312bf2ce0e229
+candidate_evidence:
+- token: deck:d20cd31aa2757f16ef27
+  source_order: 1
+  reasons:
+  - type: share_increase
+    current_high_score_count: 9
+    current_high_score_denominator: 116
+    current_share: 0.0776
+    reference_high_score_count: 8
+    reference_high_score_denominator: 395
+    reference_share: 0.0203
+    delta_pp: 5.73
+  - type: build_shift
+    identity_level: parent
+    identity_id: green-tron
+    reference_sample_size: 15
+    score: 40
+    difference:
+      fewer:
+      - name: Barrels of Blasting Jelly
+        deck_qty: 1
+        typical_qty: 3.7
+      - name: Crop Rotation
+        deck_qty: 0
+        typical_qty: 2.2
+      - name: Forest
+        deck_qty: 0
+        typical_qty: 2.1
+      - name: Generous Ent
+        deck_qty: 0
+        typical_qty: 1.9
+      - name: Malevolent Rumble
+        deck_qty: 0
+        typical_qty: 1.7
+      - name: Writhing Chrysalis
+        deck_qty: 0
+        typical_qty: 1.6
+      - name: Unfathomable Truths
+        deck_qty: 0
+        typical_qty: 1.5
+      - name: Pinnacle Kill-Ship
+        deck_qty: 0
+        typical_qty: 1.3
+      more:
+      - name: Breath Weapon
+        deck_qty: 4
+        typical_qty: 0.0
+      - name: Mulldrifter
+        deck_qty: 4
+        typical_qty: 0.2
+      - name: Lembas
+        deck_qty: 4
+        typical_qty: 0.3
+      - name: Candy Trail
+        deck_qty: 4
+        typical_qty: 0.5
+      - name: Relic of Progenitus
+        deck_qty: 3
+        typical_qty: 0.2
+      - name: Crystal Grotto
+        deck_qty: 2
+        typical_qty: 0.0
+      - name: Island
+        deck_qty: 2
+        typical_qty: 0.0
+      - name: Ghostly Flicker
+        deck_qty: 2
+        typical_qty: 0.2
+- token: deck:100b849277d7a5babd1b
+  source_order: 2
+  reasons:
+  - type: build_shift
+    identity_level: subtype
+    identity_id: packbeast-swarm/mono-white
+    reference_sample_size: 16
+    score: 28
+    difference:
+      fewer:
+      - name: Magitek Infantry
+        deck_qty: 0
+        typical_qty: 3.2
+      - name: Mechanized Ninja Cavalry
+        deck_qty: 0
+        typical_qty: 3.2
+      - name: Clowning Around
+        deck_qty: 0
+        typical_qty: 3.0
+      - name: Plains
+        deck_qty: 12
+        typical_qty: 14.3
+      - name: Dispatch
+        deck_qty: 2
+        typical_qty: 3.4
+      - name: Guardians' Pledge
+        deck_qty: 0
+        typical_qty: 1.2
+      - name: Ramosian Rally
+        deck_qty: 3
+        typical_qty: 4.0
+      - name: Elite Interceptor
+        deck_qty: 0
+        typical_qty: 0.5
+      more:
+      - name: Martyr's Soul
+        deck_qty: 4
+        typical_qty: 0.2
+      - name: Ornithopter
+        deck_qty: 4
+        typical_qty: 0.2
+      - name: Phyrexian Walker
+        deck_qty: 4
+        typical_qty: 0.2
+      - name: Judge's Familiar
+        deck_qty: 2
+        typical_qty: 0.0
+      - name: Mardu Devotee
+        deck_qty: 2
+        typical_qty: 0.0
+      - name: Spider-Man, Web-Slinger
+        deck_qty: 2
+        typical_qty: 0.4
+      - name: Ancient Den
+        deck_qty: 4
+        typical_qty: 3.5
+      - name: Thraben Charm
+        deck_qty: 1
+        typical_qty: 0.8
+- token: deck:32512f873bada3cb4e1f
+  source_order: 3
+  reasons:
+  - type: new_archetype
+    known_state_match: false
+    continuity_alias_match: false
+    prior_record_count_under_current_classifier: 8
+all_top8:
+- token: deck:ad9e5132d37b37051897
+  event_id: '12862668'
+  deck_id: ad9e5132d37b37051897
+  deck_fingerprint_sha256: 55b54f45c764f63ff03899e569a0c92c276619042e4f0c0e32d1139e9a106fc0
+  date: '2026-12-21'
+  starttime: '2026-12-21 18:00:00.0'
+  final_rank: 1
+  player_count: 52
+  player: yriel
+  parent_id: boros-snacker
+  subtype_id: null
+  display_name: Boros Snacker
+  main_deck:
+  - name: Ancient Den
+    qty: 3
+  - name: Barbed Batterfist
+    qty: 1
+  - name: Bojuka Bog
+    qty: 2
+  - name: Boros Garrison
+    qty: 2
+  - name: Dispatch
+    qty: 4
+  - name: Galvanic Blast
+    qty: 4
+  - name: Glint Hawk
+    qty: 4
+  - name: Great Furnace
+    qty: 3
+  - name: Kor Skyfisher
+    qty: 4
+  - name: Lembas
+    qty: 2
+  - name: Lightning Bolt
+    qty: 2
+  - name: Makeshift Munitions
+    qty: 1
+  - name: Melded Moxite
+    qty: 4
+  - name: Mountain
+    qty: 3
+  - name: Plains
+    qty: 3
+  - name: Prismatic Strands
+    qty: 1
+  - name: Pursue the Past
+    qty: 4
+  - name: Ragged Short Spear
+    qty: 3
+  - name: Rustvale Bridge
+    qty: 4
+  - name: Sneaky Snacker
+    qty: 4
+  - name: Thraben Charm
+    qty: 1
+  - name: Wind-Scarred Crag
+    qty: 1
+  side_deck:
+  - name: Cleansing Wildfire
+    qty: 2
+  - name: Dust to Dust
+    qty: 3
+  - name: Electrickery
+    qty: 2
+  - name: Faerie Macabre
+    qty: 2
+  - name: Prismatic Strands
+    qty: 2
+  - name: Pyroblast
+    qty: 3
+  - name: Red Elemental Blast
+    qty: 1
+- token: deck:d0221ae4f2c743d80955
+  event_id: '12862668'
+  deck_id: d0221ae4f2c743d80955
+  deck_fingerprint_sha256: 6e7983ddff6c1123996ae39a76a4256d91b3414525303587df35370f66e76892
+  date: '2026-12-21'
+  starttime: '2026-12-21 18:00:00.0'
+  final_rank: 2
+  player_count: 52
+  player: ordak
+  parent_id: spy-combo
+  subtype_id: null
+  display_name: Spy Combo
+  main_deck:
+  - name: Balustrade Spy
+    qty: 4
+  - name: Dread Return
+    qty: 2
+  - name: Forest
+    qty: 3
+  - name: Gatecreeper Vine
+    qty: 3
+  - name: Generous Ent
+    qty: 4
+  - name: Jaspera Sentinel
+    qty: 2
+  - name: Land Grant
+    qty: 4
+  - name: Lead the Stampede
+    qty: 4
+  - name: Lotleth Giant
+    qty: 2
+  - name: Masked Vandal
+    qty: 4
+  - name: Mesmeric Fiend
+    qty: 3
+  - name: Nyxborn Hydra
+    qty: 2
+  - name: Overgrown Battlement
+    qty: 4
+  - name: Quirion Ranger
+    qty: 3
+  - name: Sagu Wildling
+    qty: 4
+  - name: Saruli Caretaker
+    qty: 4
+  - name: Swamp
+    qty: 1
+  - name: Wall of Roots
+    qty: 3
+  - name: Winding Way
+    qty: 4
+  side_deck:
+  - name: Accursed Marauder
+    qty: 3
+  - name: Avenging Hunter
+    qty: 2
+  - name: Faerie Macabre
+    qty: 2
+  - name: Flaring Pain
+    qty: 1
+  - name: Mesmeric Fiend
+    qty: 1
+  - name: Scattershot Archer
+    qty: 2
+  - name: Swamp
+    qty: 1
+  - name: Undergrowth Leopard
+    qty: 1
+  - name: Vitu-Ghazi Inspector
+    qty: 2
+- token: deck:df26adc6a53456363a6a
+  event_id: '12862668'
+  deck_id: df26adc6a53456363a6a
+  deck_fingerprint_sha256: 41d883d9bba25bb4f1c8e185de5f7674f6bd287db9ef26749d00506be9d8a6ea
+  date: '2026-12-21'
+  starttime: '2026-12-21 18:00:00.0'
+  final_rank: 3
+  player_count: 52
+  player: Syns
+  parent_id: ruby-storm
+  subtype_id: null
+  display_name: Ruby Storm
+  main_deck:
+  - name: Big Score
+    qty: 2
+  - name: Bitter Reunion
+    qty: 1
+  - name: Crossover Collaboration
+    qty: 3
+  - name: Desperate Ritual
+    qty: 4
+  - name: First Day of Class
+    qty: 2
+  - name: Geothermal Crevice
+    qty: 4
+  - name: Glimpse the Impossible
+    qty: 4
+  - name: Goblin Anarchomancer
+    qty: 4
+  - name: Hickory Woodlot
+    qty: 4
+  - name: Manamorphose
+    qty: 4
+  - name: Reckless Impulse
+    qty: 3
+  - name: Sandstone Needle
+    qty: 4
+  - name: Seething Song
+    qty: 4
+  - name: Seize the Storm
+    qty: 2
+  - name: Snow-Covered Mountain
+    qty: 5
+  - name: Thornscape Familiar
+    qty: 4
+  - name: Twinned Vision
+    qty: 4
+  - name: Wrenn's Resolve
+    qty: 2
+  side_deck:
+  - name: Firebending Lesson
+    qty: 1
+  - name: Flaring Pain
+    qty: 1
+  - name: Gruul Turf
+    qty: 1
+  - name: How to Start a Riot
+    qty: 1
+  - name: It'll Quench Ya!
+    qty: 1
+  - name: Origin of Metalbending
+    qty: 1
+  - name: Pyroblast
+    qty: 4
+  - name: Red Elemental Blast
+    qty: 3
+  - name: Weather the Storm
+    qty: 2
+- token: deck:a0808fac73c3bae7a006
+  event_id: '12862668'
+  deck_id: a0808fac73c3bae7a006
+  deck_fingerprint_sha256: d3f0796fe0f5cff68e116ac8ee14df14029a8220f72ce403a2c0c5e83823aa78
+  date: '2026-12-21'
+  starttime: '2026-12-21 18:00:00.0'
+  final_rank: 4
+  player_count: 52
+  player: Antarctica
+  parent_id: grixis-affinity
+  subtype_id: null
+  display_name: Grixis Affinity
+  main_deck:
+  - name: Black Mage's Rod
+    qty: 2
+  - name: Blood Fountain
+    qty: 2
+  - name: Cast Down
+    qty: 2
+  - name: Drossforge Bridge
+    qty: 4
+  - name: Galvanic Blast
+    qty: 4
+  - name: Great Furnace
+    qty: 3
+  - name: Ichor Wellspring
+    qty: 4
+  - name: Kenku Artificer
+    qty: 1
+  - name: Krark-Clan Shaman
+    qty: 2
+  - name: Makeshift Munitions
+    qty: 1
+  - name: Mistvault Bridge
+    qty: 4
+  - name: Myr Enforcer
+    qty: 4
+  - name: Nihil Spellbomb
+    qty: 2
+  - name: Reckoner's Bargain
+    qty: 4
+  - name: Refurbished Familiar
+    qty: 4
+  - name: Seat of the Synod
+    qty: 3
+  - name: Silverbluff Bridge
+    qty: 2
+  - name: Thoughtcast
+    qty: 4
+  - name: Toxin Analysis
+    qty: 1
+  - name: Utrom Monitor
+    qty: 3
+  - name: Vault of Whispers
+    qty: 4
+  side_deck:
+  - name: Blue Elemental Blast
+    qty: 1
+  - name: Extract a Confession
+    qty: 2
+  - name: Hydroblast
+    qty: 4
+  - name: Nihil Spellbomb
+    qty: 1
+  - name: Pyroblast
+    qty: 4
+  - name: Turn Aside
+    qty: 2
+  - name: Vandalblast
+    qty: 1
+- token: deck:0282841abbd755974349
+  event_id: '12862668'
+  deck_id: 0282841abbd755974349
+  deck_fingerprint_sha256: 6ed42ef69e3eb4a8dc6d15385d81e4f54ff865b9b8a0e53b07a53d4709949ba9
+  date: '2026-12-21'
+  starttime: '2026-12-21 18:00:00.0'
+  final_rank: 5
+  player_count: 52
+  player: Kampo
+  parent_id: ruby-storm
+  subtype_id: null
+  display_name: Ruby Storm
+  main_deck:
+  - name: Big Score
+    qty: 2
+  - name: Bitter Reunion
+    qty: 1
+  - name: Crossover Collaboration
+    qty: 3
+  - name: Desperate Ritual
+    qty: 4
+  - name: First Day of Class
+    qty: 2
+  - name: Geothermal Crevice
+    qty: 4
+  - name: Glimpse the Impossible
+    qty: 4
+  - name: Goblin Anarchomancer
+    qty: 4
+  - name: Hickory Woodlot
+    qty: 4
+  - name: Manamorphose
+    qty: 4
+  - name: Mountain
+    qty: 5
+  - name: Reckless Impulse
+    qty: 1
+  - name: Sandstone Needle
+    qty: 4
+  - name: Seething Song
+    qty: 4
+  - name: Seize the Storm
+    qty: 2
+  - name: Thornscape Familiar
+    qty: 4
+  - name: Twinned Vision
+    qty: 4
+  - name: Wrenn's Resolve
+    qty: 4
+  side_deck:
+  - name: Abandon Attachments
+    qty: 1
+  - name: Firebending Lesson
+    qty: 1
+  - name: Flaring Pain
+    qty: 1
+  - name: Fling
+    qty: 1
+  - name: Gruul Turf
+    qty: 2
+  - name: Origin of Metalbending
+    qty: 1
+  - name: Pyroblast
+    qty: 4
+  - name: Red Elemental Blast
+    qty: 2
+  - name: Weather the Storm
+    qty: 2
+- token: deck:f7c8ff3f793bcba15147
+  event_id: '12862668'
+  deck_id: f7c8ff3f793bcba15147
+  deck_fingerprint_sha256: a188dde572067bae5b882c9dfcd637bc018b561a2b48a9986ae685f9afd7794d
+  date: '2026-12-21'
+  starttime: '2026-12-21 18:00:00.0'
+  final_rank: 6
+  player_count: 52
+  player: 009009009
+  parent_id: mono-red-madness
+  subtype_id: null
+  display_name: Mono-Red Madness
+  main_deck:
+  - name: Faithless Looting
+    qty: 2
+  - name: Fiery Temper
+    qty: 4
+  - name: Fireblast
+    qty: 4
+  - name: Grab the Prize
+    qty: 4
+  - name: Guttersnipe
+    qty: 4
+  - name: Highway Robbery
+    qty: 4
+  - name: Lava Dart
+    qty: 4
+  - name: Lightning Bolt
+    qty: 4
+  - name: Melded Moxite
+    qty: 2
+  - name: Mountain
+    qty: 18
+  - name: Sazacap's Brew
+    qty: 2
+  - name: Sneaky Snacker
+    qty: 4
+  - name: Voldaren Epicure
+    qty: 4
+  side_deck:
+  - name: Cast into the Fire
+    qty: 2
+  - name: Electrickery
+    qty: 2
+  - name: Faerie Macabre
+    qty: 2
+  - name: Pyroblast
+    qty: 4
+  - name: Red Elemental Blast
+    qty: 2
+  - name: Relic of Progenitus
+    qty: 1
+  - name: Smash to Smithereens
+    qty: 2
+- token: deck:091351ed8099e2b85522
+  event_id: '12862668'
+  deck_id: 091351ed8099e2b85522
+  deck_fingerprint_sha256: 30bfe6d2868e09dbd88fdd57f230d9cc421b9508b2513f7ccd1bf48c5dc920c2
+  date: '2026-12-21'
+  starttime: '2026-12-21 18:00:00.0'
+  final_rank: 7
+  player_count: 52
+  player: John1111
+  parent_id: golgari-gardens
+  subtype_id: golgari
+  display_name: Golgari Gardens
+  main_deck:
+  - name: Campfire
+    qty: 3
+  - name: Cast Down
+    qty: 4
+  - name: Crypt Rats
+    qty: 3
+  - name: Defile
+    qty: 4
+  - name: Desert
+    qty: 3
+  - name: Duress
+    qty: 2
+  - name: Eviscerator's Insight
+    qty: 4
+  - name: Fanatical Offering
+    qty: 4
+  - name: Ichor Wellspring
+    qty: 3
+  - name: Khalni Garden
+    qty: 3
+  - name: Lembas
+    qty: 2
+  - name: Mycosynth Wellspring
+    qty: 4
+  - name: Nihil Spellbomb
+    qty: 4
+  - name: Reckoner's Bargain
+    qty: 2
+  - name: Relic of Progenitus
+    qty: 2
+  - name: Sagu Wildling
+    qty: 1
+  - name: Snow-Covered Forest
+    qty: 1
+  - name: Snuff Out
+    qty: 1
+  - name: Swamp
+    qty: 11
+  side_deck:
+  - name: Drown in Sorrow
+    qty: 2
+  - name: Rancid Earth
+    qty: 4
+  - name: Tithing Blade
+    qty: 3
+  - name: Troublemaker Ouphe
+    qty: 2
+  - name: Weather the Storm
+    qty: 4
+- token: deck:37bf9482ebcecfebf70e
+  event_id: '12862668'
+  deck_id: 37bf9482ebcecfebf70e
+  deck_fingerprint_sha256: 9f96289069875a03ea59b761ca8269f3dc39202d9b41f0925a253eee2fe60cb0
+  date: '2026-12-21'
+  starttime: '2026-12-21 18:00:00.0'
+  final_rank: 8
+  player_count: 52
+  player: vini_torres
+  parent_id: mono-red-rally
+  subtype_id: null
+  display_name: Mono-Red Rally
+  main_deck:
+  - name: Burning-Tree Emissary
+    qty: 4
+  - name: Chain Lightning
+    qty: 2
+  - name: Clockwork Percussionist
+    qty: 4
+  - name: End the Festivities
+    qty: 1
+  - name: Experimental Synthesizer
+    qty: 3
+  - name: Galvanic Blast
+    qty: 4
+  - name: Goblin Bushwhacker
+    qty: 4
+  - name: Goblin Tomb Raider
+    qty: 4
+  - name: Great Furnace
+    qty: 4
+  - name: Lightning Bolt
+    qty: 4
+  - name: Mountain
+    qty: 14
+  - name: Rally at the Hornburg
+    qty: 4
+  - name: Voldaren Epicure
+    qty: 4
+  - name: Wrenn's Resolve
+    qty: 4
+  side_deck:
+  - name: Cast into the Fire
+    qty: 2
+  - name: End the Festivities
+    qty: 2
+  - name: Gorilla Shaman
+    qty: 1
+  - name: Pyroblast
+    qty: 2
+  - name: Red Elemental Blast
+    qty: 3
+  - name: Relic of Progenitus
+    qty: 3
+  - name: Smash to Smithereens
+    qty: 2
+- token: deck:17d6b78d48e3e18b61c8
+  event_id: '12862675'
+  deck_id: 17d6b78d48e3e18b61c8
+  deck_fingerprint_sha256: 6e7983ddff6c1123996ae39a76a4256d91b3414525303587df35370f66e76892
+  date: '2026-12-22'
+  starttime: '2026-12-22 11:00:00.0'
+  final_rank: 1
+  player_count: 28
+  player: mehanske
+  parent_id: spy-combo
+  subtype_id: null
+  display_name: Spy Combo
+  main_deck:
+  - name: Balustrade Spy
+    qty: 4
+  - name: Dread Return
+    qty: 2
+  - name: Forest
+    qty: 3
+  - name: Gatecreeper Vine
+    qty: 3
+  - name: Generous Ent
+    qty: 4
+  - name: Jaspera Sentinel
+    qty: 2
+  - name: Land Grant
+    qty: 4
+  - name: Lead the Stampede
+    qty: 4
+  - name: Lotleth Giant
+    qty: 2
+  - name: Masked Vandal
+    qty: 4
+  - name: Mesmeric Fiend
+    qty: 3
+  - name: Nyxborn Hydra
+    qty: 2
+  - name: Overgrown Battlement
+    qty: 4
+  - name: Quirion Ranger
+    qty: 3
+  - name: Sagu Wildling
+    qty: 4
+  - name: Saruli Caretaker
+    qty: 4
+  - name: Swamp
+    qty: 1
+  - name: Wall of Roots
+    qty: 3
+  - name: Winding Way
+    qty: 4
+  side_deck:
+  - name: Accursed Marauder
+    qty: 3
+  - name: Avenging Hunter
+    qty: 2
+  - name: Faerie Macabre
+    qty: 2
+  - name: Flaring Pain
+    qty: 1
+  - name: Mesmeric Fiend
+    qty: 1
+  - name: Scattershot Archer
+    qty: 2
+  - name: Swamp
+    qty: 1
+  - name: Undergrowth Leopard
+    qty: 1
+  - name: Vitu-Ghazi Inspector
+    qty: 2
+- token: deck:afe7861d19cd937860b1
+  event_id: '12862675'
+  deck_id: afe7861d19cd937860b1
+  deck_fingerprint_sha256: 4f340960bb69f8931da1f0db3057bb777e2772686dcaa19cead098400e0919b3
+  date: '2026-12-22'
+  starttime: '2026-12-22 11:00:00.0'
+  final_rank: 2
+  player_count: 28
+  player: BrentJ
+  parent_id: dimir-faeries
+  subtype_id: null
+  display_name: Dimir Faeries
+  main_deck:
+  - name: Arms of Hadar
+    qty: 1
+  - name: Augur of Bolas
+    qty: 2
+  - name: Baleful Strix
+    qty: 4
+  - name: Bojuka Bog
+    qty: 2
+  - name: Brainstorm
+    qty: 3
+  - name: Campfire
+    qty: 1
+  - name: Cast Down
+    qty: 3
+  - name: Contaminated Aquifer
+    qty: 4
+  - name: Contaminated Landscape
+    qty: 1
+  - name: Counterspell
+    qty: 4
+  - name: Dispel
+    qty: 2
+  - name: Extract a Confession
+    qty: 1
+  - name: Faerie Seer
+    qty: 3
+  - name: Island
+    qty: 10
+  - name: Lórien Revealed
+    qty: 4
+  - name: Mukotai Ambusher
+    qty: 1
+  - name: Ninja of the Deep Hours
+    qty: 2
+  - name: Plunder the Trollshaws
+    qty: 2
+  - name: Snuff Out
+    qty: 4
+  - name: Spellstutter Sprite
+    qty: 3
+  - name: Swamp
+    qty: 1
+  - name: Thorn of the Black Rose
+    qty: 2
+  side_deck:
+  - name: Annul
+    qty: 4
+  - name: Arms of Hadar
+    qty: 1
+  - name: Blue Elemental Blast
+    qty: 4
+  - name: Campfire
+    qty: 1
+  - name: Hydroblast
+    qty: 2
+  - name: Okiba-Gang Shinobi
+    qty: 1
+  - name: Relic of Progenitus
+    qty: 2
+- token: deck:ed67e495bc9a2c41ae67
+  event_id: '12862675'
+  deck_id: ed67e495bc9a2c41ae67
+  deck_fingerprint_sha256: 6ed42ef69e3eb4a8dc6d15385d81e4f54ff865b9b8a0e53b07a53d4709949ba9
+  date: '2026-12-22'
+  starttime: '2026-12-22 11:00:00.0'
+  final_rank: 3
+  player_count: 28
+  player: Kampo
+  parent_id: ruby-storm
+  subtype_id: null
+  display_name: Ruby Storm
+  main_deck:
+  - name: Big Score
+    qty: 2
+  - name: Bitter Reunion
+    qty: 1
+  - name: Crossover Collaboration
+    qty: 3
+  - name: Desperate Ritual
+    qty: 4
+  - name: First Day of Class
+    qty: 2
+  - name: Geothermal Crevice
+    qty: 4
+  - name: Glimpse the Impossible
+    qty: 4
+  - name: Goblin Anarchomancer
+    qty: 4
+  - name: Hickory Woodlot
+    qty: 4
+  - name: Manamorphose
+    qty: 4
+  - name: Mountain
+    qty: 5
+  - name: Reckless Impulse
+    qty: 1
+  - name: Sandstone Needle
+    qty: 4
+  - name: Seething Song
+    qty: 4
+  - name: Seize the Storm
+    qty: 2
+  - name: Thornscape Familiar
+    qty: 4
+  - name: Twinned Vision
+    qty: 4
+  - name: Wrenn's Resolve
+    qty: 4
+  side_deck:
+  - name: Abandon Attachments
+    qty: 1
+  - name: Firebending Lesson
+    qty: 1
+  - name: Flaring Pain
+    qty: 1
+  - name: Fling
+    qty: 1
+  - name: Gruul Turf
+    qty: 2
+  - name: Origin of Metalbending
+    qty: 1
+  - name: Pyroblast
+    qty: 4
+  - name: Red Elemental Blast
+    qty: 2
+  - name: Weather the Storm
+    qty: 2
+- token: deck:cbc5db3ed22cad1a6c2e
+  event_id: '12862675'
+  deck_id: cbc5db3ed22cad1a6c2e
+  deck_fingerprint_sha256: 418bfd1a8b85674a2f79d8d2cc6e649a9c1292c111ee67f19c90afda65e9ea8d
+  date: '2026-12-22'
+  starttime: '2026-12-22 11:00:00.0'
+  final_rank: 4
+  player_count: 28
+  player: True-Name-Nemesis
+  parent_id: food-gardens
+  subtype_id: null
+  display_name: Food Gardens
+  main_deck:
+  - name: Bojuka Bog
+    qty: 2
+  - name: Bonder's Ornament
+    qty: 1
+  - name: Campfire
+    qty: 3
+  - name: Cast Down
+    qty: 3
+  - name: Cauldron Familiar
+    qty: 3
+  - name: Cut Down
+    qty: 2
+  - name: Desert
+    qty: 1
+  - name: Eviscerator's Insight
+    qty: 3
+  - name: Fanatical Offering
+    qty: 4
+  - name: Golgari Rot Farm
+    qty: 2
+  - name: Grapple with Death
+    qty: 1
+  - name: Haunted Mire
+    qty: 1
+  - name: Heaped Harvest
+    qty: 1
+  - name: Heritage Reclamation
+    qty: 1
+  - name: Ichor Wellspring
+    qty: 1
+  - name: Khalni Garden
+    qty: 4
+  - name: Lembas
+    qty: 4
+  - name: Nihil Spellbomb
+    qty: 2
+  - name: Nutrient Block
+    qty: 4
+  - name: Pestilence
+    qty: 3
+  - name: Snuff Out
+    qty: 1
+  - name: Suffocating Fumes
+    qty: 1
+  - name: Swamp
+    qty: 8
+  - name: Tithing Blade
+    qty: 2
+  - name: Troll of Khazad-dûm
+    qty: 2
+  side_deck:
+  - name: Diabolic Edict
+    qty: 1
+  - name: Drown in Sorrow
+    qty: 2
+  - name: Duress
+    qty: 2
+  - name: Faerie Macabre
+    qty: 2
+  - name: Moment's Peace
+    qty: 1
+  - name: Snuff Out
+    qty: 1
+  - name: Troublemaker Ouphe
+    qty: 2
+  - name: Weather the Storm
+    qty: 4
+- token: deck:5885a6c425d29039f480
+  event_id: '12862675'
+  deck_id: 5885a6c425d29039f480
+  deck_fingerprint_sha256: b18928750b194ec6c01c1a3d4f512845dc1b3efa2c30197c8eb06ebb1a78f373
+  date: '2026-12-22'
+  starttime: '2026-12-22 11:00:00.0'
+  final_rank: 5
+  player_count: 28
+  player: seasonofmists
+  parent_id: grixis-affinity
+  subtype_id: null
+  display_name: Grixis Affinity
+  main_deck:
+  - name: Blood Fountain
+    qty: 2
+  - name: Drossforge Bridge
+    qty: 4
+  - name: Fanatical Offering
+    qty: 2
+  - name: Galvanic Blast
+    qty: 4
+  - name: Great Furnace
+    qty: 3
+  - name: Ichor Wellspring
+    qty: 4
+  - name: Krark-Clan Shaman
+    qty: 3
+  - name: Makeshift Munitions
+    qty: 1
+  - name: Mistvault Bridge
+    qty: 4
+  - name: Myr Enforcer
+    qty: 4
+  - name: Nihil Spellbomb
+    qty: 3
+  - name: Reckoner's Bargain
+    qty: 4
+  - name: Refurbished Familiar
+    qty: 4
+  - name: Seat of the Synod
+    qty: 4
+  - name: Thoughtcast
+    qty: 4
+  - name: Toxin Analysis
+    qty: 2
+  - name: Utrom Monitor
+    qty: 4
+  - name: Vault of Whispers
+    qty: 4
+  side_deck:
+  - name: Blue Elemental Blast
+    qty: 2
+  - name: Hydroblast
+    qty: 4
+  - name: Krark-Clan Shaman
+    qty: 1
+  - name: Pyroblast
+    qty: 4
+  - name: Red Elemental Blast
+    qty: 2
+  - name: Toxin Analysis
+    qty: 2
+- token: deck:037bdb5705e90ec90cb9
+  event_id: '12862675'
+  deck_id: 037bdb5705e90ec90cb9
+  deck_fingerprint_sha256: f9c063f8340234ce0878bba9d3de60d39fbfdb0d9643a047c47e4f296dc3c380
+  date: '2026-12-22'
+  starttime: '2026-12-22 11:00:00.0'
+  final_rank: 6
+  player_count: 28
+  player: barff
+  parent_id: dimir-faeries
+  subtype_id: null
+  display_name: Dimir Faeries
+  main_deck:
+  - name: Arms of Hadar
+    qty: 1
+  - name: Augur of Bolas
+    qty: 3
+  - name: Baleful Strix
+    qty: 4
+  - name: Bojuka Bog
+    qty: 2
+  - name: Brainstorm
+    qty: 3
+  - name: Cast Down
+    qty: 3
+  - name: Contaminated Aquifer
+    qty: 4
+  - name: Contaminated Landscape
+    qty: 1
+  - name: Counterspell
+    qty: 4
+  - name: Dispel
+    qty: 2
+  - name: Extract a Confession
+    qty: 1
+  - name: Faerie Seer
+    qty: 3
+  - name: Island
+    qty: 10
+  - name: Lórien Revealed
+    qty: 4
+  - name: Mukotai Ambusher
+    qty: 1
+  - name: Ninja of the Deep Hours
+    qty: 2
+  - name: Plunder the Trollshaws
+    qty: 2
+  - name: Snuff Out
+    qty: 4
+  - name: Spellstutter Sprite
+    qty: 3
+  - name: Swamp
+    qty: 1
+  - name: Thorn of the Black Rose
+    qty: 2
+  side_deck:
+  - name: Annul
+    qty: 4
+  - name: Arms of Hadar
+    qty: 1
+  - name: Blue Elemental Blast
+    qty: 4
+  - name: Campfire
+    qty: 1
+  - name: Hydroblast
+    qty: 2
+  - name: Okiba-Gang Shinobi
+    qty: 1
+  - name: Relic of Progenitus
+    qty: 2
+- token: deck:e9f78e0365795b89784d
+  event_id: '12862675'
+  deck_id: e9f78e0365795b89784d
+  deck_fingerprint_sha256: 5995f95243accd1f7d8f1ea43421667d0640c4e01a6b1a7e70ef07ce7bfa165f
+  date: '2026-12-22'
+  starttime: '2026-12-22 11:00:00.0'
+  final_rank: 7
+  player_count: 28
+  player: LuffyDoChapeuDePalha
+  parent_id: grixis-affinity
+  subtype_id: null
+  display_name: Grixis Affinity
+  main_deck:
+  - name: Black Mage's Rod
+    qty: 3
+  - name: Blood Fountain
+    qty: 2
+  - name: Drossforge Bridge
+    qty: 4
+  - name: Galvanic Blast
+    qty: 4
+  - name: Great Furnace
+    qty: 2
+  - name: Ichor Wellspring
+    qty: 4
+  - name: Krark-Clan Shaman
+    qty: 3
+  - name: Makeshift Munitions
+    qty: 1
+  - name: Mistvault Bridge
+    qty: 4
+  - name: Mountain
+    qty: 1
+  - name: Myr Enforcer
+    qty: 4
+  - name: Nihil Spellbomb
+    qty: 2
+  - name: Reckoner's Bargain
+    qty: 4
+  - name: Refurbished Familiar
+    qty: 4
+  - name: Seat of the Synod
+    qty: 2
+  - name: Sewer-veillance Cam
+    qty: 1
+  - name: Silverbluff Bridge
+    qty: 2
+  - name: Thoughtcast
+    qty: 4
+  - name: Toxin Analysis
+    qty: 2
+  - name: Utrom Monitor
+    qty: 3
+  - name: Vault of Whispers
+    qty: 4
+  side_deck:
+  - name: Blue Elemental Blast
+    qty: 2
+  - name: Extract a Confession
+    qty: 2
+  - name: Hydroblast
+    qty: 4
+  - name: Krark-Clan Shaman
+    qty: 1
+  - name: Pyroblast
+    qty: 4
+  - name: Red Elemental Blast
+    qty: 1
+  - name: Unexpected Fangs
+    qty: 1
+- token: deck:38b178090097d11d9210
+  event_id: '12862675'
+  deck_id: 38b178090097d11d9210
+  deck_fingerprint_sha256: f29a61ed78273722b03e1eb7842dd162be89379e27ab2b54e68f5385ee0b8e67
+  date: '2026-12-22'
+  starttime: '2026-12-22 11:00:00.0'
+  final_rank: 8
+  player_count: 28
+  player: Roquefort
+  parent_id: bogles
+  subtype_id: null
+  display_name: Bogles
+  main_deck:
+  - name: Abundant Growth
+    qty: 4
+  - name: Ancestral Mask
+    qty: 4
+  - name: Armadillo Cloak
+    qty: 4
+  - name: Ash Barrens
+    qty: 2
+  - name: Cartouche of Solidarity
+    qty: 1
+  - name: Ethereal Armor
+    qty: 4
+  - name: Forest
+    qty: 12
+  - name: Gladecover Scout
+    qty: 4
+  - name: Kruphix's Insight
+    qty: 1
+  - name: Lifelink
+    qty: 1
+  - name: Malevolent Rumble
+    qty: 4
+  - name: Plains
+    qty: 3
+  - name: Rancor
+    qty: 4
+  - name: Sentinel's Eyes
+    qty: 1
+  - name: Silhana Ledgewalker
+    qty: 3
+  - name: Slippery Bogle
+    qty: 4
+  - name: Utopia Sprawl
+    qty: 4
+  side_deck:
+  - name: Flaring Pain
+    qty: 2
+  - name: Mask of Law and Grace
+    qty: 2
+  - name: Ram Through
+    qty: 2
+  - name: Scattershot Archer
+    qty: 3
+  - name: Spirit Link
+    qty: 2
+  - name: Standard Bearer
+    qty: 2
+  - name: Thraben Charm
+    qty: 2
+- token: deck:47f5066aa67a47db750b
+  event_id: '12862685'
+  deck_id: 47f5066aa67a47db750b
+  deck_fingerprint_sha256: 20bfcd31ef51e18636f6e9de5bad343e8cca878632b437fb25f26960a2bd712c
+  date: '2026-12-23'
+  starttime: '2026-12-23 13:00:00.0'
+  final_rank: 1
+  player_count: 30
+  player: mehanske
+  parent_id: spy-combo
+  subtype_id: null
+  display_name: Spy Combo
+  main_deck:
+  - name: Balustrade Spy
+    qty: 4
+  - name: Dread Return
+    qty: 2
+  - name: Forest
+    qty: 3
+  - name: Gatecreeper Vine
+    qty: 3
+  - name: Generous Ent
+    qty: 4
+  - name: Jaspera Sentinel
+    qty: 2
+  - name: Land Grant
+    qty: 4
+  - name: Lead the Stampede
+    qty: 4
+  - name: Lotleth Giant
+    qty: 2
+  - name: Masked Vandal
+    qty: 4
+  - name: Mesmeric Fiend
+    qty: 3
+  - name: Nyxborn Hydra
+    qty: 2
+  - name: Overgrown Battlement
+    qty: 4
+  - name: Quirion Ranger
+    qty: 3
+  - name: Sagu Wildling
+    qty: 4
+  - name: Saruli Caretaker
+    qty: 4
+  - name: Swamp
+    qty: 1
+  - name: Wall of Roots
+    qty: 3
+  - name: Winding Way
+    qty: 4
+  side_deck:
+  - name: Accursed Marauder
+    qty: 3
+  - name: Avenging Hunter
+    qty: 2
+  - name: Faerie Macabre
+    qty: 2
+  - name: Flaring Pain
+    qty: 1
+  - name: Mesmeric Fiend
+    qty: 1
+  - name: Nyxborn Hydra
+    qty: 1
+  - name: Scattershot Archer
+    qty: 2
+  - name: Swamp
+    qty: 1
+  - name: Undergrowth Leopard
+    qty: 1
+  - name: Vitu-Ghazi Inspector
+    qty: 1
+- token: deck:9223ea4ca66818b06f15
+  event_id: '12862685'
+  deck_id: 9223ea4ca66818b06f15
+  deck_fingerprint_sha256: 58ab5791f59c269f35b04dbb0fa287157278cce22f7c783a109d21ec7e1906ed
+  date: '2026-12-23'
+  starttime: '2026-12-23 13:00:00.0'
+  final_rank: 2
+  player_count: 30
+  player: GigaChadSigmaMale
+  parent_id: dimir-faeries
+  subtype_id: null
+  display_name: Dimir Faeries
+  main_deck:
+  - name: Arms of Hadar
+    qty: 1
+  - name: Augur of Bolas
+    qty: 3
+  - name: Baleful Strix
+    qty: 4
+  - name: Bojuka Bog
+    qty: 2
+  - name: Brainstorm
+    qty: 3
+  - name: Cast Down
+    qty: 3
+  - name: Contaminated Aquifer
+    qty: 4
+  - name: Counterspell
+    qty: 4
+  - name: Dispel
+    qty: 2
+  - name: Extract a Confession
+    qty: 1
+  - name: Faerie Seer
+    qty: 3
+  - name: Island
+    qty: 10
+  - name: Lórien Revealed
+    qty: 4
+  - name: Mukotai Ambusher
+    qty: 1
+  - name: Ninja of the Deep Hours
+    qty: 2
+  - name: Plunder the Trollshaws
+    qty: 2
+  - name: Seething Landscape
+    qty: 1
+  - name: Snuff Out
+    qty: 4
+  - name: Spellstutter Sprite
+    qty: 3
+  - name: Swamp
+    qty: 1
+  - name: Thorn of the Black Rose
+    qty: 2
+  side_deck:
+  - name: Annul
+    qty: 4
+  - name: Arms of Hadar
+    qty: 1
+  - name: Blue Elemental Blast
+    qty: 4
+  - name: Campfire
+    qty: 1
+  - name: Hydroblast
+    qty: 2
+  - name: Okiba-Gang Shinobi
+    qty: 1
+  - name: Relic of Progenitus
+    qty: 2
+- token: deck:6bc67ea987f648509554
+  event_id: '12862685'
+  deck_id: 6bc67ea987f648509554
+  deck_fingerprint_sha256: 5995f95243accd1f7d8f1ea43421667d0640c4e01a6b1a7e70ef07ce7bfa165f
+  date: '2026-12-23'
+  starttime: '2026-12-23 13:00:00.0'
+  final_rank: 3
+  player_count: 30
+  player: LuffyDoChapeuDePalha
+  parent_id: grixis-affinity
+  subtype_id: null
+  display_name: Grixis Affinity
+  main_deck:
+  - name: Black Mage's Rod
+    qty: 3
+  - name: Blood Fountain
+    qty: 2
+  - name: Drossforge Bridge
+    qty: 4
+  - name: Galvanic Blast
+    qty: 4
+  - name: Great Furnace
+    qty: 2
+  - name: Ichor Wellspring
+    qty: 4
+  - name: Krark-Clan Shaman
+    qty: 3
+  - name: Makeshift Munitions
+    qty: 1
+  - name: Mistvault Bridge
+    qty: 4
+  - name: Mountain
+    qty: 1
+  - name: Myr Enforcer
+    qty: 4
+  - name: Nihil Spellbomb
+    qty: 2
+  - name: Reckoner's Bargain
+    qty: 4
+  - name: Refurbished Familiar
+    qty: 4
+  - name: Seat of the Synod
+    qty: 2
+  - name: Sewer-veillance Cam
+    qty: 1
+  - name: Silverbluff Bridge
+    qty: 2
+  - name: Thoughtcast
+    qty: 4
+  - name: Toxin Analysis
+    qty: 2
+  - name: Utrom Monitor
+    qty: 3
+  - name: Vault of Whispers
+    qty: 4
+  side_deck:
+  - name: Blue Elemental Blast
+    qty: 2
+  - name: Extract a Confession
+    qty: 2
+  - name: Hydroblast
+    qty: 4
+  - name: Krark-Clan Shaman
+    qty: 1
+  - name: Pyroblast
+    qty: 4
+  - name: Red Elemental Blast
+    qty: 1
+  - name: Unexpected Fangs
+    qty: 1
+- token: deck:d20cd31aa2757f16ef27
+  event_id: '12862685'
+  deck_id: d20cd31aa2757f16ef27
+  deck_fingerprint_sha256: d6ad75eecb67486ac02a44b5434c7caf92af133d0d2ad9b9e3a37ef1e0c3355b
+  date: '2026-12-23'
+  starttime: '2026-12-23 13:00:00.0'
+  final_rank: 4
+  player_count: 30
+  player: DataPusher
+  parent_id: green-tron
+  subtype_id: null
+  display_name: Monster Tron
+  main_deck:
+  - name: Barrels of Blasting Jelly
+    qty: 1
+  - name: Bojuka Bog
+    qty: 1
+  - name: Bonder's Ornament
+    qty: 3
+  - name: Bramble Wurm
+    qty: 4
+  - name: Breath Weapon
+    qty: 4
+  - name: Candy Trail
+    qty: 4
+  - name: Cast Down
+    qty: 2
+  - name: Crystal Grotto
+    qty: 2
+  - name: Expedition Map
+    qty: 4
+  - name: Ghostly Flicker
+    qty: 2
+  - name: Giant's Boulder
+    qty: 4
+  - name: Island
+    qty: 2
+  - name: Kaervek's Torch
+    qty: 2
+  - name: Lembas
+    qty: 4
+  - name: Mulldrifter
+    qty: 4
+  - name: Prophetic Prism
+    qty: 2
+  - name: Relic of Progenitus
+    qty: 3
+  - name: Urza's Mine
+    qty: 4
+  - name: Urza's Power Plant
+    qty: 4
+  - name: Urza's Tower
+    qty: 4
+  side_deck:
+  - name: Balustrade Spy
+    qty: 2
+  - name: Cleansing Wildfire
+    qty: 3
+  - name: Coalition Honor Guard
+    qty: 2
+  - name: Hydroblast
+    qty: 4
+  - name: Moment's Peace
+    qty: 2
+  - name: Pyroblast
+    qty: 2
+- token: deck:79114f0e2a1d960848b7
+  event_id: '12862685'
+  deck_id: 79114f0e2a1d960848b7
+  deck_fingerprint_sha256: d0e5af6e8ddf1039d73bb249280b6e9432b89fbb005f2fc80d447fd650acf28e
+  date: '2026-12-23'
+  starttime: '2026-12-23 13:00:00.0'
+  final_rank: 5
+  player_count: 30
+  player: saidin.raken
+  parent_id: ruby-storm
+  subtype_id: null
+  display_name: Ruby Storm
+  main_deck:
+  - name: Big Score
+    qty: 2
+  - name: Crossover Collaboration
+    qty: 3
+  - name: Desperate Ritual
+    qty: 4
+  - name: First Day of Class
+    qty: 3
+  - name: Geothermal Crevice
+    qty: 4
+  - name: Glimpse the Impossible
+    qty: 4
+  - name: Goblin Anarchomancer
+    qty: 4
+  - name: Hickory Woodlot
+    qty: 4
+  - name: Manamorphose
+    qty: 4
+  - name: Reckless Impulse
+    qty: 2
+  - name: Sandstone Needle
+    qty: 4
+  - name: Seething Song
+    qty: 4
+  - name: Seize the Storm
+    qty: 2
+  - name: Snow-Covered Mountain
+    qty: 5
+  - name: Thornscape Familiar
+    qty: 4
+  - name: Twinned Vision
+    qty: 4
+  - name: Wrenn's Resolve
+    qty: 3
+  side_deck:
+  - name: Abandon Attachments
+    qty: 1
+  - name: Firebending Lesson
+    qty: 1
+  - name: Flaring Pain
+    qty: 1
+  - name: Gruul Turf
+    qty: 1
+  - name: Origin of Metalbending
+    qty: 1
+  - name: Pyroblast
+    qty: 4
+  - name: Red Elemental Blast
+    qty: 3
+  - name: Waterbending Lesson
+    qty: 1
+  - name: Weather the Storm
+    qty: 2
+- token: deck:b8117808745f96875de3
+  event_id: '12862685'
+  deck_id: b8117808745f96875de3
+  deck_fingerprint_sha256: 174c7b81912c15c152137aa4a1c1c6ce63cd762081e3b2c6bf58f93eb8ebb8ed
+  date: '2026-12-23'
+  starttime: '2026-12-23 13:00:00.0'
+  final_rank: 6
+  player_count: 30
+  player: _against_
+  parent_id: grixis-affinity
+  subtype_id: null
+  display_name: Grixis Affinity
+  main_deck:
+  - name: Black Mage's Rod
+    qty: 3
+  - name: Blood Fountain
+    qty: 2
+  - name: Drossforge Bridge
+    qty: 4
+  - name: Fanatical Offering
+    qty: 1
+  - name: Galvanic Blast
+    qty: 4
+  - name: Great Furnace
+    qty: 2
+  - name: Ichor Wellspring
+    qty: 4
+  - name: Krark-Clan Shaman
+    qty: 3
+  - name: Makeshift Munitions
+    qty: 1
+  - name: Mistvault Bridge
+    qty: 4
+  - name: Myr Enforcer
+    qty: 4
+  - name: Nihil Spellbomb
+    qty: 2
+  - name: Reckoner's Bargain
+    qty: 4
+  - name: Refurbished Familiar
+    qty: 4
+  - name: Seat of the Synod
+    qty: 3
+  - name: Silverbluff Bridge
+    qty: 2
+  - name: Thoughtcast
+    qty: 4
+  - name: Toxin Analysis
+    qty: 1
+  - name: Utrom Monitor
+    qty: 4
+  - name: Vault of Whispers
+    qty: 4
+  side_deck:
+  - name: Blue Elemental Blast
+    qty: 2
+  - name: Envelop
+    qty: 2
+  - name: Hydroblast
+    qty: 4
+  - name: Krark-Clan Shaman
+    qty: 1
+  - name: Nihil Spellbomb
+    qty: 1
+  - name: Pyroblast
+    qty: 4
+  - name: Toxin Analysis
+    qty: 1
+- token: deck:32512f873bada3cb4e1f
+  event_id: '12862685'
+  deck_id: 32512f873bada3cb4e1f
+  deck_fingerprint_sha256: 4a4e36f45056a6b6658f803f94e012965f8038914fced7d1c40ff6dba1b168cc
+  date: '2026-12-23'
+  starttime: '2026-12-23 13:00:00.0'
+  final_rank: 7
+  player_count: 30
+  player: manohito
+  parent_id: twiddle-storm
+  subtype_id: null
+  display_name: Twiddle Storm
+  main_deck:
+  - name: Brainstorm
+    qty: 3
+  - name: Candy Trail
+    qty: 1
+  - name: Deep Analysis
+    qty: 2
+  - name: Esper Sojourners
+    qty: 4
+  - name: Fertile Ground
+    qty: 4
+  - name: Forest
+    qty: 3
+  - name: Island
+    qty: 1
+  - name: Land Grant
+    qty: 4
+  - name: Lórien Revealed
+    qty: 4
+  - name: Make It So
+    qty: 4
+  - name: Overgrowth
+    qty: 1
+  - name: Preordain
+    qty: 4
+  - name: Reaping the Graves
+    qty: 3
+  - name: Stream of Thought
+    qty: 2
+  - name: Tangled Islet
+    qty: 4
+  - name: Twitch
+    qty: 3
+  - name: Utopia Sprawl
+    qty: 4
+  - name: Vizier of Tumbling Sands
+    qty: 4
+  - name: Wild Growth
+    qty: 4
+  - name: Wooded Ridgeline
+    qty: 1
+  side_deck:
+  - name: Breath Weapon
+    qty: 2
+  - name: Dispel
+    qty: 2
+  - name: Hydroblast
+    qty: 4
+  - name: Pyroblast
+    qty: 4
+  - name: Tamiyo's Safekeeping
+    qty: 3
+- token: deck:447c821a4285197249ee
+  event_id: '12862685'
+  deck_id: 447c821a4285197249ee
+  deck_fingerprint_sha256: f9c063f8340234ce0878bba9d3de60d39fbfdb0d9643a047c47e4f296dc3c380
+  date: '2026-12-23'
+  starttime: '2026-12-23 13:00:00.0'
+  final_rank: 8
+  player_count: 30
+  player: barff
+  parent_id: dimir-faeries
+  subtype_id: null
+  display_name: Dimir Faeries
+  main_deck:
+  - name: Arms of Hadar
+    qty: 1
+  - name: Augur of Bolas
+    qty: 3
+  - name: Baleful Strix
+    qty: 4
+  - name: Bojuka Bog
+    qty: 2
+  - name: Brainstorm
+    qty: 3
+  - name: Cast Down
+    qty: 3
+  - name: Contaminated Aquifer
+    qty: 4
+  - name: Contaminated Landscape
+    qty: 1
+  - name: Counterspell
+    qty: 4
+  - name: Dispel
+    qty: 2
+  - name: Extract a Confession
+    qty: 1
+  - name: Faerie Seer
+    qty: 3
+  - name: Island
+    qty: 10
+  - name: Lórien Revealed
+    qty: 4
+  - name: Mukotai Ambusher
+    qty: 1
+  - name: Ninja of the Deep Hours
+    qty: 2
+  - name: Plunder the Trollshaws
+    qty: 2
+  - name: Snuff Out
+    qty: 4
+  - name: Spellstutter Sprite
+    qty: 3
+  - name: Swamp
+    qty: 1
+  - name: Thorn of the Black Rose
+    qty: 2
+  side_deck:
+  - name: Annul
+    qty: 4
+  - name: Arms of Hadar
+    qty: 1
+  - name: Blue Elemental Blast
+    qty: 4
+  - name: Campfire
+    qty: 1
+  - name: Hydroblast
+    qty: 2
+  - name: Okiba-Gang Shinobi
+    qty: 1
+  - name: Relic of Progenitus
+    qty: 2
+- token: deck:443948a90e939d90e0b8
+  event_id: '12863257'
+  deck_id: 443948a90e939d90e0b8
+  deck_fingerprint_sha256: 8e50fadb6158972875d4da3bf18afef1ceb8cead9629b7f4e11bd7a4cc9419c1
+  date: '2026-12-24'
+  starttime: '2026-12-24 20:00:00.0'
+  final_rank: 1
+  player_count: 24
+  player: __Noob__
+  parent_id: golgari-gardens
+  subtype_id: golgari
+  display_name: Golgari Gardens
+  main_deck:
+  - name: Campfire
+    qty: 3
+  - name: Cast Down
+    qty: 4
+  - name: Crypt Rats
+    qty: 3
+  - name: Defile
+    qty: 4
+  - name: Desert
+    qty: 3
+  - name: Eviscerator's Insight
+    qty: 4
+  - name: Fanatical Offering
+    qty: 4
+  - name: Forest
+    qty: 1
+  - name: Haunted Mire
+    qty: 1
+  - name: Ichor Wellspring
+    qty: 4
+  - name: Khalni Garden
+    qty: 3
+  - name: Lembas
+    qty: 2
+  - name: Mycosynth Wellspring
+    qty: 2
+  - name: Nihil Spellbomb
+    qty: 4
+  - name: Rancid Earth
+    qty: 2
+  - name: Reckoner's Bargain
+    qty: 2
+  - name: Snuff Out
+    qty: 1
+  - name: Swamp
+    qty: 10
+  - name: Tithing Blade
+    qty: 2
+  - name: Troll of Khazad-dûm
+    qty: 2
+  side_deck:
+  - name: Avenging Hunter
+    qty: 2
+  - name: Drown in Sorrow
+    qty: 2
+  - name: Faerie Macabre
+    qty: 2
+  - name: Rancid Earth
+    qty: 2
+  - name: Troublemaker Ouphe
+    qty: 3
+  - name: Weather the Storm
+    qty: 4
+- token: deck:a5e83572eae1302c0597
+  event_id: '12863257'
+  deck_id: a5e83572eae1302c0597
+  deck_fingerprint_sha256: 6a601ac475d1b99e60824be89c7934b40d136f0743e96074348345bc502c3a31
+  date: '2026-12-24'
+  starttime: '2026-12-24 20:00:00.0'
+  final_rank: 2
+  player_count: 24
+  player: PNascimento
+  parent_id: inside-out
+  subtype_id: boros
+  display_name: Inside Out
+  main_deck:
+  - name: Aurora Eidolon
+    qty: 4
+  - name: Battle Screech
+    qty: 4
+  - name: Boros Garrison
+    qty: 2
+  - name: Escape Tunnel
+    qty: 4
+  - name: Inside Out
+    qty: 4
+  - name: Lightning Bolt
+    qty: 2
+  - name: Mountain
+    qty: 5
+  - name: Plains
+    qty: 5
+  - name: Prismatic Strands
+    qty: 4
+  - name: Pursue the Past
+    qty: 4
+  - name: Rites of Initiation
+    qty: 2
+  - name: Spirit Mascot
+    qty: 4
+  - name: Squadron Hawk
+    qty: 4
+  - name: Thrilling Discovery
+    qty: 4
+  - name: Tireless Tribe
+    qty: 4
+  - name: Wind-Scarred Crag
+    qty: 4
+  side_deck:
+  - name: Breath Weapon
+    qty: 3
+  - name: Obsidian Acolyte
+    qty: 2
+  - name: Red Elemental Blast
+    qty: 4
+  - name: Shenanigans
+    qty: 2
+  - name: Thraben Charm
+    qty: 4
+- token: deck:974700ae6dea4f1b3767
+  event_id: '12863257'
+  deck_id: 974700ae6dea4f1b3767
+  deck_fingerprint_sha256: c5472534bd0e39569e14602174f88a6e301b163ba7a81fa2a19f6063aa45fe22
+  date: '2026-12-24'
+  starttime: '2026-12-24 20:00:00.0'
+  final_rank: 3
+  player_count: 24
+  player: cicciogire
+  parent_id: dimir-faeries
+  subtype_id: null
+  display_name: Dimir Faeries
+  main_deck:
+  - name: Arms of Hadar
+    qty: 1
+  - name: Augur of Bolas
+    qty: 3
+  - name: Baleful Strix
+    qty: 4
+  - name: Bojuka Bog
+    qty: 1
+  - name: Brainstorm
+    qty: 3
+  - name: Cast Down
+    qty: 3
+  - name: Contaminated Aquifer
+    qty: 4
+  - name: Contaminated Landscape
+    qty: 1
+  - name: Counterspell
+    qty: 4
+  - name: Dispel
+    qty: 1
+  - name: Extract a Confession
+    qty: 1
+  - name: Faerie Seer
+    qty: 3
+  - name: Ice Tunnel
+    qty: 1
+  - name: Island
+    qty: 10
+  - name: Lórien Revealed
+    qty: 4
+  - name: Mukotai Ambusher
+    qty: 1
+  - name: Ninja of the Deep Hours
+    qty: 2
+  - name: Plunder the Trollshaws
+    qty: 2
+  - name: Snuff Out
+    qty: 4
+  - name: Spell Pierce
+    qty: 1
+  - name: Spellstutter Sprite
+    qty: 3
+  - name: Swamp
+    qty: 1
+  - name: Thorn of the Black Rose
+    qty: 2
+  side_deck:
+  - name: Annul
+    qty: 4
+  - name: Arms of Hadar
+    qty: 1
+  - name: Blue Elemental Blast
+    qty: 4
+  - name: Campfire
+    qty: 1
+  - name: Hydroblast
+    qty: 2
+  - name: Okiba-Gang Shinobi
+    qty: 1
+  - name: Relic of Progenitus
+    qty: 2
+- token: deck:33c2d0eed7742acd9603
+  event_id: '12863257'
+  deck_id: 33c2d0eed7742acd9603
+  deck_fingerprint_sha256: b18928750b194ec6c01c1a3d4f512845dc1b3efa2c30197c8eb06ebb1a78f373
+  date: '2026-12-24'
+  starttime: '2026-12-24 20:00:00.0'
+  final_rank: 4
+  player_count: 24
+  player: seasonofmists
+  parent_id: grixis-affinity
+  subtype_id: null
+  display_name: Grixis Affinity
+  main_deck:
+  - name: Blood Fountain
+    qty: 2
+  - name: Drossforge Bridge
+    qty: 4
+  - name: Fanatical Offering
+    qty: 2
+  - name: Galvanic Blast
+    qty: 4
+  - name: Great Furnace
+    qty: 3
+  - name: Ichor Wellspring
+    qty: 4
+  - name: Krark-Clan Shaman
+    qty: 3
+  - name: Makeshift Munitions
+    qty: 1
+  - name: Mistvault Bridge
+    qty: 4
+  - name: Myr Enforcer
+    qty: 4
+  - name: Nihil Spellbomb
+    qty: 3
+  - name: Reckoner's Bargain
+    qty: 4
+  - name: Refurbished Familiar
+    qty: 4
+  - name: Seat of the Synod
+    qty: 4
+  - name: Thoughtcast
+    qty: 4
+  - name: Toxin Analysis
+    qty: 2
+  - name: Utrom Monitor
+    qty: 4
+  - name: Vault of Whispers
+    qty: 4
+  side_deck:
+  - name: Blue Elemental Blast
+    qty: 2
+  - name: Hydroblast
+    qty: 4
+  - name: Krark-Clan Shaman
+    qty: 1
+  - name: Pyroblast
+    qty: 4
+  - name: Red Elemental Blast
+    qty: 2
+  - name: Toxin Analysis
+    qty: 2
+- token: deck:b2d2419ba8eda1f6bc7f
+  event_id: '12863257'
+  deck_id: b2d2419ba8eda1f6bc7f
+  deck_fingerprint_sha256: ee8c6de39199be6a0ab0a5bb0d5ddbd78e98adfef11ff84db6af4ac5bfd339bf
+  date: '2026-12-24'
+  starttime: '2026-12-24 20:00:00.0'
+  final_rank: 5
+  player_count: 24
+  player: MisterTwin
+  parent_id: mono-red-madness
+  subtype_id: null
+  display_name: Mono-Red Madness
+  main_deck:
+  - name: Faithless Looting
+    qty: 2
+  - name: Fiery Temper
+    qty: 4
+  - name: Fireblast
+    qty: 4
+  - name: Grab the Prize
+    qty: 4
+  - name: Guttersnipe
+    qty: 4
+  - name: Highway Robbery
+    qty: 4
+  - name: Lava Dart
+    qty: 4
+  - name: Lightning Bolt
+    qty: 4
+  - name: Melded Moxite
+    qty: 2
+  - name: Mountain
+    qty: 19
+  - name: Sazacap's Brew
+    qty: 1
+  - name: Sneaky Snacker
+    qty: 4
+  - name: Voldaren Epicure
+    qty: 4
+  side_deck:
+  - name: Cast into the Fire
+    qty: 4
+  - name: Electrickery
+    qty: 2
+  - name: Pyroblast
+    qty: 4
+  - name: Relic of Progenitus
+    qty: 3
+  - name: Smash to Smithereens
+    qty: 2
+- token: deck:d8f49d52233123dc7ebd
+  event_id: '12863257'
+  deck_id: d8f49d52233123dc7ebd
+  deck_fingerprint_sha256: 311a275d30cdc943a4d23ddcab351ea5e3a426d17a9803cf29ca5bfdec581c1f
+  date: '2026-12-24'
+  starttime: '2026-12-24 20:00:00.0'
+  final_rank: 6
+  player_count: 24
+  player: M4NI0U
+  parent_id: boros-snacker
+  subtype_id: null
+  display_name: Boros Snacker
+  main_deck:
+  - name: Ancient Den
+    qty: 3
+  - name: Barbed Batterfist
+    qty: 1
+  - name: Bojuka Bog
+    qty: 1
+  - name: Boros Garrison
+    qty: 2
+  - name: Dispatch
+    qty: 4
+  - name: Fields of Strife
+    qty: 1
+  - name: Galvanic Blast
+    qty: 4
+  - name: Glint Hawk
+    qty: 4
+  - name: Great Furnace
+    qty: 3
+  - name: Kabira Crossroads
+    qty: 1
+  - name: Kor Skyfisher
+    qty: 4
+  - name: Lembas
+    qty: 2
+  - name: Lightning Bolt
+    qty: 2
+  - name: Makeshift Munitions
+    qty: 1
+  - name: Melded Moxite
+    qty: 3
+  - name: Mountain
+    qty: 2
+  - name: Plains
+    qty: 2
+  - name: Prismatic Strands
+    qty: 2
+  - name: Pursue the Past
+    qty: 4
+  - name: Ragged Short Spear
+    qty: 3
+  - name: Rustvale Bridge
+    qty: 3
+  - name: Sneaky Snacker
+    qty: 4
+  - name: Thraben Charm
+    qty: 2
+  - name: Wind-Scarred Crag
+    qty: 2
+  side_deck:
+  - name: Campfire
+    qty: 2
+  - name: Pyroblast
+    qty: 2
+  - name: Red Elemental Blast
+    qty: 4
+  - name: Return to Dust
+    qty: 2
+  - name: Smash to Dust
+    qty: 2
+  - name: Thraben Charm
+    qty: 2
+  - name: Vandalblast
+    qty: 1
+- token: deck:9b66eb3d5dc285769ee0
+  event_id: '12863257'
+  deck_id: 9b66eb3d5dc285769ee0
+  deck_fingerprint_sha256: 1bebd4acc19136e13803897030a62c466971e5579ce361a4c518dec1b018b656
+  date: '2026-12-24'
+  starttime: '2026-12-24 20:00:00.0'
+  final_rank: 7
+  player_count: 24
+  player: DataPusher
+  parent_id: green-tron
+  subtype_id: null
+  display_name: Monster Tron
+  main_deck:
+  - name: Barrels of Blasting Jelly
+    qty: 1
+  - name: Bojuka Bog
+    qty: 1
+  - name: Bonder's Ornament
+    qty: 3
+  - name: Bramble Wurm
+    qty: 4
+  - name: Breath Weapon
+    qty: 4
+  - name: Candy Trail
+    qty: 4
+  - name: Cast Down
+    qty: 2
+  - name: Crystal Grotto
+    qty: 2
+  - name: Expedition Map
+    qty: 4
+  - name: Ghostly Flicker
+    qty: 2
+  - name: Giant's Boulder
+    qty: 4
+  - name: Island
+    qty: 1
+  - name: Kaervek's Torch
+    qty: 2
+  - name: Lembas
+    qty: 4
+  - name: Mountain
+    qty: 1
+  - name: Mulldrifter
+    qty: 4
+  - name: Prophetic Prism
+    qty: 2
+  - name: Relic of Progenitus
+    qty: 3
+  - name: Urza's Mine
+    qty: 4
+  - name: Urza's Power Plant
+    qty: 4
+  - name: Urza's Tower
+    qty: 4
+  side_deck:
+  - name: Balustrade Spy
+    qty: 2
+  - name: Cleansing Wildfire
+    qty: 3
+  - name: Coalition Honor Guard
+    qty: 2
+  - name: Hydroblast
+    qty: 3
+  - name: Moment's Peace
+    qty: 2
+  - name: Pyroblast
+    qty: 3
+- token: deck:62b44933e69b834763cf
+  event_id: '12863257'
+  deck_id: 62b44933e69b834763cf
+  deck_fingerprint_sha256: 28a2cfb4442188a36d637a884098bc7c34c39187d63ec7c383a1b74dce9d3671
+  date: '2026-12-24'
+  starttime: '2026-12-24 20:00:00.0'
+  final_rank: 8
+  player_count: 24
+  player: Miaycle
+  parent_id: dimir-faeries
+  subtype_id: null
+  display_name: Dimir Faeries
+  main_deck:
+  - name: Arms of Hadar
+    qty: 1
+  - name: Augur of Bolas
+    qty: 3
+  - name: Baleful Strix
+    qty: 4
+  - name: Bojuka Bog
+    qty: 2
+  - name: Brainstorm
+    qty: 3
+  - name: Cast Down
+    qty: 3
+  - name: Contaminated Aquifer
+    qty: 4
+  - name: Contaminated Landscape
+    qty: 1
+  - name: Counterspell
+    qty: 4
+  - name: Dispel
+    qty: 2
+  - name: Extract a Confession
+    qty: 1
+  - name: Faerie Seer
+    qty: 3
+  - name: Island
+    qty: 10
+  - name: Lórien Revealed
+    qty: 4
+  - name: Mukotai Ambusher
+    qty: 1
+  - name: Ninja of the Deep Hours
+    qty: 2
+  - name: Plunder the Trollshaws
+    qty: 2
+  - name: Snuff Out
+    qty: 4
+  - name: Spellstutter Sprite
+    qty: 3
+  - name: Swamp
+    qty: 1
+  - name: Thorn of the Black Rose
+    qty: 2
+  side_deck:
+  - name: Annul
+    qty: 4
+  - name: Arms of Hadar
+    qty: 1
+  - name: Blue Elemental Blast
+    qty: 2
+  - name: Campfire
+    qty: 1
+  - name: Hydroblast
+    qty: 4
+  - name: Okiba-Gang Shinobi
+    qty: 1
+  - name: Relic of Progenitus
+    qty: 2
+- token: deck:d68f1fa671ae8ce88991
+  event_id: '12863270'
+  deck_id: d68f1fa671ae8ce88991
+  deck_fingerprint_sha256: 5995f95243accd1f7d8f1ea43421667d0640c4e01a6b1a7e70ef07ce7bfa165f
+  date: '2026-12-26'
+  starttime: '2026-12-26 10:00:00.0'
+  final_rank: 1
+  player_count: 24
+  player: LuffyDoChapeuDePalha
+  parent_id: grixis-affinity
+  subtype_id: null
+  display_name: Grixis Affinity
+  main_deck:
+  - name: Black Mage's Rod
+    qty: 3
+  - name: Blood Fountain
+    qty: 2
+  - name: Drossforge Bridge
+    qty: 4
+  - name: Galvanic Blast
+    qty: 4
+  - name: Great Furnace
+    qty: 2
+  - name: Ichor Wellspring
+    qty: 4
+  - name: Krark-Clan Shaman
+    qty: 3
+  - name: Makeshift Munitions
+    qty: 1
+  - name: Mistvault Bridge
+    qty: 4
+  - name: Mountain
+    qty: 1
+  - name: Myr Enforcer
+    qty: 4
+  - name: Nihil Spellbomb
+    qty: 2
+  - name: Reckoner's Bargain
+    qty: 4
+  - name: Refurbished Familiar
+    qty: 4
+  - name: Seat of the Synod
+    qty: 2
+  - name: Sewer-veillance Cam
+    qty: 1
+  - name: Silverbluff Bridge
+    qty: 2
+  - name: Thoughtcast
+    qty: 4
+  - name: Toxin Analysis
+    qty: 2
+  - name: Utrom Monitor
+    qty: 3
+  - name: Vault of Whispers
+    qty: 4
+  side_deck:
+  - name: Blue Elemental Blast
+    qty: 2
+  - name: Extract a Confession
+    qty: 2
+  - name: Hydroblast
+    qty: 4
+  - name: Krark-Clan Shaman
+    qty: 1
+  - name: Pyroblast
+    qty: 4
+  - name: Red Elemental Blast
+    qty: 1
+  - name: Unexpected Fangs
+    qty: 1
+- token: deck:db7b9a612a1272ddcd1b
+  event_id: '12863270'
+  deck_id: db7b9a612a1272ddcd1b
+  deck_fingerprint_sha256: a8deebe34461244403354987a5f3febb582c8ab7b352550d2bce515b4e533879
+  date: '2026-12-26'
+  starttime: '2026-12-26 10:00:00.0'
+  final_rank: 2
+  player_count: 24
+  player: MisterTwin
+  parent_id: mono-red-madness
+  subtype_id: null
+  display_name: Mono-Red Madness
+  main_deck:
+  - name: Faithless Looting
+    qty: 2
+  - name: Fiery Temper
+    qty: 4
+  - name: Fireblast
+    qty: 4
+  - name: Grab the Prize
+    qty: 4
+  - name: Guttersnipe
+    qty: 4
+  - name: Highway Robbery
+    qty: 4
+  - name: Lava Dart
+    qty: 4
+  - name: Lightning Bolt
+    qty: 4
+  - name: Melded Moxite
+    qty: 2
+  - name: Mountain
+    qty: 19
+  - name: Sazacap's Brew
+    qty: 1
+  - name: Sneaky Snacker
+    qty: 4
+  - name: Voldaren Epicure
+    qty: 4
+  side_deck:
+  - name: Cast into the Fire
+    qty: 4
+  - name: Crimson Fleet Commodore
+    qty: 2
+  - name: Gorilla Shaman
+    qty: 1
+  - name: Pyroblast
+    qty: 4
+  - name: Relic of Progenitus
+    qty: 2
+  - name: Smash to Smithereens
+    qty: 2
+- token: deck:1b730af9d0c90ba138dc
+  event_id: '12863270'
+  deck_id: 1b730af9d0c90ba138dc
+  deck_fingerprint_sha256: 30bfe6d2868e09dbd88fdd57f230d9cc421b9508b2513f7ccd1bf48c5dc920c2
+  date: '2026-12-26'
+  starttime: '2026-12-26 10:00:00.0'
+  final_rank: 3
+  player_count: 24
+  player: John1111
+  parent_id: golgari-gardens
+  subtype_id: golgari
+  display_name: Golgari Gardens
+  main_deck:
+  - name: Campfire
+    qty: 3
+  - name: Cast Down
+    qty: 4
+  - name: Crypt Rats
+    qty: 3
+  - name: Defile
+    qty: 4
+  - name: Desert
+    qty: 3
+  - name: Duress
+    qty: 2
+  - name: Eviscerator's Insight
+    qty: 4
+  - name: Fanatical Offering
+    qty: 4
+  - name: Ichor Wellspring
+    qty: 3
+  - name: Khalni Garden
+    qty: 3
+  - name: Lembas
+    qty: 2
+  - name: Mycosynth Wellspring
+    qty: 4
+  - name: Nihil Spellbomb
+    qty: 4
+  - name: Reckoner's Bargain
+    qty: 2
+  - name: Relic of Progenitus
+    qty: 2
+  - name: Sagu Wildling
+    qty: 1
+  - name: Snow-Covered Forest
+    qty: 1
+  - name: Snuff Out
+    qty: 1
+  - name: Swamp
+    qty: 11
+  side_deck:
+  - name: Drown in Sorrow
+    qty: 2
+  - name: Rancid Earth
+    qty: 4
+  - name: Tithing Blade
+    qty: 3
+  - name: Troublemaker Ouphe
+    qty: 2
+  - name: Weather the Storm
+    qty: 4
+- token: deck:03d899cb21a17c0e8416
+  event_id: '12863270'
+  deck_id: 03d899cb21a17c0e8416
+  deck_fingerprint_sha256: 96a5d0804d03040248c95ae615b96c18696b2add00fa05f97384f1acaddff12c
+  date: '2026-12-26'
+  starttime: '2026-12-26 10:00:00.0'
+  final_rank: 4
+  player_count: 24
+  player: yahakara
+  parent_id: mono-red-madness
+  subtype_id: null
+  display_name: Mono-Red Madness
+  main_deck:
+  - name: Faithless Looting
+    qty: 4
+  - name: Fiery Temper
+    qty: 4
+  - name: Fireblast
+    qty: 3
+  - name: Grab the Prize
+    qty: 4
+  - name: Guttersnipe
+    qty: 4
+  - name: Highway Robbery
+    qty: 3
+  - name: Lava Dart
+    qty: 4
+  - name: Lightning Bolt
+    qty: 4
+  - name: Melded Moxite
+    qty: 1
+  - name: Mountain
+    qty: 19
+  - name: Sneaky Snacker
+    qty: 4
+  - name: Vision of Love
+    qty: 2
+  - name: Voldaren Epicure
+    qty: 4
+  side_deck:
+  - name: Breath Weapon
+    qty: 1
+  - name: Campfire
+    qty: 1
+  - name: Cast into the Fire
+    qty: 1
+  - name: Pyroblast
+    qty: 4
+  - name: Red Elemental Blast
+    qty: 1
+  - name: Relic of Progenitus
+    qty: 3
+  - name: Smash to Smithereens
+    qty: 3
+  - name: Vandalblast
+    qty: 1
+- token: deck:9860670b038c97fa27c2
+  event_id: '12863270'
+  deck_id: 9860670b038c97fa27c2
+  deck_fingerprint_sha256: 0220dc79b3ab9e8b460e8a39196eb261a7411174ccc3a2a4901b4c2ccbdbd0a1
+  date: '2026-12-26'
+  starttime: '2026-12-26 10:00:00.0'
+  final_rank: 5
+  player_count: 24
+  player: Iltahuikaisu
+  parent_id: bogles
+  subtype_id: null
+  display_name: Bogles
+  main_deck:
+  - name: Abundant Growth
+    qty: 4
+  - name: Ancestral Mask
+    qty: 4
+  - name: Angelic Gift
+    qty: 2
+  - name: Armadillo Cloak
+    qty: 1
+  - name: Ash Barrens
+    qty: 2
+  - name: Cartouche of Solidarity
+    qty: 2
+  - name: Ethereal Armor
+    qty: 4
+  - name: Forest
+    qty: 12
+  - name: Gladecover Scout
+    qty: 4
+  - name: Kruphix's Insight
+    qty: 2
+  - name: Lifelink
+    qty: 1
+  - name: Malevolent Rumble
+    qty: 4
+  - name: Plains
+    qty: 3
+  - name: Rancor
+    qty: 4
+  - name: Silhana Ledgewalker
+    qty: 3
+  - name: Slippery Bogle
+    qty: 4
+  - name: Utopia Sprawl
+    qty: 4
+  side_deck:
+  - name: Flaring Pain
+    qty: 2
+  - name: Mask of Law and Grace
+    qty: 3
+  - name: Ram Through
+    qty: 2
+  - name: Scattershot Archer
+    qty: 3
+  - name: Spirit Link
+    qty: 3
+  - name: Standard Bearer
+    qty: 2
+- token: deck:7d062a5aa03204b1c620
+  event_id: '12863270'
+  deck_id: 7d062a5aa03204b1c620
+  deck_fingerprint_sha256: 5436a609c93e35ccf54dfd0f20652112652ab63d8fdaa4a31eb4797c53d997d6
+  date: '2026-12-26'
+  starttime: '2026-12-26 10:00:00.0'
+  final_rank: 6
+  player_count: 24
+  player: DataPusher
+  parent_id: green-tron
+  subtype_id: null
+  display_name: Monster Tron
+  main_deck:
+  - name: Barrels of Blasting Jelly
+    qty: 1
+  - name: Bojuka Bog
+    qty: 1
+  - name: Bonder's Ornament
+    qty: 3
+  - name: Bramble Wurm
+    qty: 4
+  - name: Breath Weapon
+    qty: 4
+  - name: Candy Trail
+    qty: 4
+  - name: Cast Down
+    qty: 2
+  - name: Crystal Grotto
+    qty: 2
+  - name: Expedition Map
+    qty: 4
+  - name: Ghostly Flicker
+    qty: 2
+  - name: Giant's Boulder
+    qty: 4
+  - name: Island
+    qty: 1
+  - name: Kaervek's Torch
+    qty: 2
+  - name: Lembas
+    qty: 4
+  - name: Mountain
+    qty: 1
+  - name: Mulldrifter
+    qty: 4
+  - name: Prophetic Prism
+    qty: 2
+  - name: Relic of Progenitus
+    qty: 3
+  - name: Urza's Mine
+    qty: 4
+  - name: Urza's Power Plant
+    qty: 4
+  - name: Urza's Tower
+    qty: 4
+  side_deck:
+  - name: Balustrade Spy
+    qty: 2
+  - name: Cleansing Wildfire
+    qty: 3
+  - name: Coalition Honor Guard
+    qty: 2
+  - name: Hydroblast
+    qty: 4
+  - name: Moment's Peace
+    qty: 1
+  - name: Pyroblast
+    qty: 3
+- token: deck:58811580d7636411749b
+  event_id: '12863270'
+  deck_id: 58811580d7636411749b
+  deck_fingerprint_sha256: d320426f962db4cb578c91176c8592c89107b34f49c67724bab817d746ed2642
+  date: '2026-12-26'
+  starttime: '2026-12-26 10:00:00.0'
+  final_rank: 7
+  player_count: 24
+  player: IlDivino90
+  parent_id: mono-red-madness
+  subtype_id: null
+  display_name: Mono-Red Madness
+  main_deck:
+  - name: Faithless Looting
+    qty: 3
+  - name: Fiery Temper
+    qty: 4
+  - name: Fireblast
+    qty: 3
+  - name: Grab the Prize
+    qty: 4
+  - name: Guttersnipe
+    qty: 4
+  - name: Highway Robbery
+    qty: 4
+  - name: Lava Dart
+    qty: 4
+  - name: Lightning Bolt
+    qty: 4
+  - name: Melded Moxite
+    qty: 2
+  - name: Mountain
+    qty: 19
+  - name: Sneaky Snacker
+    qty: 4
+  - name: Vision of Love
+    qty: 1
+  - name: Voldaren Epicure
+    qty: 4
+  side_deck:
+  - name: Pyroblast
+    qty: 4
+  - name: Red Elemental Blast
+    qty: 3
+  - name: Relic of Progenitus
+    qty: 2
+  - name: Searing Blaze
+    qty: 2
+  - name: Smash to Smithereens
+    qty: 4
+- token: deck:9df03dc14c13ef7d4dcf
+  event_id: '12863270'
+  deck_id: 9df03dc14c13ef7d4dcf
+  deck_fingerprint_sha256: 4e06bfca297143f0bb22b2716609d86386fbf3716a894a1e8fbf6cd79427bac2
+  date: '2026-12-26'
+  starttime: '2026-12-26 10:00:00.0'
+  final_rank: 8
+  player_count: 24
+  player: manohito
+  parent_id: twiddle-storm
+  subtype_id: null
+  display_name: Twiddle Storm
+  main_deck:
+  - name: Brainstorm
+    qty: 3
+  - name: Candy Trail
+    qty: 1
+  - name: Deep Analysis
+    qty: 2
+  - name: Esper Sojourners
+    qty: 4
+  - name: Fertile Ground
+    qty: 4
+  - name: Forest
+    qty: 4
+  - name: Island
+    qty: 1
+  - name: Land Grant
+    qty: 4
+  - name: Lórien Revealed
+    qty: 4
+  - name: Make It So
+    qty: 4
+  - name: Overgrowth
+    qty: 1
+  - name: Preordain
+    qty: 3
+  - name: Reaping the Graves
+    qty: 3
+  - name: Stream of Thought
+    qty: 2
+  - name: Tangled Islet
+    qty: 4
+  - name: Twitch
+    qty: 4
+  - name: Utopia Sprawl
+    qty: 4
+  - name: Vizier of Tumbling Sands
+    qty: 4
+  - name: Wild Growth
+    qty: 4
+  side_deck:
+  - name: Dispel
+    qty: 3
+  - name: Hydroblast
+    qty: 4
+  - name: Pyroblast
+    qty: 3
+  - name: Relic of Progenitus
+    qty: 1
+  - name: Tamiyo's Safekeeping
+    qty: 3
+  - name: Wooded Ridgeline
+    qty: 1
+- token: deck:385f6e90a478e06e5b99
+  event_id: '12863239'
+  deck_id: 385f6e90a478e06e5b99
+  deck_fingerprint_sha256: 3420cff3af8bc3b5d2de6ced5c84ffd5608c124d062177b1f198d3fdeada0aeb
+  date: '2026-12-26'
+  starttime: '2026-12-26 15:05:00.0'
+  final_rank: 1
+  player_count: 166
+  player: OniReject
+  parent_id: mono-red-madness
+  subtype_id: null
+  display_name: Mono-Red Madness
+  main_deck:
+  - name: Faithless Looting
+    qty: 2
+  - name: Fiery Temper
+    qty: 4
+  - name: Fireblast
+    qty: 4
+  - name: Grab the Prize
+    qty: 4
+  - name: Guttersnipe
+    qty: 4
+  - name: Highway Robbery
+    qty: 4
+  - name: Lava Dart
+    qty: 4
+  - name: Lightning Bolt
+    qty: 4
+  - name: Melded Moxite
+    qty: 4
+  - name: Mountain
+    qty: 18
+  - name: Sneaky Snacker
+    qty: 4
+  - name: Voldaren Epicure
+    qty: 4
+  side_deck:
+  - name: Pyroblast
+    qty: 4
+  - name: Red Elemental Blast
+    qty: 3
+  - name: Relic of Progenitus
+    qty: 4
+  - name: Smash to Smithereens
+    qty: 4
+- token: deck:03ecbe67508df8f10bb5
+  event_id: '12863239'
+  deck_id: 03ecbe67508df8f10bb5
+  deck_fingerprint_sha256: c4093da04cb49a224c89b1e46774094bd7e8d6dc10f21da151aaf84406cd1e13
+  date: '2026-12-26'
+  starttime: '2026-12-26 15:05:00.0'
+  final_rank: 2
+  player_count: 166
+  player: temur4life
+  parent_id: mono-blue-terror
+  subtype_id: null
+  display_name: Mono-Blue Terror
+  main_deck:
+  - name: Artful Dodge
+    qty: 2
+  - name: Brainstorm
+    qty: 4
+  - name: Counterspell
+    qty: 4
+  - name: Cryptic Serpent
+    qty: 4
+  - name: Deem Inferior
+    qty: 2
+  - name: Deprive
+    qty: 1
+  - name: Dispel
+    qty: 3
+  - name: Island
+    qty: 14
+  - name: Lórien Revealed
+    qty: 4
+  - name: Mental Note
+    qty: 4
+  - name: Ponder
+    qty: 4
+  - name: Preordain
+    qty: 4
+  - name: Sleep of the Dead
+    qty: 2
+  - name: Thought Scour
+    qty: 4
+  - name: Tolarian Terror
+    qty: 4
+  side_deck:
+  - name: Annul
+    qty: 4
+  - name: Blue Elemental Blast
+    qty: 4
+  - name: Gut Shot
+    qty: 3
+  - name: Hydroblast
+    qty: 4
+- token: deck:100b849277d7a5babd1b
+  event_id: '12863239'
+  deck_id: 100b849277d7a5babd1b
+  deck_fingerprint_sha256: 127516bdf772e0a5c445108b6dcab4144c2610842fadabf7baeaed3292e01c1a
+  date: '2026-12-26'
+  starttime: '2026-12-26 15:05:00.0'
+  final_rank: 3
+  player_count: 166
+  player: Dzikon
+  parent_id: packbeast-swarm
+  subtype_id: mono-white
+  display_name: Convoke
+  main_deck:
+  - name: Ancient Den
+    qty: 4
+  - name: Dispatch
+    qty: 2
+  - name: Judge's Familiar
+    qty: 2
+  - name: Leonardo, Big Brother
+    qty: 4
+  - name: Mardu Devotee
+    qty: 2
+  - name: Martyr's Soul
+    qty: 4
+  - name: Novice Inspector
+    qty: 4
+  - name: Ornithopter
+    qty: 4
+  - name: Phyrexian Walker
+    qty: 4
+  - name: Plains
+    qty: 12
+  - name: Ramosian Rally
+    qty: 3
+  - name: Salt Road Packbeast
+    qty: 4
+  - name: Search Party Captain
+    qty: 4
+  - name: Spider-Man, Web-Slinger
+    qty: 2
+  - name: Thraben Charm
+    qty: 1
+  - name: Thraben Inspector
+    qty: 4
+  side_deck:
+  - name: Dust to Dust
+    qty: 4
+  - name: Icatian Javelineers
+    qty: 3
+  - name: Law-Rune Enforcer
+    qty: 1
+  - name: Peach Garden Oath
+    qty: 2
+  - name: Standard Bearer
+    qty: 2
+  - name: Thraben Charm
+    qty: 3
+- token: deck:620d2337a96ce42d1d1f
+  event_id: '12863239'
+  deck_id: 620d2337a96ce42d1d1f
+  deck_fingerprint_sha256: a8deebe34461244403354987a5f3febb582c8ab7b352550d2bce515b4e533879
+  date: '2026-12-26'
+  starttime: '2026-12-26 15:05:00.0'
+  final_rank: 4
+  player_count: 166
+  player: fazparte
+  parent_id: mono-red-madness
+  subtype_id: null
+  display_name: Mono-Red Madness
+  main_deck:
+  - name: Faithless Looting
+    qty: 2
+  - name: Fiery Temper
+    qty: 4
+  - name: Fireblast
+    qty: 4
+  - name: Grab the Prize
+    qty: 4
+  - name: Guttersnipe
+    qty: 4
+  - name: Highway Robbery
+    qty: 4
+  - name: Lava Dart
+    qty: 4
+  - name: Lightning Bolt
+    qty: 4
+  - name: Melded Moxite
+    qty: 2
+  - name: Mountain
+    qty: 19
+  - name: Sazacap's Brew
+    qty: 1
+  - name: Sneaky Snacker
+    qty: 4
+  - name: Voldaren Epicure
+    qty: 4
+  side_deck:
+  - name: Cast into the Fire
+    qty: 4
+  - name: Crimson Fleet Commodore
+    qty: 2
+  - name: Gorilla Shaman
+    qty: 1
+  - name: Pyroblast
+    qty: 4
+  - name: Relic of Progenitus
+    qty: 2
+  - name: Smash to Smithereens
+    qty: 2
+- token: deck:d5127ce825029a6ab8ad
+  event_id: '12863239'
+  deck_id: d5127ce825029a6ab8ad
+  deck_fingerprint_sha256: 55b54f45c764f63ff03899e569a0c92c276619042e4f0c0e32d1139e9a106fc0
+  date: '2026-12-26'
+  starttime: '2026-12-26 15:05:00.0'
+  final_rank: 5
+  player_count: 166
+  player: Aced5
+  parent_id: boros-snacker
+  subtype_id: null
+  display_name: Boros Snacker
+  main_deck:
+  - name: Ancient Den
+    qty: 3
+  - name: Barbed Batterfist
+    qty: 1
+  - name: Bojuka Bog
+    qty: 2
+  - name: Boros Garrison
+    qty: 2
+  - name: Dispatch
+    qty: 4
+  - name: Galvanic Blast
+    qty: 4
+  - name: Glint Hawk
+    qty: 4
+  - name: Great Furnace
+    qty: 3
+  - name: Kor Skyfisher
+    qty: 4
+  - name: Lembas
+    qty: 2
+  - name: Lightning Bolt
+    qty: 2
+  - name: Makeshift Munitions
+    qty: 1
+  - name: Melded Moxite
+    qty: 4
+  - name: Mountain
+    qty: 3
+  - name: Plains
+    qty: 3
+  - name: Prismatic Strands
+    qty: 1
+  - name: Pursue the Past
+    qty: 4
+  - name: Ragged Short Spear
+    qty: 3
+  - name: Rustvale Bridge
+    qty: 4
+  - name: Sneaky Snacker
+    qty: 4
+  - name: Thraben Charm
+    qty: 1
+  - name: Wind-Scarred Crag
+    qty: 1
+  side_deck:
+  - name: Cleansing Wildfire
+    qty: 2
+  - name: Dust to Dust
+    qty: 3
+  - name: Electrickery
+    qty: 2
+  - name: Faerie Macabre
+    qty: 2
+  - name: Prismatic Strands
+    qty: 2
+  - name: Pyroblast
+    qty: 3
+  - name: Red Elemental Blast
+    qty: 1
+- token: deck:aef32fed195b6b20377d
+  event_id: '12863239'
+  deck_id: aef32fed195b6b20377d
+  deck_fingerprint_sha256: a5f240936aeb5fdc442fc3c5cce7fa0b5a53cd7be451e0d0e94f4ca52f0033ef
+  date: '2026-12-26'
+  starttime: '2026-12-26 15:05:00.0'
+  final_rank: 6
+  player_count: 166
+  player: WizardHat
+  parent_id: turbo-fog
+  subtype_id: simic
+  display_name: Turbo Fog
+  main_deck:
+  - name: Arcane Denial
+    qty: 4
+  - name: Arms of Hadar
+    qty: 1
+  - name: Behold the Multiverse
+    qty: 4
+  - name: Bojuka Bog
+    qty: 1
+  - name: Campfire
+    qty: 2
+  - name: Contaminated Aquifer
+    qty: 1
+  - name: Counterspell
+    qty: 2
+  - name: Fog
+    qty: 1
+  - name: Forest
+    qty: 3
+  - name: Island
+    qty: 5
+  - name: Lórien Revealed
+    qty: 4
+  - name: Moment's Peace
+    qty: 4
+  - name: Oona's Grace
+    qty: 1
+  - name: Plunder the Trollshaws
+    qty: 4
+  - name: Radiant Fountain
+    qty: 1
+  - name: Respite
+    qty: 1
+  - name: Sea Gate
+    qty: 2
+  - name: Simic Growth Chamber
+    qty: 4
+  - name: Stream of Thought
+    qty: 2
+  - name: Suffocating Fumes
+    qty: 1
+  - name: Swamp
+    qty: 1
+  - name: Tangle
+    qty: 3
+  - name: Tangled Islet
+    qty: 2
+  - name: Thornwood Falls
+    qty: 2
+  - name: Weather the Storm
+    qty: 4
+  side_deck:
+  - name: Arms of Hadar
+    qty: 1
+  - name: Blue Elemental Blast
+    qty: 1
+  - name: Bojuka Bog
+    qty: 1
+  - name: Campfire
+    qty: 1
+  - name: Cut Down
+    qty: 1
+  - name: Echoing Truth
+    qty: 1
+  - name: Envelop
+    qty: 1
+  - name: Faerie Trickery
+    qty: 1
+  - name: Hydroblast
+    qty: 4
+  - name: Soul-Guide Lantern
+    qty: 2
+  - name: Tranquility
+    qty: 1
+- token: deck:d4cc45e06a0a3b80b754
+  event_id: '12863239'
+  deck_id: d4cc45e06a0a3b80b754
+  deck_fingerprint_sha256: d87c5d52de96279358342943595ea0493a774ff84f1adf2a011f500afca813c0
+  date: '2026-12-26'
+  starttime: '2026-12-26 15:05:00.0'
+  final_rank: 7
+  player_count: 166
+  player: Adrowo
+  parent_id: turbo-fog
+  subtype_id: golgari
+  display_name: Turbo Fog
+  main_deck:
+  - name: Black Dragon Gate
+    qty: 3
+  - name: Bojuka Bog
+    qty: 2
+  - name: Campfire
+    qty: 2
+  - name: Crypt Rats
+    qty: 2
+  - name: Darkness
+    qty: 1
+  - name: Eviscerator's Insight
+    qty: 4
+  - name: Explore
+    qty: 2
+  - name: Fanatical Offering
+    qty: 4
+  - name: Forest
+    qty: 1
+  - name: Golgari Rot Farm
+    qty: 3
+  - name: Heap Gate
+    qty: 4
+  - name: Ichor Wellspring
+    qty: 3
+  - name: Khalni Garden
+    qty: 3
+  - name: Lembas
+    qty: 4
+  - name: Manor Gate
+    qty: 3
+  - name: Moment's Peace
+    qty: 4
+  - name: Nihil Spellbomb
+    qty: 2
+  - name: Respite
+    qty: 1
+  - name: Stream of Thought
+    qty: 2
+  - name: Swamp
+    qty: 3
+  - name: Tangle
+    qty: 3
+  - name: Weather the Storm
+    qty: 4
+  side_deck:
+  - name: Blue Elemental Blast
+    qty: 4
+  - name: Cut Down
+    qty: 2
+  - name: Duress
+    qty: 1
+  - name: Faerie Macabre
+    qty: 1
+  - name: Heritage Reclamation
+    qty: 2
+  - name: Murmuring Mystic
+    qty: 1
+  - name: Red Elemental Blast
+    qty: 4
+- token: deck:3252fd4cedfdabc37205
+  event_id: '12863239'
+  deck_id: 3252fd4cedfdabc37205
+  deck_fingerprint_sha256: c2aa67b5d57b04eb935fe75c60b65ddc22c42ac40539b0b743c0b276ef31c604
+  date: '2026-12-26'
+  starttime: '2026-12-26 15:05:00.0'
+  final_rank: 8
+  player_count: 166
+  player: yuxiaoyu
+  parent_id: dimir-faeries
+  subtype_id: null
+  display_name: Dimir Faeries
+  main_deck:
+  - name: Augur of Bolas
+    qty: 2
+  - name: Baleful Strix
+    qty: 4
+  - name: Bojuka Bog
+    qty: 2
+  - name: Brainstorm
+    qty: 3
+  - name: Campfire
+    qty: 1
+  - name: Cast Down
+    qty: 3
+  - name: Contaminated Aquifer
+    qty: 4
+  - name: Counterspell
+    qty: 4
+  - name: Dispel
+    qty: 2
+  - name: Extract a Confession
+    qty: 1
+  - name: Faerie Seer
+    qty: 3
+  - name: Island
+    qty: 10
+  - name: Lórien Revealed
+    qty: 4
+  - name: Murmuring Mystic
+    qty: 1
+  - name: Ninja of the Deep Hours
+    qty: 2
+  - name: Plunder the Trollshaws
+    qty: 2
+  - name: Seething Landscape
+    qty: 1
+  - name: Snuff Out
+    qty: 4
+  - name: Spellstutter Sprite
+    qty: 3
+  - name: Suffocating Fumes
+    qty: 1
+  - name: Swamp
+    qty: 1
+  - name: Thorn of the Black Rose
+    qty: 2
+  side_deck:
+  - name: Annul
+    qty: 4
+  - name: Arms of Hadar
+    qty: 1
+  - name: Blue Elemental Blast
+    qty: 2
+  - name: Campfire
+    qty: 1
+  - name: Hydroblast
+    qty: 4
+  - name: Okiba-Gang Shinobi
+    qty: 1
+  - name: Relic of Progenitus
+    qty: 2
+- token: deck:00887ed478dd6d37f92c
+  event_id: '12863285'
+  deck_id: 00887ed478dd6d37f92c
+  deck_fingerprint_sha256: 2a0c5d4547d6ac958ec7c669132f0f3984c83cf582ac3ad0d7823cb0af80cece
+  date: '2026-12-27'
+  starttime: '2026-12-27 18:00:00.0'
+  final_rank: 1
+  player_count: 47
+  player: __Noob__
+  parent_id: golgari-gardens
+  subtype_id: golgari
+  display_name: Golgari Gardens
+  main_deck:
+  - name: Campfire
+    qty: 3
+  - name: Cast Down
+    qty: 4
+  - name: Crypt Rats
+    qty: 3
+  - name: Defile
+    qty: 4
+  - name: Desert
+    qty: 3
+  - name: Drown in Sorrow
+    qty: 2
+  - name: Eviscerator's Insight
+    qty: 4
+  - name: Fanatical Offering
+    qty: 4
+  - name: Forest
+    qty: 1
+  - name: Haunted Mire
+    qty: 1
+  - name: Ichor Wellspring
+    qty: 4
+  - name: Khalni Garden
+    qty: 3
+  - name: Lembas
+    qty: 2
+  - name: Mycosynth Wellspring
+    qty: 2
+  - name: Nihil Spellbomb
+    qty: 4
+  - name: Reckoner's Bargain
+    qty: 2
+  - name: Spinning Darkness
+    qty: 1
+  - name: Swamp
+    qty: 10
+  - name: Tithing Blade
+    qty: 2
+  - name: Troll of Khazad-dûm
+    qty: 2
+  side_deck:
+  - name: Avenging Hunter
+    qty: 1
+  - name: Faerie Macabre
+    qty: 1
+  - name: Rancid Earth
+    qty: 3
+  - name: Relic of Progenitus
+    qty: 2
+  - name: Spinning Darkness
+    qty: 1
+  - name: Troublemaker Ouphe
+    qty: 3
+  - name: Weather the Storm
+    qty: 4
+- token: deck:44d1a97b9df39e0f0102
+  event_id: '12863285'
+  deck_id: 44d1a97b9df39e0f0102
+  deck_fingerprint_sha256: 87d67ad871c7f0c76380b40f0668b651c2b08fe57e08ea595748ae9c415fa193
+  date: '2026-12-27'
+  starttime: '2026-12-27 18:00:00.0'
+  final_rank: 2
+  player_count: 47
+  player: Dr_M
+  parent_id: ruby-storm
+  subtype_id: null
+  display_name: Ruby Storm
+  main_deck:
+  - name: Big Score
+    qty: 2
+  - name: Bitter Reunion
+    qty: 1
+  - name: Crossover Collaboration
+    qty: 3
+  - name: Desperate Ritual
+    qty: 4
+  - name: First Day of Class
+    qty: 2
+  - name: Geothermal Crevice
+    qty: 4
+  - name: Glimpse the Impossible
+    qty: 4
+  - name: Goblin Anarchomancer
+    qty: 4
+  - name: Hickory Woodlot
+    qty: 4
+  - name: Manamorphose
+    qty: 4
+  - name: Mountain
+    qty: 5
+  - name: Reckless Impulse
+    qty: 3
+  - name: Sandstone Needle
+    qty: 4
+  - name: Seething Song
+    qty: 4
+  - name: Seize the Storm
+    qty: 2
+  - name: Thornscape Familiar
+    qty: 4
+  - name: Twinned Vision
+    qty: 4
+  - name: Wrenn's Resolve
+    qty: 2
+  side_deck:
+  - name: Firebending Lesson
+    qty: 1
+  - name: Flaring Pain
+    qty: 1
+  - name: Gruul Turf
+    qty: 1
+  - name: How to Start a Riot
+    qty: 1
+  - name: It'll Quench Ya!
+    qty: 1
+  - name: Origin of Metalbending
+    qty: 1
+  - name: Pyroblast
+    qty: 4
+  - name: Red Elemental Blast
+    qty: 3
+  - name: Weather the Storm
+    qty: 2
+- token: deck:4c0acceb456e4c408598
+  event_id: '12863285'
+  deck_id: 4c0acceb456e4c408598
+  deck_fingerprint_sha256: ec7070b831f14a08124ae51b79ae7787ba8279e19619e682b7a0a82134f7bb8a
+  date: '2026-12-27'
+  starttime: '2026-12-27 18:00:00.0'
+  final_rank: 3
+  player_count: 47
+  player: _against_
+  parent_id: boros-snacker
+  subtype_id: null
+  display_name: Boros Snacker
+  main_deck:
+  - name: Ancient Den
+    qty: 3
+  - name: Barbed Batterfist
+    qty: 1
+  - name: Bojuka Bog
+    qty: 2
+  - name: Boros Garrison
+    qty: 2
+  - name: Dispatch
+    qty: 4
+  - name: Galvanic Blast
+    qty: 4
+  - name: Glint Hawk
+    qty: 4
+  - name: Great Furnace
+    qty: 3
+  - name: Kabira Crossroads
+    qty: 1
+  - name: Kor Skyfisher
+    qty: 4
+  - name: Lembas
+    qty: 2
+  - name: Lightning Bolt
+    qty: 2
+  - name: Makeshift Munitions
+    qty: 1
+  - name: Melded Moxite
+    qty: 4
+  - name: Mountain
+    qty: 3
+  - name: Plains
+    qty: 2
+  - name: Prismatic Strands
+    qty: 1
+  - name: Pursue the Past
+    qty: 4
+  - name: Ragged Short Spear
+    qty: 3
+  - name: Rustvale Bridge
+    qty: 4
+  - name: Shattered Landscape
+    qty: 1
+  - name: Sneaky Snacker
+    qty: 4
+  - name: Thraben Charm
+    qty: 1
+  side_deck:
+  - name: Campfire
+    qty: 1
+  - name: Cleansing Wildfire
+    qty: 1
+  - name: Dust to Dust
+    qty: 4
+  - name: Faerie Macabre
+    qty: 1
+  - name: Prismatic Strands
+    qty: 1
+  - name: Pyroblast
+    qty: 4
+  - name: Red Elemental Blast
+    qty: 1
+  - name: Smash to Dust
+    qty: 1
+  - name: Thraben Charm
+    qty: 1
+- token: deck:c9ccb74d046850bb0a91
+  event_id: '12863285'
+  deck_id: c9ccb74d046850bb0a91
+  deck_fingerprint_sha256: 83133de260e144469b4889819102144891dbc0f395eeee5e5fac0af5733f45d9
+  date: '2026-12-27'
+  starttime: '2026-12-27 18:00:00.0'
+  final_rank: 4
+  player_count: 47
+  player: CAM_13
+  parent_id: boros-snacker
+  subtype_id: null
+  display_name: Boros Snacker
+  main_deck:
+  - name: Ancient Den
+    qty: 3
+  - name: Bojuka Bog
+    qty: 1
+  - name: Boros Garrison
+    qty: 3
+  - name: Dimension X
+    qty: 1
+  - name: Dispatch
+    qty: 4
+  - name: Galvanic Blast
+    qty: 4
+  - name: Glint Hawk
+    qty: 4
+  - name: Great Furnace
+    qty: 3
+  - name: Kabira Crossroads
+    qty: 1
+  - name: Kor Skyfisher
+    qty: 4
+  - name: Lembas
+    qty: 2
+  - name: Lightning Bolt
+    qty: 2
+  - name: Makeshift Munitions
+    qty: 1
+  - name: Melded Moxite
+    qty: 4
+  - name: Mountain
+    qty: 2
+  - name: Plains
+    qty: 2
+  - name: Prismatic Strands
+    qty: 2
+  - name: Pursue the Past
+    qty: 4
+  - name: Ragged Short Spear
+    qty: 3
+  - name: Rustvale Bridge
+    qty: 4
+  - name: Sneaky Snacker
+    qty: 4
+  - name: Thraben Charm
+    qty: 2
+  side_deck:
+  - name: Cleansing Wildfire
+    qty: 2
+  - name: Dust to Dust
+    qty: 2
+  - name: Electrickery
+    qty: 2
+  - name: Prismatic Strands
+    qty: 1
+  - name: Red Elemental Blast
+    qty: 4
+  - name: Return to Dust
+    qty: 2
+  - name: Soul-Guide Lantern
+    qty: 2
+- token: deck:d9067aaff33da743bc64
+  event_id: '12863285'
+  deck_id: d9067aaff33da743bc64
+  deck_fingerprint_sha256: ec31a5595a1a007bf9566d3ca5340b2c0a076a8421643f97ab551ed1872b8795
+  date: '2026-12-27'
+  starttime: '2026-12-27 18:00:00.0'
+  final_rank: 5
+  player_count: 47
+  player: Heisen01
+  parent_id: ephemerate-tron
+  subtype_id: null
+  display_name: Flicker Tron
+  main_deck:
+  - name: Bojuka Bog
+    qty: 1
+  - name: Bonder's Ornament
+    qty: 4
+  - name: Bramble Wurm
+    qty: 2
+  - name: Breath Weapon
+    qty: 1
+  - name: Conduit Pylons
+    qty: 1
+  - name: Crop Rotation
+    qty: 1
+  - name: Custodi Squire
+    qty: 1
+  - name: Ephemerate
+    qty: 1
+  - name: Exclude
+    qty: 1
+  - name: Expedition Map
+    qty: 4
+  - name: Ghostly Flicker
+    qty: 2
+  - name: Giant's Boulder
+    qty: 4
+  - name: Island
+    qty: 2
+  - name: Lórien Revealed
+    qty: 2
+  - name: Mnemonic Wall
+    qty: 3
+  - name: Molten Tributary
+    qty: 1
+  - name: Moment's Peace
+    qty: 1
+  - name: Mystical Teachings
+    qty: 2
+  - name: Prohibit
+    qty: 1
+  - name: Prophetic Prism
+    qty: 4
+  - name: Pulse of Murasa
+    qty: 1
+  - name: Stonehorn Dignitary
+    qty: 1
+  - name: Tangled Islet
+    qty: 1
+  - name: Unwind
+    qty: 1
+  - name: Urza's Mine
+    qty: 4
+  - name: Urza's Power Plant
+    qty: 4
+  - name: Urza's Tower
+    qty: 4
+  - name: Visionary's Dance
+    qty: 4
+  - name: Weather the Storm
+    qty: 1
+  side_deck:
+  - name: Blue Elemental Blast
+    qty: 2
+  - name: Bramble Wurm
+    qty: 1
+  - name: Hoodwink
+    qty: 1
+  - name: Hydroblast
+    qty: 4
+  - name: Pyroblast
+    qty: 3
+  - name: Stonehorn Dignitary
+    qty: 1
+  - name: Thraben Charm
+    qty: 1
+  - name: Vandalblast
+    qty: 2
+- token: deck:5713b4aa20f4061a64ee
+  event_id: '12863285'
+  deck_id: 5713b4aa20f4061a64ee
+  deck_fingerprint_sha256: d4befdd3b224ece5e2c8b247795a7acb529858d6aee03187dc08f0ffb9fde6f1
+  date: '2026-12-27'
+  starttime: '2026-12-27 18:00:00.0'
+  final_rank: 6
+  player_count: 47
+  player: QueMario
+  parent_id: bogles
+  subtype_id: null
+  display_name: Bogles
+  main_deck:
+  - name: Abundant Growth
+    qty: 4
+  - name: Ancestral Mask
+    qty: 4
+  - name: Armadillo Cloak
+    qty: 4
+  - name: Ash Barrens
+    qty: 2
+  - name: Cartouche of Solidarity
+    qty: 1
+  - name: Ethereal Armor
+    qty: 4
+  - name: Forest
+    qty: 12
+  - name: Gladecover Scout
+    qty: 4
+  - name: Kruphix's Insight
+    qty: 2
+  - name: Lifelink
+    qty: 1
+  - name: Malevolent Rumble
+    qty: 4
+  - name: Plains
+    qty: 3
+  - name: Rancor
+    qty: 4
+  - name: Silhana Ledgewalker
+    qty: 3
+  - name: Slippery Bogle
+    qty: 4
+  - name: Utopia Sprawl
+    qty: 4
+  side_deck:
+  - name: Flaring Pain
+    qty: 2
+  - name: Mask of Law and Grace
+    qty: 3
+  - name: Ram Through
+    qty: 2
+  - name: Scattershot Archer
+    qty: 3
+  - name: Spirit Link
+    qty: 3
+  - name: Standard Bearer
+    qty: 2
+- token: deck:7afcd37b17aa4d1084dc
+  event_id: '12863285'
+  deck_id: 7afcd37b17aa4d1084dc
+  deck_fingerprint_sha256: 927b856bc48e7983f61701b9424f6095a165837f7d5e58d614bade2584a83800
+  date: '2026-12-27'
+  starttime: '2026-12-27 18:00:00.0'
+  final_rank: 7
+  player_count: 47
+  player: M_EMORIE_S
+  parent_id: grixis-affinity
+  subtype_id: null
+  display_name: Grixis Affinity
+  main_deck:
+  - name: Black Mage's Rod
+    qty: 2
+  - name: Blood Fountain
+    qty: 2
+  - name: Drossforge Bridge
+    qty: 4
+  - name: Galvanic Blast
+    qty: 4
+  - name: Great Furnace
+    qty: 2
+  - name: Ichor Wellspring
+    qty: 4
+  - name: Island
+    qty: 1
+  - name: Krark-Clan Shaman
+    qty: 3
+  - name: Makeshift Munitions
+    qty: 1
+  - name: Mistvault Bridge
+    qty: 4
+  - name: Myr Enforcer
+    qty: 4
+  - name: Nihil Spellbomb
+    qty: 3
+  - name: Reckoner's Bargain
+    qty: 4
+  - name: Refurbished Familiar
+    qty: 4
+  - name: Seat of the Synod
+    qty: 3
+  - name: Sewer-veillance Cam
+    qty: 1
+  - name: Silverbluff Bridge
+    qty: 2
+  - name: Thoughtcast
+    qty: 4
+  - name: Toxin Analysis
+    qty: 2
+  - name: Utrom Monitor
+    qty: 3
+  - name: Vault of Whispers
+    qty: 3
+  side_deck:
+  - name: Blue Elemental Blast
+    qty: 1
+  - name: Duress
+    qty: 3
+  - name: Extract a Confession
+    qty: 2
+  - name: Hydroblast
+    qty: 4
+  - name: Krark-Clan Shaman
+    qty: 1
+  - name: Pyroblast
+    qty: 4
+- token: deck:b5488d8e07aa917ad4e5
+  event_id: '12863285'
+  deck_id: b5488d8e07aa917ad4e5
+  deck_fingerprint_sha256: 5995f95243accd1f7d8f1ea43421667d0640c4e01a6b1a7e70ef07ce7bfa165f
+  date: '2026-12-27'
+  starttime: '2026-12-27 18:00:00.0'
+  final_rank: 8
+  player_count: 47
+  player: LuffyDoChapeuDePalha
+  parent_id: grixis-affinity
+  subtype_id: null
+  display_name: Grixis Affinity
+  main_deck:
+  - name: Black Mage's Rod
+    qty: 3
+  - name: Blood Fountain
+    qty: 2
+  - name: Drossforge Bridge
+    qty: 4
+  - name: Galvanic Blast
+    qty: 4
+  - name: Great Furnace
+    qty: 2
+  - name: Ichor Wellspring
+    qty: 4
+  - name: Krark-Clan Shaman
+    qty: 3
+  - name: Makeshift Munitions
+    qty: 1
+  - name: Mistvault Bridge
+    qty: 4
+  - name: Mountain
+    qty: 1
+  - name: Myr Enforcer
+    qty: 4
+  - name: Nihil Spellbomb
+    qty: 2
+  - name: Reckoner's Bargain
+    qty: 4
+  - name: Refurbished Familiar
+    qty: 4
+  - name: Seat of the Synod
+    qty: 2
+  - name: Sewer-veillance Cam
+    qty: 1
+  - name: Silverbluff Bridge
+    qty: 2
+  - name: Thoughtcast
+    qty: 4
+  - name: Toxin Analysis
+    qty: 2
+  - name: Utrom Monitor
+    qty: 3
+  - name: Vault of Whispers
+    qty: 4
+  side_deck:
+  - name: Blue Elemental Blast
+    qty: 2
+  - name: Extract a Confession
+    qty: 2
+  - name: Hydroblast
+    qty: 4
+  - name: Krark-Clan Shaman
+    qty: 1
+  - name: Pyroblast
+    qty: 4
+  - name: Red Elemental Blast
+    qty: 1
+  - name: Unexpected Fangs
+    qty: 1
+review:
+  top_copy:
+    items:
+    - order: 1
+      text:
+        zh: 本周纯铁有一场166人参加的超级RCQ，最终由纯红疯魔席卷。另外三个资格由纯蓝惧兽、纯白召集和另一套纯红疯魔拿到。环境头部基本没什么太大变化，依旧保持开放健康。上周介绍过的重置风暴本周又拿到两个八强，算是给环境带来了一点新意。
+        en: Mono-Red Madness won this week’s 166-player Pauper Super Qualifier. Mono-Blue Terror, Mono-White Convoke and a second Mono-Red Madness list took the other three invites. Little has changed at the top of the metagame, but the field remains open and healthy. Twiddle Storm, which we featured last week, added a bit of variety with two more Top 8 finishes.
+    reviewed: true
+  features:
+    explicit_empty: true
+    items: []
+    reviewed: true
+known_archetype_ids:
+- battle-screech
+- bogles
+- boros-snacker
+- cycle-storm
+- dimir-control
+- dimir-faeries
+- dredge
+- elves
+- ephemerate-tron
+- esper-affinity
+- esper-ephemerate
+- five-color-gates
+- food-gardens
+- four-color-synthesizer
+- golgari-gardens
+- green-tron
+- grixis-affinity
+- gruul-ponza
+- inside-out
+- izzet-control
+- jeskai-caw-gates
+- jund-wildfire
+- mono-black-auras
+- mono-black-devotion
+- mono-black-sacrifice
+- mono-blue-terror
+- mono-red-madness
+- mono-red-rally
+- orzhov-midrange
+- packbeast-swarm
+- rakdos-madness
+- ruby-storm
+- slivers
+- spy-combo
+- turbo-fog
+- twiddle-storm
+acceptance:
+  submission:
+    schema_version: 1.0.0
+    kind: content
+    format: pauper
+    week: 2026-W52
+    bindings:
+      source_event_ids:
+      - '12862668'
+      - '12862675'
+      - '12862685'
+      - '12863239'
+      - '12863257'
+      - '12863270'
+      - '12863285'
+      classifier_digest: b91567cd1199ca4649cdb4d64c48d969ff82333c00bf79044bf9a75999fd5586
+      selection_policy_digest: 4990e767a5371313d2f0e16c5ff6b9c97439e6e6f34e13f8dac5c8a6ee80adca
+      machine_fact_digest: 1de105754d896de93e53065ae50c7a7c1675451f09810f0183550972476e484d
+      link_catalog_digest: 1b4cd931c3480d7528a9dc59ce0ea838033f0a4f95e5bdecd113b371ec2854b2
+      established_names:
+        name.pauper|green-tron|none.zh: 大兽塔脉炉
+        name.pauper|green-tron|none.en: Monster Tron
+        name.pauper|ruby-storm|none.zh: 红绿风暴
+        name.pauper|ruby-storm|none.en: Ruby Storm
+        name.pauper|spy-combo|none.zh: 探子
+        name.pauper|spy-combo|none.en: Spy Combo
+        name.pauper|bogles|none.zh: 贴皮
+        name.pauper|bogles|none.en: Bogles
+        name.pauper|mono-blue-terror|none.zh: 纯蓝惧兽
+        name.pauper|mono-blue-terror|none.en: Mono-Blue Terror
+        name.pauper|dimir-faeries|none.zh: 蓝黑仙灵
+        name.pauper|dimir-faeries|none.en: Dimir Faeries
+        name.pauper|boros-snacker|none.zh: 红白贪吃灵
+        name.pauper|boros-snacker|none.en: Boros Snacker
+        name.pauper|grixis-affinity|none.zh: 格利极共鸣
+        name.pauper|grixis-affinity|none.en: Grixis Affinity
+        name.pauper|mono-red-madness|none.zh: 纯红疯魔
+        name.pauper|mono-red-madness|none.en: Mono-Red Madness
+        name.pauper|golgari-gardens|none.zh: 黑绿控制
+        name.pauper|golgari-gardens|none.en: Golgari Gardens
+        name.pauper|mono-red-rally|none.zh: 奋威小红
+        name.pauper|mono-red-rally|none.en: Mono-Red Rally
+        name.pauper|twiddle-storm|none.zh: 重置风暴
+        name.pauper|twiddle-storm|none.en: Twiddle Storm
+      material_digest: 1bdf1c8cc246722b573c9637fb18b4b665d6c757573cbe3e3072b537e4486739
+    dimensions:
+      copy.zh:
+      - order: 1
+        text: 本周纯铁有一场166人参加的超级RCQ，最终由纯红疯魔席卷。另外三个资格由纯蓝惧兽、纯白召集和另一套纯红疯魔拿到。环境头部基本没什么太大变化，依旧保持开放健康。上周介绍过的重置风暴本周又拿到两个八强，算是给环境带来了一点新意。
+      copy.en:
+      - order: 1
+        text: Mono-Red Madness won this week’s 166-player Pauper Super Qualifier. Mono-Blue Terror, Mono-White Convoke and a second Mono-Red Madness list took the other three invites. Little has changed at the top of the metagame, but the field remains open and healthy. Twiddle Storm, which we featured last week, added a bit of variety with two more Top 8 finishes.
+      features: []
+      visual.environment.dimir-faeries:
+        colors:
+        - u
+        - b
+        cards:
+        - Spellstutter Sprite
+        - Snuff Out
+      visual.environment.mono-red-madness:
+        colors:
+        - r
+        cards:
+        - Grab the Prize
+        - Fiery Temper
+      visual.environment.grixis-affinity:
+        colors:
+        - u
+        - b
+        - r
+        cards:
+        - Myr Enforcer
+        - Refurbished Familiar
+      visual.environment.green-tron:
+        colors:
+        - u
+        - r
+        - g
+        cards:
+        - Urza's Tower
+        - Giant's Boulder
+      visual.environment.mono-blue-terror:
+        colors:
+        - u
+        cards:
+        - Tolarian Terror
+        - Thought Scour
+      visual.environment.golgari-gardens:
+        colors:
+        - b
+        - g
+        cards:
+        - Khalni Garden
+        - Tithing Blade
+      visual.environment.ruby-storm:
+        colors:
+        - r
+        - g
+        cards:
+        - Goblin Anarchomancer
+        - Thornscape Familiar
+      visual.environment.boros-snacker:
+        colors:
+        - w
+        - r
+        cards:
+        - Sneaky Snacker
+        - Pursue the Past
+      visual.environment.mono-red-rally:
+        colors:
+        - r
+        cards:
+        - Rally at the Hornburg
+        - Burning-Tree Emissary
+      visual.environment.bogles:
+        colors:
+        - w
+        - g
+        cards:
+        - Slippery Bogle
+        - Ethereal Armor
+      visual.environment.spy-combo:
+        colors:
+        - b
+        - g
+        cards:
+        - Balustrade Spy
+        - Dread Return
+      visual.environment.twiddle-storm:
+        colors:
+        - u
+        - g
+        cards:
+        - Vizier of Tumbling Sands
+        - Reaping the Graves
+      name.pauper|bogles|none.zh: 贴皮
+      name.pauper|bogles|none.en: Bogles
+      name.pauper|boros-snacker|none.zh: 红白贪吃灵
+      name.pauper|boros-snacker|none.en: Boros Snacker
+      name.pauper|dimir-faeries|none.zh: 蓝黑仙灵
+      name.pauper|dimir-faeries|none.en: Dimir Faeries
+      name.pauper|golgari-gardens|none.zh: 黑绿控制
+      name.pauper|golgari-gardens|none.en: Golgari Gardens
+      name.pauper|green-tron|none.zh: 大兽塔脉炉
+      name.pauper|green-tron|none.en: Monster Tron
+      name.pauper|grixis-affinity|none.zh: 格利极共鸣
+      name.pauper|grixis-affinity|none.en: Grixis Affinity
+      name.pauper|mono-blue-terror|none.zh: 纯蓝惧兽
+      name.pauper|mono-blue-terror|none.en: Mono-Blue Terror
+      name.pauper|mono-red-madness|none.zh: 纯红疯魔
+      name.pauper|mono-red-madness|none.en: Mono-Red Madness
+      name.pauper|mono-red-rally|none.zh: 奋威小红
+      name.pauper|mono-red-rally|none.en: Mono-Red Rally
+      name.pauper|ruby-storm|none.zh: 红绿风暴
+      name.pauper|ruby-storm|none.en: Ruby Storm
+      name.pauper|spy-combo|none.zh: 探子
+      name.pauper|spy-combo|none.en: Spy Combo
+      name.pauper|twiddle-storm|none.zh: 重置风暴
+      name.pauper|twiddle-storm|none.en: Twiddle Storm
+    digest: 648922f8b476905dbd64edee6311cad6e1b5cfbe8b96928f2bbfe680b3f4404b
+  decisions:
+    format: pauper
+    week: 2026-W52
+    kind: content
+    decisions:
+      copy.zh:
+        subject: f81398b371a418ba365752a6e51645df403cbc139bdb9b9f5a107407eae35ae4
+        evidence: Owner 2026-12-29 W52 双语页面及完整牌表链接确认：没问题，连同本周网页内容一起发布，完成后进行本周复盘。
+        accepted_on: '2026-12-29'
+        entrypoint: http://127.0.0.1:18563/index.html?format=pauper&product=mtgo-landing&week=2026-W52&lang=zh
+        submitted_digest: 648922f8b476905dbd64edee6311cad6e1b5cfbe8b96928f2bbfe680b3f4404b
+      copy.en:
+        subject: 9c406cec06ebc147763a5cecf58b0d9e6355856c72044c5264218910beb61074
+        evidence: Owner 2026-12-29 W52 双语页面及完整牌表链接确认：没问题，连同本周网页内容一起发布，完成后进行本周复盘。
+        accepted_on: '2026-12-29'
+        entrypoint: http://127.0.0.1:18563/index.html?format=pauper&product=mtgo-landing&week=2026-W52&lang=zh
+        submitted_digest: 648922f8b476905dbd64edee6311cad6e1b5cfbe8b96928f2bbfe680b3f4404b
+      features:
+        subject: 08e56ad05bed095bcffa5897c323814b0a7a68c606391dbe1063cfaa8c217aa9
+        evidence: Owner 2026-12-29 W52 双语页面及完整牌表链接确认：没问题，连同本周网页内容一起发布，完成后进行本周复盘。
+        accepted_on: '2026-12-29'
+        entrypoint: http://127.0.0.1:18563/index.html?format=pauper&product=mtgo-landing&week=2026-W52&lang=zh
+        submitted_digest: 648922f8b476905dbd64edee6311cad6e1b5cfbe8b96928f2bbfe680b3f4404b
+      visual.environment.dimir-faeries:
+        subject: 22fb78cc11dd82f2e1187ff86404746e3c477659f452078a31c13bcaad87d57d
+        evidence: Owner 2026-12-29 W52 双语页面及完整牌表链接确认：没问题，连同本周网页内容一起发布，完成后进行本周复盘。
+        accepted_on: '2026-12-29'
+        entrypoint: http://127.0.0.1:18563/index.html?format=pauper&product=mtgo-landing&week=2026-W52&lang=zh
+        submitted_digest: 648922f8b476905dbd64edee6311cad6e1b5cfbe8b96928f2bbfe680b3f4404b
+      visual.environment.mono-red-madness:
+        subject: 20a8975c0ed326cc19e891743357a7c95ccc267fd651b5ece67b9edf8e364a9d
+        evidence: Owner 2026-12-29 W52 双语页面及完整牌表链接确认：没问题，连同本周网页内容一起发布，完成后进行本周复盘。
+        accepted_on: '2026-12-29'
+        entrypoint: http://127.0.0.1:18563/index.html?format=pauper&product=mtgo-landing&week=2026-W52&lang=zh
+        submitted_digest: 648922f8b476905dbd64edee6311cad6e1b5cfbe8b96928f2bbfe680b3f4404b
+      visual.environment.grixis-affinity:
+        subject: 6117e787fd22e1c10fe24b0a095894404b5dd8f11ad42723a66d9666db1e537b
+        evidence: Owner 2026-12-29 W52 双语页面及完整牌表链接确认：没问题，连同本周网页内容一起发布，完成后进行本周复盘。
+        accepted_on: '2026-12-29'
+        entrypoint: http://127.0.0.1:18563/index.html?format=pauper&product=mtgo-landing&week=2026-W52&lang=zh
+        submitted_digest: 648922f8b476905dbd64edee6311cad6e1b5cfbe8b96928f2bbfe680b3f4404b
+      visual.environment.green-tron:
+        subject: 28ff56f4b06267de3ca566bed399fb141357c8f7330faadc49615af6415c4cb0
+        evidence: Owner 2026-12-29 W52 双语页面及完整牌表链接确认：没问题，连同本周网页内容一起发布，完成后进行本周复盘。
+        accepted_on: '2026-12-29'
+        entrypoint: http://127.0.0.1:18563/index.html?format=pauper&product=mtgo-landing&week=2026-W52&lang=zh
+        submitted_digest: 648922f8b476905dbd64edee6311cad6e1b5cfbe8b96928f2bbfe680b3f4404b
+      visual.environment.mono-blue-terror:
+        subject: 3501bf3fa81146a577f4baf2b94b3e21a3cf94e9527c5a46770c080f026bfe5c
+        evidence: Owner 2026-12-29 W52 双语页面及完整牌表链接确认：没问题，连同本周网页内容一起发布，完成后进行本周复盘。
+        accepted_on: '2026-12-29'
+        entrypoint: http://127.0.0.1:18563/index.html?format=pauper&product=mtgo-landing&week=2026-W52&lang=zh
+        submitted_digest: 648922f8b476905dbd64edee6311cad6e1b5cfbe8b96928f2bbfe680b3f4404b
+      visual.environment.golgari-gardens:
+        subject: f571772719280f013bd10d50c5dd2ba3966b42f94625e8d02e5fa8b06d1fb31f
+        evidence: Owner 2026-12-29 W52 双语页面及完整牌表链接确认：没问题，连同本周网页内容一起发布，完成后进行本周复盘。
+        accepted_on: '2026-12-29'
+        entrypoint: http://127.0.0.1:18563/index.html?format=pauper&product=mtgo-landing&week=2026-W52&lang=zh
+        submitted_digest: 648922f8b476905dbd64edee6311cad6e1b5cfbe8b96928f2bbfe680b3f4404b
+      visual.environment.ruby-storm:
+        subject: 504521a98d7b7abb51eb323bc72b1464874caf5951963468ee88507c874b2eff
+        evidence: Owner 2026-12-29 W52 双语页面及完整牌表链接确认：没问题，连同本周网页内容一起发布，完成后进行本周复盘。
+        accepted_on: '2026-12-29'
+        entrypoint: http://127.0.0.1:18563/index.html?format=pauper&product=mtgo-landing&week=2026-W52&lang=zh
+        submitted_digest: 648922f8b476905dbd64edee6311cad6e1b5cfbe8b96928f2bbfe680b3f4404b
+      visual.environment.boros-snacker:
+        subject: 776a74c3e7a227b8028b18111a7112434b65880a45c9214f2fa9625dd447dccc
+        evidence: Owner 2026-12-29 W52 双语页面及完整牌表链接确认：没问题，连同本周网页内容一起发布，完成后进行本周复盘。
+        accepted_on: '2026-12-29'
+        entrypoint: http://127.0.0.1:18563/index.html?format=pauper&product=mtgo-landing&week=2026-W52&lang=zh
+        submitted_digest: 648922f8b476905dbd64edee6311cad6e1b5cfbe8b96928f2bbfe680b3f4404b
+      visual.environment.mono-red-rally:
+        subject: 9abab7aef908fb6c26e6c95f1991eb001b615c6fa97f1628baa530400ba99993
+        evidence: Owner 2026-12-29 W52 双语页面及完整牌表链接确认：没问题，连同本周网页内容一起发布，完成后进行本周复盘。
+        accepted_on: '2026-12-29'
+        entrypoint: http://127.0.0.1:18563/index.html?format=pauper&product=mtgo-landing&week=2026-W52&lang=zh
+        submitted_digest: 648922f8b476905dbd64edee6311cad6e1b5cfbe8b96928f2bbfe680b3f4404b
+      visual.environment.bogles:
+        subject: 126c9ac958c7fc88600a277bab28d50d0e1ddca89ac0e52e9efa6e14cc42fa27
+        evidence: Owner 2026-12-29 W52 双语页面及完整牌表链接确认：没问题，连同本周网页内容一起发布，完成后进行本周复盘。
+        accepted_on: '2026-12-29'
+        entrypoint: http://127.0.0.1:18563/index.html?format=pauper&product=mtgo-landing&week=2026-W52&lang=zh
+        submitted_digest: 648922f8b476905dbd64edee6311cad6e1b5cfbe8b96928f2bbfe680b3f4404b
+      visual.environment.spy-combo:
+        subject: ec17090ab2b4209051cea21f862fedbc229dd53538d82cb292c54642c842c40d
+        evidence: Owner 2026-12-29 W52 双语页面及完整牌表链接确认：没问题，连同本周网页内容一起发布，完成后进行本周复盘。
+        accepted_on: '2026-12-29'
+        entrypoint: http://127.0.0.1:18563/index.html?format=pauper&product=mtgo-landing&week=2026-W52&lang=zh
+        submitted_digest: 648922f8b476905dbd64edee6311cad6e1b5cfbe8b96928f2bbfe680b3f4404b
+      visual.environment.twiddle-storm:
+        subject: 98617b5ff17c06f4bacb4838395a44af2812feabfaf866de92b3f0a11273d479
+        evidence: Owner 2026-12-29 W52 双语页面及完整牌表链接确认：没问题，连同本周网页内容一起发布，完成后进行本周复盘。
+        accepted_on: '2026-12-29'
+        entrypoint: http://127.0.0.1:18563/index.html?format=pauper&product=mtgo-landing&week=2026-W52&lang=zh
+        submitted_digest: 648922f8b476905dbd64edee6311cad6e1b5cfbe8b96928f2bbfe680b3f4404b
+      name.pauper|bogles|none.zh:
+        subject: b51f18fc6f0d439559821a3fd7703be6caf37674516cdb5451c89368caa32ef6
+        evidence: Owner 2026-12-29 W52 双语页面及完整牌表链接确认：没问题，连同本周网页内容一起发布，完成后进行本周复盘。
+        accepted_on: '2026-12-29'
+        entrypoint: http://127.0.0.1:18563/index.html?format=pauper&product=mtgo-landing&week=2026-W52&lang=zh
+        submitted_digest: 648922f8b476905dbd64edee6311cad6e1b5cfbe8b96928f2bbfe680b3f4404b
+      name.pauper|bogles|none.en:
+        subject: 97d704c9ad9c0d483b5421c8f502d74a799566fb76734dae1d2c4e7212bfb2b9
+        evidence: Owner 2026-12-29 W52 双语页面及完整牌表链接确认：没问题，连同本周网页内容一起发布，完成后进行本周复盘。
+        accepted_on: '2026-12-29'
+        entrypoint: http://127.0.0.1:18563/index.html?format=pauper&product=mtgo-landing&week=2026-W52&lang=zh
+        submitted_digest: 648922f8b476905dbd64edee6311cad6e1b5cfbe8b96928f2bbfe680b3f4404b
+      name.pauper|boros-snacker|none.zh:
+        subject: 4fda1b1bc659f6363695390535b0a36bb57c8362a984414be131c53938531cf0
+        evidence: Owner 2026-12-29 W52 双语页面及完整牌表链接确认：没问题，连同本周网页内容一起发布，完成后进行本周复盘。
+        accepted_on: '2026-12-29'
+        entrypoint: http://127.0.0.1:18563/index.html?format=pauper&product=mtgo-landing&week=2026-W52&lang=zh
+        submitted_digest: 648922f8b476905dbd64edee6311cad6e1b5cfbe8b96928f2bbfe680b3f4404b
+      name.pauper|boros-snacker|none.en:
+        subject: 93e6471f1f3a70d551ea8a93eb6a49debe640f05da8c8d7cc1e1992d65f2a601
+        evidence: Owner 2026-12-29 W52 双语页面及完整牌表链接确认：没问题，连同本周网页内容一起发布，完成后进行本周复盘。
+        accepted_on: '2026-12-29'
+        entrypoint: http://127.0.0.1:18563/index.html?format=pauper&product=mtgo-landing&week=2026-W52&lang=zh
+        submitted_digest: 648922f8b476905dbd64edee6311cad6e1b5cfbe8b96928f2bbfe680b3f4404b
+      name.pauper|dimir-faeries|none.zh:
+        subject: 01fe07e224a5d7214e2cff27f38b31538ee9aeac3e1a24e3088226fb44626fe4
+        evidence: Owner 2026-12-29 W52 双语页面及完整牌表链接确认：没问题，连同本周网页内容一起发布，完成后进行本周复盘。
+        accepted_on: '2026-12-29'
+        entrypoint: http://127.0.0.1:18563/index.html?format=pauper&product=mtgo-landing&week=2026-W52&lang=zh
+        submitted_digest: 648922f8b476905dbd64edee6311cad6e1b5cfbe8b96928f2bbfe680b3f4404b
+      name.pauper|dimir-faeries|none.en:
+        subject: 3a0b08b1b0e8622f2079cc7fee6d395a452ec69ebfaf8b149c495942ca279900
+        evidence: Owner 2026-12-29 W52 双语页面及完整牌表链接确认：没问题，连同本周网页内容一起发布，完成后进行本周复盘。
+        accepted_on: '2026-12-29'
+        entrypoint: http://127.0.0.1:18563/index.html?format=pauper&product=mtgo-landing&week=2026-W52&lang=zh
+        submitted_digest: 648922f8b476905dbd64edee6311cad6e1b5cfbe8b96928f2bbfe680b3f4404b
+      name.pauper|golgari-gardens|none.zh:
+        subject: b0d85cf7e389cfe2a53f229971fdc1941a01f7877142b64c3dcd11e8dcd155c5
+        evidence: Owner 2026-12-29 W52 双语页面及完整牌表链接确认：没问题，连同本周网页内容一起发布，完成后进行本周复盘。
+        accepted_on: '2026-12-29'
+        entrypoint: http://127.0.0.1:18563/index.html?format=pauper&product=mtgo-landing&week=2026-W52&lang=zh
+        submitted_digest: 648922f8b476905dbd64edee6311cad6e1b5cfbe8b96928f2bbfe680b3f4404b
+      name.pauper|golgari-gardens|none.en:
+        subject: d847de2e455f953ee5528c46a85a2f680e04894268a9c9dc9a1ab4f477e7ee62
+        evidence: Owner 2026-12-29 W52 双语页面及完整牌表链接确认：没问题，连同本周网页内容一起发布，完成后进行本周复盘。
+        accepted_on: '2026-12-29'
+        entrypoint: http://127.0.0.1:18563/index.html?format=pauper&product=mtgo-landing&week=2026-W52&lang=zh
+        submitted_digest: 648922f8b476905dbd64edee6311cad6e1b5cfbe8b96928f2bbfe680b3f4404b
+      name.pauper|green-tron|none.zh:
+        subject: a01768c1a723ba407243e031604bc3de9e5e40f821fd538545f80c3ecd29c0cf
+        evidence: Owner 2026-12-29 W52 双语页面及完整牌表链接确认：没问题，连同本周网页内容一起发布，完成后进行本周复盘。
+        accepted_on: '2026-12-29'
+        entrypoint: http://127.0.0.1:18563/index.html?format=pauper&product=mtgo-landing&week=2026-W52&lang=zh
+        submitted_digest: 648922f8b476905dbd64edee6311cad6e1b5cfbe8b96928f2bbfe680b3f4404b
+      name.pauper|green-tron|none.en:
+        subject: e99cc4850bc919d3d63d2308a1016c94a513740f5eccd48e8aab11def7a5c0fb
+        evidence: Owner 2026-12-29 W52 双语页面及完整牌表链接确认：没问题，连同本周网页内容一起发布，完成后进行本周复盘。
+        accepted_on: '2026-12-29'
+        entrypoint: http://127.0.0.1:18563/index.html?format=pauper&product=mtgo-landing&week=2026-W52&lang=zh
+        submitted_digest: 648922f8b476905dbd64edee6311cad6e1b5cfbe8b96928f2bbfe680b3f4404b
+      name.pauper|grixis-affinity|none.zh:
+        subject: ce64ebfe33c4090177468b31b21df6ca540a3b488a5663505e8e76633dc088dd
+        evidence: Owner 2026-12-29 W52 双语页面及完整牌表链接确认：没问题，连同本周网页内容一起发布，完成后进行本周复盘。
+        accepted_on: '2026-12-29'
+        entrypoint: http://127.0.0.1:18563/index.html?format=pauper&product=mtgo-landing&week=2026-W52&lang=zh
+        submitted_digest: 648922f8b476905dbd64edee6311cad6e1b5cfbe8b96928f2bbfe680b3f4404b
+      name.pauper|grixis-affinity|none.en:
+        subject: 7d342829dd43a0cbd477182936a15887149b402fbd9deffe890d14f6718bb317
+        evidence: Owner 2026-12-29 W52 双语页面及完整牌表链接确认：没问题，连同本周网页内容一起发布，完成后进行本周复盘。
+        accepted_on: '2026-12-29'
+        entrypoint: http://127.0.0.1:18563/index.html?format=pauper&product=mtgo-landing&week=2026-W52&lang=zh
+        submitted_digest: 648922f8b476905dbd64edee6311cad6e1b5cfbe8b96928f2bbfe680b3f4404b
+      name.pauper|mono-blue-terror|none.zh:
+        subject: 7679196d642f3ffbc944288d149b4fefc36cf1ea827fd5cd66e202a240e9378d
+        evidence: Owner 2026-12-29 W52 双语页面及完整牌表链接确认：没问题，连同本周网页内容一起发布，完成后进行本周复盘。
+        accepted_on: '2026-12-29'
+        entrypoint: http://127.0.0.1:18563/index.html?format=pauper&product=mtgo-landing&week=2026-W52&lang=zh
+        submitted_digest: 648922f8b476905dbd64edee6311cad6e1b5cfbe8b96928f2bbfe680b3f4404b
+      name.pauper|mono-blue-terror|none.en:
+        subject: 23025f413dcaeda26db137fec299e7eb9fa106e5192b14eaf4dfcac7b5940488
+        evidence: Owner 2026-12-29 W52 双语页面及完整牌表链接确认：没问题，连同本周网页内容一起发布，完成后进行本周复盘。
+        accepted_on: '2026-12-29'
+        entrypoint: http://127.0.0.1:18563/index.html?format=pauper&product=mtgo-landing&week=2026-W52&lang=zh
+        submitted_digest: 648922f8b476905dbd64edee6311cad6e1b5cfbe8b96928f2bbfe680b3f4404b
+      name.pauper|mono-red-madness|none.zh:
+        subject: a6327c97830dec416c75fccc4b3e7b0283a41c40eee38ce8b56f00e2c20d242e
+        evidence: Owner 2026-12-29 W52 双语页面及完整牌表链接确认：没问题，连同本周网页内容一起发布，完成后进行本周复盘。
+        accepted_on: '2026-12-29'
+        entrypoint: http://127.0.0.1:18563/index.html?format=pauper&product=mtgo-landing&week=2026-W52&lang=zh
+        submitted_digest: 648922f8b476905dbd64edee6311cad6e1b5cfbe8b96928f2bbfe680b3f4404b
+      name.pauper|mono-red-madness|none.en:
+        subject: 3374d0a41cbaad82e60fc2933c54bd0044cd3ba7ad42d789ccefa7853e099012
+        evidence: Owner 2026-12-29 W52 双语页面及完整牌表链接确认：没问题，连同本周网页内容一起发布，完成后进行本周复盘。
+        accepted_on: '2026-12-29'
+        entrypoint: http://127.0.0.1:18563/index.html?format=pauper&product=mtgo-landing&week=2026-W52&lang=zh
+        submitted_digest: 648922f8b476905dbd64edee6311cad6e1b5cfbe8b96928f2bbfe680b3f4404b
+      name.pauper|mono-red-rally|none.zh:
+        subject: eaf0778e48be1dcfd7590f97a8e4afe535275c50b4156d7e8b9b9fb4c6089665
+        evidence: Owner 2026-12-29 W52 双语页面及完整牌表链接确认：没问题，连同本周网页内容一起发布，完成后进行本周复盘。
+        accepted_on: '2026-12-29'
+        entrypoint: http://127.0.0.1:18563/index.html?format=pauper&product=mtgo-landing&week=2026-W52&lang=zh
+        submitted_digest: 648922f8b476905dbd64edee6311cad6e1b5cfbe8b96928f2bbfe680b3f4404b
+      name.pauper|mono-red-rally|none.en:
+        subject: af50b7e56d850d657a435f27d76782780f6f7426a682a88ba56a61282bf1c93f
+        evidence: Owner 2026-12-29 W52 双语页面及完整牌表链接确认：没问题，连同本周网页内容一起发布，完成后进行本周复盘。
+        accepted_on: '2026-12-29'
+        entrypoint: http://127.0.0.1:18563/index.html?format=pauper&product=mtgo-landing&week=2026-W52&lang=zh
+        submitted_digest: 648922f8b476905dbd64edee6311cad6e1b5cfbe8b96928f2bbfe680b3f4404b
+      name.pauper|ruby-storm|none.zh:
+        subject: 0e87e314898fe5ee386d00f92575e9983feb90b31632627a13471a7ece09d85e
+        evidence: Owner 2026-12-29 W52 双语页面及完整牌表链接确认：没问题，连同本周网页内容一起发布，完成后进行本周复盘。
+        accepted_on: '2026-12-29'
+        entrypoint: http://127.0.0.1:18563/index.html?format=pauper&product=mtgo-landing&week=2026-W52&lang=zh
+        submitted_digest: 648922f8b476905dbd64edee6311cad6e1b5cfbe8b96928f2bbfe680b3f4404b
+      name.pauper|ruby-storm|none.en:
+        subject: cb4a4c17aa703cab0d5db99152a0d161593e34fdde83fe664d5fbb64b1b3d639
+        evidence: Owner 2026-12-29 W52 双语页面及完整牌表链接确认：没问题，连同本周网页内容一起发布，完成后进行本周复盘。
+        accepted_on: '2026-12-29'
+        entrypoint: http://127.0.0.1:18563/index.html?format=pauper&product=mtgo-landing&week=2026-W52&lang=zh
+        submitted_digest: 648922f8b476905dbd64edee6311cad6e1b5cfbe8b96928f2bbfe680b3f4404b
+      name.pauper|spy-combo|none.zh:
+        subject: 13ca1e7c7e47801819d3d491c0929371a64181ae94d5b08db7f433febabbe3ab
+        evidence: Owner 2026-12-29 W52 双语页面及完整牌表链接确认：没问题，连同本周网页内容一起发布，完成后进行本周复盘。
+        accepted_on: '2026-12-29'
+        entrypoint: http://127.0.0.1:18563/index.html?format=pauper&product=mtgo-landing&week=2026-W52&lang=zh
+        submitted_digest: 648922f8b476905dbd64edee6311cad6e1b5cfbe8b96928f2bbfe680b3f4404b
+      name.pauper|spy-combo|none.en:
+        subject: aa930cc218a8da5bf760f6946b4c223f5d7432263f6356b1eb941276b8df18e9
+        evidence: Owner 2026-12-29 W52 双语页面及完整牌表链接确认：没问题，连同本周网页内容一起发布，完成后进行本周复盘。
+        accepted_on: '2026-12-29'
+        entrypoint: http://127.0.0.1:18563/index.html?format=pauper&product=mtgo-landing&week=2026-W52&lang=zh
+        submitted_digest: 648922f8b476905dbd64edee6311cad6e1b5cfbe8b96928f2bbfe680b3f4404b
+      name.pauper|twiddle-storm|none.zh:
+        subject: 199e26bb1e5be256d7604c75ed5b887351bd7a7e554bcf7a6b2a8ebbfa02bec0
+        evidence: Owner 2026-12-29 W52 双语页面及完整牌表链接确认：没问题，连同本周网页内容一起发布，完成后进行本周复盘。
+        accepted_on: '2026-12-29'
+        entrypoint: http://127.0.0.1:18563/index.html?format=pauper&product=mtgo-landing&week=2026-W52&lang=zh
+        submitted_digest: 648922f8b476905dbd64edee6311cad6e1b5cfbe8b96928f2bbfe680b3f4404b
+      name.pauper|twiddle-storm|none.en:
+        subject: 1321b56b08c4ba70e0b65f753e97a7966d82e3aeba7ba9633a923abd8355c0ce
+        evidence: Owner 2026-12-29 W52 双语页面及完整牌表链接确认：没问题，连同本周网页内容一起发布，完成后进行本周复盘。
+        accepted_on: '2026-12-29'
+        entrypoint: http://127.0.0.1:18563/index.html?format=pauper&product=mtgo-landing&week=2026-W52&lang=zh
+        submitted_digest: 648922f8b476905dbd64edee6311cad6e1b5cfbe8b96928f2bbfe680b3f4404b
+    accepted_page_binding:
+      preview_digest: b1d69d5630e8eca525145b9c8c10392c9ff38d7092520ce43039ea69f625c630
+      acceptance:
+        submission:
+          schema_version: 1.0.0
+          kind: preview
+          format: pauper
+          week: 2026-W52
+          bindings:
+            bundle_digest: 68ece187fe67b2edc3b22fcd2f266ba629c1b3de5dfb5b0feeff9740d3f197e7
+            renderer_resources:
+              assets/css/phase8-base.css: 05668d95a82f0e42f6b69edeb6938a0ede679176a5cf34f9eb307e356b48e8ff
+              assets/css/phase8-candidate.css: e2a5a211c4059c5abd98ddf4ba7f38c95215fa17bd98b29acfc2ff74561b316b
+              assets/js/phase8/app-card-preview.js: 3da3a29a8890bbabdfa5daa260227289743f8892264e551efcc27fa2575a4752
+              assets/js/phase8/app-core.js: 1c58afb0c943b4982833321dc1f04db3376cc4de7b8729ffc1add7864d8c2348
+              assets/js/phase8/app-freshness.js: 9f8369c9422c303a9f5780fca2569f7dd2405b7a20a9f16ba5913f78c9b49efa
+              assets/js/phase8/app-loading.js: f8d768f2935fbca50df4714e4af19dfa30554caeb86a073e76aea0b43176907b
+              assets/js/phase8/app-metadata.js: 321ad6dae22cab6833b7cc464c1b6ce4ce5b5d219c89247f41667b5c65eedd47
+              assets/js/phase8/app-mobile-interactions.js: ea1cc38b5daa086f9f4c3eac8d65136115547524dca037ca6fa88f382e810127
+              assets/js/phase8/app-mobile-render.js: 691aeed9b1b2a5188da92a6998b3632050e5cb13f335b65d7c39c6556efca70c
+              assets/js/phase8/app-mtgo.js: 7b397ecc146adb5c0e20b0f3e57c7fb676cb4ca1079cc44ae81917e206cb1cb1
+              assets/js/phase8/app.js: f5f82a533c3d1570e48d475d394b4b5a73191742612a9e0590eafc507b61d8fc
+              assets/js/phase8/archetype-names.js: b41b0a6d6eed152f1a08e1810cffb6c238f1b1ff1a0ec15500475d9580de156d
+              assets/js/phase8/card-localization.js: 10a8b0c7f5f882706a279cb655290882fdcf3b03b69a7eb56394300ab75b2b81
+              assets/js/phase8/i18n.js: bdb66e56b4dcffa94d4c7a95c813913ccbd24e7adff415ec7f9539d2be6a59ab
+              assets/js/phase8/matchup-model.js: b8529369907f4b93dcdc9d316abd63d7e293842574cbeb75a801526a1b1a6383
+              assets/js/phase8/mtgo-controller.js: 8b51ea377b2cb6574ed12a60024c95a33ab2dd1b090a8cc14921d768807dbe22
+              assets/js/phase8/runtime.js: 623f1eb5624adae26312144100b1cc46d6c1f6a633fe64833484587cd0632834
+              index.html: 679121252b2c62b810c4eaa5f32ba6eef283f536e0d4ec6dd9f0b49aeca28a34
+            renderer_selection:
+              method: entry-direct-v1
+              entry: index.html
+          dimensions:
+            final_page:
+              product_digest: 004ddfbca978a4c0e24a58deb952e1da4ac421fe2e5e8bb1f3303732b8cf8464
+              names:
+                bogles:
+                  en: Bogles
+                  zh: 贴皮
+                boros-snacker:
+                  en: Boros Snacker
+                  zh: 红白贪吃灵
+                dimir-faeries:
+                  en: Dimir Faeries
+                  zh: 蓝黑仙灵
+                golgari-gardens:
+                  en: Golgari Gardens
+                  zh: 黑绿控制
+                green-tron:
+                  en: Monster Tron
+                  zh: 大兽塔脉炉
+                grixis-affinity:
+                  en: Grixis Affinity
+                  zh: 格利极共鸣
+                mono-blue-terror:
+                  en: Mono-Blue Terror
+                  zh: 纯蓝惧兽
+                mono-red-madness:
+                  en: Mono-Red Madness
+                  zh: 纯红疯魔
+                mono-red-rally:
+                  en: Mono-Red Rally
+                  zh: 奋威小红
+                ruby-storm:
+                  en: Ruby Storm
+                  zh: 红绿风暴
+                spy-combo:
+                  en: Spy Combo
+                  zh: 探子
+                twiddle-storm:
+                  en: Twiddle Storm
+                  zh: 重置风暴
+              colors:
+                bogles:
+                - w
+                - g
+                boros-snacker:
+                - w
+                - r
+                dimir-faeries:
+                - u
+                - b
+                golgari-gardens:
+                - b
+                - g
+                green-tron:
+                - u
+                - r
+                - g
+                grixis-affinity:
+                - u
+                - b
+                - r
+                mono-blue-terror:
+                - u
+                mono-red-madness:
+                - r
+                mono-red-rally:
+                - r
+                ruby-storm:
+                - r
+                - g
+                spy-combo:
+                - b
+                - g
+                twiddle-storm:
+                - u
+                - g
+              selected_local_images:
+                assets/card-localization/images/dbccfc67d33c9875d2bcfe14a0974e1c740ba6ebd627a2f0cffd8ba521a9f74a.webp: 4b6fb4440f35c50d08c1bf27b6a94c9ce9be8ca10f05b7f6c014f0b74594906d
+                assets/card-localization/images/a76d225f21670c92ac0e486807a892b51d691de1e2bc90304fa33aae98e3e5af.webp: d0ae44cf860a7d5e0acfe856c6dd13a8985e7ef19da639ea99a509dd18f14d8e
+                assets/images/representative-cards/pauper/spellstutter-sprite.jpg: 4232bef72a672fbdc9d5fc369f43b25eed379d068172155450b16187da7527c4
+                assets/images/representative-cards/pauper/snuff-out.jpg: 723f093f299e7ddcd522c76cbf3c4c6d1ba125d14d53a68cf1a00b53b37f9c54
+                assets/card-localization/images/bb333167932a72777ddd9bacfbc7ae5f290ef80c4af82cc428e6ae6efafcdd89.webp: daff8b683ea1d9dfa6fe62ca58aff499078ca2c11457e1f7f869d3e3efec3c48
+                assets/card-localization/images/74ce0f4769ada50ee4506e28b812f7fd67f38eb644fae0342643912e703cb15b.webp: e126a92abe8b3d5cfe5da016f61d285e314b9e0380461f659d6cb4bb8de21b23
+                assets/images/representative-cards/pauper/grab-the-prize.jpg: 644535edcee6756ddf298b74c2537e26daebf7484b97bd60981bc745455701b0
+                assets/images/representative-cards/pauper/fiery-temper.jpg: 35563a62bd3bcb59bb4f3d73c7b2ce1f63f19a4b84f99461ed1e0b9f3d4f9445
+                assets/card-localization/images/8105d0f5e2cfb8d0d71fb8fb60b59645f1e3a726e4eef79f0f67a8d56f2ea42c.webp: 14a468d3b8761391dd99e839e4334e3f9f966c25894e9bebf4dbdb6b998a3465
+                assets/card-localization/images/135bd60389251e862d22f97e91c94155198b13049f48ee7d479122c9d48abf4e.webp: f90450bcca8491012873ec68414886e488fc302c508a825ffb9ee9d6ec7563db
+                assets/images/representative-cards/pauper/myr-enforcer.jpg: 80ef3ebc49cc73e8c74421e73fd9ec535e43ac615aae059721c55ca6806cf99f
+                assets/images/representative-cards/pauper/refurbished-familiar.jpg: 699d38fcdea4f498b6d48f35e88edc6459971547336ef0b1c2379c49398970ed
+                assets/card-localization/images/31c8b1fa3afd2b49487c96141d0122553a50a33a772d85b0e8c2ba49512fb285.webp: fa1afd5c6b71a4fcc1469600d29d0eadd7a9ca8fd380c0e369d0e97a2754467d
+                assets/card-localization/images/9f96a355d1016f0fddcdd99633c9812460374851ad96fbf67c4f8ecb802241a2.webp: 1b79cfe1f8e8c7759875ba206885f93e74832df9232a67e38b555c5bddad1c34
+                assets/images/representative-cards/pauper/urzas-tower.jpg: 8d063800179b0b0be902cab26fb0e02be23fa3cb7a5ed5e7b10a455d9422469e
+                assets/images/representative-cards/pauper/giants-boulder.jpg: 69909c8662490243b2aeea9a172399cb7b0db5d035570c658cf1337483efd2d1
+                assets/card-localization/images/a5435233c1226e077d36d86d039817765b02758bff85da22361ec1cd572b54f6.webp: fa12ebc89e2064ba4d2440c520162fddd559c9e47a32ae4765c4daff3bdcf647
+                assets/card-localization/images/c82f3d4595c010e8be197b4e490cb4301bd6d30507223b415f538a4a9f3f6f3b.webp: 37b7ca4d74413e4b242e0fb16b5f178a45a8b33943d4b944990feef08d61ec04
+                assets/images/representative-cards/pauper/tolarian-terror.jpg: 0c81fda78e5683611c34f093266a5c3c3ec2d8bf0da71aba208cb9c047f4e5a1
+                assets/images/representative-cards/pauper/thought-scour.jpg: aa691e4a20374c607e03870d74c19dbe17043ffeed533d94442f2b7e5f9f1840
+                assets/card-localization/images/85ddc446e13796a6fe8d51fbee40e91f57d1f75dce16de899be5a4242dbc5a51.webp: d7c0f0c81f4e672a4208cd60941e9038f749d4d755033583809dbc6a89619575
+                assets/card-localization/images/d78252f37ddc03db437c78ead4150ad2830b2d921cb48422309f57a02b42de62.webp: 7148c58a6571825a95e68b9236ba2833efeaf718b7e08be7f8bdfe665c5e557f
+                assets/images/representative-cards/pauper/khalni-garden.jpg: 16ddbfcdf81cd4f0521d9c9c0111312fc6c0e8c9e3b0dd966bb7e926c193c8ea
+                assets/images/representative-cards/pauper/tithing-blade.jpg: 8a1bf11f580bd8a01c027e6bd946cbf1a8aa1c3f895794f46d4a255e05a40ff4
+                assets/card-localization/images/8ef7f54429493d355ea0169ca7899bf8a329a4f4ccf521f079d535b6d98a3419.webp: 416f0b537cdf675382a39d2252a8964cdc18f0372e7225173ef1db6d19c4fc04
+                assets/card-localization/images/22b4030c2213844838d30d848dce697e4fa9941cb521c50999ccb783cce635d0.webp: 6fa7dd747abef6bb3aa9b32f341429bbe81a4793a6f8aeac048e2a3d05bf6165
+                assets/images/representative-cards/pauper/goblin-anarchomancer.jpg: 6c2ba3c35b2316b4b68a6234c72bd023fe0d93a28af93bc98a644384621bd277
+                assets/images/representative-cards/pauper/thornscape-familiar.jpg: fe1a04839e9e1a006eb86e20ea92448cdc06b09703a61eb17ee239baa710f1b9
+                assets/card-localization/images/fa7222bce1a6bf4a2152c603429f4302a4f4fd7a0437867991d2c32268eaf66b.webp: ec386f1f46fe6bf99d3d50e672a1b2e48aa6cf8d514539f76469d2b21498d8a5
+                assets/card-localization/images/164efd1b64ca667b72d4dd689eadd96e24d5a610486f7882fcb6ca6ca12e9d07.webp: 4b650ba7e653b6b74e96f148643f80ed087f26cc664479b04d918612704d9f58
+                assets/images/representative-cards/pauper/sneaky-snacker.jpg: a0ec5fabd300bd9783c035a23d73c883a38a1bb31cd25e6f94899da06a1c385f
+                assets/images/representative-cards/pauper/pursue-the-past.jpg: 9b5309420cc4b5ec3242d9413254f26864019f8e0518f5bf9940660f20e60032
+                assets/card-localization/images/bd04a5f6d32a5c1371100be0e1d610905a84ee91e8c815547a6319c1d90e891b.webp: 18247bfb0d11b9b500495bbd1cc797ca06893473053213894cb50a47b5eeee7d
+                assets/card-localization/images/a4559a82222e484d46c8734b3a4d67e908a34b6d0d455fe52e3d7575417fa80f.webp: e5890542fbc9970e4a8b3fbe6345f7811a07044f2be29b8471cf33f26b979399
+                assets/images/representative-cards/pauper/rally-at-the-hornburg.jpg: 157dd24ace35fbe6790c3fbeec03c9561b98ee6672d1af36258861420abc530b
+                assets/images/representative-cards/pauper/burning-tree-emissary.jpg: d7a33f3397030150fc047c8fa5229cf2c6d965b8309b5012f8fb034bc4d676e8
+                assets/card-localization/images/e72862478981c672c468395ffcc2d70e2673cedbbe80e7509e0d3e6d3e382843.webp: 4c72139a3f8bded879741e9a29318fd197baa239489b637395749b668f8babec
+                assets/card-localization/images/fbb6bf8ba6606ce5baebf2d7fc21c9fc76201200b1369f5fe00bc88afa6ac6b3.webp: 1c448a2b37f393e4cd3b4a7671b7ca64f6cf853ffcfed067da6f825eab98763a
+                assets/images/representative-cards/pauper/slippery-bogle.jpg: 871872cac448a4887aa83c0c634e8194f2654ee776435327dd2d5be43ebc4381
+                assets/images/representative-cards/pauper/ethereal-armor.jpg: ec4ab0c47de6793f6c9240fe906e8c22fb97278c3ed26c058ac76cb15edded1e
+                assets/card-localization/images/884e24669f4ea1ed9a648dd16243b3f0ec811849fce5dfb11486f5f16ebfba21.webp: 401639f070ac4daec775427f3cfd42125e4276e0a47a4b6952c3669d24b03c72
+                assets/card-localization/images/05d0fcf0e9f55ae1f4fe4aa3e3b5fcd79c87cd36fc87ffb0a2515c462c59e51b.webp: 206be54001302bdcd528b0505cfb53480ce44c45f602fd776f31f6db428ee5d0
+                assets/images/representative-cards/pauper/balustrade-spy.jpg: eabcbbdab95b1f3be1e27a9debc325fb891d05911a6172b6c0499832ba3fbf0e
+                assets/images/representative-cards/pauper/dread-return.jpg: be059a10a6a26ad6740422bed2072803bff2eeba1e018f029729bd2ba426b343
+                assets/card-localization/images/b00549f8e8f3e4e364832b4b4b407caa8e18756cdaf2571a4e2b33eaf7c7b820.webp: f0f95ab823fdde556876a7f52c6b89b20a9ed0e58a83c8159e5a60cbb7df0ab7
+                assets/card-localization/images/08ce0be92d580b1f09b9493c60c3601e734e31a1d46d5b5de4f8087bc6e8f018.webp: 81ba2b6b02108baa6b5ba2446e9ef76f4084d22406132e6e050b7eac69980f7f
+                assets/images/representative-cards/pauper/vizier-of-tumbling-sands.jpg: 5f6c5219f3ad9627f1bd9a8b2340c26a9e637916fa9bef7719c58be5c3738e15
+                assets/images/representative-cards/pauper/reaping-the-graves.jpg: ef3935bb761d02e918b1d8c51789888f1a9e5b9755fa6f43d59bb6c9ab59e517
+              image_subjects:
+                environment:dimir-faeries:
+                  zh:
+                  - name: Spellstutter Sprite
+                    image: assets/card-localization/images/dbccfc67d33c9875d2bcfe14a0974e1c740ba6ebd627a2f0cffd8ba521a9f74a.webp
+                    sha256: 4b6fb4440f35c50d08c1bf27b6a94c9ce9be8ca10f05b7f6c014f0b74594906d
+                    display_name: 纷咒仙灵
+                    link: https://mtgch.com/card/J22/65/
+                  - name: Snuff Out
+                    image: assets/card-localization/images/a76d225f21670c92ac0e486807a892b51d691de1e2bc90304fa33aae98e3e5af.webp
+                    sha256: d0ae44cf860a7d5e0acfe856c6dd13a8985e7ef19da639ea99a509dd18f14d8e
+                    display_name: 除灭
+                    link: https://mtgch.com/card/FIC/285/
+                  en:
+                  - name: Spellstutter Sprite
+                    image: assets/images/representative-cards/pauper/spellstutter-sprite.jpg
+                    sha256: 4232bef72a672fbdc9d5fc369f43b25eed379d068172155450b16187da7527c4
+                    display_name: Spellstutter Sprite
+                    link: https://scryfall.com/search?q=!%22Spellstutter%20Sprite%22
+                  - name: Snuff Out
+                    image: assets/images/representative-cards/pauper/snuff-out.jpg
+                    sha256: 723f093f299e7ddcd522c76cbf3c4c6d1ba125d14d53a68cf1a00b53b37f9c54
+                    display_name: Snuff Out
+                    link: https://scryfall.com/search?q=!%22Snuff%20Out%22
+                environment:mono-red-madness:
+                  zh:
+                  - name: Grab the Prize
+                    image: assets/card-localization/images/bb333167932a72777ddd9bacfbc7ae5f290ef80c4af82cc428e6ae6efafcdd89.webp
+                    sha256: daff8b683ea1d9dfa6fe62ca58aff499078ca2c11457e1f7f869d3e3efec3c48
+                    display_name: 抢夺奖品
+                    link: https://mtgch.com/card/DSK/138/
+                  - name: Fiery Temper
+                    image: assets/card-localization/images/74ce0f4769ada50ee4506e28b812f7fd67f38eb644fae0342643912e703cb15b.webp
+                    sha256: e126a92abe8b3d5cfe5da016f61d285e314b9e0380461f659d6cb4bb8de21b23
+                    display_name: 火爆
+                    link: https://mtgch.com/card/SOI/156/
+                  en:
+                  - name: Grab the Prize
+                    image: assets/images/representative-cards/pauper/grab-the-prize.jpg
+                    sha256: 644535edcee6756ddf298b74c2537e26daebf7484b97bd60981bc745455701b0
+                    display_name: Grab the Prize
+                    link: https://scryfall.com/search?q=!%22Grab%20the%20Prize%22
+                  - name: Fiery Temper
+                    image: assets/images/representative-cards/pauper/fiery-temper.jpg
+                    sha256: 35563a62bd3bcb59bb4f3d73c7b2ce1f63f19a4b84f99461ed1e0b9f3d4f9445
+                    display_name: Fiery Temper
+                    link: https://scryfall.com/search?q=!%22Fiery%20Temper%22
+                environment:grixis-affinity:
+                  zh:
+                  - name: Myr Enforcer
+                    image: assets/card-localization/images/8105d0f5e2cfb8d0d71fb8fb60b59645f1e3a726e4eef79f0f67a8d56f2ea42c.webp
+                    sha256: 14a468d3b8761391dd99e839e4334e3f9f966c25894e9bebf4dbdb6b998a3465
+                    display_name: 执法秘耳
+                    link: https://mtgch.com/card/MM2/224/
+                  - name: Refurbished Familiar
+                    image: assets/card-localization/images/135bd60389251e862d22f97e91c94155198b13049f48ee7d479122c9d48abf4e.webp
+                    sha256: f90450bcca8491012873ec68414886e488fc302c508a825ffb9ee9d6ec7563db
+                    display_name: 复新佣兽
+                    link: https://mtgch.com/card/MH3/105/
+                  en:
+                  - name: Myr Enforcer
+                    image: assets/images/representative-cards/pauper/myr-enforcer.jpg
+                    sha256: 80ef3ebc49cc73e8c74421e73fd9ec535e43ac615aae059721c55ca6806cf99f
+                    display_name: Myr Enforcer
+                    link: https://scryfall.com/search?q=!%22Myr%20Enforcer%22
+                  - name: Refurbished Familiar
+                    image: assets/images/representative-cards/pauper/refurbished-familiar.jpg
+                    sha256: 699d38fcdea4f498b6d48f35e88edc6459971547336ef0b1c2379c49398970ed
+                    display_name: Refurbished Familiar
+                    link: https://scryfall.com/search?q=!%22Refurbished%20Familiar%22
+                environment:green-tron:
+                  zh:
+                  - name: Urza's Tower
+                    image: assets/card-localization/images/31c8b1fa3afd2b49487c96141d0122553a50a33a772d85b0e8c2ba49512fb285.webp
+                    sha256: fa1afd5c6b71a4fcc1469600d29d0eadd7a9ca8fd380c0e369d0e97a2754467d
+                    display_name: 克撒的塔
+                    link: https://mtgch.com/card/J22/831/
+                  - name: Giant's Boulder
+                    image: assets/card-localization/images/9f96a355d1016f0fddcdd99633c9812460374851ad96fbf67c4f8ecb802241a2.webp
+                    sha256: 1b79cfe1f8e8c7759875ba206885f93e74832df9232a67e38b555c5bddad1c34
+                    display_name: 巨人抛石
+                    link: https://mtgch.com/card/HOB/173/
+                  en:
+                  - name: Urza's Tower
+                    image: assets/images/representative-cards/pauper/urzas-tower.jpg
+                    sha256: 8d063800179b0b0be902cab26fb0e02be23fa3cb7a5ed5e7b10a455d9422469e
+                    display_name: Urza's Tower
+                    link: https://scryfall.com/search?q=!%22Urza's%20Tower%22
+                  - name: Giant's Boulder
+                    image: assets/images/representative-cards/pauper/giants-boulder.jpg
+                    sha256: 69909c8662490243b2aeea9a172399cb7b0db5d035570c658cf1337483efd2d1
+                    display_name: Giant's Boulder
+                    link: https://scryfall.com/search?q=!%22Giant's%20Boulder%22
+                environment:mono-blue-terror:
+                  zh:
+                  - name: Tolarian Terror
+                    image: assets/card-localization/images/a5435233c1226e077d36d86d039817765b02758bff85da22361ec1cd572b54f6.webp
+                    sha256: fa12ebc89e2064ba4d2440c520162fddd559c9e47a32ae4765c4daff3bdcf647
+                    display_name: 陶拉里亚惧兽
+                    link: https://mtgch.com/card/DMU/72/
+                  - name: Thought Scour
+                    image: assets/card-localization/images/c82f3d4595c010e8be197b4e490cb4301bd6d30507223b415f538a4a9f3f6f3b.webp
+                    sha256: 37b7ca4d74413e4b242e0fb16b5f178a45a8b33943d4b944990feef08d61ec04
+                    display_name: 洗清思想
+                    link: https://mtgch.com/card/2X2/65/
+                  en:
+                  - name: Tolarian Terror
+                    image: assets/images/representative-cards/pauper/tolarian-terror.jpg
+                    sha256: 0c81fda78e5683611c34f093266a5c3c3ec2d8bf0da71aba208cb9c047f4e5a1
+                    display_name: Tolarian Terror
+                    link: https://scryfall.com/search?q=!%22Tolarian%20Terror%22
+                  - name: Thought Scour
+                    image: assets/images/representative-cards/pauper/thought-scour.jpg
+                    sha256: aa691e4a20374c607e03870d74c19dbe17043ffeed533d94442f2b7e5f9f1840
+                    display_name: Thought Scour
+                    link: https://scryfall.com/search?q=!%22Thought%20Scour%22
+                environment:golgari-gardens:
+                  zh:
+                  - name: Khalni Garden
+                    image: assets/card-localization/images/85ddc446e13796a6fe8d51fbee40e91f57d1f75dce16de899be5a4242dbc5a51.webp
+                    sha256: d7c0f0c81f4e672a4208cd60941e9038f749d4d755033583809dbc6a89619575
+                    display_name: 坎尼花园
+                    link: https://mtgch.com/card/WWK/138/
+                  - name: Tithing Blade
+                    image: assets/card-localization/images/d78252f37ddc03db437c78ead4150ad2830b2d921cb48422309f57a02b42de62.webp
+                    sha256: 7148c58a6571825a95e68b9236ba2833efeaf718b7e08be7f8bdfe665c5e557f
+                    display_name: 奉献祭刃
+                    link: https://mtgch.com/card/LCI/128/
+                  en:
+                  - name: Khalni Garden
+                    image: assets/images/representative-cards/pauper/khalni-garden.jpg
+                    sha256: 16ddbfcdf81cd4f0521d9c9c0111312fc6c0e8c9e3b0dd966bb7e926c193c8ea
+                    display_name: Khalni Garden
+                    link: https://scryfall.com/search?q=!%22Khalni%20Garden%22
+                  - name: Tithing Blade
+                    image: assets/images/representative-cards/pauper/tithing-blade.jpg
+                    sha256: 8a1bf11f580bd8a01c027e6bd946cbf1a8aa1c3f895794f46d4a255e05a40ff4
+                    display_name: Tithing Blade
+                    link: https://scryfall.com/search?q=!%22Tithing%20Blade%22
+                environment:ruby-storm:
+                  zh:
+                  - name: Goblin Anarchomancer
+                    image: assets/card-localization/images/8ef7f54429493d355ea0169ca7899bf8a329a4f4ccf521f079d535b6d98a3419.webp
+                    sha256: 416f0b537cdf675382a39d2252a8964cdc18f0372e7225173ef1db6d19c4fc04
+                    display_name: 鬼怪无矩术士
+                    link: https://mtgch.com/card/MH2/200/
+                  - name: Thornscape Familiar
+                    image: assets/card-localization/images/22b4030c2213844838d30d848dce697e4fa9941cb521c50999ccb783cce635d0.webp
+                    sha256: 6fa7dd747abef6bb3aa9b32f341429bbe81a4793a6f8aeac048e2a3d05bf6165
+                    display_name: 荆景院佣兽
+                    link: https://mtgch.com/card/PLS/95/
+                  en:
+                  - name: Goblin Anarchomancer
+                    image: assets/images/representative-cards/pauper/goblin-anarchomancer.jpg
+                    sha256: 6c2ba3c35b2316b4b68a6234c72bd023fe0d93a28af93bc98a644384621bd277
+                    display_name: Goblin Anarchomancer
+                    link: https://scryfall.com/search?q=!%22Goblin%20Anarchomancer%22
+                  - name: Thornscape Familiar
+                    image: assets/images/representative-cards/pauper/thornscape-familiar.jpg
+                    sha256: fe1a04839e9e1a006eb86e20ea92448cdc06b09703a61eb17ee239baa710f1b9
+                    display_name: Thornscape Familiar
+                    link: https://scryfall.com/search?q=!%22Thornscape%20Familiar%22
+                environment:boros-snacker:
+                  zh:
+                  - name: Sneaky Snacker
+                    image: assets/card-localization/images/fa7222bce1a6bf4a2152c603429f4302a4f4fd7a0437867991d2c32268eaf66b.webp
+                    sha256: ec386f1f46fe6bf99d3d50e672a1b2e48aa6cf8d514539f76469d2b21498d8a5
+                    display_name: 鬼祟贪吃灵
+                    link: https://mtgch.com/card/MH3/205/
+                  - name: Pursue the Past
+                    image: assets/card-localization/images/164efd1b64ca667b72d4dd689eadd96e24d5a610486f7882fcb6ca6ca12e9d07.webp
+                    sha256: 4b650ba7e653b6b74e96f148643f80ed087f26cc664479b04d918612704d9f58
+                    display_name: 追逐过往
+                    link: https://mtgch.com/card/SOS/216/
+                  en:
+                  - name: Sneaky Snacker
+                    image: assets/images/representative-cards/pauper/sneaky-snacker.jpg
+                    sha256: a0ec5fabd300bd9783c035a23d73c883a38a1bb31cd25e6f94899da06a1c385f
+                    display_name: Sneaky Snacker
+                    link: https://scryfall.com/search?q=!%22Sneaky%20Snacker%22
+                  - name: Pursue the Past
+                    image: assets/images/representative-cards/pauper/pursue-the-past.jpg
+                    sha256: 9b5309420cc4b5ec3242d9413254f26864019f8e0518f5bf9940660f20e60032
+                    display_name: Pursue the Past
+                    link: https://scryfall.com/search?q=!%22Pursue%20the%20Past%22
+                environment:mono-red-rally:
+                  zh:
+                  - name: Rally at the Hornburg
+                    image: assets/card-localization/images/bd04a5f6d32a5c1371100be0e1d610905a84ee91e8c815547a6319c1d90e891b.webp
+                    sha256: 18247bfb0d11b9b500495bbd1cc797ca06893473053213894cb50a47b5eeee7d
+                    display_name: 号角堡奋威
+                    link: https://mtgch.com/card/LTR/142/
+                  - name: Burning-Tree Emissary
+                    image: assets/card-localization/images/a4559a82222e484d46c8734b3a4d67e908a34b6d0d455fe52e3d7575417fa80f.webp
+                    sha256: e5890542fbc9970e4a8b3fbe6345f7811a07044f2be29b8471cf33f26b979399
+                    display_name: 火树族密使
+                    link: https://mtgch.com/card/2X2/189/
+                  en:
+                  - name: Rally at the Hornburg
+                    image: assets/images/representative-cards/pauper/rally-at-the-hornburg.jpg
+                    sha256: 157dd24ace35fbe6790c3fbeec03c9561b98ee6672d1af36258861420abc530b
+                    display_name: Rally at the Hornburg
+                    link: https://scryfall.com/search?q=!%22Rally%20at%20the%20Hornburg%22
+                  - name: Burning-Tree Emissary
+                    image: assets/images/representative-cards/pauper/burning-tree-emissary.jpg
+                    sha256: d7a33f3397030150fc047c8fa5229cf2c6d965b8309b5012f8fb034bc4d676e8
+                    display_name: Burning-Tree Emissary
+                    link: https://scryfall.com/search?q=!%22Burning-Tree%20Emissary%22
+                environment:bogles:
+                  zh:
+                  - name: Slippery Bogle
+                    image: assets/card-localization/images/e72862478981c672c468395ffcc2d70e2673cedbbe80e7509e0d3e6d3e382843.webp
+                    sha256: 4c72139a3f8bded879741e9a29318fd197baa239489b637395749b668f8babec
+                    display_name: 油滑波葛
+                    link: https://mtgch.com/card/EVE/160/
+                  - name: Ethereal Armor
+                    image: assets/card-localization/images/fbb6bf8ba6606ce5baebf2d7fc21c9fc76201200b1369f5fe00bc88afa6ac6b3.webp
+                    sha256: 1c448a2b37f393e4cd3b4a7671b7ca64f6cf853ffcfed067da6f825eab98763a
+                    display_name: 空灵铠
+                    link: https://mtgch.com/card/DSK/7/
+                  en:
+                  - name: Slippery Bogle
+                    image: assets/images/representative-cards/pauper/slippery-bogle.jpg
+                    sha256: 871872cac448a4887aa83c0c634e8194f2654ee776435327dd2d5be43ebc4381
+                    display_name: Slippery Bogle
+                    link: https://scryfall.com/search?q=!%22Slippery%20Bogle%22
+                  - name: Ethereal Armor
+                    image: assets/images/representative-cards/pauper/ethereal-armor.jpg
+                    sha256: ec4ab0c47de6793f6c9240fe906e8c22fb97278c3ed26c058ac76cb15edded1e
+                    display_name: Ethereal Armor
+                    link: https://scryfall.com/search?q=!%22Ethereal%20Armor%22
+                environment:spy-combo:
+                  zh:
+                  - name: Balustrade Spy
+                    image: assets/card-localization/images/884e24669f4ea1ed9a648dd16243b3f0ec811849fce5dfb11486f5f16ebfba21.webp
+                    sha256: 401639f070ac4daec775427f3cfd42125e4276e0a47a4b6952c3669d24b03c72
+                    display_name: 栏外探子
+                    link: https://mtgch.com/card/RVR/66/
+                  - name: Dread Return
+                    image: assets/card-localization/images/05d0fcf0e9f55ae1f4fe4aa3e3b5fcd79c87cd36fc87ffb0a2515c462c59e51b.webp
+                    sha256: 206be54001302bdcd528b0505cfb53480ce44c45f602fd776f31f6db428ee5d0
+                    display_name: 颤栗再现
+                    link: https://mtgch.com/card/CMM/153/
+                  en:
+                  - name: Balustrade Spy
+                    image: assets/images/representative-cards/pauper/balustrade-spy.jpg
+                    sha256: eabcbbdab95b1f3be1e27a9debc325fb891d05911a6172b6c0499832ba3fbf0e
+                    display_name: Balustrade Spy
+                    link: https://scryfall.com/search?q=!%22Balustrade%20Spy%22
+                  - name: Dread Return
+                    image: assets/images/representative-cards/pauper/dread-return.jpg
+                    sha256: be059a10a6a26ad6740422bed2072803bff2eeba1e018f029729bd2ba426b343
+                    display_name: Dread Return
+                    link: https://scryfall.com/search?q=!%22Dread%20Return%22
+                environment:twiddle-storm:
+                  zh:
+                  - name: Vizier of Tumbling Sands
+                    image: assets/card-localization/images/b00549f8e8f3e4e364832b4b4b407caa8e18756cdaf2571a4e2b33eaf7c7b820.webp
+                    sha256: f0f95ab823fdde556876a7f52c6b89b20a9ed0e58a83c8159e5a60cbb7df0ab7
+                    display_name: 弄沙维齐尔
+                    link: https://mtgch.com/card/CMM/131/
+                  - name: Reaping the Graves
+                    image: assets/card-localization/images/08ce0be92d580b1f09b9493c60c3601e734e31a1d46d5b5de4f8087bc6e8f018.webp
+                    sha256: 81ba2b6b02108baa6b5ba2446e9ef76f4084d22406132e6e050b7eac69980f7f
+                    display_name: 坟场收成
+                    link: https://mtgch.com/card/SCG/72/
+                  en:
+                  - name: Vizier of Tumbling Sands
+                    image: assets/images/representative-cards/pauper/vizier-of-tumbling-sands.jpg
+                    sha256: 5f6c5219f3ad9627f1bd9a8b2340c26a9e637916fa9bef7719c58be5c3738e15
+                    display_name: Vizier of Tumbling Sands
+                    link: https://scryfall.com/search?q=!%22Vizier%20of%20Tumbling%20Sands%22
+                  - name: Reaping the Graves
+                    image: assets/images/representative-cards/pauper/reaping-the-graves.jpg
+                    sha256: ef3935bb761d02e918b1d8c51789888f1a9e5b9755fa6f43d59bb6c9ab59e517
+                    display_name: Reaping the Graves
+                    link: https://scryfall.com/search?q=!%22Reaping%20the%20Graves%22
+              renderer_resources:
+                assets/css/phase8-base.css: 05668d95a82f0e42f6b69edeb6938a0ede679176a5cf34f9eb307e356b48e8ff
+                assets/css/phase8-candidate.css: e2a5a211c4059c5abd98ddf4ba7f38c95215fa17bd98b29acfc2ff74561b316b
+                assets/js/phase8/app-card-preview.js: 3da3a29a8890bbabdfa5daa260227289743f8892264e551efcc27fa2575a4752
+                assets/js/phase8/app-core.js: 1c58afb0c943b4982833321dc1f04db3376cc4de7b8729ffc1add7864d8c2348
+                assets/js/phase8/app-freshness.js: 9f8369c9422c303a9f5780fca2569f7dd2405b7a20a9f16ba5913f78c9b49efa
+                assets/js/phase8/app-loading.js: f8d768f2935fbca50df4714e4af19dfa30554caeb86a073e76aea0b43176907b
+                assets/js/phase8/app-metadata.js: 321ad6dae22cab6833b7cc464c1b6ce4ce5b5d219c89247f41667b5c65eedd47
+                assets/js/phase8/app-mobile-interactions.js: ea1cc38b5daa086f9f4c3eac8d65136115547524dca037ca6fa88f382e810127
+                assets/js/phase8/app-mobile-render.js: 691aeed9b1b2a5188da92a6998b3632050e5cb13f335b65d7c39c6556efca70c
+                assets/js/phase8/app-mtgo.js: 7b397ecc146adb5c0e20b0f3e57c7fb676cb4ca1079cc44ae81917e206cb1cb1
+                assets/js/phase8/app.js: f5f82a533c3d1570e48d475d394b4b5a73191742612a9e0590eafc507b61d8fc
+                assets/js/phase8/archetype-names.js: b41b0a6d6eed152f1a08e1810cffb6c238f1b1ff1a0ec15500475d9580de156d
+                assets/js/phase8/card-localization.js: 10a8b0c7f5f882706a279cb655290882fdcf3b03b69a7eb56394300ab75b2b81
+                assets/js/phase8/i18n.js: bdb66e56b4dcffa94d4c7a95c813913ccbd24e7adff415ec7f9539d2be6a59ab
+                assets/js/phase8/matchup-model.js: b8529369907f4b93dcdc9d316abd63d7e293842574cbeb75a801526a1b1a6383
+                assets/js/phase8/mtgo-controller.js: 8b51ea377b2cb6574ed12a60024c95a33ab2dd1b090a8cc14921d768807dbe22
+                assets/js/phase8/runtime.js: 623f1eb5624adae26312144100b1cc46d6c1f6a633fe64833484587cd0632834
+                index.html: 679121252b2c62b810c4eaa5f32ba6eef283f536e0d4ec6dd9f0b49aeca28a34
+          digest: b1d69d5630e8eca525145b9c8c10392c9ff38d7092520ce43039ea69f625c630
+        decisions:
+          format: pauper
+          week: 2026-W52
+          kind: preview
+          decisions:
+            final_page:
+              subject: d9a0ebd9e9d00433dd552beadc3d9a3be5388c9454e4db37fef211dde82c1297
+              evidence: Owner 2026-12-29 W52 双语页面及完整牌表链接确认：没问题，连同本周网页内容一起发布，完成后进行本周复盘。
+              accepted_on: '2026-12-29'
+              entrypoint: http://127.0.0.1:18563/index.html?format=pauper&product=mtgo-landing&week=2026-W52&lang=zh
+              submitted_digest: b1d69d5630e8eca525145b9c8c10392c9ff38d7092520ce43039ea69f625c630
+    admitted_scope:
+      week: 2026-W52
+      scope_digest: 5877adbaa5117dd0fef535c3d748777b675759ef6b8285de865fe89bea15994a
