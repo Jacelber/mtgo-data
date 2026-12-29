@@ -36,8 +36,8 @@ def material(tmp_path, monkeypatch):
     monkeypatch.setattr(publication, "resolve_scope", lambda *a: SimpleNamespace(week=date(2025, 1, 6)))
     monkeypatch.setattr(publication, "inspect_publication", lambda *a: [])
     monkeypatch.setattr(classifier_closure, "validate_current_melee", lambda *a: None)
-    monkeypatch.setattr(classifier_closure, "_protected_input_fingerprints", lambda root, fmt: {
-        f"data/{fmt}/100.json": packages.sha256(root / f"data/{fmt}/100.json")})
+    monkeypatch.setattr(classifier_closure, "protected_input_paths", lambda root, fmt: {
+        f"data/{fmt}/100.json": root / f"data/{fmt}/100.json"})
     accepted = tmp_path / "accepted.json"
     accepted.write_text('{}')
 
@@ -54,6 +54,52 @@ def material(tmp_path, monkeypatch):
 def test_fixed_data_passes_without_content_acceptance(material):
     *_, prepare = material
     verification.verify_material(*prepare())
+
+
+def test_verify_once_shares_initial_read_but_rechecks_afterwards(material, monkeypatch):
+    import build_pages_artifact as builder
+    from mtgmeta import classifier_closure
+    root, _, _, prepare = material
+    record, candidate = prepare()
+    calls = []
+    snapshot = classifier_closure.protected_input_paths
+    source = root / "data/standard/100.json"
+    def counted(base, fmt):
+        calls.append(fmt)
+        return snapshot(base, fmt)
+    monkeypatch.setattr(classifier_closure, "protected_input_paths", counted)
+    reads = []
+    original_hash = builder._sha256
+    def remaining(path):
+        if path == source:
+            reads.append(path)
+        return original_hash(path)
+    monkeypatch.setattr(builder, "_sha256", remaining)
+    assert verification.verify_once(record, candidate, lambda: None) == "executed"
+    assert calls == ["standard", "standard"]
+    assert verification.verify_once(record, candidate, lambda: None) == "reused"
+    assert calls == ["standard"] * 3
+    verification.verify_material(record, candidate)
+    assert calls == ["standard"] * 4
+    assert reads == [source] * 4
+
+
+@pytest.mark.parametrize("change", ["source", "reference", "site", "package", "policy"])
+def test_mid_verification_change_never_gets_a_receipt(material, monkeypatch, change):
+    root, site, reference, prepare = material
+    record, candidate = prepare()
+    target = {"source": root / "data/standard/100.json", "site": site / "index.html",
+              "reference": reference, "policy": root / "configs/pages_publication.json",
+              "package": candidate / "product.tar.gz"}[change]
+    original = verification._verify_observed
+    def modify(*args):
+        original(*args)
+        data = target.read_bytes()
+        target.write_bytes(bytes([data[0] ^ 1]) + data[1:])
+    monkeypatch.setattr(verification, "_verify_observed", modify)
+    with pytest.raises(ValueError, match="changed during validation"):
+        verification.verify_once(record, candidate, lambda: pytest.fail("must not save"))
+    assert "verification" not in record["progress"]
 
 
 @pytest.mark.parametrize("change", [None, "missing_event", "source"])

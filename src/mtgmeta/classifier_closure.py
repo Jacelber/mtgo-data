@@ -664,6 +664,14 @@ def inspect_repository(
 def _protected_input_fingerprints(
     root: Path, format_id: str, additional_melee_event_ids: Iterable[str] = (),
 ) -> dict[str, str]:
+    return {relative: _sha256(path) for relative, path in
+            protected_input_paths(root, format_id, additional_melee_event_ids).items()}
+
+
+def protected_input_paths(
+    root: Path, format_id: str, additional_melee_event_ids: Iterable[str] = (),
+) -> dict[str, Path]:
+    """Discover all declared and retained sources, including unexpected snapshot entries."""
     paths: set[Path] = {
         root / "configs" / "formats.yaml",
         root / "configs" / "melee_events.yaml",
@@ -689,7 +697,7 @@ def _protected_input_fingerprints(
     if review.is_dir():
         paths.update(path for path in review.rglob("*") if path.is_file())
     return {
-        _relative(root, path): _sha256(path)
+        _relative(root, path): path
         for path in sorted(paths)
         if path.is_file()
     }

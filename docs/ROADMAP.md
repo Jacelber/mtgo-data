@@ -41,9 +41,10 @@ Completed and superseded roadmap detail is non-authoritative history:
 - [x] **P1 — Reuse deck classifications within a generation run.**
   MTGO statistics, matchups, Top 8 and diagnostic reports share classification
   results in memory for one format and rule set at a time.
-- [ ] **P1 — Reuse checks for unchanged publication outputs.**
-  Identify overlapping checks during generation, packaging and archiving.
-  Reuse prior results only where the checked content and requirements match.
+- [x] **P1 — Reuse checks for unchanged publication outputs.**
+  Each check shares one event scope and hashes shared inputs once per snapshot.
+  Local package inspection verifies structure and contents in one pass.
+  Independent snapshots still guard against changes during verification and on resume.
 - [x] **Correct classification suggestions when deck colors disagree** (W51).
   Color mismatches go to the existing private suggestion review without a prefilled label.
   The original classification stays unchanged.

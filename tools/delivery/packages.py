@@ -41,11 +41,12 @@ def safe_name(name: str) -> str:
     return path.as_posix()
 
 
-def inspect(package: Path) -> dict:
+def inspect(package: Path, *, file_hashes: dict[str, str] | None = None) -> dict:
     names: set[str] = set()
     probes = {}
     total = count = 0
-    with tarfile.open(package, "r:*") as archive:
+    # Full site comparison also requires the original gzip transport contract.
+    with tarfile.open(package, "r:gz" if file_hashes is not None else "r:*") as archive:
         for member in archive:
             if member.name in (".", "./") and member.isdir():
                 continue
@@ -61,12 +62,17 @@ def inspect(package: Path) -> dict:
             count += 1
             if total > MAX_BYTES or count > MAX_FILES:
                 raise ValueError("Package exceeds supported Pages limits")
-            if name in (*PROBES, VERSION_FILE):
+            probe = name in (*PROBES, VERSION_FILE)
+            if probe or file_hashes is not None:
                 handle = archive.extractfile(member)
                 if handle is None:
                     raise ValueError(f"Unreadable entry: {name}")
                 with handle:
-                    probes[name] = hashlib.file_digest(handle, "sha256").hexdigest()
+                    digest = hashlib.file_digest(handle, "sha256").hexdigest()
+                if probe:
+                    probes[name] = digest
+                if file_hashes is not None and name != VERSION_FILE:
+                    file_hashes[name] = digest
     if missing := set(PROBES) - set(probes):
         raise ValueError(f"Missing product entry: {sorted(missing)}")
     return {"file_count": count, "expanded_bytes": total, "probes": probes}
@@ -137,7 +143,8 @@ def prepare(site: Path, destination: Path, *, target: str, source: str) -> dict:
         raise
 
 
-def verify(package: Path, manifest: dict, *, target: str) -> dict:
+def verify(package: Path, manifest: dict, *, target: str,
+           file_hashes: dict[str, str] | None = None) -> dict:
     if manifest.get("schema") != 1 or manifest.get("target") != target:
         raise ValueError("Wrong package schema or deployment target")
     digest = sha256(package)
@@ -145,8 +152,13 @@ def verify(package: Path, manifest: dict, *, target: str) -> dict:
         raise ValueError("Package integrity mismatch")
     if manifest.get("bytes") != package.stat().st_size:
         raise ValueError("Package size mismatch")
-    if any(manifest.get(key) != value for key, value in inspect(package).items()):
+    collected = {} if file_hashes is not None else None
+    structure = inspect(package, file_hashes=collected)
+    if any(manifest.get(key) != value for key, value in structure.items()):
         raise ValueError("Manifest does not describe the package")
+    if file_hashes is not None and collected is not None:
+        file_hashes.clear()
+        file_hashes.update(collected)
     return manifest
 
 
