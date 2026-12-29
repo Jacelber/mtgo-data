@@ -38,9 +38,9 @@ Completed and superseded roadmap detail is non-authoritative history:
 
 ## Weekly maintenance backlog
 
-- [ ] **P1 — Reuse deck classifications within a generation run.**
-  Let statistics, matchups, Top 8 and diagnostic reports share results for
-  the same decks and classifier, so each producer need not classify them again.
+- [x] **P1 — Reuse deck classifications within a generation run.**
+  MTGO statistics, matchups, Top 8 and diagnostic reports share classification
+  results in memory for one format and rule set at a time.
 - [ ] **P1 — Reuse checks for unchanged publication outputs.**
   Identify overlapping checks during generation, packaging and archiving.
   Reuse prior results only where the checked content and requirements match.

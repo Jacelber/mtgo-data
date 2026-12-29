@@ -84,6 +84,17 @@ def test_real_internal_failure_resumes_completed_statistics(tmp_path, monkeypatc
     identities["formats"]["modern"]["approved"] = {"alpha/child": ["u"]}
     _write(colors, identities)
     _generate(tmp_path, "standard")
+    # Eight different players have the same list. Statistics and matchups
+    # should compute it once; resumed Top 8 and reports start a fresh cache.
+    from mtgmeta import classifier
+    original_classify = classifier.classify_counts
+    computations = []
+
+    def count_classifications(rules, main, side):
+        computations.append(rules.format)
+        return original_classify(rules, main, side)
+
+    monkeypatch.setattr(classifier, "classify_counts", count_classifications)
     calls = {"stats": 0, "matchup": 0, "completeness": 0}
     real_stats, real_matchup = stats.build_all_stats, matchup.build_all_matchups
     real_completeness = completeness.build_all_completeness
@@ -115,6 +126,7 @@ def test_real_internal_failure_resumes_completed_statistics(tmp_path, monkeypatc
     assert calls["stats"] == 0
     with pytest.raises(OSError, match="third real"):
         publication.stage_publications(tmp_path, ["standard"])
+    assert computations == ["standard"]
     locator = tmp_path.parent / (tmp_path.name + ".publication-standard.json")
     stage = __import__("pathlib").Path(json.loads(locator.read_text())["stage"])
     original = (stage / "stats/standard/mtgo/index.json").read_bytes()
@@ -125,6 +137,7 @@ def test_real_internal_failure_resumes_completed_statistics(tmp_path, monkeypatc
     _write(tmp_path / publication.ADMISSION_PATH, registry)
     result = publication.stage_publications(tmp_path, ["standard"])
     assert result["stage"] == str(stage)
+    assert computations == ["standard", "standard"]
     assert "mana-identities" in result["executed_steps"]
     assert calls == {"stats": 1, "matchup": 1, "completeness": 2}
     assert (stage / "stats/standard/mtgo/index.json").read_bytes() == original
