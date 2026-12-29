@@ -44,6 +44,24 @@ def test_cache_matches_normalized_zones_and_isolates_rule_inputs(monkeypatch):
         assert invalid.status == "invalid_deck"
 
 
+def test_report_ids_and_unknown_lists_share_the_rule_snapshot():
+    from mtgmeta.reports import build_classification_reports
+
+    ambient = card_facts()
+    facts = replace(ambient, names={"Local Signal": "Local Signal"}, digest="a" * 64)
+    rules = RuleSet("1.0.0", "standard", (), facts=facts)
+
+    def record(name):
+        deck = {"main_deck": [{"name": name, "qty": 1}]}
+        events = [("example.json", {"players": [deck]})]
+        return build_classification_reports(events, rules)["unknown_decks"]["records"][0]
+
+    canonical = record("Local Signal")
+    assert record("LOCAL SIGNAL") == canonical
+    assert canonical["main_deck"] == [{"name": "Local Signal", "quantity": 1}]
+    assert card_facts() is ambient
+
+
 def test_conflict_evidence_and_priority_changes_within_one_format():
     def parent(name, priority):
         rule = ClassificationRule(
