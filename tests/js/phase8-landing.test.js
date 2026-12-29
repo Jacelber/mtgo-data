@@ -137,6 +137,39 @@ test("weekly summary replaces only the exact deck token with its localized link"
   assert.doesNotMatch(html, />前文/);
 });
 
+test("summary links show the full result even after a generic caption", () => {
+  const token = "deck:aaaaaaaaaaaaaaaaaaaa";
+  const label = { zh: "格利极节奏 · manohito · 第4名", en: "Grixis Tempo · manohito · Rank 4" };
+  for (const [lang, prefix, suffix, expected] of [
+    ["zh", "四强：", "。", "四强："],
+    ["zh", "（查看牌表", "）", "（"],
+    ["zh", "（查看冠军牌表", "）", "（"],
+    ["zh", "（牌表", "）", "（"],
+    ["en", "(View decklist", ")", "("],
+    ["en", "(decklist", ")", "("],
+    ["en", "See the winning decklist", ".", "See "],
+  ]) {
+    const { landingSummaryText } = landingFunctions(lang);
+    const html = landingSummaryText({
+      text: { [lang]: prefix + token + suffix },
+      deck_links: [{ token, label }],
+    }, "2026-W52");
+    assert.equal(html.replace(/<[^>]+>/g, ""), expected + label[lang] + suffix);
+    assert.ok(html.includes(">" + label[lang] + "</a>"));
+  }
+});
+
+test("a cited Melee link retains its external destination and visible result", () => {
+  const { landingSummaryText } = landingFunctions("en");
+  const token = "deck:aaaaaaaaaaaaaaaaaaaa";
+  const html = landingSummaryText({
+    text: { en: "See the decklist" + token + "." },
+    deck_links: [{ token, label: {en: "Boros · Player · Rank 2"}, decklist_url: "https://melee.gg/Decklist/View/42" }],
+  }, "2026-W52");
+  assert.ok(html.includes('href="https://melee.gg/Decklist/View/42">Boros · Player · Rank 2</a>'));
+  assert.doesNotMatch(html, /data-landing-feature-destination/);
+});
+
 test("a legacy noncanonical token retains the exact Top 8 fallback", () => {
   const { landingSummaryText } = landingFunctions("en");
   const html = landingSummaryText({

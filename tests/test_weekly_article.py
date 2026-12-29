@@ -5,8 +5,17 @@ import re
 import pytest
 
 from tools.weekly_maintenance import main
-from tools.weekly_article import compare, environment_table, render
+from tools.weekly_article import compare, environment_table, render, review_line
 from tools.weekly_article_images import changed_images
+
+
+def test_bilingual_review_shows_the_full_landing_label():
+    token = "deck:" + "a" * 20
+    labels = {token: {"zh": "格利极节奏 · P<1> · 第4名", "en": "Grixis Tempo · P<1> · Rank 4"}}
+    for lang, prefix in [("zh", "查看牌表"), ("zh", "查看冠军牌表"), ("en", "View decklist"), ("en", "")]:
+        html = review_line(f"({prefix}{token})", "modern", lang, labels)
+        label = labels[token][lang].replace("P<1>", "P&lt;1&gt;")
+        assert html == f'(<a href="#modern-{token[5:]}">{label}</a>)'
 
 
 def put(path, value):

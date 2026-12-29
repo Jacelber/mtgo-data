@@ -126,17 +126,22 @@ function landingSummaryText(item, weekId) {
   const parts = text.split(pattern);
   return parts.map((part, index) => {
     const link = links.get(part);
-    const marker = I18n.language() === "zh" ? "牌表" : "decklist";
     if (!link) {
-      const hasMarker = links.has(parts[index + 1]) && part.endsWith(marker);
-      return landingCardText(hasMarker ? part.slice(0, -marker.length) : part);
+      // Older summaries put a generic caption immediately before the token.
+      // Replace only that caption, leaving surrounding prose and card links intact.
+      if (links.has(parts[index + 1])) {
+        part = I18n.language() === "zh"
+          ? part.replace(/查看(?:冠军)?牌表$/, "").replace(/(^|[（(])牌表$/, "$1")
+          : part.replace(/\bSee the (?:winning )?decklist$/, "See ")
+            .replace(/\b(?:View )?decklist$/, "");
+      }
+      return landingCardText(part);
     }
     const label = localizedValue(link.label);
-    const visible = parts[index - 1]?.endsWith(marker) ? marker : label;
     const featureAttributes = !link.decklist_url && isLandingFeatureDestination(link.token)
       ? ` data-landing-feature-destination="${escapeHtml(link.token)}" data-landing-feature-week="${escapeHtml(`${weekId}.json`)}"`
       : "";
-    return `<a class="landing-deck-link" href="${escapeHtml(landingDeckUrl(link, weekId))}" title="${escapeHtml(label)}"${featureAttributes}>${escapeHtml(visible)}</a>`;
+    return `<a class="landing-deck-link" href="${escapeHtml(landingDeckUrl(link, weekId))}"${featureAttributes}>${escapeHtml(label)}</a>`;
   }).join("");
 }
 

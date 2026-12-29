@@ -134,6 +134,7 @@ def published_material(site, fmt, week):
             cards=selected_cards(item["deck"], [c["name"] for c in item["featured_cards"]]))
     lines = doc["weekly_summary"]["items"]
     return dict(paragraphs=[plain(i["text"]["zh"]) for i in lines],
+                deck_labels={link["token"]: link["label"] for i in lines for link in i.get("deck_links", [])},
                 english=[plain(i["text"]["en"]) for i in lines], features=selected)
 
 
@@ -168,6 +169,20 @@ def deck_html(deck, lookup):
     return '<details><summary>查看主备牌</summary><div class="pair">' + "".join(sections) + "</div></details>"
 
 
+def review_line(value, fmt, language, labels):
+    """Use the published result label, including for older captioned tokens."""
+    placeholder = (r"查看(?:冠军)?牌表|(?:^|(?<=[（(]))牌表" if language == "zh"
+                   else r"\b(?:View |See the (?:winning )?)?decklist")
+
+    def linked(match):
+        caption, token = match.groups()
+        prefix = "See " if caption and caption.startswith("See ") else ""
+        label = labels[token][language]
+        return f'{prefix}<a href="#{fmt}-{token[5:]}">{escape(label)}</a>'
+
+    return re.sub(f"({placeholder})?({DECK_TOKEN_PATTERN.pattern})", linked, escape(value))
+
+
 def section(site, fmt, material, lookup, url=None):
     selected = material["features"]
     bilingual = "english" in material
@@ -184,9 +199,12 @@ def section(site, fmt, material, lookup, url=None):
 
     for i, line in enumerate(material["paragraphs"]):
         text.append(DECK_TOKEN_PATTERN.sub(lambda m: "（" + description(selected[m.group()]["deck"]) + "）", line))
-        lines = [line, material["english"][i]] if bilingual else [line]
-        cells = [f"<p>{DECK_TOKEN_PATTERN.sub(linked, escape(t))}</p>" for t in lines]
-        parts.append('<div class="pair">' + "".join(cells) + "</div>" if bilingual else cells[0])
+        if bilingual:
+            zh = review_line(line, fmt, "zh", material["deck_labels"])
+            en = review_line(material["english"][i], fmt, "en", material["deck_labels"])
+            parts.append(f'<div class="pair"><p>{zh}</p><p>{en}</p></div>')
+        else:
+            parts.append(f"<p>{DECK_TOKEN_PATTERN.sub(linked, escape(line))}</p>")
     subjects = preview_packet(site, fmt)["dimensions"]["final_page"]["image_subjects"] if bilingual else {}
     if not selected:
         text.append("本周无 Feature。")
