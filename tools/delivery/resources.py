@@ -4,6 +4,7 @@ from __future__ import annotations
 import json
 import argparse
 import re
+import sys
 from pathlib import Path
 import shutil
 import tempfile
@@ -15,6 +16,7 @@ from mtgmeta.resource_progress import digest, save
 from tools import build_simple_card_localization as names
 from tools import build_landing_card_image_cache as images
 from tools import select_trusted_pages_artifact as selection
+from tools import restore_published_localization as published
 from tools.delivery.github import GitHub
 
 
@@ -117,18 +119,40 @@ def prepare_localization(root, work, repository):
             cached = trusted_cache(repository, work, exact="simple-card-localization-" + names.cache_subject(root)["subject_sha256"])
             if cached is None:
                 cached = trusted_cache(repository, work, exact="simple-card-localization-seed-v1")
+                if cached is not None:
+                    try:
+                        names.verify_seed(root, cached)
+                    except names.LocalizationBuildError as error:
+                        print(f"Rejected previous localization seed: {error}", file=sys.stderr)
+                        cached = None
             if cached is None:
                 old = trusted_cache(repository, work, prefix="simple-card-localization-")
                 if old:
                     provenance = json.loads(old.with_suffix(".provenance.json").read_text(encoding="utf-8"))
                     candidate_seed = work / (old.name + "-compatible-seed")
-                    if not candidate_seed.exists():
-                        names.bootstrap_seed(root, old, provenance["source"], candidate_seed)
-                    if candidate_seed.exists():
+                    try:
+                        if not candidate_seed.exists():
+                            names.bootstrap_seed(root, old, provenance["source"], candidate_seed)
+                        names.verify_seed(root, candidate_seed)
                         cached = candidate_seed
+                    except names.LocalizationBuildError as error:
+                        print(f"Rejected previous exact localization: {error}", file=sys.stderr)
+            if cached is None and repository == "Jacelber/mtgo-data":
+                receipt = json.loads(published.RECEIPT.read_bytes())
+                destination = work / ("published-" + digest(receipt))
+                try:
+                    if not destination.exists():
+                        published.restore(root, destination, receipt)
+                    names.verify_seed(root, destination)
+                    cached = destination
+                except (OSError, ValueError) as error:
+                    print(f"Public localization unavailable: {error}", file=sys.stderr)
             if cached:
                 sources.append(cached)
-        seed = merge_localization(root, sources, work / "name-seed") if sources else None
+        if len(sources) == 1 and (sources[0] / names.SEED_FILE).is_file():
+            seed = sources[0]
+        else:
+            seed = merge_localization(root, sources, work / "name-seed") if sources else None
         statistics = {}
         names.build_bundle(root, localization, seed=seed, statistics=statistics)
         save(work / "localization-result.json", statistics)
