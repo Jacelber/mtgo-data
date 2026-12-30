@@ -8,6 +8,8 @@ import hashlib
 import json
 import re
 import shutil
+import socket
+from email.utils import parsedate_to_datetime
 import subprocess
 import sys
 import tempfile
@@ -401,13 +403,55 @@ def _trusted_mtgch_card(value: Any) -> str:
     return absolute
 
 
+def _retry_delay(error: OSError, attempt: int) -> float | None:
+    delay = 3.0 * 2 ** (attempt - 1)
+    if isinstance(error, urllib.error.HTTPError):
+        if error.code not in {429, 500, 502, 503, 504}:
+            return None
+        header = error.headers.get("Retry-After") if error.headers else None
+        if header:
+            try:
+                if header.strip().isascii() and header.strip().isdigit():
+                    seconds = float(header)
+                else:
+                    seconds = parsedate_to_datetime(header).timestamp() - time.time()
+            except (ValueError, OverflowError, OSError, TypeError):
+                return None
+            return max(delay, seconds)
+        return delay
+    reason = error.reason if isinstance(error, urllib.error.URLError) else error
+    if isinstance(reason, (TimeoutError, ConnectionResetError, ConnectionAbortedError)):
+        return delay
+    if isinstance(reason, socket.gaierror) and reason.errno == socket.EAI_AGAIN:
+        return delay
+    return None
+
+
 def _download(url: str, headers: dict[str, str], maximum_bytes: int) -> bytes:
     request = urllib.request.Request(url, headers=headers)
-    with urllib.request.urlopen(request, timeout=30) as response:
-        payload: bytes = response.read(maximum_bytes + 1)
-    if len(payload) > maximum_bytes:
-        raise LocalizationBuildError(f"response exceeds {maximum_bytes} bytes: {url}")
-    return payload
+    deadline = time.monotonic() + 105
+    for attempt in range(1, 4):
+        try:
+            remaining = deadline - time.monotonic()
+            if remaining <= 0:
+                raise LocalizationBuildError("localization download budget exhausted")
+            with urllib.request.urlopen(request, timeout=min(30, remaining)) as response:
+                payload: bytes = response.read(maximum_bytes + 1)
+            if len(payload) > maximum_bytes:
+                raise LocalizationBuildError(f"response exceeds {maximum_bytes} bytes")
+            return payload
+        except OSError as error:
+            delay = _retry_delay(error, attempt)
+            if isinstance(error, urllib.error.HTTPError):
+                error.close()
+            retry = attempt < 3 and delay is not None and time.monotonic() + delay < deadline
+            print(f"localization host={request.host} request={_sha256_bytes(url.encode())[:12]} "
+                  f"attempt={attempt}/3 error={getattr(error, 'code', type(getattr(error, 'reason', error)).__name__)} "
+                  f"retry_seconds={delay if retry else 'stop'}", file=sys.stderr, flush=True)
+            if not retry or delay is None:
+                raise
+            time.sleep(delay)
+    raise AssertionError("unreachable")
 
 
 def _live_page(names: list[str], page: int) -> dict[str, Any]:
