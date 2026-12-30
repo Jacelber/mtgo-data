@@ -534,6 +534,7 @@ async function renderViewWithFocus(
     root.removeAttribute("aria-busy");
     root.inert = false;
     state.failedRender = null;
+    try { window.mtgoTraffic?.present(); } catch {}
     if (share) share.disabled = false;
     if (!state.viewCheckedAt.has(currentViewKey())) {
       state.viewCheckedAt.set(currentViewKey(), Date.now());
