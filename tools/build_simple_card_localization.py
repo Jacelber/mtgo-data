@@ -351,10 +351,26 @@ def current_landing_names(root: Path) -> list[str]:
     return sorted(names)
 
 
+def refresh_requests(root: Path) -> dict[str, str]:
+    """Confirmed corrections, keyed by exact product name and a unique revision."""
+    path = root / "configs" / "localization_refresh.json"
+    if not path.exists():
+        return {}
+    value = _read_json(path, "localization refresh")
+    if not isinstance(value, dict) or any(
+        not name.strip() or name.strip() != name or not isinstance(revision, str)
+        or not re.fullmatch(r"[A-Za-z0-9._-]{1,80}", revision)
+        for name, revision in value.items()
+    ):
+        raise LocalizationBuildError("invalid localization refresh request")
+    return value
+
+
 def cache_subject(root: Path) -> dict[str, Any]:
     """Bind one reusable bundle to its exact product and builder inputs."""
 
     subject = {
+        "refresh": refresh_requests(root),
         "schema_version": CACHE_SUBJECT_VERSION,
         "product_card_names": product_card_names(root),
         "current_landing_names": current_landing_names(root),
@@ -655,10 +671,18 @@ def build_bundle(
     if seed is not None:
         seed_lookup = verify_seed(root, seed)
         seed_bundle = seed.resolve() / SEED_BUNDLE_DIRECTORY
-    reusable_names = sorted(product_name_set & seed_lookup.keys())
-    missing_names = sorted(product_name_set - seed_lookup.keys())
+    requests = refresh_requests(root)
+    recorded = {}
+    if seed is not None:
+        recorded = _read_json(seed / SEED_FILE, "localization seed").get("refresh", {})
+    refresh = {name for name, revision in requests.items()
+               if recorded.get(name) != revision} & product_name_set
+    reusable_names = sorted((product_name_set & seed_lookup.keys()) - refresh)
+    missing_names = sorted(product_name_set - set(reusable_names))
     progress = ResourceProgress(output.with_name(output.name + ".work"),
-                                {"kind": "localization", "compatibility": seed_compatibility(root)})
+                                {"kind": "localization", "compatibility": seed_compatibility(root),
+                                 "refresh": requests, "demand": _sha256_bytes(json.dumps(
+                                     [product_names, sorted(landing_names)]).encode())})
     api_requests = 0
     image_requests = 0
 
@@ -674,6 +698,8 @@ def build_bundle(
         for name in reusable_names
     }
     lookup.update(resolve_lookup(missing_names, counted_page))
+    if refresh - lookup.keys():
+        raise LocalizationBuildError("confirmed refresh did not resolve all requested cards")
     image_fetch = fetch_image or _live_image
     output.parent.mkdir(parents=True, exist_ok=True)
     temporary = Path(tempfile.mkdtemp(prefix="card-localization-", dir=output.parent))
@@ -691,6 +717,7 @@ def build_bundle(
             seed_entry = seed_lookup.get(english, {})
             reusable_image = (
                 seed_bundle is not None
+                and english not in refresh
                 and seed_entry.get("image_url") == entry["image_url"]
                 and isinstance(seed_entry.get("local_image"), str)
             )
@@ -783,6 +810,8 @@ def _verify_bundle_structure(output: Path) -> dict[str, dict[str, str]]:
         if "local_image" not in entry:
             continue
         local_path = _safe_local_image(entry["local_image"])
+        if local_path.name != _image_file_name(english):
+            raise LocalizationBuildError(f"local image belongs to a different key: {english}")
         relative = local_path.relative_to(PUBLIC_PREFIX)
         file_path = output / Path(*relative.parts)
         expected.add(file_path)
@@ -843,7 +872,7 @@ def _bundle_manifest(bundle: Path) -> list[dict[str, Any]]:
     return records
 
 
-def write_seed(root: Path, bundle: Path, output: Path) -> dict[str, Any]:
+def write_seed(root: Path, bundle: Path, output: Path, *, completed_refresh=None) -> dict[str, Any]:
     """Create a current-demand-only seed from a structurally valid exact bundle."""
 
     root = root.resolve()
@@ -887,12 +916,14 @@ def write_seed(root: Path, bundle: Path, output: Path) -> dict[str, Any]:
             "current_landing_names": sorted(landing),
             "bundle_files": _bundle_manifest(seed_bundle),
         }
+        if completed_refresh:
+            manifest["refresh"] = {name: rev for name, rev in completed_refresh.items() if name in lookup}
         _write_json(temporary / SEED_FILE, manifest)
+        verify_seed(root, temporary)
         temporary.replace(output)
     except Exception:
         shutil.rmtree(temporary, ignore_errors=True)
         raise
-    verify_seed(root, output)
     return manifest
 
 
@@ -909,6 +940,11 @@ def verify_seed(root: Path, output: Path) -> dict[str, dict[str, str]]:
         "current_landing_names",
         "bundle_files",
     }
+    if isinstance(manifest, dict) and "refresh" in manifest:
+        expected_keys.add("refresh")
+        revisions = manifest["refresh"]
+        if not isinstance(revisions, dict) or any(not isinstance(v, str) for v in revisions.values()):
+            raise LocalizationBuildError("invalid seed refresh record")
     if not isinstance(manifest, dict) or set(manifest) != expected_keys:
         raise LocalizationBuildError("localization seed manifest is malformed")
     if manifest["schema_version"] != SEED_SCHEMA_VERSION:
@@ -933,6 +969,8 @@ def verify_seed(root: Path, output: Path) -> dict[str, dict[str, str]]:
         raise LocalizationBuildError("localization seed demand is malformed")
     seed_bundle = output / SEED_BUNDLE_DIRECTORY
     lookup = _verify_bundle_structure(seed_bundle)
+    if set(manifest.get("refresh", {})) - lookup.keys():
+        raise LocalizationBuildError("refresh record outside verified mappings")
     if not set(lookup) <= set(product_names):
         raise LocalizationBuildError("localization seed contains out-of-demand mappings")
     if any("local_image" in entry and name not in landing_names for name, entry in lookup.items()):
@@ -968,6 +1006,8 @@ def main(argv: list[str] | None = None) -> int:
     build_parser.add_argument("--output", type=Path, required=True)
     build_parser.add_argument("--seed", type=Path)
     build_parser.add_argument("--summary", type=Path)
+    build_parser.add_argument("--next-seed", type=Path,
+                              help="Write a new verified snapshot only after a complete build")
     verify_parser = subparsers.add_parser("verify")
     verify_parser.add_argument("--output", type=Path, required=True)
     seed_parser = subparsers.add_parser("seed")
@@ -995,6 +1035,8 @@ def main(argv: list[str] | None = None) -> int:
             lookup = build_bundle(
                 root, args.output, seed=args.seed, statistics=statistics
             )
+            if args.next_seed:
+                write_seed(root, args.output, args.next_seed, completed_refresh=refresh_requests(root))
             if args.summary:
                 with args.summary.open("a", encoding="utf-8") as handle:
                     handle.write("## Simple card localization\n\n")

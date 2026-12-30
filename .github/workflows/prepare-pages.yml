@@ -245,6 +245,17 @@ jobs:
           --output "$RUNNER_TEMP/card-localization-bootstrap-seed"
           --github-output "$GITHUB_OUTPUT"
 
+      - name: Recover independently verified public localization when no trusted seed fits
+        id: localization-public
+        if: >-
+          steps.localization-cache-verify.outcome != 'success' &&
+          steps.localization-seed-verify.outcome != 'success' &&
+          steps.localization-bootstrap.outputs.usable != 'true'
+        continue-on-error: true
+        run: >-
+          python -B tools/restore_published_localization.py
+          --output "$RUNNER_TEMP/card-localization-public"
+
       - name: Build missing simple card localization cache
         if: steps.localization-cache-verify.outcome != 'success'
         shell: bash
@@ -254,9 +265,12 @@ jobs:
             SEED_ARGS=(--seed "$RUNNER_TEMP/card-localization-seed")
           elif [ "${{ steps.localization-bootstrap.outputs.usable }}" = "true" ]; then
             SEED_ARGS=(--seed "$RUNNER_TEMP/card-localization-bootstrap-seed")
+          elif [ "${{ steps.localization-public.outcome }}" = "success" ]; then
+            SEED_ARGS=(--seed "$RUNNER_TEMP/card-localization-public")
           fi
           python -B tools/build_simple_card_localization.py build \
             --output "$RUNNER_TEMP/card-localization" \
+            --next-seed "$RUNNER_TEMP/card-localization-next-seed" \
             --summary "$GITHUB_STEP_SUMMARY" \
             "${SEED_ARGS[@]}"
 
@@ -284,14 +298,13 @@ jobs:
           if-no-files-found: error
           retention-days: 90
 
-      - name: Create next current-demand localization seed
+      - name: Verify next current-demand localization seed
         if: >-
           steps.localization-cache-verify.outcome != 'success' &&
           (github.event_name == 'push' || github.event_name == 'workflow_dispatch') &&
           github.ref == 'refs/heads/master'
         run: >-
-          python -B tools/build_simple_card_localization.py seed
-          --bundle "$RUNNER_TEMP/card-localization"
+          python -B tools/build_simple_card_localization.py verify-seed
           --output "$RUNNER_TEMP/card-localization-next-seed"
 
       - name: Retain next current-demand localization seed
